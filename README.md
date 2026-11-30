@@ -13,32 +13,32 @@ Each file starts with YAML front matter (score, rank, dates, its web page) for o
 
 | # | CRM | Score | Type | Typical plan | Free trial | Website |
 | ---: | --- | ---: | --- | ---: | --- | --- |
-| 1 | [RealtyJuggler](reports/realtyjuggler.md) | 9.8/10 | Real estate | $179/yr | 90-day free trial (card not required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/realtyjuggler.html) |
-| 2 | [Wise Agent](reports/wise-agent.md) | 8.4/10 | Real estate | $499/yr | 14-day free trial (card required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/wise-agent.html) |
-| 3 | [Apptivo](reports/apptivo.md) | 7.7/10 | General | $480/yr | 14-day free trial (card not required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/apptivo.html) |
-| 4 | [CloseCRM](reports/closecrm.md) | 6.9/10 | General | $1,188/yr | 14-day free trial (card not required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/closecrm.html) |
-| 5 | [IXACT Contact](reports/ixact-contact.md) | 6.7/10 | Real estate | $561/yr | 14-day free trial (card required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/ixact-contact.html) |
-| 6 | [Pipedrive](reports/pipedrive.md) | 6.6/10 | General | $468/yr | 14-day free trial (card not required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/pipedrive.html) |
-| 7 | [Follow Up Boss](reports/follow-up-boss.md) | 6.5/10 | Real estate | $696/yr | 14-day free trial (card not required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/follow-up-boss.html) |
-| 8 | [Insightly](reports/insightly.md) | 6.4/10 | General | $588/yr | 14-day free trial (card not required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/insightly.html) |
-| 9 | [Referral Maker CRM](reports/referral-maker-crm.md) | 6.4/10 | Real estate | $468/yr | 30-day free trial (card requirement not stated) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/referral-maker-crm.html) |
-| 10 | [Realvolve](reports/realvolve.md) | 6.3/10 | Real estate | $790/yr | 14-day free trial (card not required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/realvolve.html) |
-| 11 | [Zoho CRM](reports/zoho-crm.md) | 6.3/10 | General | $276/yr | 15-day free trial (card not required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/zoho-crm.html) |
-| 12 | [Brivity](reports/brivity.md) | 6.2/10 | Real estate | $3,588/yr | No free trial | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/brivity.html) |
-| 13 | [Grove](reports/grove.md) | 6.2/10 | Real estate | $600/yr | 15-day free trial (card required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/grove.html) |
-| 14 | [Real Geeks](reports/real-geeks.md) | 5.6/10 | Real estate | $3,990/yr | No free trial | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/real-geeks.html) |
-| 15 | [HubSpot Sales Hub](reports/hubspot-sales-hub.md) | 5.4/10 | General | $1,080/yr | 14-day free trial (card not required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/hubspot-sales-hub.html) |
-| 16 | [RethinkCRM](reports/rethinkcrm.md) | 5.4/10 | Real estate | $1,548/yr | No free trial | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/rethinkcrm.html) |
-| 17 | [monday CRM](reports/monday-crm.md) | 5.2/10 | General | $1,008/yr | 14-day free trial (card not required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/monday-crm.html) |
-| 18 | [Lofty](reports/lofty.md) | 5.1/10 | Real estate | $3,588/yr | No free trial | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/lofty.html) |
-| 19 | [Lone Wolf Relationships](reports/lone-wolf-relationships.md) | 5.1/10 | Real estate | $399/yr | 14-day free trial (card not required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/lone-wolf-relationships.html) |
-| 20 | [Top Producer](reports/top-producer.md) | 4.8/10 | Real estate | $2,148/yr | No free trial | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/top-producer.html) |
-| 21 | [PropertyBase Salesforce Edition](reports/propertybase-salesforce-edition.md) | 4.6/10 | Real estate | $10,680/yr | No free trial | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/propertybase-salesforce-edition.html) |
-| 22 | [BoldTrail](reports/boldtrail.md) | 4.5/10 | Real estate | $5,988/yr | No free trial | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/boldtrail.html) |
-| 23 | [Sierra Interactive](reports/sierra-interactive.md) | 4.5/10 | Real estate | $3,599/yr | No free trial | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/sierra-interactive.html) |
-| 24 | [Market Leader](reports/market-leader.md) | 4.4/10 | Real estate | $2,268/yr | No free trial | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/market-leader.html) |
-| 25 | [CINC](reports/cinc.md) | 4.3/10 | Real estate | $11,988/yr | No free trial | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/cinc.html) |
-| 26 | [Lone Wolf Front Office](reports/lone-wolf-front-office.md) | 4.3/10 | Real estate | $4,188/yr | No free trial | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/lone-wolf-front-office.html) |
+| 1 | [RealtyJuggler](reports/realtyjuggler.md) | 9.8/10 | Real estate | $179/yr | 90-day free trial (card not required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/realtyjuggler) |
+| 2 | [Wise Agent](reports/wise-agent.md) | 8.4/10 | Real estate | $499/yr | 14-day free trial (card required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/wise-agent) |
+| 3 | [Apptivo](reports/apptivo.md) | 7.7/10 | General | $480/yr | 14-day free trial (card not required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/apptivo) |
+| 4 | [CloseCRM](reports/closecrm.md) | 6.9/10 | General | $1,188/yr | 14-day free trial (card not required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/closecrm) |
+| 5 | [IXACT Contact](reports/ixact-contact.md) | 6.7/10 | Real estate | $561/yr | 14-day free trial (card required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/ixact-contact) |
+| 6 | [Pipedrive](reports/pipedrive.md) | 6.6/10 | General | $468/yr | 14-day free trial (card not required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/pipedrive) |
+| 7 | [Follow Up Boss](reports/follow-up-boss.md) | 6.5/10 | Real estate | $696/yr | 14-day free trial (card not required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/follow-up-boss) |
+| 8 | [Insightly](reports/insightly.md) | 6.4/10 | General | $588/yr | 14-day free trial (card not required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/insightly) |
+| 9 | [Referral Maker CRM](reports/referral-maker-crm.md) | 6.4/10 | Real estate | $468/yr | 30-day free trial (card requirement not stated) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/referral-maker-crm) |
+| 10 | [Realvolve](reports/realvolve.md) | 6.3/10 | Real estate | $790/yr | 14-day free trial (card not required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/realvolve) |
+| 11 | [Zoho CRM](reports/zoho-crm.md) | 6.3/10 | General | $276/yr | 15-day free trial (card not required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/zoho-crm) |
+| 12 | [Brivity](reports/brivity.md) | 6.2/10 | Real estate | $3,588/yr | No free trial | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/brivity) |
+| 13 | [Grove](reports/grove.md) | 6.2/10 | Real estate | $600/yr | 15-day free trial (card required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/grove) |
+| 14 | [Real Geeks](reports/real-geeks.md) | 5.6/10 | Real estate | $3,990/yr | No free trial | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/real-geeks) |
+| 15 | [HubSpot Sales Hub](reports/hubspot-sales-hub.md) | 5.4/10 | General | $1,080/yr | 14-day free trial (card not required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/hubspot-sales-hub) |
+| 16 | [RethinkCRM](reports/rethinkcrm.md) | 5.4/10 | Real estate | $1,548/yr | No free trial | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/rethinkcrm) |
+| 17 | [monday CRM](reports/monday-crm.md) | 5.2/10 | General | $1,008/yr | 14-day free trial (card not required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/monday-crm) |
+| 18 | [Lofty](reports/lofty.md) | 5.1/10 | Real estate | $3,588/yr | No free trial | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/lofty) |
+| 19 | [Lone Wolf Relationships](reports/lone-wolf-relationships.md) | 5.1/10 | Real estate | $399/yr | 14-day free trial (card not required) | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/lone-wolf-relationships) |
+| 20 | [Top Producer](reports/top-producer.md) | 4.8/10 | Real estate | $2,148/yr | No free trial | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/top-producer) |
+| 21 | [PropertyBase Salesforce Edition](reports/propertybase-salesforce-edition.md) | 4.6/10 | Real estate | $10,680/yr | No free trial | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/propertybase-salesforce-edition) |
+| 22 | [BoldTrail](reports/boldtrail.md) | 4.5/10 | Real estate | $5,988/yr | No free trial | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/boldtrail) |
+| 23 | [Sierra Interactive](reports/sierra-interactive.md) | 4.5/10 | Real estate | $3,599/yr | No free trial | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/sierra-interactive) |
+| 24 | [Market Leader](reports/market-leader.md) | 4.4/10 | Real estate | $2,268/yr | No free trial | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/market-leader) |
+| 25 | [CINC](reports/cinc.md) | 4.3/10 | Real estate | $11,988/yr | No free trial | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/cinc) |
+| 26 | [Lone Wolf Front Office](reports/lone-wolf-front-office.md) | 4.3/10 | Real estate | $4,188/yr | No free trial | [page](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/lone-wolf-front-office) |
 
 ## Head-to-head comparisons
 

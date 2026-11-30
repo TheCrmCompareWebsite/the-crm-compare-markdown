@@ -16,12 +16,12 @@ typical_plan_annual: 499
 free_trial_days: 14
 date_published: "2026-10-21"
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/wise-agent.html"
+website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/wise-agent"
 ---
 
 # Wise Agent Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/wise-agent.html)*
+*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/wise-agent)*
 
 ## Summary
 

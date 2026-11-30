@@ -16,12 +16,12 @@ typical_plan_annual: 561
 free_trial_days: 14
 date_published: "2026-10-22"
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/ixact-contact.html"
+website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/ixact-contact"
 ---
 
 # IXACT Contact Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/ixact-contact.html)*
+*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/ixact-contact)*
 
 ## Summary
 

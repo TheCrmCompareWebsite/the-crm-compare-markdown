@@ -16,12 +16,12 @@ typical_plan_annual: 1188
 free_trial_days: 14
 date_published: "2026-10-24"
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/closecrm.html"
+website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/closecrm"
 ---
 
 # CloseCRM Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/closecrm.html)*
+*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/closecrm)*
 
 ## Summary
 

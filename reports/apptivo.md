@@ -16,12 +16,12 @@ typical_plan_annual: 480
 free_trial_days: 14
 date_published: "2026-10-23"
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/apptivo.html"
+website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/apptivo"
 ---
 
 # Apptivo Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/apptivo.html)*
+*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/apptivo)*
 
 ## Summary
 

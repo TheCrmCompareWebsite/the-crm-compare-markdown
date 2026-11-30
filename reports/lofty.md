@@ -16,12 +16,12 @@ typical_plan_annual: 3588
 free_trial_days: null
 date_published: "2026-10-24"
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/lofty.html"
+website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/lofty"
 ---
 
 # Lofty Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/lofty.html)*
+*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/lofty)*
 
 ## Summary
 

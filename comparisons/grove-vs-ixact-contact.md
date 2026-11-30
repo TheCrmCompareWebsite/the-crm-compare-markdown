@@ -8,12 +8,12 @@ scores:
   - 6.7
   - 6.2
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/grove-vs-ixact-contact.html"
+website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/grove-vs-ixact-contact"
 ---
 
 # IXACT Contact vs Grove
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/grove-vs-ixact-contact.html)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/grove-vs-ixact-contact)*
 
 **IXACT Contact** scores 6.7 to 6.2 and wins 4 of the 6 categories; Grove wins reviews and terms of service.
 

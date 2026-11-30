@@ -16,12 +16,12 @@ typical_plan_annual: 1008
 free_trial_days: 14
 date_published: "2026-10-18"
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/monday-crm.html"
+website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/monday-crm"
 ---
 
 # monday CRM Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/monday-crm.html)*
+*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/monday-crm)*
 
 ## Summary
 

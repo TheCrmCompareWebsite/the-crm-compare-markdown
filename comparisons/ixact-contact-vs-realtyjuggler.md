@@ -8,12 +8,12 @@ scores:
   - 9.8
   - 6.7
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-realtyjuggler.html"
+website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-realtyjuggler"
 ---
 
 # RealtyJuggler vs IXACT Contact
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-realtyjuggler.html)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 6.7 and wins 6 of the 6 categories.
 

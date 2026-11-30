@@ -8,12 +8,12 @@ scores:
   - 8.4
   - 6.2
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/grove-vs-wise-agent.html"
+website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/grove-vs-wise-agent"
 ---
 
 # Wise Agent vs Grove
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/grove-vs-wise-agent.html)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/grove-vs-wise-agent)*
 
 **Wise Agent** scores 8.4 to 6.2 and wins 5 of the 6 categories; Grove wins terms of service.
 
