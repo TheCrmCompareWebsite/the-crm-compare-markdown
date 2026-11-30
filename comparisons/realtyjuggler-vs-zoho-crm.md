@@ -328,7 +328,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Zoho CRM |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | Zoho Corporation Pvt. Ltd. (privately held) |
+| Company | RealOrganized, Inc. | Zoho Corporation Pvt. Ltd. (privately held) |
 | Location | Fort Collins, Colorado, United States | Chennai, Tamil Nadu, India |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [zoho.com/crm](https://www.zoho.com/crm/) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Zoho CRM report](../reports/zoho-crm.md) |

@@ -338,7 +338,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Market Leader |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | Market Leader Group Inc., part of Constellation Real Estate Group, a division of Constellation Software (TSX: CSU) |
+| Company | RealOrganized, Inc. | Market Leader Group Inc., part of Constellation Real Estate Group, a division of Constellation Software (TSX: CSU) |
 | Location | Fort Collins, Colorado, United States | Bellevue, Washington, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [marketleader.com](https://www.marketleader.com/) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Market Leader report](../reports/market-leader.md) |

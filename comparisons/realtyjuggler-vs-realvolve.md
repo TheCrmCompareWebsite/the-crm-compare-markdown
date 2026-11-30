@@ -304,7 +304,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Realvolve |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | Realvolve, Inc. |
+| Company | RealOrganized, Inc. | Realvolve, Inc. |
 | Location | Fort Collins, Colorado, United States | Greenwood Village, Colorado, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [realvolve.com](https://www.realvolve.com/) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Realvolve report](../reports/realvolve.md) |

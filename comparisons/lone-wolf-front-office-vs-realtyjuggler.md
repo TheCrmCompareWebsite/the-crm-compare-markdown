@@ -333,7 +333,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Lone Wolf Front Office |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | Lone Wolf Real Estate Technologies Inc. (Lone Wolf Technologies) |
+| Company | RealOrganized, Inc. | Lone Wolf Real Estate Technologies Inc. (Lone Wolf Technologies) |
 | Location | Fort Collins, Colorado, United States | Dallas, Texas, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [lwolf.com/engage/websites](https://www.lwolf.com/engage/websites) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Lone Wolf Front Office report](../reports/lone-wolf-front-office.md) |

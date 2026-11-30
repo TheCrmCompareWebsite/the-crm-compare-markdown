@@ -318,7 +318,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | CINC |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | Commissions, Inc. (HBN Media, Inc. d/b/a Commissions, Inc.), a subsidiary of Fidelity National Financial (NYSE: FNF) |
+| Company | RealOrganized, Inc. | Commissions, Inc. (HBN Media, Inc. d/b/a Commissions, Inc.), a subsidiary of Fidelity National Financial (NYSE: FNF) |
 | Location | Fort Collins, Colorado, United States | Atlanta, Georgia, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [cincpro.com](https://www.cincpro.com) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [CINC report](../reports/cinc.md) |

@@ -607,7 +607,7 @@ Market Leader's typical plan, Market Leader Professional, costs $2,268 a year, m
 
 ### Does Market Leader have a free trial?
 
-No, we found no free trial. The longest trial we found is 90 days: see [the CRMs with the longest free trials](https://thecrmcomparewebsite.github.io/the-crm-compare-website/blog/longest-free-trial-crm.html).
+No, we found no free trial.
 
 ### Who is Market Leader best for?
 

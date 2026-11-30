@@ -603,7 +603,7 @@ Referral Maker CRM's typical plan costs $468 a year, less than the median of $1,
 
 ### Does Referral Maker CRM have a free trial?
 
-Yes: 30 days. The longest trial we found is 90 days: see [the CRMs with the longest free trials](https://thecrmcomparewebsite.github.io/the-crm-compare-website/blog/longest-free-trial-crm.html).
+Yes: 30 days.
 
 ### Who is Referral Maker CRM best for?
 

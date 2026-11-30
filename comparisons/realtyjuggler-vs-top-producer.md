@@ -325,7 +325,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Top Producer |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | Top Producer Software Inc., part of Constellation1 (Constellation Software) |
+| Company | RealOrganized, Inc. | Top Producer Software Inc., part of Constellation1 (Constellation Software) |
 | Location | Fort Collins, Colorado, United States | Hunt Valley, Maryland, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [topproducer.com](https://www.topproducer.com) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Top Producer report](../reports/top-producer.md) |

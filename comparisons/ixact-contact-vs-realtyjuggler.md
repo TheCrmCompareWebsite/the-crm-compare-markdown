@@ -292,7 +292,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | IXACT Contact |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | IXACT Contact Solutions Inc., part of Elm Street Technology |
+| Company | RealOrganized, Inc. | IXACT Contact Solutions Inc., part of Elm Street Technology |
 | Location | Fort Collins, Colorado, United States | Frisco, Texas, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [ixactcontact.com](https://www.ixactcontact.com) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [IXACT Contact report](../reports/ixact-contact.md) |

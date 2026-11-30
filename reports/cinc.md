@@ -632,7 +632,7 @@ CINC's typical plan, Solo, costs $11,988 a year, more than the median of $1,044 
 
 ### Does CINC have a free trial?
 
-No, we found no free trial. The longest trial we found is 90 days: see [the CRMs with the longest free trials](https://thecrmcomparewebsite.github.io/the-crm-compare-website/blog/longest-free-trial-crm.html).
+No, we found no free trial.
 
 ### Who is CINC best for?
 

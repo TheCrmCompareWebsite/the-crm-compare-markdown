@@ -310,7 +310,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Lofty |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | Lofty Inc. (formerly Chime Technologies), a subsidiary of Moatable, Inc. |
+| Company | RealOrganized, Inc. | Lofty Inc. (formerly Chime Technologies), a subsidiary of Moatable, Inc. |
 | Location | Fort Collins, Colorado, United States | Phoenix, Arizona, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [lofty.com](https://lofty.com/real-estate/crm) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Lofty report](../reports/lofty.md) |

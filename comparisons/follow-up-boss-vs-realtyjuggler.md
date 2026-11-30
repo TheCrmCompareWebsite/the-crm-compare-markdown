@@ -328,7 +328,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Follow Up Boss |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | Zillow, Inc., part of Zillow Group (Nasdaq: Z) |
+| Company | RealOrganized, Inc. | Zillow, Inc., part of Zillow Group (Nasdaq: Z) |
 | Location | Fort Collins, Colorado, United States | Seattle, Washington, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [followupboss.com](https://www.followupboss.com) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Follow Up Boss report](../reports/follow-up-boss.md) |

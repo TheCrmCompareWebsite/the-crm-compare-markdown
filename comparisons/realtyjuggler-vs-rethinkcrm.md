@@ -330,7 +330,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | RethinkCRM |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | Buildout, Inc. (owned by The Riverside Company) |
+| Company | RealOrganized, Inc. | Buildout, Inc. (owned by The Riverside Company) |
 | Location | Fort Collins, Colorado, United States | Rolling Meadows, Illinois, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [buildout.com/platform/rethink-by-buildout](https://www.buildout.com/platform/rethink-by-buildout) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [RethinkCRM report](../reports/rethinkcrm.md) |

@@ -605,7 +605,7 @@ Apptivo's typical plan, Ultimate, costs $480 a year per user, less than the medi
 
 ### Does Apptivo have a free trial?
 
-Yes: 14 days, with no credit card needed. The longest trial we found is 90 days: see [the CRMs with the longest free trials](https://thecrmcomparewebsite.github.io/the-crm-compare-website/blog/longest-free-trial-crm.html).
+Yes: 14 days, with no credit card needed.
 
 ### Who is Apptivo best for?
 

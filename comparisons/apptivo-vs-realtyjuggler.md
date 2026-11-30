@@ -306,7 +306,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Apptivo |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | Apptivo Inc. (privately held) |
+| Company | RealOrganized, Inc. | Apptivo Inc. (privately held) |
 | Location | Fort Collins, Colorado, United States | Plano, Texas, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [apptivo.com](https://www.apptivo.com) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Apptivo report](../reports/apptivo.md) |

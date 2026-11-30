@@ -349,7 +349,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Sierra Interactive |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | Sierra Interactive LLC (part of Alpine Software Group) |
+| Company | RealOrganized, Inc. | Sierra Interactive LLC (part of Alpine Software Group) |
 | Location | Fort Collins, Colorado, United States | Louisville, Kentucky, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [sierrainteractive.com](https://www.sierrainteractive.com/) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Sierra Interactive report](../reports/sierra-interactive.md) |

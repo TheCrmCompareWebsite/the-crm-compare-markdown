@@ -336,7 +336,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Insightly |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | Insightly, Inc., an Unbounce company |
+| Company | RealOrganized, Inc. | Insightly, Inc., an Unbounce company |
 | Location | Fort Collins, Colorado, United States | San Francisco, California, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [insightly.com](https://www.insightly.com) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Insightly report](../reports/insightly.md) |

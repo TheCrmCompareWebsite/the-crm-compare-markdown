@@ -338,7 +338,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Lone Wolf Relationships |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | Lone Wolf Real Estate Technologies, Inc. |
+| Company | RealOrganized, Inc. | Lone Wolf Real Estate Technologies, Inc. |
 | Location | Fort Collins, Colorado, United States | Dallas, Texas, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [lwolf.com/products/relationships](https://www.lwolf.com/products/relationships) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Lone Wolf Relationships report](../reports/lone-wolf-relationships.md) |

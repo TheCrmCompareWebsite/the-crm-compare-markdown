@@ -28,7 +28,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 |  |  |
 | ---: | --- |
 | Product | RealtyJuggler |
-| Company | RealOrganized, Inc. (privately owned) |
+| Company | RealOrganized, Inc. |
 | Location | Fort Collins, Colorado, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) |
 | Price | $179 per year (RealtyJuggler, the only plan) |
@@ -638,7 +638,7 @@ Yes. CSV/Excel import, with guides for many CRMs.
 
 ### Who makes RealtyJuggler?
 
-RealOrganized, Inc. (privately owned), based in Fort Collins, Colorado, United States.
+RealOrganized, Inc., based in Fort Collins, Colorado, United States.
 
 ### What are the best alternatives to RealtyJuggler?
 

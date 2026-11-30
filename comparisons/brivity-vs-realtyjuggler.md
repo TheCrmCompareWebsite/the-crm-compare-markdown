@@ -317,7 +317,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Brivity |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | Brivity, Inc. (part of PLACE) |
+| Company | RealOrganized, Inc. | Brivity, Inc. (part of PLACE) |
 | Location | Fort Collins, Colorado, United States | Bellingham, Washington, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [brivity.com](https://www.brivity.com/) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Brivity report](../reports/brivity.md) |

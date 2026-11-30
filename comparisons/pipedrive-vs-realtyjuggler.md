@@ -338,7 +338,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Pipedrive |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | Pipedrive Inc. (majority owned by Vista Equity Partners) |
+| Company | RealOrganized, Inc. | Pipedrive Inc. (majority owned by Vista Equity Partners) |
 | Location | Fort Collins, Colorado, United States | New York, New York, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [pipedrive.com](https://www.pipedrive.com) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Pipedrive report](../reports/pipedrive.md) |

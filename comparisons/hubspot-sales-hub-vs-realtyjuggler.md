@@ -330,7 +330,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | HubSpot Sales Hub |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | HubSpot, Inc. (NYSE: HUBS) |
+| Company | RealOrganized, Inc. | HubSpot, Inc. (NYSE: HUBS) |
 | Location | Fort Collins, Colorado, United States | Cambridge, Massachusetts, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [hubspot.com](https://www.hubspot.com/products/sales) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [HubSpot Sales Hub report](../reports/hubspot-sales-hub.md) |

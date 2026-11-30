@@ -608,7 +608,7 @@ CloseCRM's typical plan, Growth, costs $1,188 a year per user, more than the med
 
 ### Does CloseCRM have a free trial?
 
-Yes: 14 days, with no credit card needed. The longest trial we found is 90 days: see [the CRMs with the longest free trials](https://thecrmcomparewebsite.github.io/the-crm-compare-website/blog/longest-free-trial-crm.html).
+Yes: 14 days, with no credit card needed.
 
 ### Who is CloseCRM best for?
 

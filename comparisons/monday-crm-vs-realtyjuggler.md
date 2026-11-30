@@ -336,7 +336,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | monday CRM |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | monday.com Ltd. (Nasdaq: MNDY) |
+| Company | RealOrganized, Inc. | monday.com Ltd. (Nasdaq: MNDY) |
 | Location | Fort Collins, Colorado, United States | Tel Aviv, Israel |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [monday.com/crm](https://monday.com/crm) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [monday CRM report](../reports/monday-crm.md) |

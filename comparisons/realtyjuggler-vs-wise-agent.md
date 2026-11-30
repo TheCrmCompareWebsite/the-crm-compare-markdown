@@ -287,7 +287,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Wise Agent |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | Wise Agent, LLC |
+| Company | RealOrganized, Inc. | Wise Agent, LLC |
 | Location | Fort Collins, Colorado, United States | Fountain Hills, Arizona, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [wiseagent.com](https://wiseagent.com) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Wise Agent report](../reports/wise-agent.md) |

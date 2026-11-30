@@ -612,7 +612,7 @@ IXACT Contact's typical plan costs $561 a year, less than the median of $1,044 a
 
 ### Does IXACT Contact have a free trial?
 
-Yes: 14 days, and you need a credit card to start it. The longest trial we found is 90 days: see [the CRMs with the longest free trials](https://thecrmcomparewebsite.github.io/the-crm-compare-website/blog/longest-free-trial-crm.html).
+Yes: 14 days, and you need a credit card to start it.
 
 ### Who is IXACT Contact best for?
 

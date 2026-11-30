@@ -327,7 +327,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Referral Maker CRM |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | Buffini & Company |
+| Company | RealOrganized, Inc. | Buffini & Company |
 | Location | Fort Collins, Colorado, United States | Carlsbad, California, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [buffini.com/solutions/referral-maker-crm](https://www.buffini.com/solutions/referral-maker-crm/) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Referral Maker CRM report](../reports/referral-maker-crm.md) |

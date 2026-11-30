@@ -596,7 +596,7 @@ RethinkCRM's typical plan, Rethink, costs $1,548 a year per user, more than the 
 
 ### Does RethinkCRM have a free trial?
 
-No, we found no free trial. The longest trial we found is 90 days: see [the CRMs with the longest free trials](https://thecrmcomparewebsite.github.io/the-crm-compare-website/blog/longest-free-trial-crm.html).
+No, we found no free trial.
 
 ### Who is RethinkCRM best for?
 

@@ -614,7 +614,7 @@ Zoho CRM's typical plan, Professional, costs $276 a year, less than the median o
 
 ### Does Zoho CRM have a free trial?
 
-Yes: 15 days, with no credit card needed. The longest trial we found is 90 days: see [the CRMs with the longest free trials](https://thecrmcomparewebsite.github.io/the-crm-compare-website/blog/longest-free-trial-crm.html).
+Yes: 15 days, with no credit card needed.
 
 ### Who is Zoho CRM best for?
 

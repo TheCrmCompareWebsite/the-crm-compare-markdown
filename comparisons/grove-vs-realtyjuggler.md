@@ -325,7 +325,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Grove |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | Elm Street Technology, LLC |
+| Company | RealOrganized, Inc. | Elm Street Technology, LLC |
 | Location | Fort Collins, Colorado, United States | Frisco, Texas, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [getgrove.com](https://getgrove.com/) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Grove report](../reports/grove.md) |

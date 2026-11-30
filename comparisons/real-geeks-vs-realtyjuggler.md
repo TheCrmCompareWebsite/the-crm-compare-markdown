@@ -337,7 +337,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Real Geeks |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | Real Geeks LLC, a subsidiary of Fidelity National Financial (NYSE: FNF) |
+| Company | RealOrganized, Inc. | Real Geeks LLC, a subsidiary of Fidelity National Financial (NYSE: FNF) |
 | Location | Fort Collins, Colorado, United States | Dallas, Texas, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [realgeeks.com](https://www.realgeeks.com/) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Real Geeks report](../reports/real-geeks.md) |

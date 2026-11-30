@@ -619,7 +619,7 @@ monday CRM's typical plan, Pro, costs $1,008 a year, less than the median of $1,
 
 ### Does monday CRM have a free trial?
 
-Yes: 14 days, with no credit card needed. The longest trial we found is 90 days: see [the CRMs with the longest free trials](https://thecrmcomparewebsite.github.io/the-crm-compare-website/blog/longest-free-trial-crm.html).
+Yes: 14 days, with no credit card needed.
 
 ### Who is monday CRM best for?
 

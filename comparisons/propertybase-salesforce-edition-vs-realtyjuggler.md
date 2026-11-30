@@ -321,7 +321,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | PropertyBase Salesforce Edition |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | Lone Wolf Real Estate Technologies, Inc. |
+| Company | RealOrganized, Inc. | Lone Wolf Real Estate Technologies, Inc. |
 | Location | Fort Collins, Colorado, United States | Dallas, Texas, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [propertybase.lwolf.com](https://propertybase.lwolf.com/) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [PropertyBase Salesforce Edition report](../reports/propertybase-salesforce-edition.md) |

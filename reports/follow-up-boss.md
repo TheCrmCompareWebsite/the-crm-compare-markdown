@@ -622,7 +622,7 @@ Follow Up Boss's typical plan, Grow, costs $696 a year per user, less than the m
 
 ### Does Follow Up Boss have a free trial?
 
-Yes: 14 days, with no credit card needed. The longest trial we found is 90 days: see [the CRMs with the longest free trials](https://thecrmcomparewebsite.github.io/the-crm-compare-website/blog/longest-free-trial-crm.html).
+Yes: 14 days, with no credit card needed.
 
 ### Who is Follow Up Boss best for?
 

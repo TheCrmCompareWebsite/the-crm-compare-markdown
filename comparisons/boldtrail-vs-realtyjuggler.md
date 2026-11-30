@@ -329,7 +329,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | BoldTrail |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. (privately owned) | Inside Real Estate (InsideRE, LLC) |
+| Company | RealOrganized, Inc. | Inside Real Estate (InsideRE, LLC) |
 | Location | Fort Collins, Colorado, United States | Murray, Utah, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [boldtrail.com](https://boldtrail.com) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [BoldTrail report](../reports/boldtrail.md) |
