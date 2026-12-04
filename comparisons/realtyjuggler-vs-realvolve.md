@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **RealtyJuggler** scores 9.8 to 6.3 and wins 6 of the 6 categories.
 
+## RealtyJuggler and Realvolve in brief
+
+### RealtyJuggler
+
+RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+
+RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
+
+No critical red flags were identified. The company is long established, still run by its founder, and has no mortgage, title, or brokerage business that could compete for an agent's clients.
+
+With setup, training, and support included in a low annual fee, RealtyJuggler is an excellent value for the agents it is built for, and an office pays the same low rate for each agent.
+
+[Read the full RealtyJuggler report](../reports/realtyjuggler.md)
+
+### Realvolve
+
+Realvolve is a real estate specific CRM built for an unusual buyer: a detail-oriented agent willing to invest heavily in designing how every relationship and every deal should run, then letting the system carry it out. That investment pays off best when dedicated staff set up and manage the system, making Realvolve a strong choice for an agent with an assistant or a high-volume team. An agent working alone will find the learning curve and configuration overwhelming.
+
+Its strengths include deep automation for staying in touch with clients and moving deals to closing, clear published prices with an easy trial and month-to-month billing, and privacy terms that keep an agent's client data the agent's own.
+
+The red flags include technical support available only in writing (no phone support) and extra costs to get started. Recent reviewers have also flagged issues with system reliability stemming from the redesign of the user interface and backend software. Customers report automations that stopped running, problems that remain unfixed, and disputed renewal charges. As a result, the company’s BBB standing is poor. These risks hit buyers who rely on Realvolve's automation the hardest, since they depend on it every day.
+
+At a modest price for an above-average feature set, Realvolve is a good value for an agent with an assistant or a team prepared to configure it carefully. Such a buyer should test the automation against their own process during the trial, get every setup cost in writing, and note the cancellation deadline before committing.
+
+[Read the full Realvolve report](../reports/realvolve.md)
+
 ## Scores
 
 |  | RealtyJuggler | Realvolve |

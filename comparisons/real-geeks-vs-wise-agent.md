@@ -17,6 +17,34 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Wise Agent** scores 8.4 to 5.6 and wins 5 of the 6 categories.
 
+## Wise Agent and Real Geeks in brief
+
+### Wise Agent
+
+Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well. A real estate office can make it work, but a franchise needs more than it offers.
+
+Its strengths are its broad feature set, affordable price, and top-notch, responsive technical support. The everyday toolkit goes well beyond what most rivals include at this price. Reviewers praise the staff who answer the phone quickly, and the founders who started the company still run it, with no competing business on the side. Its weaknesses are an awkward user interface that can be inconsistent and sometimes difficult to learn. The system looks older than newer rivals and takes time to learn.
+
+There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
+
+At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+
+[Read the full Wise Agent report](../reports/wise-agent.md)
+
+### Real Geeks
+
+Real Geeks is a real estate platform built from the ground up for high-volume teams that rely on online leads and want a single company to provide the website, lead handling, and advertising. An agent with an assistant or a real estate office can use it well enough, but each gives up something it needs, and it is a poor match for new agents, solo agents, and franchises.
+
+Its strengths lie in attracting new prospects, keeping them engaged, and supporting its users. Its help with getting started and day-to-day questions is among the best of any CRM reviewed. Its weaknesses become apparent once a client is under contract and it comes to tracking income and expenses. It only partially handles staying in touch with past clients. Reviewers bear out the support story, but many who bought leads say they were oversold and then found it hard to leave.
+
+The first red flag is the contract terms. Agents must commit to a multi-month term without a trial. A more serious concern involves the leads themselves. Real Geeks hosts the websites and manages advertising campaigns that bring prospects to that website. Reviewers report that lead quality can be poor and that RealGeeks sales staff can overpromise on the number of leads and their quality.
+
+Another issue is a conflict of interest. The parent company of RealGeeks sells title insurance and, through affiliates, mortgage and agent-referral services. RealGeeks’ privacy policy and terms of service allow the sharing of agent leads with these third parties. The agent cannot see whether leads are shared or turn off sharing with these third parties.
+
+As a CRM alone, RealGeeks is poor value, priced near the top of the market for a mid-range set of tools. Teams pay for the convenience of having a single vendor handle agent website creation, advertising campaigns, and a tightly coupled CRM. That trade-off makes sense for a high-volume team that intends to primarily work leads generated from their website. For agents who also want to work their sphere of influence for repeat and referral business, other CRMs are likely to be more appealing.
+
+[Read the full Real Geeks report](../reports/real-geeks.md)
+
 ## Scores
 
 |  | Wise Agent | Real Geeks |

@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **RealtyJuggler** scores 9.8 to 4.3 and wins 6 of the 6 categories.
 
+## RealtyJuggler and Lone Wolf Front Office in brief
+
+### RealtyJuggler
+
+RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+
+RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
+
+No critical red flags were identified. The company is long established, still run by its founder, and has no mortgage, title, or brokerage business that could compete for an agent's clients.
+
+With setup, training, and support included in a low annual fee, RealtyJuggler is an excellent value for the agents it is built for, and an office pays the same low rate for each agent.
+
+[Read the full RealtyJuggler report](../reports/realtyjuggler.md)
+
+### Lone Wolf Front Office
+
+Lone Wolf Front Office is a real estate CRM and website platform built for independent brokerages, and the main reason a broker might hesitate is how difficult it is to leave once signed.
+
+For a brokerage, the product makes sense if you are loyal to Lone Wolf’s other product offerings. Front Office connects a company website to lead distribution and tracking and integrates with the rest of Lone Wolf’s suite. Its weaknesses lie in sales and support. Prices are not published, there is no trial, and contracts run for a year with automatic renewal. Customers across Lone Wolf’s products report slow support, incomplete setups, and sales promises that are not honored in the contract. The CRM handles new leads well but offers little help in keeping agents in touch with past clients.
+
+Two red flags stand out. Lone Wolf sells two other CRMs, has retired one it previously acquired, and most of its senior leadership is new as of early 2026. Its data commitments are better than most, but because the brokerage’s websites feed leads into a system whose terms allow Lone Wolf to use that data to present its own and partners’ products, a broker should ask to narrow that license.
+
+At about $4,188 a year, Front Office is poor value as a CRM alone, though a brokerage that also needs its websites rebuilt may view the package differently. It suits a brokerage that wants a single vendor and can negotiate its contract and setup commitments up front; others will find better-supported options at lower cost.
+
+[Read the full Lone Wolf Front Office report](../reports/lone-wolf-front-office.md)
+
 ## Scores
 
 |  | RealtyJuggler | Lone Wolf Front Office |

@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Wise Agent** scores 8.4 to 6.6 and wins 5 of the 6 categories; Pipedrive wins terms of service.
 
+## Wise Agent and Pipedrive in brief
+
+### Wise Agent
+
+Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well. A real estate office can make it work, but a franchise needs more than it offers.
+
+Its strengths are its broad feature set, affordable price, and top-notch, responsive technical support. The everyday toolkit goes well beyond what most rivals include at this price. Reviewers praise the staff who answer the phone quickly, and the founders who started the company still run it, with no competing business on the side. Its weaknesses are an awkward user interface that can be inconsistent and sometimes difficult to learn. The system looks older than newer rivals and takes time to learn.
+
+There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
+
+At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+
+[Read the full Wise Agent report](../reports/wise-agent.md)
+
+### Pipedrive
+
+Pipedrive is a general-purpose CRM built for salespeople across industries, not an ideal fit for any type of real estate buyer. An agent can adapt it into a workable real estate system, but doing so requires significant setup, and some real estate tasks will still fall outside its scope.
+
+As software, it is good. It is easy to learn and effective at keeping deals and follow-ups moving. It is sold month to month after a genuine free trial, and its terms treat an agent's client data as the agent's own. Its weaknesses show up after the sale: help is hard to reach when something goes wrong, billing and cancellation cause more trouble than the written terms suggest, and several tools an agent would want cost extra on the typical plan.
+
+The red flags concern the company's direction more than the product: rapid turnover at the top, rising prices, a push to sell upgrades from within the software, and a support model moving away from live support.
+
+At its modest price, Pipedrive is a good value as a general sales tool. It suits an agent who mainly wants a simple way to track deals and is willing to build the rest, but most agents will get more for the same money from a CRM built for real estate.
+
+[Read the full Pipedrive report](../reports/pipedrive.md)
+
 ## Scores
 
 |  | Wise Agent | Pipedrive |

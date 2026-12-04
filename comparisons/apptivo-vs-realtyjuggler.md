@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **RealtyJuggler** scores 9.8 to 7.7 and wins 5 of the 6 categories.
 
+## RealtyJuggler and Apptivo in brief
+
+### RealtyJuggler
+
+RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+
+RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
+
+No critical red flags were identified. The company is long established, still run by its founder, and has no mortgage, title, or brokerage business that could compete for an agent's clients.
+
+With setup, training, and support included in a low annual fee, RealtyJuggler is an excellent value for the agents it is built for, and an office pays the same low rate for each agent.
+
+[Read the full RealtyJuggler report](../reports/realtyjuggler.md)
+
+### Apptivo
+
+Apptivo is a general business CRM, not a real estate product, so it is a poor fit for every kind of real estate buyer, from a new agent to a franchise: whoever chooses it has to design their own real estate processes and keep part of the work in other software.
+
+It offers what you’d expect from a well-run small-business suite: straightforward month-to-month terms and a free trial with no credit card required. The company is an established, founder-led company. Every plan includes live help, and most customers find the product easy to use and well supported. Its documents clearly state that customers own their data and can have it deleted or returned. On the downside, it lacks the real estate depth agents need; many users find the interface dated, and a consistent minority report billing disputes after canceling and unresolved issues.
+
+The clearest warning sign is the lack of momentum. Product announcements stopped at the end of 2024, and recent releases have focused on maintenance, giving little reason to expect the product to evolve to meet agents’ needs.
+
+Judged on price, Apptivo is good value, but for most agents, much of that value lies in business tools they will not use. It makes sense mainly for someone who runs a broader business alongside real estate and is prepared to build a real estate workflow manually.
+
+[Read the full Apptivo report](../reports/apptivo.md)
+
 ## Scores
 
 |  | RealtyJuggler | Apptivo |

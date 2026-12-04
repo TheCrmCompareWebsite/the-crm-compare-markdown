@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **RealtyJuggler** scores 9.8 to 4.4 and wins 6 of the 6 categories.
 
+## RealtyJuggler and Market Leader in brief
+
+### RealtyJuggler
+
+RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+
+RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
+
+No critical red flags were identified. The company is long established, still run by its founder, and has no mortgage, title, or brokerage business that could compete for an agent's clients.
+
+With setup, training, and support included in a low annual fee, RealtyJuggler is an excellent value for the agents it is built for, and an office pays the same low rate for each agent.
+
+[Read the full RealtyJuggler report](../reports/realtyjuggler.md)
+
+### Market Leader
+
+MarketLeader is a real estate CRM built for agents with assistants and for high-volume teams that buy leads and need them worked quickly. Solo agents who grow through referrals and new agents will likely find better options elsewhere. Even the real estate agents MarketLeader is built for have reason to hesitate. Recent reviews indicate a mismatch between the sales pitch and the final product experience.
+
+Its strengths include a long-established company with a stable owner, support policies that look generous on paper, routine marketing that requires little setup, and agreements that keep the agent’s data in the agent’s hands and delete it when the account ends. Its weaknesses are a modest set of tools at a high price, limited help with staying in touch with past clients, and a contract that is hard to try and even harder to leave, with terms tilted toward the company.
+
+The reviews are a critical red flag. Across nearly every site, customers describe leads that never respond, promises the contract does not honor, billing that continues even after they ask to cancel, and support that fades once the sale is made. The contract adds another risk: the company can reclaim the leads an agent paid for if the agent falls behind on payments.
+
+As a value proposition, Market Leader falls short. It can make sense for a team that has already chosen to buy the company’s leads and wants one vendor for everything, but anyone judging the CRM on its own pays a premium for ordinary tools and assumes contract and service risks that warrant careful consideration.
+
+[Read the full Market Leader report](../reports/market-leader.md)
+
 ## Scores
 
 |  | RealtyJuggler | Market Leader |

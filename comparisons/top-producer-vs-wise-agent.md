@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Wise Agent** scores 8.4 to 4.8 and wins 6 of the 6 categories.
 
+## Wise Agent and Top Producer in brief
+
+### Wise Agent
+
+Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well. A real estate office can make it work, but a franchise needs more than it offers.
+
+Its strengths are its broad feature set, affordable price, and top-notch, responsive technical support. The everyday toolkit goes well beyond what most rivals include at this price. Reviewers praise the staff who answer the phone quickly, and the founders who started the company still run it, with no competing business on the side. Its weaknesses are an awkward user interface that can be inconsistent and sometimes difficult to learn. The system looks older than newer rivals and takes time to learn.
+
+There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
+
+At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+
+[Read the full Wise Agent report](../reports/wise-agent.md)
+
+### Top Producer
+
+Top Producer is a real estate specific CRM aimed at experienced solo agents, agents with an assistant, and high-volume teams who earn their living by staying in touch with a large database. In practice, the product, its contract, and its recent record narrow that audience to agents and teams who already have experience with Top Producer.
+
+Its strength is steady, low-effort relationship follow-up. Its multi-user capability makes it suitable for an agent with an assistant or even a team. The privacy policy is solid, treating an agent's own contacts as the agent's data. Top Producer’s main weakness is that it is really two products: the current version (Top Producer X) never absorbed everything the older one (Top Producer 8i) did, so agents who need to move between the two systems face challenges. While the data is shared, the user interface is quite different, making the learning curve steep. Technical support is limited to chat and email, with no phone support available. Several tools that teams depend on are available only at an extra cost.
+
+The main red flags are the lengthy 1-year commitment and the company’s poor customer service record. There’s no free trial, and the first year is non-refundable and cannot be canceled early, even though the company can cancel without cause. Reviews have turned sharply negative since early 2025, largely due to disappointing lead programs and denied cancellation requests. The parent company also owns competing CRMs and has repeatedly changed its leadership.
+
+At its price, Top Producer is below average in value, and familiarity determines whether it is worth it. For an agent or team already running their business on it, staying is reasonable: the learning curve is behind them, and its routine suits a referral business. For anyone coming to it fresh, a year's commitment without a trial, two systems to learn, and a run of unhappy recent customers make it hard to recommend over the alternatives.
+
+[Read the full Top Producer report](../reports/top-producer.md)
+
 ## Scores
 
 |  | Wise Agent | Top Producer |

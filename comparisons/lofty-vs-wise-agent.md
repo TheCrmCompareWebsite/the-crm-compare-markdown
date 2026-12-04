@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Wise Agent** scores 8.4 to 5.1 and wins 5 of the 6 categories; Lofty wins features.
 
+## Wise Agent and Lofty in brief
+
+### Wise Agent
+
+Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well. A real estate office can make it work, but a franchise needs more than it offers.
+
+Its strengths are its broad feature set, affordable price, and top-notch, responsive technical support. The everyday toolkit goes well beyond what most rivals include at this price. Reviewers praise the staff who answer the phone quickly, and the founders who started the company still run it, with no competing business on the side. Its weaknesses are an awkward user interface that can be inconsistent and sometimes difficult to learn. The system looks older than newer rivals and takes time to learn.
+
+There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
+
+At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+
+[Read the full Wise Agent report](../reports/wise-agent.md)
+
+### Lofty
+
+Lofty is built only for real estate and best serves high-volume teams with a steady flow of new leads. It is a workable solution for offices and franchises, though a less natural fit. For all of them, cost and the contract might provide reasons to hesitate.
+
+The software is the strong part. Nearly everything an agent or team needs, from capturing a lead to closing the deal, is available in one account, and much of the routine follow-up runs on its own. The weak part is the customer experience. Reviewers describe help that arrives slowly, setup that drags on, sales promises that were not kept, and mobile apps that keep breaking. Nearly half of all ratings are one or two stars.
+
+The contract is the critical red flag. There is no trial, prices and terms are set privately, committed terms renew for a year unless canceled months in advance, and Lofty can end an account while still collecting for the rest of the term. Many online complaints come from customers caught by exactly these clauses. The Better Business Bureau's F grade and the forced move to a new version add to the risk, while the privacy terms are a genuine strength that keeps the agent's leads under the agent's control.
+
+At about $3,600 per agent per year, Lofty is poor value for anyone who will not use most of its features, which is why new agents, solo agents, and agents with an assistant should look elsewhere. A high-volume team that spreads the cost across several people, designates someone to manage the system, and negotiates renewal and notice terms before signing can get its money's worth. Offices and franchises can too, if they plan carefully for the software's training and support needs.
+
+[Read the full Lofty report](../reports/lofty.md)
+
 ## Scores
 
 |  | Wise Agent | Lofty |

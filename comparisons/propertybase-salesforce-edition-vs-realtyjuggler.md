@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **RealtyJuggler** scores 9.8 to 4.6 and wins 6 of the 6 categories.
 
+## RealtyJuggler and PropertyBase Salesforce Edition in brief
+
+### RealtyJuggler
+
+RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+
+RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
+
+No critical red flags were identified. The company is long established, still run by its founder, and has no mortgage, title, or brokerage business that could compete for an agent's clients.
+
+With setup, training, and support included in a low annual fee, RealtyJuggler is an excellent value for the agents it is built for, and an office pays the same low rate for each agent.
+
+[Read the full RealtyJuggler report](../reports/realtyjuggler.md)
+
+### PropertyBase Salesforce Edition
+
+Propertybase Salesforce Edition is a real estate-specific CRM built for brokerage offices and franchise groups that want every agent working in one controlled system. A large team that works its leads hard can also make it serve. The ten-license minimum excludes individual agents and small teams, and even the buyers it is built for should weigh the risks before committing.
+
+Its strengths are organizational: it follows a deal from first inquiry to closing, controls who can see what across offices and teams, and keeps a brokerage's client data in the brokerage's hands under its contract. Its weaknesses lie in the software rather than in the software itself: the contract terms are strict, the help that matters most costs extra, and customers describe problems that remained unfixed, and sales promises the product did not keep.
+
+Two red flags stand out. The product shows little public sign of development, while its owner is focusing its efforts on two other CRMs. That owner has also replaced most of its senior leadership this year, making the product's future harder to read. The customer evidence is also old, with no reviews on any site in the past two years, so buyers have no recent outside account of how the product performs today.
+
+At more than $10,000 per year for the smallest purchase, it is poor value for anyone who will not fill all ten seats. For a brokerage or franchise that will, the cost per agent is reasonable, and the platform earns a place on a shortlist, provided a product roadmap, support response times, and a plan for exporting the data are agreed in writing before signing.
+
+[Read the full PropertyBase Salesforce Edition report](../reports/propertybase-salesforce-edition.md)
+
 ## Scores
 
 |  | RealtyJuggler | PropertyBase Salesforce Edition |

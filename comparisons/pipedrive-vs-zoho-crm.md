@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Pipedrive** scores 6.6 to 6.3 and wins 3 of the 6 categories; Zoho CRM wins features, value and terms of service.
 
+## Pipedrive and Zoho CRM in brief
+
+### Pipedrive
+
+Pipedrive is a general-purpose CRM built for salespeople across industries, not an ideal fit for any type of real estate buyer. An agent can adapt it into a workable real estate system, but doing so requires significant setup, and some real estate tasks will still fall outside its scope.
+
+As software, it is good. It is easy to learn and effective at keeping deals and follow-ups moving. It is sold month to month after a genuine free trial, and its terms treat an agent's client data as the agent's own. Its weaknesses show up after the sale: help is hard to reach when something goes wrong, billing and cancellation cause more trouble than the written terms suggest, and several tools an agent would want cost extra on the typical plan.
+
+The red flags concern the company's direction more than the product: rapid turnover at the top, rising prices, a push to sell upgrades from within the software, and a support model moving away from live support.
+
+At its modest price, Pipedrive is a good value as a general sales tool. It suits an agent who mainly wants a simple way to track deals and is willing to build the rest, but most agents will get more for the same money from a CRM built for real estate.
+
+[Read the full Pipedrive report](../reports/pipedrive.md)
+
+### Zoho CRM
+
+Zoho CRM is a general business CRM, not designed for real estate, so it is not an ideal choice for any real estate buyer. An agent would have to extensively customize Zoho to fit their needs, and even then they would miss capabilities available out of the box in a real estate-specific CRM.
+
+Its strengths are mostly on paper: a broad, adaptable system at a low price, terms that let a customer try it free, pay month to month, and leave, and a privacy policy that treats an agent's clients as the agent's own. Daily use tells a weaker story. Customers describe a long, demanding setup, slow, hard-to-reach support, and an unreliable mobile app. About three in ten of the reviews we studied give one or two stars.
+
+The red flags concern how the company treats its customers and who controls it. Customers repeatedly report charges after canceling and refunds being refused despite Zoho's own promises. The company holds the lowest BBB grade, along with a warning about its customer service, and a court case involving its founder has reached into the ownership of its US business.
+
+Few CRMs offer as much for the money, but the savings apply only to a do-it-yourself agent with the time, skill, and patience to set it up and work around slow support. Most agents are better served by using a CRM built for real estate.
+
+[Read the full Zoho CRM report](../reports/zoho-crm.md)
+
 ## Scores
 
 |  | Pipedrive | Zoho CRM |

@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **RealtyJuggler** scores 9.8 to 4.5 and wins 6 of the 6 categories.
 
+## RealtyJuggler and BoldTrail in brief
+
+### RealtyJuggler
+
+RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+
+RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
+
+No critical red flags were identified. The company is long established, still run by its founder, and has no mortgage, title, or brokerage business that could compete for an agent's clients.
+
+With setup, training, and support included in a low annual fee, RealtyJuggler is an excellent value for the agents it is built for, and an office pays the same low rate for each agent.
+
+[Read the full RealtyJuggler report](../reports/realtyjuggler.md)
+
+### BoldTrail
+
+BoldTrail is real estate software built first for franchise brands and also for real estate offices that license it for all of their agents. A high-volume team can make it work, although that is not the ideal customer type. The appeal is a single system that can be used across offices. One weakness of BoldTrail is that it has a contract that is hard to leave, and the salespeople have a history of overpromising and underdelivering.
+
+Its strengths are its breadth and automation. It aggregates prospects from a variety of sources into the system, where an agent can respond quickly. The system automates this process and requires almost no manual follow-up. The company continues to invest in the platform. Its weaknesses include high cost, a rigid workflow, and problematic technical support. Tools for long-term relationship management, managing closings, tracking money, and mailing past clients are either missing or sold separately. Customers report slow support, denied cancellations, and an unreliable mobile app.
+
+Three additional red flags stand out. A single seat provides too few contacts for an established agent's database, making the platform practical only when many seats pool their resources. The agreement locks customers in for a year or longer while allowing the company to change the product. A failing Better Business Bureau grade and numerous complaints about underperforming paid-lead programs reinforce the concerns raised in the reviews.
+
+For an individual agent, an agent with an assistant, or a small team, BoldTrail offers poor value: a single seat costs near the top of the market, can’t accommodate a full client database, and leaves many tools as add-ons. A franchise or brokerage that negotiates a much lower per-agent rate and distributes capacity across many seats can get good value from the same platform—provided it agrees on exit terms and support commitments before signing.
+
+[Read the full BoldTrail report](../reports/boldtrail.md)
+
 ## Scores
 
 |  | RealtyJuggler | BoldTrail |

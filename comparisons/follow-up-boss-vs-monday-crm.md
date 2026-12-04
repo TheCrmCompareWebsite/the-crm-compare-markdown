@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Follow Up Boss** scores 6.5 to 5.2 and wins 5 of the 6 categories; monday CRM wins governance.
 
+## Follow Up Boss and monday CRM in brief
+
+### Follow Up Boss
+
+Follow Up Boss is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
+
+Its strengths are speed and order. It is easy to learn, routes each new lead to the right person quickly, keeps follow-up from slipping, and comes with flexible monthly terms and generous written support. Its weaknesses lie outside that focus: it does less to keep past clients close and earn referrals, offers little help with marketing by mail or the steps between contract and closing, charges a single user extra for several useful tools, its phone apps draw steady bug complaints, and an agent who leaves takes only part of each client's history.
+
+The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program onto this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
+
+For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients into it.
+
+[Read the full Follow Up Boss report](../reports/follow-up-boss.md)
+
+### monday CRM
+
+Monday CRM is a generic sales CRM built for businesses in every industry, and it is not an ideal fit for any kind of real estate buyer. Agents, teams, and brokerages would have to build much of their daily workflow themselves, and some of it would still be missing.
+
+Its strengths are real. Customers find it easy to learn and pleasant to use; it adapts to almost any sales process; its automated outreach and AI tools are more advanced than most; and its contracts treat what an agent stores as the agent's own data. Its weaknesses are fit, cost structure, and service: little of it is made for real estate; the smallest purchase is larger than a solo agent needs; help comes mainly through chat; and hands-on assistance and broker controls sit in the top tier.
+
+The red flags center on the company’s failure to keep its promises. Customers report difficulty reaching support, unresolved issues, and continued charges after attempting to leave, even though the company's written terms promise otherwise. Courts in Israel would settle disputes, further lowering the company’s incentive to resolve issues. The company is also undergoing a disruptive AI reorganization, which is affecting product quality and the support customers receive. To add insult to injury, it is defending a shareholder lawsuit.
+
+As a value proposition, it sits in the middle: the price is fair for a polished general sales platform, but the money buys tools that agents have to adapt rather than tools built for the job. A business that wants one shared system for sales and operations and is willing to build its own real estate workflow may find it worthwhile; most agents and brokers will be better served, with far less setup, by a CRM built for real estate.
+
+[Read the full monday CRM report](../reports/monday-crm.md)
+
 ## Scores
 
 |  | Follow Up Boss | monday CRM |

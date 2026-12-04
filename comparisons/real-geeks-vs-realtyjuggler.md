@@ -17,6 +17,34 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **RealtyJuggler** scores 9.8 to 5.6 and wins 5 of the 6 categories.
 
+## RealtyJuggler and Real Geeks in brief
+
+### RealtyJuggler
+
+RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+
+RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
+
+No critical red flags were identified. The company is long established, still run by its founder, and has no mortgage, title, or brokerage business that could compete for an agent's clients.
+
+With setup, training, and support included in a low annual fee, RealtyJuggler is an excellent value for the agents it is built for, and an office pays the same low rate for each agent.
+
+[Read the full RealtyJuggler report](../reports/realtyjuggler.md)
+
+### Real Geeks
+
+Real Geeks is a real estate platform built from the ground up for high-volume teams that rely on online leads and want a single company to provide the website, lead handling, and advertising. An agent with an assistant or a real estate office can use it well enough, but each gives up something it needs, and it is a poor match for new agents, solo agents, and franchises.
+
+Its strengths lie in attracting new prospects, keeping them engaged, and supporting its users. Its help with getting started and day-to-day questions is among the best of any CRM reviewed. Its weaknesses become apparent once a client is under contract and it comes to tracking income and expenses. It only partially handles staying in touch with past clients. Reviewers bear out the support story, but many who bought leads say they were oversold and then found it hard to leave.
+
+The first red flag is the contract terms. Agents must commit to a multi-month term without a trial. A more serious concern involves the leads themselves. Real Geeks hosts the websites and manages advertising campaigns that bring prospects to that website. Reviewers report that lead quality can be poor and that RealGeeks sales staff can overpromise on the number of leads and their quality.
+
+Another issue is a conflict of interest. The parent company of RealGeeks sells title insurance and, through affiliates, mortgage and agent-referral services. RealGeeks’ privacy policy and terms of service allow the sharing of agent leads with these third parties. The agent cannot see whether leads are shared or turn off sharing with these third parties.
+
+As a CRM alone, RealGeeks is poor value, priced near the top of the market for a mid-range set of tools. Teams pay for the convenience of having a single vendor handle agent website creation, advertising campaigns, and a tightly coupled CRM. That trade-off makes sense for a high-volume team that intends to primarily work leads generated from their website. For agents who also want to work their sphere of influence for repeat and referral business, other CRMs are likely to be more appealing.
+
+[Read the full Real Geeks report](../reports/real-geeks.md)
+
 ## Scores
 
 |  | RealtyJuggler | Real Geeks |

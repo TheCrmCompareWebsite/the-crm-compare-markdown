@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **RealtyJuggler** scores 9.8 to 6.2 and wins 5 of the 6 categories.
 
+## RealtyJuggler and Brivity in brief
+
+### RealtyJuggler
+
+RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+
+RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
+
+No critical red flags were identified. The company is long established, still run by its founder, and has no mortgage, title, or brokerage business that could compete for an agent's clients.
+
+With setup, training, and support included in a low annual fee, RealtyJuggler is an excellent value for the agents it is built for, and an office pays the same low rate for each agent.
+
+[Read the full RealtyJuggler report](../reports/realtyjuggler.md)
+
+### Brivity
+
+Brivity is a real estate platform rather than a generic CRM, built for high-volume teams. Offices and franchises can make it work, but they are not its natural customers. New agents, solo agents, and agents with a single assistant are better served elsewhere.
+
+Its strengths are depth, accountability, and service. A team leader gains real control over a sales operation, the vendor handles setup and keeps answering the phone, and agents' client data is held under strict terms. The weaknesses include a mobile app that frustrates agents. Numerous agents also report that Brivity salespeople have a history of overpromising what the product can deliver, along with trouble stopping charges and no free trial. Add to this hidden pricing and a help center open only to current paying customers, and prospective buyers are left unable to confirm much of what they would pay for before they sign up.
+
+Another red flag is ownership. Brivity's owners run brokerage and mortgage, title, and escrow businesses; its parent owns a mortgage lender, has been buying more mortgage technology this year, and also owns a competing agent platform. The written terms bar using agents' client data for those businesses, which is the protection that matters most, but the conflict of interest is real.
+
+For the customer it targets, Brivity is a reasonable purchase: a team that will use most of the system and values the service gets a good deal for its money. For anyone who would use it as a single-user CRM, the price is hard to justify.
+
+[Read the full Brivity report](../reports/brivity.md)
+
 ## Scores
 
 |  | RealtyJuggler | Brivity |

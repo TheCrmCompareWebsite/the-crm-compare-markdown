@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Wise Agent** scores 8.4 to 6.3 and wins 4 of the 6 categories; Zoho CRM wins value and terms of service.
 
+## Wise Agent and Zoho CRM in brief
+
+### Wise Agent
+
+Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well. A real estate office can make it work, but a franchise needs more than it offers.
+
+Its strengths are its broad feature set, affordable price, and top-notch, responsive technical support. The everyday toolkit goes well beyond what most rivals include at this price. Reviewers praise the staff who answer the phone quickly, and the founders who started the company still run it, with no competing business on the side. Its weaknesses are an awkward user interface that can be inconsistent and sometimes difficult to learn. The system looks older than newer rivals and takes time to learn.
+
+There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
+
+At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+
+[Read the full Wise Agent report](../reports/wise-agent.md)
+
+### Zoho CRM
+
+Zoho CRM is a general business CRM, not designed for real estate, so it is not an ideal choice for any real estate buyer. An agent would have to extensively customize Zoho to fit their needs, and even then they would miss capabilities available out of the box in a real estate-specific CRM.
+
+Its strengths are mostly on paper: a broad, adaptable system at a low price, terms that let a customer try it free, pay month to month, and leave, and a privacy policy that treats an agent's clients as the agent's own. Daily use tells a weaker story. Customers describe a long, demanding setup, slow, hard-to-reach support, and an unreliable mobile app. About three in ten of the reviews we studied give one or two stars.
+
+The red flags concern how the company treats its customers and who controls it. Customers repeatedly report charges after canceling and refunds being refused despite Zoho's own promises. The company holds the lowest BBB grade, along with a warning about its customer service, and a court case involving its founder has reached into the ownership of its US business.
+
+Few CRMs offer as much for the money, but the savings apply only to a do-it-yourself agent with the time, skill, and patience to set it up and work around slow support. Most agents are better served by using a CRM built for real estate.
+
+[Read the full Zoho CRM report](../reports/zoho-crm.md)
+
 ## Scores
 
 |  | Wise Agent | Zoho CRM |

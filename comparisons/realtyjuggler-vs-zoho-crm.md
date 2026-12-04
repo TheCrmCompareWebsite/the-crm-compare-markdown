@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **RealtyJuggler** scores 9.8 to 6.3 and wins 6 of the 6 categories.
 
+## RealtyJuggler and Zoho CRM in brief
+
+### RealtyJuggler
+
+RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+
+RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
+
+No critical red flags were identified. The company is long established, still run by its founder, and has no mortgage, title, or brokerage business that could compete for an agent's clients.
+
+With setup, training, and support included in a low annual fee, RealtyJuggler is an excellent value for the agents it is built for, and an office pays the same low rate for each agent.
+
+[Read the full RealtyJuggler report](../reports/realtyjuggler.md)
+
+### Zoho CRM
+
+Zoho CRM is a general business CRM, not designed for real estate, so it is not an ideal choice for any real estate buyer. An agent would have to extensively customize Zoho to fit their needs, and even then they would miss capabilities available out of the box in a real estate-specific CRM.
+
+Its strengths are mostly on paper: a broad, adaptable system at a low price, terms that let a customer try it free, pay month to month, and leave, and a privacy policy that treats an agent's clients as the agent's own. Daily use tells a weaker story. Customers describe a long, demanding setup, slow, hard-to-reach support, and an unreliable mobile app. About three in ten of the reviews we studied give one or two stars.
+
+The red flags concern how the company treats its customers and who controls it. Customers repeatedly report charges after canceling and refunds being refused despite Zoho's own promises. The company holds the lowest BBB grade, along with a warning about its customer service, and a court case involving its founder has reached into the ownership of its US business.
+
+Few CRMs offer as much for the money, but the savings apply only to a do-it-yourself agent with the time, skill, and patience to set it up and work around slow support. Most agents are better served by using a CRM built for real estate.
+
+[Read the full Zoho CRM report](../reports/zoho-crm.md)
+
 ## Scores
 
 |  | RealtyJuggler | Zoho CRM |

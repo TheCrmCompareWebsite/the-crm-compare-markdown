@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **IXACT Contact** scores 6.7 to 4.5 and wins 5 of the 6 categories; BoldTrail wins governance.
 
+## IXACT Contact and BoldTrail in brief
+
+### IXACT Contact
+
+IXACT Contact is a real estate CRM built for solo agents as well as agents in teams. It works well for both referral and repeat business, as well as for incubating fresh leads. The feature set is solid, and customers generally regard the product as reasonably bug-free. The software serves those agents well; what gives them pause is the company behind it.
+
+Agents find IXACT easy to learn. The vendor provides extensive assistance with data loading, configuration, and training. The cost is modest, especially for what it offers. Its terms of service and privacy policy treat an agent's client data as the agent's own and limit the company's use of it to running the service.
+
+Two red flags stand out. For several years, customers have reported that the company is hard to reach. Although recent experiences have improved, the advertised support still can't be relied on. And the product's development has slowed just as its parent has launched a newer CRM for the same agents, so it is hard to know how much attention IXACT will get from here. This is particularly notable given that the parent company has just released a new competing CRM called Grove. It is likely that attention will shift from IXACT to Grove over time.
+
+Taken as a whole, IXACT is good value for the agents it was built for: a referral-based agent, alone or with an assistant, gets a broad, largely self-running system for a modest yearly price, and a team gets a capable shared system at a modest price per seat. They should test how quickly support responds during the trial and watch what Elm Street does next with upgrades. New agents and brokerages can make it work, though it is not built around them, and franchises will be better served by products designed for their scale.
+
+[Read the full IXACT Contact report](../reports/ixact-contact.md)
+
+### BoldTrail
+
+BoldTrail is real estate software built first for franchise brands and also for real estate offices that license it for all of their agents. A high-volume team can make it work, although that is not the ideal customer type. The appeal is a single system that can be used across offices. One weakness of BoldTrail is that it has a contract that is hard to leave, and the salespeople have a history of overpromising and underdelivering.
+
+Its strengths are its breadth and automation. It aggregates prospects from a variety of sources into the system, where an agent can respond quickly. The system automates this process and requires almost no manual follow-up. The company continues to invest in the platform. Its weaknesses include high cost, a rigid workflow, and problematic technical support. Tools for long-term relationship management, managing closings, tracking money, and mailing past clients are either missing or sold separately. Customers report slow support, denied cancellations, and an unreliable mobile app.
+
+Three additional red flags stand out. A single seat provides too few contacts for an established agent's database, making the platform practical only when many seats pool their resources. The agreement locks customers in for a year or longer while allowing the company to change the product. A failing Better Business Bureau grade and numerous complaints about underperforming paid-lead programs reinforce the concerns raised in the reviews.
+
+For an individual agent, an agent with an assistant, or a small team, BoldTrail offers poor value: a single seat costs near the top of the market, can’t accommodate a full client database, and leaves many tools as add-ons. A franchise or brokerage that negotiates a much lower per-agent rate and distributes capacity across many seats can get good value from the same platform—provided it agrees on exit terms and support commitments before signing.
+
+[Read the full BoldTrail report](../reports/boldtrail.md)
+
 ## Scores
 
 |  | IXACT Contact | BoldTrail |

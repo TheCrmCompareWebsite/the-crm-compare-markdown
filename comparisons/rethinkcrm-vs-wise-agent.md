@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Wise Agent** scores 8.4 to 5.4 and wins 6 of the 6 categories.
 
+## Wise Agent and RethinkCRM in brief
+
+### Wise Agent
+
+Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well. A real estate office can make it work, but a franchise needs more than it offers.
+
+Its strengths are its broad feature set, affordable price, and top-notch, responsive technical support. The everyday toolkit goes well beyond what most rivals include at this price. Reviewers praise the staff who answer the phone quickly, and the founders who started the company still run it, with no competing business on the side. Its weaknesses are an awkward user interface that can be inconsistent and sometimes difficult to learn. The system looks older than newer rivals and takes time to learn.
+
+There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
+
+At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+
+[Read the full Wise Agent report](../reports/wise-agent.md)
+
+### RethinkCRM
+
+Rethink is a real estate CRM designed for selling commercial real estate. It is best suited for individual commercial brokers, brokers working with an assistant, and commercial brokerage offices. Residential agents are not its intended audience. Buyers get a system that understands their work, but they should weigh its purchase terms and the owner's limited commitment to improving the product before signing.
+
+Its strengths are depth and control. It organizes property relationships and long deals the way commercial brokers work, and its Salesforce base provides robust supervision and reporting that few smaller systems match. Its weaknesses are reach and upkeep: it does little for the fast lead follow-up that residential agents depend on, much of its flexibility requires an administrator to unlock, and its reviews, once warm, are now few and mostly unhappy.
+
+The clearest red flags include a price revealed only after a sales conversation, no free trial, and a lengthy minimum contract term. Also noteworthy is that the parent company now sells another competing CRM alongside Rethink. The terms of service and privacy policies are also concerning, as Rethink retains a perpetual license to your data, even after you cancel your membership. Rethink still receives regular software updates, but recent reviews note a mismatch between what the product promises and what it delivers.
+
+Judged on features for the price, Rethink is below average in value. It makes most sense for a commercial broker who can commit annually and is willing to invest in the steep learning curve. Anyone who needs a free trial or whose business is residential should look elsewhere.
+
+[Read the full RethinkCRM report](../reports/rethinkcrm.md)
+
 ## Scores
 
 |  | Wise Agent | RethinkCRM |

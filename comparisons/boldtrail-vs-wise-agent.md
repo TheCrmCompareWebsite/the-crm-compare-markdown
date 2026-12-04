@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Wise Agent** scores 8.4 to 4.5 and wins 6 of the 6 categories.
 
+## Wise Agent and BoldTrail in brief
+
+### Wise Agent
+
+Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well. A real estate office can make it work, but a franchise needs more than it offers.
+
+Its strengths are its broad feature set, affordable price, and top-notch, responsive technical support. The everyday toolkit goes well beyond what most rivals include at this price. Reviewers praise the staff who answer the phone quickly, and the founders who started the company still run it, with no competing business on the side. Its weaknesses are an awkward user interface that can be inconsistent and sometimes difficult to learn. The system looks older than newer rivals and takes time to learn.
+
+There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
+
+At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+
+[Read the full Wise Agent report](../reports/wise-agent.md)
+
+### BoldTrail
+
+BoldTrail is real estate software built first for franchise brands and also for real estate offices that license it for all of their agents. A high-volume team can make it work, although that is not the ideal customer type. The appeal is a single system that can be used across offices. One weakness of BoldTrail is that it has a contract that is hard to leave, and the salespeople have a history of overpromising and underdelivering.
+
+Its strengths are its breadth and automation. It aggregates prospects from a variety of sources into the system, where an agent can respond quickly. The system automates this process and requires almost no manual follow-up. The company continues to invest in the platform. Its weaknesses include high cost, a rigid workflow, and problematic technical support. Tools for long-term relationship management, managing closings, tracking money, and mailing past clients are either missing or sold separately. Customers report slow support, denied cancellations, and an unreliable mobile app.
+
+Three additional red flags stand out. A single seat provides too few contacts for an established agent's database, making the platform practical only when many seats pool their resources. The agreement locks customers in for a year or longer while allowing the company to change the product. A failing Better Business Bureau grade and numerous complaints about underperforming paid-lead programs reinforce the concerns raised in the reviews.
+
+For an individual agent, an agent with an assistant, or a small team, BoldTrail offers poor value: a single seat costs near the top of the market, can’t accommodate a full client database, and leaves many tools as add-ons. A franchise or brokerage that negotiates a much lower per-agent rate and distributes capacity across many seats can get good value from the same platform—provided it agrees on exit terms and support commitments before signing.
+
+[Read the full BoldTrail report](../reports/boldtrail.md)
+
 ## Scores
 
 |  | Wise Agent | BoldTrail |

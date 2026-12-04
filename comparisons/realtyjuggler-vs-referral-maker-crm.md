@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **RealtyJuggler** scores 9.8 to 6.4 and wins 6 of the 6 categories.
 
+## RealtyJuggler and Referral Maker CRM in brief
+
+### RealtyJuggler
+
+RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+
+RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
+
+No critical red flags were identified. The company is long established, still run by its founder, and has no mortgage, title, or brokerage business that could compete for an agent's clients.
+
+With setup, training, and support included in a low annual fee, RealtyJuggler is an excellent value for the agents it is built for, and an office pays the same low rate for each agent.
+
+[Read the full RealtyJuggler report](../reports/realtyjuggler.md)
+
+### Referral Maker CRM
+
+Referral Maker CRM is a real estate-specific CRM designed for established agents, with or without an assistant. It serves these customers well, provided their business comes primarily from past clients and referrals, and they are willing to follow Buffini's daily routine.
+
+What it does well is narrow but useful. It turns a referral habit into a short list of daily actions that agents find easy to maintain. Technical support is excellent, membership is month-to-month, and its privacy terms promise that agents' client records will not be sold. However, there are limitations. It offers little to agents who depend on internet leads and relies on a mobile app that has frustrated users for years. Reviewers report difficulty canceling memberships, with billing continuing for weeks after an agent gives notice.
+
+The largest red flag concerns the product's future. Buffini is switching its technology underpinnings to Inside Real Estate's BoldTrail platform. The new product is reportedly priced higher than the current product. It is unknown what the user interface or features will be once the transition is complete. The disruption and uncertainty make any recommendation of Referral Maker problematic. Add to this the lack of recent updates to the existing product, and current customers are feeling squeezed. Management at Referral Maker has changed twice in the last few years, and leadership changes add to the uncertainty. ReferralMaker should be treated as software in transition.
+
+At its price, it is fair value rather than a bargain: the cost is moderate, and so is what it delivers. It makes the most sense for referral-minded agents already in Buffini's coaching who will use it as intended. Agents who rely on online leads or need firm control over an assistant will find more complete options. Anyone who signs up should plan to reconsider when the new platform arrives.
+
+[Read the full Referral Maker CRM report](../reports/referral-maker-crm.md)
+
 ## Scores
 
 |  | RealtyJuggler | Referral Maker CRM |

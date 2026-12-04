@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **RealtyJuggler** scores 9.8 to 5.2 and wins 6 of the 6 categories.
 
+## RealtyJuggler and monday CRM in brief
+
+### RealtyJuggler
+
+RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+
+RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
+
+No critical red flags were identified. The company is long established, still run by its founder, and has no mortgage, title, or brokerage business that could compete for an agent's clients.
+
+With setup, training, and support included in a low annual fee, RealtyJuggler is an excellent value for the agents it is built for, and an office pays the same low rate for each agent.
+
+[Read the full RealtyJuggler report](../reports/realtyjuggler.md)
+
+### monday CRM
+
+Monday CRM is a generic sales CRM built for businesses in every industry, and it is not an ideal fit for any kind of real estate buyer. Agents, teams, and brokerages would have to build much of their daily workflow themselves, and some of it would still be missing.
+
+Its strengths are real. Customers find it easy to learn and pleasant to use; it adapts to almost any sales process; its automated outreach and AI tools are more advanced than most; and its contracts treat what an agent stores as the agent's own data. Its weaknesses are fit, cost structure, and service: little of it is made for real estate; the smallest purchase is larger than a solo agent needs; help comes mainly through chat; and hands-on assistance and broker controls sit in the top tier.
+
+The red flags center on the company’s failure to keep its promises. Customers report difficulty reaching support, unresolved issues, and continued charges after attempting to leave, even though the company's written terms promise otherwise. Courts in Israel would settle disputes, further lowering the company’s incentive to resolve issues. The company is also undergoing a disruptive AI reorganization, which is affecting product quality and the support customers receive. To add insult to injury, it is defending a shareholder lawsuit.
+
+As a value proposition, it sits in the middle: the price is fair for a polished general sales platform, but the money buys tools that agents have to adapt rather than tools built for the job. A business that wants one shared system for sales and operations and is willing to build its own real estate workflow may find it worthwhile; most agents and brokers will be better served, with far less setup, by a CRM built for real estate.
+
+[Read the full monday CRM report](../reports/monday-crm.md)
+
 ## Scores
 
 |  | RealtyJuggler | monday CRM |

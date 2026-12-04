@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Wise Agent** scores 8.4 to 4.3 and wins 6 of the 6 categories.
 
+## Wise Agent and Lone Wolf Front Office in brief
+
+### Wise Agent
+
+Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well. A real estate office can make it work, but a franchise needs more than it offers.
+
+Its strengths are its broad feature set, affordable price, and top-notch, responsive technical support. The everyday toolkit goes well beyond what most rivals include at this price. Reviewers praise the staff who answer the phone quickly, and the founders who started the company still run it, with no competing business on the side. Its weaknesses are an awkward user interface that can be inconsistent and sometimes difficult to learn. The system looks older than newer rivals and takes time to learn.
+
+There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
+
+At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+
+[Read the full Wise Agent report](../reports/wise-agent.md)
+
+### Lone Wolf Front Office
+
+Lone Wolf Front Office is a real estate CRM and website platform built for independent brokerages, and the main reason a broker might hesitate is how difficult it is to leave once signed.
+
+For a brokerage, the product makes sense if you are loyal to Lone Wolf’s other product offerings. Front Office connects a company website to lead distribution and tracking and integrates with the rest of Lone Wolf’s suite. Its weaknesses lie in sales and support. Prices are not published, there is no trial, and contracts run for a year with automatic renewal. Customers across Lone Wolf’s products report slow support, incomplete setups, and sales promises that are not honored in the contract. The CRM handles new leads well but offers little help in keeping agents in touch with past clients.
+
+Two red flags stand out. Lone Wolf sells two other CRMs, has retired one it previously acquired, and most of its senior leadership is new as of early 2026. Its data commitments are better than most, but because the brokerage’s websites feed leads into a system whose terms allow Lone Wolf to use that data to present its own and partners’ products, a broker should ask to narrow that license.
+
+At about $4,188 a year, Front Office is poor value as a CRM alone, though a brokerage that also needs its websites rebuilt may view the package differently. It suits a brokerage that wants a single vendor and can negotiate its contract and setup commitments up front; others will find better-supported options at lower cost.
+
+[Read the full Lone Wolf Front Office report](../reports/lone-wolf-front-office.md)
+
 ## Scores
 
 |  | Wise Agent | Lone Wolf Front Office |

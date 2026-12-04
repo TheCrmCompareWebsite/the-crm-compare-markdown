@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **IXACT Contact** scores 6.7 to 6.2 and wins 4 of the 6 categories; Grove wins reviews and terms of service.
 
+## IXACT Contact and Grove in brief
+
+### IXACT Contact
+
+IXACT Contact is a real estate CRM built for solo agents as well as agents in teams. It works well for both referral and repeat business, as well as for incubating fresh leads. The feature set is solid, and customers generally regard the product as reasonably bug-free. The software serves those agents well; what gives them pause is the company behind it.
+
+Agents find IXACT easy to learn. The vendor provides extensive assistance with data loading, configuration, and training. The cost is modest, especially for what it offers. Its terms of service and privacy policy treat an agent's client data as the agent's own and limit the company's use of it to running the service.
+
+Two red flags stand out. For several years, customers have reported that the company is hard to reach. Although recent experiences have improved, the advertised support still can't be relied on. And the product's development has slowed just as its parent has launched a newer CRM for the same agents, so it is hard to know how much attention IXACT will get from here. This is particularly notable given that the parent company has just released a new competing CRM called Grove. It is likely that attention will shift from IXACT to Grove over time.
+
+Taken as a whole, IXACT is good value for the agents it was built for: a referral-based agent, alone or with an assistant, gets a broad, largely self-running system for a modest yearly price, and a team gets a capable shared system at a modest price per seat. They should test how quickly support responds during the trial and watch what Elm Street does next with upgrades. New agents and brokerages can make it work, though it is not built around them, and franchises will be better served by products designed for their scale.
+
+[Read the full IXACT Contact report](../reports/ixact-contact.md)
+
+### Grove
+
+Grove is a real estate-specific CRM built for the experienced solo agent whose business comes from past clients and referrals. The agent's main reason to hesitate is that the product is still new and unproven.
+
+Its strengths are simplicity and trust. It excels at staying in touch with little effort; its price is published, its monthly plan can be canceled at any time, and its contract protects agents' client data and any CRM in this category. Its weaknesses are limited features and its relative newness. It does far less than a full real estate CRM, and no second person can work in an agent's database.
+
+There is no independent evidence yet of Grove's performance for customers. Several promised capabilities are still listed as upcoming. The parent company's public record is weak, and Elm Street still sells an older sister CRM to the same agents, leaving real estate agents unsure which CRM will receive long-term attention.
+
+Grove is a fair value for a solo agent focused on past clients and referrals who prizes simplicity and is willing to be an early adopter, starting on a monthly plan until the product proves itself. Agents who want more capability for the money, or who expect to add an assistant, will find stronger options today.
+
+[Read the full Grove report](../reports/grove.md)
+
 ## Scores
 
 |  | IXACT Contact | Grove |

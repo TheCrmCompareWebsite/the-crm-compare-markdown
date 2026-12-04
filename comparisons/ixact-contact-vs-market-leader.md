@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **IXACT Contact** scores 6.7 to 4.4 and wins 5 of the 6 categories; Market Leader wins governance.
 
+## IXACT Contact and Market Leader in brief
+
+### IXACT Contact
+
+IXACT Contact is a real estate CRM built for solo agents as well as agents in teams. It works well for both referral and repeat business, as well as for incubating fresh leads. The feature set is solid, and customers generally regard the product as reasonably bug-free. The software serves those agents well; what gives them pause is the company behind it.
+
+Agents find IXACT easy to learn. The vendor provides extensive assistance with data loading, configuration, and training. The cost is modest, especially for what it offers. Its terms of service and privacy policy treat an agent's client data as the agent's own and limit the company's use of it to running the service.
+
+Two red flags stand out. For several years, customers have reported that the company is hard to reach. Although recent experiences have improved, the advertised support still can't be relied on. And the product's development has slowed just as its parent has launched a newer CRM for the same agents, so it is hard to know how much attention IXACT will get from here. This is particularly notable given that the parent company has just released a new competing CRM called Grove. It is likely that attention will shift from IXACT to Grove over time.
+
+Taken as a whole, IXACT is good value for the agents it was built for: a referral-based agent, alone or with an assistant, gets a broad, largely self-running system for a modest yearly price, and a team gets a capable shared system at a modest price per seat. They should test how quickly support responds during the trial and watch what Elm Street does next with upgrades. New agents and brokerages can make it work, though it is not built around them, and franchises will be better served by products designed for their scale.
+
+[Read the full IXACT Contact report](../reports/ixact-contact.md)
+
+### Market Leader
+
+MarketLeader is a real estate CRM built for agents with assistants and for high-volume teams that buy leads and need them worked quickly. Solo agents who grow through referrals and new agents will likely find better options elsewhere. Even the real estate agents MarketLeader is built for have reason to hesitate. Recent reviews indicate a mismatch between the sales pitch and the final product experience.
+
+Its strengths include a long-established company with a stable owner, support policies that look generous on paper, routine marketing that requires little setup, and agreements that keep the agent’s data in the agent’s hands and delete it when the account ends. Its weaknesses are a modest set of tools at a high price, limited help with staying in touch with past clients, and a contract that is hard to try and even harder to leave, with terms tilted toward the company.
+
+The reviews are a critical red flag. Across nearly every site, customers describe leads that never respond, promises the contract does not honor, billing that continues even after they ask to cancel, and support that fades once the sale is made. The contract adds another risk: the company can reclaim the leads an agent paid for if the agent falls behind on payments.
+
+As a value proposition, Market Leader falls short. It can make sense for a team that has already chosen to buy the company’s leads and wants one vendor for everything, but anyone judging the CRM on its own pays a premium for ordinary tools and assumes contract and service risks that warrant careful consideration.
+
+[Read the full Market Leader report](../reports/market-leader.md)
+
 ## Scores
 
 |  | IXACT Contact | Market Leader |

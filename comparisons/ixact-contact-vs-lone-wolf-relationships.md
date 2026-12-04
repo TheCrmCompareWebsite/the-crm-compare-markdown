@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **IXACT Contact** scores 6.7 to 5.1 and wins 4 of the 6 categories; Lone Wolf Relationships wins terms of service and governance.
 
+## IXACT Contact and Lone Wolf Relationships in brief
+
+### IXACT Contact
+
+IXACT Contact is a real estate CRM built for solo agents as well as agents in teams. It works well for both referral and repeat business, as well as for incubating fresh leads. The feature set is solid, and customers generally regard the product as reasonably bug-free. The software serves those agents well; what gives them pause is the company behind it.
+
+Agents find IXACT easy to learn. The vendor provides extensive assistance with data loading, configuration, and training. The cost is modest, especially for what it offers. Its terms of service and privacy policy treat an agent's client data as the agent's own and limit the company's use of it to running the service.
+
+Two red flags stand out. For several years, customers have reported that the company is hard to reach. Although recent experiences have improved, the advertised support still can't be relied on. And the product's development has slowed just as its parent has launched a newer CRM for the same agents, so it is hard to know how much attention IXACT will get from here. This is particularly notable given that the parent company has just released a new competing CRM called Grove. It is likely that attention will shift from IXACT to Grove over time.
+
+Taken as a whole, IXACT is good value for the agents it was built for: a referral-based agent, alone or with an assistant, gets a broad, largely self-running system for a modest yearly price, and a team gets a capable shared system at a modest price per seat. They should test how quickly support responds during the trial and watch what Elm Street does next with upgrades. New agents and brokerages can make it work, though it is not built around them, and franchises will be better served by products designed for their scale.
+
+[Read the full IXACT Contact report](../reports/ixact-contact.md)
+
+### Lone Wolf Relationships
+
+Lone Wolf Relationships is a real estate CRM rather than a general-purpose one, built for real estate offices and franchises that already use Lone Wolf and want a single contact manager for every agent. What should give such an office pause is less the product than the company's record with its customers.
+
+Its strengths include an uncluttered design that asks little of agents, free training and a full range of support channels, privacy terms that treat agents' clients as the agent's, and a place within a much larger brokerage platform. Its weaknesses include a feature list that omits much of what agents expect from a CRM, no support for agents who work as a team, contracts that commit customers for a year at a time, and difficulty leaving with a complete contact list.
+
+The red flags concern the company. Reviews of Lone Wolf's products describe help that is hard to reach and charges that continue after canceling; its leadership has changed repeatedly in the past two years, and it sells several other CRMs after retiring one, so customers cannot be sure which of them Lone Wolf will keep investing in. Relationships is also too new to have a track record.
+
+For an office or franchise already committed to Lone Wolf, Relationships is a reasonable, low-cost way to keep every agent on a single, simple system. When bought on its own, it comes with a short feature list and a year-long contract, and individual agents and teams can find stronger CRMs for similar money.
+
+[Read the full Lone Wolf Relationships report](../reports/lone-wolf-relationships.md)
+
 ## Scores
 
 |  | IXACT Contact | Lone Wolf Relationships |

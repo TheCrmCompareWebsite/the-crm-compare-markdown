@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Wise Agent** scores 8.4 to 5.1 and wins 6 of the 6 categories.
 
+## Wise Agent and Lone Wolf Relationships in brief
+
+### Wise Agent
+
+Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well. A real estate office can make it work, but a franchise needs more than it offers.
+
+Its strengths are its broad feature set, affordable price, and top-notch, responsive technical support. The everyday toolkit goes well beyond what most rivals include at this price. Reviewers praise the staff who answer the phone quickly, and the founders who started the company still run it, with no competing business on the side. Its weaknesses are an awkward user interface that can be inconsistent and sometimes difficult to learn. The system looks older than newer rivals and takes time to learn.
+
+There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
+
+At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+
+[Read the full Wise Agent report](../reports/wise-agent.md)
+
+### Lone Wolf Relationships
+
+Lone Wolf Relationships is a real estate CRM rather than a general-purpose one, built for real estate offices and franchises that already use Lone Wolf and want a single contact manager for every agent. What should give such an office pause is less the product than the company's record with its customers.
+
+Its strengths include an uncluttered design that asks little of agents, free training and a full range of support channels, privacy terms that treat agents' clients as the agent's, and a place within a much larger brokerage platform. Its weaknesses include a feature list that omits much of what agents expect from a CRM, no support for agents who work as a team, contracts that commit customers for a year at a time, and difficulty leaving with a complete contact list.
+
+The red flags concern the company. Reviews of Lone Wolf's products describe help that is hard to reach and charges that continue after canceling; its leadership has changed repeatedly in the past two years, and it sells several other CRMs after retiring one, so customers cannot be sure which of them Lone Wolf will keep investing in. Relationships is also too new to have a track record.
+
+For an office or franchise already committed to Lone Wolf, Relationships is a reasonable, low-cost way to keep every agent on a single, simple system. When bought on its own, it comes with a short feature list and a year-long contract, and individual agents and teams can find stronger CRMs for similar money.
+
+[Read the full Lone Wolf Relationships report](../reports/lone-wolf-relationships.md)
+
 ## Scores
 
 |  | Wise Agent | Lone Wolf Relationships |

@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Wise Agent** scores 8.4 to 6.7 and wins 6 of the 6 categories.
 
+## Wise Agent and IXACT Contact in brief
+
+### Wise Agent
+
+Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well. A real estate office can make it work, but a franchise needs more than it offers.
+
+Its strengths are its broad feature set, affordable price, and top-notch, responsive technical support. The everyday toolkit goes well beyond what most rivals include at this price. Reviewers praise the staff who answer the phone quickly, and the founders who started the company still run it, with no competing business on the side. Its weaknesses are an awkward user interface that can be inconsistent and sometimes difficult to learn. The system looks older than newer rivals and takes time to learn.
+
+There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
+
+At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+
+[Read the full Wise Agent report](../reports/wise-agent.md)
+
+### IXACT Contact
+
+IXACT Contact is a real estate CRM built for solo agents as well as agents in teams. It works well for both referral and repeat business, as well as for incubating fresh leads. The feature set is solid, and customers generally regard the product as reasonably bug-free. The software serves those agents well; what gives them pause is the company behind it.
+
+Agents find IXACT easy to learn. The vendor provides extensive assistance with data loading, configuration, and training. The cost is modest, especially for what it offers. Its terms of service and privacy policy treat an agent's client data as the agent's own and limit the company's use of it to running the service.
+
+Two red flags stand out. For several years, customers have reported that the company is hard to reach. Although recent experiences have improved, the advertised support still can't be relied on. And the product's development has slowed just as its parent has launched a newer CRM for the same agents, so it is hard to know how much attention IXACT will get from here. This is particularly notable given that the parent company has just released a new competing CRM called Grove. It is likely that attention will shift from IXACT to Grove over time.
+
+Taken as a whole, IXACT is good value for the agents it was built for: a referral-based agent, alone or with an assistant, gets a broad, largely self-running system for a modest yearly price, and a team gets a capable shared system at a modest price per seat. They should test how quickly support responds during the trial and watch what Elm Street does next with upgrades. New agents and brokerages can make it work, though it is not built around them, and franchises will be better served by products designed for their scale.
+
+[Read the full IXACT Contact report](../reports/ixact-contact.md)
+
 ## Scores
 
 |  | Wise Agent | IXACT Contact |

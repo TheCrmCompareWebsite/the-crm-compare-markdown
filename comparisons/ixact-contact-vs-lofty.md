@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **IXACT Contact** scores 6.7 to 5.1 and wins 4 of the 6 categories; Lofty wins features and governance.
 
+## IXACT Contact and Lofty in brief
+
+### IXACT Contact
+
+IXACT Contact is a real estate CRM built for solo agents as well as agents in teams. It works well for both referral and repeat business, as well as for incubating fresh leads. The feature set is solid, and customers generally regard the product as reasonably bug-free. The software serves those agents well; what gives them pause is the company behind it.
+
+Agents find IXACT easy to learn. The vendor provides extensive assistance with data loading, configuration, and training. The cost is modest, especially for what it offers. Its terms of service and privacy policy treat an agent's client data as the agent's own and limit the company's use of it to running the service.
+
+Two red flags stand out. For several years, customers have reported that the company is hard to reach. Although recent experiences have improved, the advertised support still can't be relied on. And the product's development has slowed just as its parent has launched a newer CRM for the same agents, so it is hard to know how much attention IXACT will get from here. This is particularly notable given that the parent company has just released a new competing CRM called Grove. It is likely that attention will shift from IXACT to Grove over time.
+
+Taken as a whole, IXACT is good value for the agents it was built for: a referral-based agent, alone or with an assistant, gets a broad, largely self-running system for a modest yearly price, and a team gets a capable shared system at a modest price per seat. They should test how quickly support responds during the trial and watch what Elm Street does next with upgrades. New agents and brokerages can make it work, though it is not built around them, and franchises will be better served by products designed for their scale.
+
+[Read the full IXACT Contact report](../reports/ixact-contact.md)
+
+### Lofty
+
+Lofty is built only for real estate and best serves high-volume teams with a steady flow of new leads. It is a workable solution for offices and franchises, though a less natural fit. For all of them, cost and the contract might provide reasons to hesitate.
+
+The software is the strong part. Nearly everything an agent or team needs, from capturing a lead to closing the deal, is available in one account, and much of the routine follow-up runs on its own. The weak part is the customer experience. Reviewers describe help that arrives slowly, setup that drags on, sales promises that were not kept, and mobile apps that keep breaking. Nearly half of all ratings are one or two stars.
+
+The contract is the critical red flag. There is no trial, prices and terms are set privately, committed terms renew for a year unless canceled months in advance, and Lofty can end an account while still collecting for the rest of the term. Many online complaints come from customers caught by exactly these clauses. The Better Business Bureau's F grade and the forced move to a new version add to the risk, while the privacy terms are a genuine strength that keeps the agent's leads under the agent's control.
+
+At about $3,600 per agent per year, Lofty is poor value for anyone who will not use most of its features, which is why new agents, solo agents, and agents with an assistant should look elsewhere. A high-volume team that spreads the cost across several people, designates someone to manage the system, and negotiates renewal and notice terms before signing can get its money's worth. Offices and franchises can too, if they plan carefully for the software's training and support needs.
+
+[Read the full Lofty report](../reports/lofty.md)
+
 ## Scores
 
 |  | IXACT Contact | Lofty |

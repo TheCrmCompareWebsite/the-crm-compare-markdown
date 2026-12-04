@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **IXACT Contact** scores 6.7 to 4.8 and wins 6 of the 6 categories.
 
+## IXACT Contact and Top Producer in brief
+
+### IXACT Contact
+
+IXACT Contact is a real estate CRM built for solo agents as well as agents in teams. It works well for both referral and repeat business, as well as for incubating fresh leads. The feature set is solid, and customers generally regard the product as reasonably bug-free. The software serves those agents well; what gives them pause is the company behind it.
+
+Agents find IXACT easy to learn. The vendor provides extensive assistance with data loading, configuration, and training. The cost is modest, especially for what it offers. Its terms of service and privacy policy treat an agent's client data as the agent's own and limit the company's use of it to running the service.
+
+Two red flags stand out. For several years, customers have reported that the company is hard to reach. Although recent experiences have improved, the advertised support still can't be relied on. And the product's development has slowed just as its parent has launched a newer CRM for the same agents, so it is hard to know how much attention IXACT will get from here. This is particularly notable given that the parent company has just released a new competing CRM called Grove. It is likely that attention will shift from IXACT to Grove over time.
+
+Taken as a whole, IXACT is good value for the agents it was built for: a referral-based agent, alone or with an assistant, gets a broad, largely self-running system for a modest yearly price, and a team gets a capable shared system at a modest price per seat. They should test how quickly support responds during the trial and watch what Elm Street does next with upgrades. New agents and brokerages can make it work, though it is not built around them, and franchises will be better served by products designed for their scale.
+
+[Read the full IXACT Contact report](../reports/ixact-contact.md)
+
+### Top Producer
+
+Top Producer is a real estate specific CRM aimed at experienced solo agents, agents with an assistant, and high-volume teams who earn their living by staying in touch with a large database. In practice, the product, its contract, and its recent record narrow that audience to agents and teams who already have experience with Top Producer.
+
+Its strength is steady, low-effort relationship follow-up. Its multi-user capability makes it suitable for an agent with an assistant or even a team. The privacy policy is solid, treating an agent's own contacts as the agent's data. Top Producer’s main weakness is that it is really two products: the current version (Top Producer X) never absorbed everything the older one (Top Producer 8i) did, so agents who need to move between the two systems face challenges. While the data is shared, the user interface is quite different, making the learning curve steep. Technical support is limited to chat and email, with no phone support available. Several tools that teams depend on are available only at an extra cost.
+
+The main red flags are the lengthy 1-year commitment and the company’s poor customer service record. There’s no free trial, and the first year is non-refundable and cannot be canceled early, even though the company can cancel without cause. Reviews have turned sharply negative since early 2025, largely due to disappointing lead programs and denied cancellation requests. The parent company also owns competing CRMs and has repeatedly changed its leadership.
+
+At its price, Top Producer is below average in value, and familiarity determines whether it is worth it. For an agent or team already running their business on it, staying is reasonable: the learning curve is behind them, and its routine suits a referral business. For anyone coming to it fresh, a year's commitment without a trial, two systems to learn, and a run of unhappy recent customers make it hard to recommend over the alternatives.
+
+[Read the full Top Producer report](../reports/top-producer.md)
+
 ## Scores
 
 |  | IXACT Contact | Top Producer |

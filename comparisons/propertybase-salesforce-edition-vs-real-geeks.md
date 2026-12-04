@@ -17,6 +17,34 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Real Geeks** scores 5.6 to 4.6 and wins 5 of the 6 categories; PropertyBase Salesforce Edition wins governance.
 
+## Real Geeks and PropertyBase Salesforce Edition in brief
+
+### Real Geeks
+
+Real Geeks is a real estate platform built from the ground up for high-volume teams that rely on online leads and want a single company to provide the website, lead handling, and advertising. An agent with an assistant or a real estate office can use it well enough, but each gives up something it needs, and it is a poor match for new agents, solo agents, and franchises.
+
+Its strengths lie in attracting new prospects, keeping them engaged, and supporting its users. Its help with getting started and day-to-day questions is among the best of any CRM reviewed. Its weaknesses become apparent once a client is under contract and it comes to tracking income and expenses. It only partially handles staying in touch with past clients. Reviewers bear out the support story, but many who bought leads say they were oversold and then found it hard to leave.
+
+The first red flag is the contract terms. Agents must commit to a multi-month term without a trial. A more serious concern involves the leads themselves. Real Geeks hosts the websites and manages advertising campaigns that bring prospects to that website. Reviewers report that lead quality can be poor and that RealGeeks sales staff can overpromise on the number of leads and their quality.
+
+Another issue is a conflict of interest. The parent company of RealGeeks sells title insurance and, through affiliates, mortgage and agent-referral services. RealGeeks’ privacy policy and terms of service allow the sharing of agent leads with these third parties. The agent cannot see whether leads are shared or turn off sharing with these third parties.
+
+As a CRM alone, RealGeeks is poor value, priced near the top of the market for a mid-range set of tools. Teams pay for the convenience of having a single vendor handle agent website creation, advertising campaigns, and a tightly coupled CRM. That trade-off makes sense for a high-volume team that intends to primarily work leads generated from their website. For agents who also want to work their sphere of influence for repeat and referral business, other CRMs are likely to be more appealing.
+
+[Read the full Real Geeks report](../reports/real-geeks.md)
+
+### PropertyBase Salesforce Edition
+
+Propertybase Salesforce Edition is a real estate-specific CRM built for brokerage offices and franchise groups that want every agent working in one controlled system. A large team that works its leads hard can also make it serve. The ten-license minimum excludes individual agents and small teams, and even the buyers it is built for should weigh the risks before committing.
+
+Its strengths are organizational: it follows a deal from first inquiry to closing, controls who can see what across offices and teams, and keeps a brokerage's client data in the brokerage's hands under its contract. Its weaknesses lie in the software rather than in the software itself: the contract terms are strict, the help that matters most costs extra, and customers describe problems that remained unfixed, and sales promises the product did not keep.
+
+Two red flags stand out. The product shows little public sign of development, while its owner is focusing its efforts on two other CRMs. That owner has also replaced most of its senior leadership this year, making the product's future harder to read. The customer evidence is also old, with no reviews on any site in the past two years, so buyers have no recent outside account of how the product performs today.
+
+At more than $10,000 per year for the smallest purchase, it is poor value for anyone who will not fill all ten seats. For a brokerage or franchise that will, the cost per agent is reasonable, and the platform earns a place on a shortlist, provided a product roadmap, support response times, and a plan for exporting the data are agreed in writing before signing.
+
+[Read the full PropertyBase Salesforce Edition report](../reports/propertybase-salesforce-edition.md)
+
 ## Scores
 
 |  | Real Geeks | PropertyBase Salesforce Edition |

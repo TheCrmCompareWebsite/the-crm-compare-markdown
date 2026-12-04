@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **CloseCRM** scores 6.9 to 6.4 and wins 3 of the 6 categories; Insightly wins features, value and support.
 
+## CloseCRM and Insightly in brief
+
+### CloseCRM
+
+Close is a generic CRM sold to sales teams across many industries, and it is a poor fit for any real estate buyer: an agent would have to build the real estate side of the business around it or keep that work elsewhere.
+
+As sales software, Close gets a lot right. Customers find it easy to learn, and its support staff respond quickly and resolve problems. It’s simple to try and cancel, and the stable, founder-led company continues to improve the product. But for agents, the gaps are more significant: Close offers little help with staying in touch with past clients or managing a sale through closing. There’s no one to call when something goes wrong, and the mobile apps remain the product’s weakest point.
+
+Close intends for the client information agents store to remain private, and it promises to return and delete that information when an account ends. Its contract does not yet rule out using that information for marketing, so agents rely on the company's stated intent rather than a binding promise.
+
+For a sales team that lives on the phone, Close offers reasonable value. An agent who primarily works with fresh leads by phone could make it work with some effort, but for most agents, the same budget or less would buy a real estate CRM that already handles the work Close leaves out, making it hard to recommend for real estate.
+
+[Read the full CloseCRM report](../reports/closecrm.md)
+
+### Insightly
+
+Insightly is a generic business CRM rather than a real estate system, and it suits no type of real estate buyer well: agents, teams, and offices would have to adapt it to their work at their own expense and would still lack some of the everyday tools a real estate CRM provides.
+
+It does well at the core business of selling. Most users find it quick to learn; it handles shared work and supervision across a team effectively; the subscription is moderately priced, and its written terms are fair regarding trials, month-to-month billing, support, and the privacy of the records customers store. What holds it back is the distance between that general design and real estate work, and the gap between the company's written promises and what customers describe in practice, where slow or absent help, billing trouble, and lingering problems come up again and again, more so since the 2024 merger.
+
+Two red flags deserve attention. Support is generous on paper but, according to many independent accounts, slow to respond in practice. And a customer's data can disappear quickly when a subscription ends because the company's own documents set different rules for how long it is kept; anyone leaving should export everything first.
+
+As a purchase, the subscription is reasonable for what it does, but the paid setup and support a real estate buyer would likely need to adapt it would raise the first-year cost several times over, and the result would still be a general tool. Insightly is a sensible choice for a small business outside real estate; agents and brokerages will get more for their money from a CRM built for their work.
+
+[Read the full Insightly report](../reports/insightly.md)
+
 ## Scores
 
 |  | CloseCRM | Insightly |

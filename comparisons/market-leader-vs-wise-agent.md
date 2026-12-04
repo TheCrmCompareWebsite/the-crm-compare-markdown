@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Wise Agent** scores 8.4 to 4.4 and wins 6 of the 6 categories.
 
+## Wise Agent and Market Leader in brief
+
+### Wise Agent
+
+Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well. A real estate office can make it work, but a franchise needs more than it offers.
+
+Its strengths are its broad feature set, affordable price, and top-notch, responsive technical support. The everyday toolkit goes well beyond what most rivals include at this price. Reviewers praise the staff who answer the phone quickly, and the founders who started the company still run it, with no competing business on the side. Its weaknesses are an awkward user interface that can be inconsistent and sometimes difficult to learn. The system looks older than newer rivals and takes time to learn.
+
+There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
+
+At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+
+[Read the full Wise Agent report](../reports/wise-agent.md)
+
+### Market Leader
+
+MarketLeader is a real estate CRM built for agents with assistants and for high-volume teams that buy leads and need them worked quickly. Solo agents who grow through referrals and new agents will likely find better options elsewhere. Even the real estate agents MarketLeader is built for have reason to hesitate. Recent reviews indicate a mismatch between the sales pitch and the final product experience.
+
+Its strengths include a long-established company with a stable owner, support policies that look generous on paper, routine marketing that requires little setup, and agreements that keep the agent’s data in the agent’s hands and delete it when the account ends. Its weaknesses are a modest set of tools at a high price, limited help with staying in touch with past clients, and a contract that is hard to try and even harder to leave, with terms tilted toward the company.
+
+The reviews are a critical red flag. Across nearly every site, customers describe leads that never respond, promises the contract does not honor, billing that continues even after they ask to cancel, and support that fades once the sale is made. The contract adds another risk: the company can reclaim the leads an agent paid for if the agent falls behind on payments.
+
+As a value proposition, Market Leader falls short. It can make sense for a team that has already chosen to buy the company’s leads and wants one vendor for everything, but anyone judging the CRM on its own pays a premium for ordinary tools and assumes contract and service risks that warrant careful consideration.
+
+[Read the full Market Leader report](../reports/market-leader.md)
+
 ## Scores
 
 |  | Wise Agent | Market Leader |

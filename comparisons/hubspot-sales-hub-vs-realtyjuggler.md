@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **RealtyJuggler** scores 9.8 to 5.4 and wins 6 of the 6 categories.
 
+## RealtyJuggler and HubSpot Sales Hub in brief
+
+### RealtyJuggler
+
+RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+
+RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
+
+No critical red flags were identified. The company is long established, still run by its founder, and has no mortgage, title, or brokerage business that could compete for an agent's clients.
+
+With setup, training, and support included in a low annual fee, RealtyJuggler is an excellent value for the agents it is built for, and an office pays the same low rate for each agent.
+
+[Read the full RealtyJuggler report](../reports/realtyjuggler.md)
+
+### HubSpot Sales Hub
+
+HubSpot Sales Hub is a generic CRM designed for sales teams in any industry rather than for real estate, so it is not an ideal fit for real estate sales. With enough setup, it can serve a brokerage that already runs its marketing on HubSpot, but it would require extensive customization to even marginally suit a real estate agent.
+
+Its strengths are the software's quality and the care it takes with an agent's data. Users find it quick to learn; it organizes and measures the sales process well; it protects records from errors; and its privacy terms keep an agent's contacts for the agent's own use as long as an optional data add-on is off. Its weaknesses for real estate are about fit and cost: much of what an agent expects to use out of the box must be built, and several of the most useful tools sit in a costlier tier.
+
+The red flags are in the relationship with the vendor. The contract binds a customer for a year at a time and leans toward HubSpot. Open review sites describe help that is hard to reach, charges that continue after canceling, and unmet sales promises, and the company seldom answers complaints. The company itself is stable and still developing the product, though cost cutting and slowing growth have marked its year.
+
+On value, it sits in the middle: the price is fair for the software, but an agent pays mostly for general sales tools and still has to supply the real estate-specific ones. HubSpot is a sound choice for a business built around selling, but agents, teams, and offices will get more from a CRM designed for real estate.
+
+[Read the full HubSpot Sales Hub report](../reports/hubspot-sales-hub.md)
+
 ## Scores
 
 |  | RealtyJuggler | HubSpot Sales Hub |

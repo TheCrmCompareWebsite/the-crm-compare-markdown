@@ -17,6 +17,30 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **IXACT Contact** scores 6.7 to 4.5 and wins 5 of the 6 categories; Sierra Interactive wins support.
 
+## IXACT Contact and Sierra Interactive in brief
+
+### IXACT Contact
+
+IXACT Contact is a real estate CRM built for solo agents as well as agents in teams. It works well for both referral and repeat business, as well as for incubating fresh leads. The feature set is solid, and customers generally regard the product as reasonably bug-free. The software serves those agents well; what gives them pause is the company behind it.
+
+Agents find IXACT easy to learn. The vendor provides extensive assistance with data loading, configuration, and training. The cost is modest, especially for what it offers. Its terms of service and privacy policy treat an agent's client data as the agent's own and limit the company's use of it to running the service.
+
+Two red flags stand out. For several years, customers have reported that the company is hard to reach. Although recent experiences have improved, the advertised support still can't be relied on. And the product's development has slowed just as its parent has launched a newer CRM for the same agents, so it is hard to know how much attention IXACT will get from here. This is particularly notable given that the parent company has just released a new competing CRM called Grove. It is likely that attention will shift from IXACT to Grove over time.
+
+Taken as a whole, IXACT is good value for the agents it was built for: a referral-based agent, alone or with an assistant, gets a broad, largely self-running system for a modest yearly price, and a team gets a capable shared system at a modest price per seat. They should test how quickly support responds during the trial and watch what Elm Street does next with upgrades. New agents and brokerages can make it work, though it is not built around them, and franchises will be better served by products designed for their scale.
+
+[Read the full IXACT Contact report](../reports/ixact-contact.md)
+
+### Sierra Interactive
+
+Sierra Interactive is a real estate IDX Website and CRM platform built for high-volume teams and brokerages. For that audience, its website, lead capture, and team controls are genuine strengths.
+
+However, the weaknesses are serious. The price is high for a single agent, the entry package charges extra for calling, texting, and the mobile app, and the tools for nurturing past clients and managing transactions are limited. There is no free trial, the agreement runs for a full year, and the terms give the vendor far more room to walk away than the customer. The written support policies are among the most generous available, yet reviews have noted slow support, overselling of the product, and unresolved bugs. Recent reviews have grown more critical.
+
+The privacy terms pose no direct conflict of interest, but they offer little assurance regarding client data, and the weak BBB grade warrants caution. For a team or brokerage with an advertising budget and the time to build out its website, Sierra Interactive is worth considering, provided the promises made during the sale are put in writing. For individual agents, it is poor value.
+
+[Read the full Sierra Interactive report](../reports/sierra-interactive.md)
+
 ## Scores
 
 |  | IXACT Contact | Sierra Interactive |

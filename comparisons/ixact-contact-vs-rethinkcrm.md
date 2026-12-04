@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **IXACT Contact** scores 6.7 to 5.4 and wins 5 of the 6 categories; RethinkCRM wins reviews.
 
+## IXACT Contact and RethinkCRM in brief
+
+### IXACT Contact
+
+IXACT Contact is a real estate CRM built for solo agents as well as agents in teams. It works well for both referral and repeat business, as well as for incubating fresh leads. The feature set is solid, and customers generally regard the product as reasonably bug-free. The software serves those agents well; what gives them pause is the company behind it.
+
+Agents find IXACT easy to learn. The vendor provides extensive assistance with data loading, configuration, and training. The cost is modest, especially for what it offers. Its terms of service and privacy policy treat an agent's client data as the agent's own and limit the company's use of it to running the service.
+
+Two red flags stand out. For several years, customers have reported that the company is hard to reach. Although recent experiences have improved, the advertised support still can't be relied on. And the product's development has slowed just as its parent has launched a newer CRM for the same agents, so it is hard to know how much attention IXACT will get from here. This is particularly notable given that the parent company has just released a new competing CRM called Grove. It is likely that attention will shift from IXACT to Grove over time.
+
+Taken as a whole, IXACT is good value for the agents it was built for: a referral-based agent, alone or with an assistant, gets a broad, largely self-running system for a modest yearly price, and a team gets a capable shared system at a modest price per seat. They should test how quickly support responds during the trial and watch what Elm Street does next with upgrades. New agents and brokerages can make it work, though it is not built around them, and franchises will be better served by products designed for their scale.
+
+[Read the full IXACT Contact report](../reports/ixact-contact.md)
+
+### RethinkCRM
+
+Rethink is a real estate CRM designed for selling commercial real estate. It is best suited for individual commercial brokers, brokers working with an assistant, and commercial brokerage offices. Residential agents are not its intended audience. Buyers get a system that understands their work, but they should weigh its purchase terms and the owner's limited commitment to improving the product before signing.
+
+Its strengths are depth and control. It organizes property relationships and long deals the way commercial brokers work, and its Salesforce base provides robust supervision and reporting that few smaller systems match. Its weaknesses are reach and upkeep: it does little for the fast lead follow-up that residential agents depend on, much of its flexibility requires an administrator to unlock, and its reviews, once warm, are now few and mostly unhappy.
+
+The clearest red flags include a price revealed only after a sales conversation, no free trial, and a lengthy minimum contract term. Also noteworthy is that the parent company now sells another competing CRM alongside Rethink. The terms of service and privacy policies are also concerning, as Rethink retains a perpetual license to your data, even after you cancel your membership. Rethink still receives regular software updates, but recent reviews note a mismatch between what the product promises and what it delivers.
+
+Judged on features for the price, Rethink is below average in value. It makes most sense for a commercial broker who can commit annually and is willing to invest in the steep learning curve. Anyone who needs a free trial or whose business is residential should look elsewhere.
+
+[Read the full RethinkCRM report](../reports/rethinkcrm.md)
+
 ## Scores
 
 |  | IXACT Contact | RethinkCRM |

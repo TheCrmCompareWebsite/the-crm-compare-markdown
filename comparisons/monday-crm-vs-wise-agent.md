@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Wise Agent** scores 8.4 to 5.2 and wins 6 of the 6 categories.
 
+## Wise Agent and monday CRM in brief
+
+### Wise Agent
+
+Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well. A real estate office can make it work, but a franchise needs more than it offers.
+
+Its strengths are its broad feature set, affordable price, and top-notch, responsive technical support. The everyday toolkit goes well beyond what most rivals include at this price. Reviewers praise the staff who answer the phone quickly, and the founders who started the company still run it, with no competing business on the side. Its weaknesses are an awkward user interface that can be inconsistent and sometimes difficult to learn. The system looks older than newer rivals and takes time to learn.
+
+There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
+
+At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+
+[Read the full Wise Agent report](../reports/wise-agent.md)
+
+### monday CRM
+
+Monday CRM is a generic sales CRM built for businesses in every industry, and it is not an ideal fit for any kind of real estate buyer. Agents, teams, and brokerages would have to build much of their daily workflow themselves, and some of it would still be missing.
+
+Its strengths are real. Customers find it easy to learn and pleasant to use; it adapts to almost any sales process; its automated outreach and AI tools are more advanced than most; and its contracts treat what an agent stores as the agent's own data. Its weaknesses are fit, cost structure, and service: little of it is made for real estate; the smallest purchase is larger than a solo agent needs; help comes mainly through chat; and hands-on assistance and broker controls sit in the top tier.
+
+The red flags center on the company’s failure to keep its promises. Customers report difficulty reaching support, unresolved issues, and continued charges after attempting to leave, even though the company's written terms promise otherwise. Courts in Israel would settle disputes, further lowering the company’s incentive to resolve issues. The company is also undergoing a disruptive AI reorganization, which is affecting product quality and the support customers receive. To add insult to injury, it is defending a shareholder lawsuit.
+
+As a value proposition, it sits in the middle: the price is fair for a polished general sales platform, but the money buys tools that agents have to adapt rather than tools built for the job. A business that wants one shared system for sales and operations and is willing to build its own real estate workflow may find it worthwhile; most agents and brokers will be better served, with far less setup, by a CRM built for real estate.
+
+[Read the full monday CRM report](../reports/monday-crm.md)
+
 ## Scores
 
 |  | Wise Agent | monday CRM |

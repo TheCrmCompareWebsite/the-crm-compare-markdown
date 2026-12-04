@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **RealtyJuggler** scores 9.8 to 6.4 and wins 6 of the 6 categories.
 
+## RealtyJuggler and Insightly in brief
+
+### RealtyJuggler
+
+RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+
+RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
+
+No critical red flags were identified. The company is long established, still run by its founder, and has no mortgage, title, or brokerage business that could compete for an agent's clients.
+
+With setup, training, and support included in a low annual fee, RealtyJuggler is an excellent value for the agents it is built for, and an office pays the same low rate for each agent.
+
+[Read the full RealtyJuggler report](../reports/realtyjuggler.md)
+
+### Insightly
+
+Insightly is a generic business CRM rather than a real estate system, and it suits no type of real estate buyer well: agents, teams, and offices would have to adapt it to their work at their own expense and would still lack some of the everyday tools a real estate CRM provides.
+
+It does well at the core business of selling. Most users find it quick to learn; it handles shared work and supervision across a team effectively; the subscription is moderately priced, and its written terms are fair regarding trials, month-to-month billing, support, and the privacy of the records customers store. What holds it back is the distance between that general design and real estate work, and the gap between the company's written promises and what customers describe in practice, where slow or absent help, billing trouble, and lingering problems come up again and again, more so since the 2024 merger.
+
+Two red flags deserve attention. Support is generous on paper but, according to many independent accounts, slow to respond in practice. And a customer's data can disappear quickly when a subscription ends because the company's own documents set different rules for how long it is kept; anyone leaving should export everything first.
+
+As a purchase, the subscription is reasonable for what it does, but the paid setup and support a real estate buyer would likely need to adapt it would raise the first-year cost several times over, and the result would still be a general tool. Insightly is a sensible choice for a small business outside real estate; agents and brokerages will get more for their money from a CRM built for their work.
+
+[Read the full Insightly report](../reports/insightly.md)
+
 ## Scores
 
 |  | RealtyJuggler | Insightly |

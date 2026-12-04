@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Wise Agent** scores 8.4 to 6.2 and wins 5 of the 6 categories; Grove wins terms of service.
 
+## Wise Agent and Grove in brief
+
+### Wise Agent
+
+Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well. A real estate office can make it work, but a franchise needs more than it offers.
+
+Its strengths are its broad feature set, affordable price, and top-notch, responsive technical support. The everyday toolkit goes well beyond what most rivals include at this price. Reviewers praise the staff who answer the phone quickly, and the founders who started the company still run it, with no competing business on the side. Its weaknesses are an awkward user interface that can be inconsistent and sometimes difficult to learn. The system looks older than newer rivals and takes time to learn.
+
+There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
+
+At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+
+[Read the full Wise Agent report](../reports/wise-agent.md)
+
+### Grove
+
+Grove is a real estate-specific CRM built for the experienced solo agent whose business comes from past clients and referrals. The agent's main reason to hesitate is that the product is still new and unproven.
+
+Its strengths are simplicity and trust. It excels at staying in touch with little effort; its price is published, its monthly plan can be canceled at any time, and its contract protects agents' client data and any CRM in this category. Its weaknesses are limited features and its relative newness. It does far less than a full real estate CRM, and no second person can work in an agent's database.
+
+There is no independent evidence yet of Grove's performance for customers. Several promised capabilities are still listed as upcoming. The parent company's public record is weak, and Elm Street still sells an older sister CRM to the same agents, leaving real estate agents unsure which CRM will receive long-term attention.
+
+Grove is a fair value for a solo agent focused on past clients and referrals who prizes simplicity and is willing to be an early adopter, starting on a monthly plan until the product proves itself. Agents who want more capability for the money, or who expect to add an assistant, will find stronger options today.
+
+[Read the full Grove report](../reports/grove.md)
+
 ## Scores
 
 |  | Wise Agent | Grove |

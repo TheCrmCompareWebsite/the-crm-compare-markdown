@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **CloseCRM** scores 6.9 to 5.4 and wins 3 of the 6 categories; HubSpot Sales Hub wins features, value and support.
 
+## CloseCRM and HubSpot Sales Hub in brief
+
+### CloseCRM
+
+Close is a generic CRM sold to sales teams across many industries, and it is a poor fit for any real estate buyer: an agent would have to build the real estate side of the business around it or keep that work elsewhere.
+
+As sales software, Close gets a lot right. Customers find it easy to learn, and its support staff respond quickly and resolve problems. It’s simple to try and cancel, and the stable, founder-led company continues to improve the product. But for agents, the gaps are more significant: Close offers little help with staying in touch with past clients or managing a sale through closing. There’s no one to call when something goes wrong, and the mobile apps remain the product’s weakest point.
+
+Close intends for the client information agents store to remain private, and it promises to return and delete that information when an account ends. Its contract does not yet rule out using that information for marketing, so agents rely on the company's stated intent rather than a binding promise.
+
+For a sales team that lives on the phone, Close offers reasonable value. An agent who primarily works with fresh leads by phone could make it work with some effort, but for most agents, the same budget or less would buy a real estate CRM that already handles the work Close leaves out, making it hard to recommend for real estate.
+
+[Read the full CloseCRM report](../reports/closecrm.md)
+
+### HubSpot Sales Hub
+
+HubSpot Sales Hub is a generic CRM designed for sales teams in any industry rather than for real estate, so it is not an ideal fit for real estate sales. With enough setup, it can serve a brokerage that already runs its marketing on HubSpot, but it would require extensive customization to even marginally suit a real estate agent.
+
+Its strengths are the software's quality and the care it takes with an agent's data. Users find it quick to learn; it organizes and measures the sales process well; it protects records from errors; and its privacy terms keep an agent's contacts for the agent's own use as long as an optional data add-on is off. Its weaknesses for real estate are about fit and cost: much of what an agent expects to use out of the box must be built, and several of the most useful tools sit in a costlier tier.
+
+The red flags are in the relationship with the vendor. The contract binds a customer for a year at a time and leans toward HubSpot. Open review sites describe help that is hard to reach, charges that continue after canceling, and unmet sales promises, and the company seldom answers complaints. The company itself is stable and still developing the product, though cost cutting and slowing growth have marked its year.
+
+On value, it sits in the middle: the price is fair for the software, but an agent pays mostly for general sales tools and still has to supply the real estate-specific ones. HubSpot is a sound choice for a business built around selling, but agents, teams, and offices will get more from a CRM designed for real estate.
+
+[Read the full HubSpot Sales Hub report](../reports/hubspot-sales-hub.md)
+
 ## Scores
 
 |  | CloseCRM | HubSpot Sales Hub |

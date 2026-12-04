@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **RealtyJuggler** scores 9.8 to 6.9 and wins 5 of the 6 categories.
 
+## RealtyJuggler and CloseCRM in brief
+
+### RealtyJuggler
+
+RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+
+RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
+
+No critical red flags were identified. The company is long established, still run by its founder, and has no mortgage, title, or brokerage business that could compete for an agent's clients.
+
+With setup, training, and support included in a low annual fee, RealtyJuggler is an excellent value for the agents it is built for, and an office pays the same low rate for each agent.
+
+[Read the full RealtyJuggler report](../reports/realtyjuggler.md)
+
+### CloseCRM
+
+Close is a generic CRM sold to sales teams across many industries, and it is a poor fit for any real estate buyer: an agent would have to build the real estate side of the business around it or keep that work elsewhere.
+
+As sales software, Close gets a lot right. Customers find it easy to learn, and its support staff respond quickly and resolve problems. It’s simple to try and cancel, and the stable, founder-led company continues to improve the product. But for agents, the gaps are more significant: Close offers little help with staying in touch with past clients or managing a sale through closing. There’s no one to call when something goes wrong, and the mobile apps remain the product’s weakest point.
+
+Close intends for the client information agents store to remain private, and it promises to return and delete that information when an account ends. Its contract does not yet rule out using that information for marketing, so agents rely on the company's stated intent rather than a binding promise.
+
+For a sales team that lives on the phone, Close offers reasonable value. An agent who primarily works with fresh leads by phone could make it work with some effort, but for most agents, the same budget or less would buy a real estate CRM that already handles the work Close leaves out, making it hard to recommend for real estate.
+
+[Read the full CloseCRM report](../reports/closecrm.md)
+
 ## Scores
 
 |  | RealtyJuggler | CloseCRM |

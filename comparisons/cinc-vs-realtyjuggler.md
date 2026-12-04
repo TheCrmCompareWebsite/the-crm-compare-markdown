@@ -17,6 +17,34 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **RealtyJuggler** scores 9.8 to 4.3 and wins 5 of the 6 categories.
 
+## RealtyJuggler and CINC in brief
+
+### RealtyJuggler
+
+RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+
+RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
+
+No critical red flags were identified. The company is long established, still run by its founder, and has no mortgage, title, or brokerage business that could compete for an agent's clients.
+
+With setup, training, and support included in a low annual fee, RealtyJuggler is an excellent value for the agents it is built for, and an office pays the same low rate for each agent.
+
+[Read the full RealtyJuggler report](../reports/realtyjuggler.md)
+
+### CINC
+
+CINC is real estate software built first for busy teams that grow by buying online leads, and it can also serve an agent with an assistant or a real estate office that wants the same flow of new prospects. All of them should weigh how hard it is to learn and how little it helps with business from past clients and referrals.
+
+Its strengths are the speed at which new leads are handled and CINC's excellent customer support. New inquiries are assigned to an agent quickly and continue to receive attention until they respond. Its weaknesses include a pricing model set for teams rather than individuals and a narrow focus on new leads at the expense of past clients and referrals. There have also been persistent complaints about the low quality of the leads CINC generated. There have also been longstanding issues with the mobile app, with problems that remain unfixed.
+
+Two additional red flags stand out. The contract is one-sided, with hidden pricing and no option to try the product first. While CINC retains broad discretion to cancel your service, similar flexibility is not afforded to you if you decide to cancel. The privacy terms are equally lopsided: CINC may retain agents' client records for its own use after they leave and may share them, and agents have no way to say no.
+
+That risk is heightened by how CINC is paid and who owns it. A client pays CINC in three ways: the subscription, a management fee on advertising, and the agent's work turning raw inquiries into qualified buyers and sellers. CINC builds and hosts the websites where those inquiries arrive, and the policy covering them allows CINC to pass your leads to its affiliates and business partners. Since the parent company of CINC is affiliated with the country's largest title insurer, mortgage services, and insurance businesses, you should expect your leads to be shared with these organizations. This creates a clear conflict of interest. A client you have worked hard to qualify becomes a valuable prospect, and you are never compensated or even informed of these sideways relationships.
+
+As a value proposition, CINC makes sense only at scale. For a single agent or an agent with an assistant, the software and the advertising it depends on cost more than the results are likely to justify; for a team or office large enough to spread that cost across many seats and turn a steady flow of paid leads into closings, it can pay its way, provided the contract and privacy terms are negotiated carefully before signing.
+
+[Read the full CINC report](../reports/cinc.md)
+
 ## Scores
 
 |  | RealtyJuggler | CINC |

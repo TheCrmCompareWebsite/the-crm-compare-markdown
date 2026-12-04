@@ -17,6 +17,30 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Wise Agent** scores 8.4 to 4.5 and wins 5 of the 6 categories.
 
+## Wise Agent and Sierra Interactive in brief
+
+### Wise Agent
+
+Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well. A real estate office can make it work, but a franchise needs more than it offers.
+
+Its strengths are its broad feature set, affordable price, and top-notch, responsive technical support. The everyday toolkit goes well beyond what most rivals include at this price. Reviewers praise the staff who answer the phone quickly, and the founders who started the company still run it, with no competing business on the side. Its weaknesses are an awkward user interface that can be inconsistent and sometimes difficult to learn. The system looks older than newer rivals and takes time to learn.
+
+There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
+
+At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+
+[Read the full Wise Agent report](../reports/wise-agent.md)
+
+### Sierra Interactive
+
+Sierra Interactive is a real estate IDX Website and CRM platform built for high-volume teams and brokerages. For that audience, its website, lead capture, and team controls are genuine strengths.
+
+However, the weaknesses are serious. The price is high for a single agent, the entry package charges extra for calling, texting, and the mobile app, and the tools for nurturing past clients and managing transactions are limited. There is no free trial, the agreement runs for a full year, and the terms give the vendor far more room to walk away than the customer. The written support policies are among the most generous available, yet reviews have noted slow support, overselling of the product, and unresolved bugs. Recent reviews have grown more critical.
+
+The privacy terms pose no direct conflict of interest, but they offer little assurance regarding client data, and the weak BBB grade warrants caution. For a team or brokerage with an advertising budget and the time to build out its website, Sierra Interactive is worth considering, provided the promises made during the sale are put in writing. For individual agents, it is poor value.
+
+[Read the full Sierra Interactive report](../reports/sierra-interactive.md)
+
 ## Scores
 
 |  | Wise Agent | Sierra Interactive |

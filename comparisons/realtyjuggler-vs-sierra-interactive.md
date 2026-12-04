@@ -17,6 +17,30 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **RealtyJuggler** scores 9.8 to 4.5 and wins 5 of the 6 categories.
 
+## RealtyJuggler and Sierra Interactive in brief
+
+### RealtyJuggler
+
+RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+
+RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
+
+No critical red flags were identified. The company is long established, still run by its founder, and has no mortgage, title, or brokerage business that could compete for an agent's clients.
+
+With setup, training, and support included in a low annual fee, RealtyJuggler is an excellent value for the agents it is built for, and an office pays the same low rate for each agent.
+
+[Read the full RealtyJuggler report](../reports/realtyjuggler.md)
+
+### Sierra Interactive
+
+Sierra Interactive is a real estate IDX Website and CRM platform built for high-volume teams and brokerages. For that audience, its website, lead capture, and team controls are genuine strengths.
+
+However, the weaknesses are serious. The price is high for a single agent, the entry package charges extra for calling, texting, and the mobile app, and the tools for nurturing past clients and managing transactions are limited. There is no free trial, the agreement runs for a full year, and the terms give the vendor far more room to walk away than the customer. The written support policies are among the most generous available, yet reviews have noted slow support, overselling of the product, and unresolved bugs. Recent reviews have grown more critical.
+
+The privacy terms pose no direct conflict of interest, but they offer little assurance regarding client data, and the weak BBB grade warrants caution. For a team or brokerage with an advertising budget and the time to build out its website, Sierra Interactive is worth considering, provided the promises made during the sale are put in writing. For individual agents, it is poor value.
+
+[Read the full Sierra Interactive report](../reports/sierra-interactive.md)
+
 ## Scores
 
 |  | RealtyJuggler | Sierra Interactive |

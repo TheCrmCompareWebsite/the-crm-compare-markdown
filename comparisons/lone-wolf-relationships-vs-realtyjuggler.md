@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **RealtyJuggler** scores 9.8 to 5.1 and wins 6 of the 6 categories.
 
+## RealtyJuggler and Lone Wolf Relationships in brief
+
+### RealtyJuggler
+
+RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+
+RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
+
+No critical red flags were identified. The company is long established, still run by its founder, and has no mortgage, title, or brokerage business that could compete for an agent's clients.
+
+With setup, training, and support included in a low annual fee, RealtyJuggler is an excellent value for the agents it is built for, and an office pays the same low rate for each agent.
+
+[Read the full RealtyJuggler report](../reports/realtyjuggler.md)
+
+### Lone Wolf Relationships
+
+Lone Wolf Relationships is a real estate CRM rather than a general-purpose one, built for real estate offices and franchises that already use Lone Wolf and want a single contact manager for every agent. What should give such an office pause is less the product than the company's record with its customers.
+
+Its strengths include an uncluttered design that asks little of agents, free training and a full range of support channels, privacy terms that treat agents' clients as the agent's, and a place within a much larger brokerage platform. Its weaknesses include a feature list that omits much of what agents expect from a CRM, no support for agents who work as a team, contracts that commit customers for a year at a time, and difficulty leaving with a complete contact list.
+
+The red flags concern the company. Reviews of Lone Wolf's products describe help that is hard to reach and charges that continue after canceling; its leadership has changed repeatedly in the past two years, and it sells several other CRMs after retiring one, so customers cannot be sure which of them Lone Wolf will keep investing in. Relationships is also too new to have a track record.
+
+For an office or franchise already committed to Lone Wolf, Relationships is a reasonable, low-cost way to keep every agent on a single, simple system. When bought on its own, it comes with a short feature list and a year-long contract, and individual agents and teams can find stronger CRMs for similar money.
+
+[Read the full Lone Wolf Relationships report](../reports/lone-wolf-relationships.md)
+
 ## Scores
 
 |  | RealtyJuggler | Lone Wolf Relationships |

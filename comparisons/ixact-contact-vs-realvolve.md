@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **IXACT Contact** scores 6.7 to 6.3 and wins 4 of the 6 categories; Realvolve wins terms of service and governance.
 
+## IXACT Contact and Realvolve in brief
+
+### IXACT Contact
+
+IXACT Contact is a real estate CRM built for solo agents as well as agents in teams. It works well for both referral and repeat business, as well as for incubating fresh leads. The feature set is solid, and customers generally regard the product as reasonably bug-free. The software serves those agents well; what gives them pause is the company behind it.
+
+Agents find IXACT easy to learn. The vendor provides extensive assistance with data loading, configuration, and training. The cost is modest, especially for what it offers. Its terms of service and privacy policy treat an agent's client data as the agent's own and limit the company's use of it to running the service.
+
+Two red flags stand out. For several years, customers have reported that the company is hard to reach. Although recent experiences have improved, the advertised support still can't be relied on. And the product's development has slowed just as its parent has launched a newer CRM for the same agents, so it is hard to know how much attention IXACT will get from here. This is particularly notable given that the parent company has just released a new competing CRM called Grove. It is likely that attention will shift from IXACT to Grove over time.
+
+Taken as a whole, IXACT is good value for the agents it was built for: a referral-based agent, alone or with an assistant, gets a broad, largely self-running system for a modest yearly price, and a team gets a capable shared system at a modest price per seat. They should test how quickly support responds during the trial and watch what Elm Street does next with upgrades. New agents and brokerages can make it work, though it is not built around them, and franchises will be better served by products designed for their scale.
+
+[Read the full IXACT Contact report](../reports/ixact-contact.md)
+
+### Realvolve
+
+Realvolve is a real estate specific CRM built for an unusual buyer: a detail-oriented agent willing to invest heavily in designing how every relationship and every deal should run, then letting the system carry it out. That investment pays off best when dedicated staff set up and manage the system, making Realvolve a strong choice for an agent with an assistant or a high-volume team. An agent working alone will find the learning curve and configuration overwhelming.
+
+Its strengths include deep automation for staying in touch with clients and moving deals to closing, clear published prices with an easy trial and month-to-month billing, and privacy terms that keep an agent's client data the agent's own.
+
+The red flags include technical support available only in writing (no phone support) and extra costs to get started. Recent reviewers have also flagged issues with system reliability stemming from the redesign of the user interface and backend software. Customers report automations that stopped running, problems that remain unfixed, and disputed renewal charges. As a result, the company’s BBB standing is poor. These risks hit buyers who rely on Realvolve's automation the hardest, since they depend on it every day.
+
+At a modest price for an above-average feature set, Realvolve is a good value for an agent with an assistant or a team prepared to configure it carefully. Such a buyer should test the automation against their own process during the trial, get every setup cost in writing, and note the cancellation deadline before committing.
+
+[Read the full Realvolve report](../reports/realvolve.md)
+
 ## Scores
 
 |  | IXACT Contact | Realvolve |

@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **RealtyJuggler** scores 9.8 to 5.4 and wins 6 of the 6 categories.
 
+## RealtyJuggler and RethinkCRM in brief
+
+### RealtyJuggler
+
+RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+
+RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
+
+No critical red flags were identified. The company is long established, still run by its founder, and has no mortgage, title, or brokerage business that could compete for an agent's clients.
+
+With setup, training, and support included in a low annual fee, RealtyJuggler is an excellent value for the agents it is built for, and an office pays the same low rate for each agent.
+
+[Read the full RealtyJuggler report](../reports/realtyjuggler.md)
+
+### RethinkCRM
+
+Rethink is a real estate CRM designed for selling commercial real estate. It is best suited for individual commercial brokers, brokers working with an assistant, and commercial brokerage offices. Residential agents are not its intended audience. Buyers get a system that understands their work, but they should weigh its purchase terms and the owner's limited commitment to improving the product before signing.
+
+Its strengths are depth and control. It organizes property relationships and long deals the way commercial brokers work, and its Salesforce base provides robust supervision and reporting that few smaller systems match. Its weaknesses are reach and upkeep: it does little for the fast lead follow-up that residential agents depend on, much of its flexibility requires an administrator to unlock, and its reviews, once warm, are now few and mostly unhappy.
+
+The clearest red flags include a price revealed only after a sales conversation, no free trial, and a lengthy minimum contract term. Also noteworthy is that the parent company now sells another competing CRM alongside Rethink. The terms of service and privacy policies are also concerning, as Rethink retains a perpetual license to your data, even after you cancel your membership. Rethink still receives regular software updates, but recent reviews note a mismatch between what the product promises and what it delivers.
+
+Judged on features for the price, Rethink is below average in value. It makes most sense for a commercial broker who can commit annually and is willing to invest in the steep learning curve. Anyone who needs a free trial or whose business is residential should look elsewhere.
+
+[Read the full RethinkCRM report](../reports/rethinkcrm.md)
+
 ## Scores
 
 |  | RealtyJuggler | RethinkCRM |

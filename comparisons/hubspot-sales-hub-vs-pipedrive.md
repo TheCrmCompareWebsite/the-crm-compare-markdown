@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Pipedrive** scores 6.6 to 5.4 and wins 4 of the 6 categories; HubSpot Sales Hub wins features.
 
+## Pipedrive and HubSpot Sales Hub in brief
+
+### Pipedrive
+
+Pipedrive is a general-purpose CRM built for salespeople across industries, not an ideal fit for any type of real estate buyer. An agent can adapt it into a workable real estate system, but doing so requires significant setup, and some real estate tasks will still fall outside its scope.
+
+As software, it is good. It is easy to learn and effective at keeping deals and follow-ups moving. It is sold month to month after a genuine free trial, and its terms treat an agent's client data as the agent's own. Its weaknesses show up after the sale: help is hard to reach when something goes wrong, billing and cancellation cause more trouble than the written terms suggest, and several tools an agent would want cost extra on the typical plan.
+
+The red flags concern the company's direction more than the product: rapid turnover at the top, rising prices, a push to sell upgrades from within the software, and a support model moving away from live support.
+
+At its modest price, Pipedrive is a good value as a general sales tool. It suits an agent who mainly wants a simple way to track deals and is willing to build the rest, but most agents will get more for the same money from a CRM built for real estate.
+
+[Read the full Pipedrive report](../reports/pipedrive.md)
+
+### HubSpot Sales Hub
+
+HubSpot Sales Hub is a generic CRM designed for sales teams in any industry rather than for real estate, so it is not an ideal fit for real estate sales. With enough setup, it can serve a brokerage that already runs its marketing on HubSpot, but it would require extensive customization to even marginally suit a real estate agent.
+
+Its strengths are the software's quality and the care it takes with an agent's data. Users find it quick to learn; it organizes and measures the sales process well; it protects records from errors; and its privacy terms keep an agent's contacts for the agent's own use as long as an optional data add-on is off. Its weaknesses for real estate are about fit and cost: much of what an agent expects to use out of the box must be built, and several of the most useful tools sit in a costlier tier.
+
+The red flags are in the relationship with the vendor. The contract binds a customer for a year at a time and leans toward HubSpot. Open review sites describe help that is hard to reach, charges that continue after canceling, and unmet sales promises, and the company seldom answers complaints. The company itself is stable and still developing the product, though cost cutting and slowing growth have marked its year.
+
+On value, it sits in the middle: the price is fair for the software, but an agent pays mostly for general sales tools and still has to supply the real estate-specific ones. HubSpot is a sound choice for a business built around selling, but agents, teams, and offices will get more from a CRM designed for real estate.
+
+[Read the full HubSpot Sales Hub report](../reports/hubspot-sales-hub.md)
+
 ## Scores
 
 |  | Pipedrive | HubSpot Sales Hub |

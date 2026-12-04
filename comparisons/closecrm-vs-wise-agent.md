@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Wise Agent** scores 8.4 to 6.9 and wins 5 of the 6 categories; CloseCRM wins terms of service.
 
+## Wise Agent and CloseCRM in brief
+
+### Wise Agent
+
+Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well. A real estate office can make it work, but a franchise needs more than it offers.
+
+Its strengths are its broad feature set, affordable price, and top-notch, responsive technical support. The everyday toolkit goes well beyond what most rivals include at this price. Reviewers praise the staff who answer the phone quickly, and the founders who started the company still run it, with no competing business on the side. Its weaknesses are an awkward user interface that can be inconsistent and sometimes difficult to learn. The system looks older than newer rivals and takes time to learn.
+
+There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
+
+At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+
+[Read the full Wise Agent report](../reports/wise-agent.md)
+
+### CloseCRM
+
+Close is a generic CRM sold to sales teams across many industries, and it is a poor fit for any real estate buyer: an agent would have to build the real estate side of the business around it or keep that work elsewhere.
+
+As sales software, Close gets a lot right. Customers find it easy to learn, and its support staff respond quickly and resolve problems. It’s simple to try and cancel, and the stable, founder-led company continues to improve the product. But for agents, the gaps are more significant: Close offers little help with staying in touch with past clients or managing a sale through closing. There’s no one to call when something goes wrong, and the mobile apps remain the product’s weakest point.
+
+Close intends for the client information agents store to remain private, and it promises to return and delete that information when an account ends. Its contract does not yet rule out using that information for marketing, so agents rely on the company's stated intent rather than a binding promise.
+
+For a sales team that lives on the phone, Close offers reasonable value. An agent who primarily works with fresh leads by phone could make it work with some effort, but for most agents, the same budget or less would buy a real estate CRM that already handles the work Close leaves out, making it hard to recommend for real estate.
+
+[Read the full CloseCRM report](../reports/closecrm.md)
+
 ## Scores
 
 |  | Wise Agent | CloseCRM |

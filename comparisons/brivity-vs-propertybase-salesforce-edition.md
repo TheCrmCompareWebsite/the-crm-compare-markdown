@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Brivity** scores 6.2 to 4.6 and wins 5 of the 6 categories; PropertyBase Salesforce Edition wins features.
 
+## Brivity and PropertyBase Salesforce Edition in brief
+
+### Brivity
+
+Brivity is a real estate platform rather than a generic CRM, built for high-volume teams. Offices and franchises can make it work, but they are not its natural customers. New agents, solo agents, and agents with a single assistant are better served elsewhere.
+
+Its strengths are depth, accountability, and service. A team leader gains real control over a sales operation, the vendor handles setup and keeps answering the phone, and agents' client data is held under strict terms. The weaknesses include a mobile app that frustrates agents. Numerous agents also report that Brivity salespeople have a history of overpromising what the product can deliver, along with trouble stopping charges and no free trial. Add to this hidden pricing and a help center open only to current paying customers, and prospective buyers are left unable to confirm much of what they would pay for before they sign up.
+
+Another red flag is ownership. Brivity's owners run brokerage and mortgage, title, and escrow businesses; its parent owns a mortgage lender, has been buying more mortgage technology this year, and also owns a competing agent platform. The written terms bar using agents' client data for those businesses, which is the protection that matters most, but the conflict of interest is real.
+
+For the customer it targets, Brivity is a reasonable purchase: a team that will use most of the system and values the service gets a good deal for its money. For anyone who would use it as a single-user CRM, the price is hard to justify.
+
+[Read the full Brivity report](../reports/brivity.md)
+
+### PropertyBase Salesforce Edition
+
+Propertybase Salesforce Edition is a real estate-specific CRM built for brokerage offices and franchise groups that want every agent working in one controlled system. A large team that works its leads hard can also make it serve. The ten-license minimum excludes individual agents and small teams, and even the buyers it is built for should weigh the risks before committing.
+
+Its strengths are organizational: it follows a deal from first inquiry to closing, controls who can see what across offices and teams, and keeps a brokerage's client data in the brokerage's hands under its contract. Its weaknesses lie in the software rather than in the software itself: the contract terms are strict, the help that matters most costs extra, and customers describe problems that remained unfixed, and sales promises the product did not keep.
+
+Two red flags stand out. The product shows little public sign of development, while its owner is focusing its efforts on two other CRMs. That owner has also replaced most of its senior leadership this year, making the product's future harder to read. The customer evidence is also old, with no reviews on any site in the past two years, so buyers have no recent outside account of how the product performs today.
+
+At more than $10,000 per year for the smallest purchase, it is poor value for anyone who will not fill all ten seats. For a brokerage or franchise that will, the cost per agent is reasonable, and the platform earns a place on a shortlist, provided a product roadmap, support response times, and a plan for exporting the data are agreed in writing before signing.
+
+[Read the full PropertyBase Salesforce Edition report](../reports/propertybase-salesforce-edition.md)
+
 ## Scores
 
 |  | Brivity | PropertyBase Salesforce Edition |

@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **RealtyJuggler** scores 9.8 to 4.8 and wins 6 of the 6 categories.
 
+## RealtyJuggler and Top Producer in brief
+
+### RealtyJuggler
+
+RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+
+RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
+
+No critical red flags were identified. The company is long established, still run by its founder, and has no mortgage, title, or brokerage business that could compete for an agent's clients.
+
+With setup, training, and support included in a low annual fee, RealtyJuggler is an excellent value for the agents it is built for, and an office pays the same low rate for each agent.
+
+[Read the full RealtyJuggler report](../reports/realtyjuggler.md)
+
+### Top Producer
+
+Top Producer is a real estate specific CRM aimed at experienced solo agents, agents with an assistant, and high-volume teams who earn their living by staying in touch with a large database. In practice, the product, its contract, and its recent record narrow that audience to agents and teams who already have experience with Top Producer.
+
+Its strength is steady, low-effort relationship follow-up. Its multi-user capability makes it suitable for an agent with an assistant or even a team. The privacy policy is solid, treating an agent's own contacts as the agent's data. Top Producer’s main weakness is that it is really two products: the current version (Top Producer X) never absorbed everything the older one (Top Producer 8i) did, so agents who need to move between the two systems face challenges. While the data is shared, the user interface is quite different, making the learning curve steep. Technical support is limited to chat and email, with no phone support available. Several tools that teams depend on are available only at an extra cost.
+
+The main red flags are the lengthy 1-year commitment and the company’s poor customer service record. There’s no free trial, and the first year is non-refundable and cannot be canceled early, even though the company can cancel without cause. Reviews have turned sharply negative since early 2025, largely due to disappointing lead programs and denied cancellation requests. The parent company also owns competing CRMs and has repeatedly changed its leadership.
+
+At its price, Top Producer is below average in value, and familiarity determines whether it is worth it. For an agent or team already running their business on it, staying is reasonable: the learning curve is behind them, and its routine suits a referral business. For anyone coming to it fresh, a year's commitment without a trial, two systems to learn, and a run of unhappy recent customers make it hard to recommend over the alternatives.
+
+[Read the full Top Producer report](../reports/top-producer.md)
+
 ## Scores
 
 |  | RealtyJuggler | Top Producer |

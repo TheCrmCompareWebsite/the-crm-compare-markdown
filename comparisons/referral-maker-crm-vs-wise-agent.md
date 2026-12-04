@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Wise Agent** scores 8.4 to 6.4 and wins 6 of the 6 categories.
 
+## Wise Agent and Referral Maker CRM in brief
+
+### Wise Agent
+
+Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well. A real estate office can make it work, but a franchise needs more than it offers.
+
+Its strengths are its broad feature set, affordable price, and top-notch, responsive technical support. The everyday toolkit goes well beyond what most rivals include at this price. Reviewers praise the staff who answer the phone quickly, and the founders who started the company still run it, with no competing business on the side. Its weaknesses are an awkward user interface that can be inconsistent and sometimes difficult to learn. The system looks older than newer rivals and takes time to learn.
+
+There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
+
+At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+
+[Read the full Wise Agent report](../reports/wise-agent.md)
+
+### Referral Maker CRM
+
+Referral Maker CRM is a real estate-specific CRM designed for established agents, with or without an assistant. It serves these customers well, provided their business comes primarily from past clients and referrals, and they are willing to follow Buffini's daily routine.
+
+What it does well is narrow but useful. It turns a referral habit into a short list of daily actions that agents find easy to maintain. Technical support is excellent, membership is month-to-month, and its privacy terms promise that agents' client records will not be sold. However, there are limitations. It offers little to agents who depend on internet leads and relies on a mobile app that has frustrated users for years. Reviewers report difficulty canceling memberships, with billing continuing for weeks after an agent gives notice.
+
+The largest red flag concerns the product's future. Buffini is switching its technology underpinnings to Inside Real Estate's BoldTrail platform. The new product is reportedly priced higher than the current product. It is unknown what the user interface or features will be once the transition is complete. The disruption and uncertainty make any recommendation of Referral Maker problematic. Add to this the lack of recent updates to the existing product, and current customers are feeling squeezed. Management at Referral Maker has changed twice in the last few years, and leadership changes add to the uncertainty. ReferralMaker should be treated as software in transition.
+
+At its price, it is fair value rather than a bargain: the cost is moderate, and so is what it delivers. It makes the most sense for referral-minded agents already in Buffini's coaching who will use it as intended. Agents who rely on online leads or need firm control over an assistant will find more complete options. Anyone who signs up should plan to reconsider when the new platform arrives.
+
+[Read the full Referral Maker CRM report](../reports/referral-maker-crm.md)
+
 ## Scores
 
 |  | Wise Agent | Referral Maker CRM |

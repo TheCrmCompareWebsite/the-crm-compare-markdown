@@ -17,6 +17,34 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **IXACT Contact** scores 6.7 to 5.6 and wins 4 of the 6 categories; Real Geeks wins reviews and support.
 
+## IXACT Contact and Real Geeks in brief
+
+### IXACT Contact
+
+IXACT Contact is a real estate CRM built for solo agents as well as agents in teams. It works well for both referral and repeat business, as well as for incubating fresh leads. The feature set is solid, and customers generally regard the product as reasonably bug-free. The software serves those agents well; what gives them pause is the company behind it.
+
+Agents find IXACT easy to learn. The vendor provides extensive assistance with data loading, configuration, and training. The cost is modest, especially for what it offers. Its terms of service and privacy policy treat an agent's client data as the agent's own and limit the company's use of it to running the service.
+
+Two red flags stand out. For several years, customers have reported that the company is hard to reach. Although recent experiences have improved, the advertised support still can't be relied on. And the product's development has slowed just as its parent has launched a newer CRM for the same agents, so it is hard to know how much attention IXACT will get from here. This is particularly notable given that the parent company has just released a new competing CRM called Grove. It is likely that attention will shift from IXACT to Grove over time.
+
+Taken as a whole, IXACT is good value for the agents it was built for: a referral-based agent, alone or with an assistant, gets a broad, largely self-running system for a modest yearly price, and a team gets a capable shared system at a modest price per seat. They should test how quickly support responds during the trial and watch what Elm Street does next with upgrades. New agents and brokerages can make it work, though it is not built around them, and franchises will be better served by products designed for their scale.
+
+[Read the full IXACT Contact report](../reports/ixact-contact.md)
+
+### Real Geeks
+
+Real Geeks is a real estate platform built from the ground up for high-volume teams that rely on online leads and want a single company to provide the website, lead handling, and advertising. An agent with an assistant or a real estate office can use it well enough, but each gives up something it needs, and it is a poor match for new agents, solo agents, and franchises.
+
+Its strengths lie in attracting new prospects, keeping them engaged, and supporting its users. Its help with getting started and day-to-day questions is among the best of any CRM reviewed. Its weaknesses become apparent once a client is under contract and it comes to tracking income and expenses. It only partially handles staying in touch with past clients. Reviewers bear out the support story, but many who bought leads say they were oversold and then found it hard to leave.
+
+The first red flag is the contract terms. Agents must commit to a multi-month term without a trial. A more serious concern involves the leads themselves. Real Geeks hosts the websites and manages advertising campaigns that bring prospects to that website. Reviewers report that lead quality can be poor and that RealGeeks sales staff can overpromise on the number of leads and their quality.
+
+Another issue is a conflict of interest. The parent company of RealGeeks sells title insurance and, through affiliates, mortgage and agent-referral services. RealGeeks’ privacy policy and terms of service allow the sharing of agent leads with these third parties. The agent cannot see whether leads are shared or turn off sharing with these third parties.
+
+As a CRM alone, RealGeeks is poor value, priced near the top of the market for a mid-range set of tools. Teams pay for the convenience of having a single vendor handle agent website creation, advertising campaigns, and a tightly coupled CRM. That trade-off makes sense for a high-volume team that intends to primarily work leads generated from their website. For agents who also want to work their sphere of influence for repeat and referral business, other CRMs are likely to be more appealing.
+
+[Read the full Real Geeks report](../reports/real-geeks.md)
+
 ## Scores
 
 |  | IXACT Contact | Real Geeks |

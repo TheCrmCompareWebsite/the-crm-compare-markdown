@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **IXACT Contact** scores 6.7 to 6.2 and wins 3 of the 6 categories; Brivity wins support and governance.
 
+## IXACT Contact and Brivity in brief
+
+### IXACT Contact
+
+IXACT Contact is a real estate CRM built for solo agents as well as agents in teams. It works well for both referral and repeat business, as well as for incubating fresh leads. The feature set is solid, and customers generally regard the product as reasonably bug-free. The software serves those agents well; what gives them pause is the company behind it.
+
+Agents find IXACT easy to learn. The vendor provides extensive assistance with data loading, configuration, and training. The cost is modest, especially for what it offers. Its terms of service and privacy policy treat an agent's client data as the agent's own and limit the company's use of it to running the service.
+
+Two red flags stand out. For several years, customers have reported that the company is hard to reach. Although recent experiences have improved, the advertised support still can't be relied on. And the product's development has slowed just as its parent has launched a newer CRM for the same agents, so it is hard to know how much attention IXACT will get from here. This is particularly notable given that the parent company has just released a new competing CRM called Grove. It is likely that attention will shift from IXACT to Grove over time.
+
+Taken as a whole, IXACT is good value for the agents it was built for: a referral-based agent, alone or with an assistant, gets a broad, largely self-running system for a modest yearly price, and a team gets a capable shared system at a modest price per seat. They should test how quickly support responds during the trial and watch what Elm Street does next with upgrades. New agents and brokerages can make it work, though it is not built around them, and franchises will be better served by products designed for their scale.
+
+[Read the full IXACT Contact report](../reports/ixact-contact.md)
+
+### Brivity
+
+Brivity is a real estate platform rather than a generic CRM, built for high-volume teams. Offices and franchises can make it work, but they are not its natural customers. New agents, solo agents, and agents with a single assistant are better served elsewhere.
+
+Its strengths are depth, accountability, and service. A team leader gains real control over a sales operation, the vendor handles setup and keeps answering the phone, and agents' client data is held under strict terms. The weaknesses include a mobile app that frustrates agents. Numerous agents also report that Brivity salespeople have a history of overpromising what the product can deliver, along with trouble stopping charges and no free trial. Add to this hidden pricing and a help center open only to current paying customers, and prospective buyers are left unable to confirm much of what they would pay for before they sign up.
+
+Another red flag is ownership. Brivity's owners run brokerage and mortgage, title, and escrow businesses; its parent owns a mortgage lender, has been buying more mortgage technology this year, and also owns a competing agent platform. The written terms bar using agents' client data for those businesses, which is the protection that matters most, but the conflict of interest is real.
+
+For the customer it targets, Brivity is a reasonable purchase: a team that will use most of the system and values the service gets a good deal for its money. For anyone who would use it as a single-user CRM, the price is hard to justify.
+
+[Read the full Brivity report](../reports/brivity.md)
+
 ## Scores
 
 |  | IXACT Contact | Brivity |

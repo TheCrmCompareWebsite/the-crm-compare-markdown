@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **RealtyJuggler** scores 9.8 to 6.2 and wins 6 of the 6 categories.
 
+## RealtyJuggler and Grove in brief
+
+### RealtyJuggler
+
+RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+
+RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
+
+No critical red flags were identified. The company is long established, still run by its founder, and has no mortgage, title, or brokerage business that could compete for an agent's clients.
+
+With setup, training, and support included in a low annual fee, RealtyJuggler is an excellent value for the agents it is built for, and an office pays the same low rate for each agent.
+
+[Read the full RealtyJuggler report](../reports/realtyjuggler.md)
+
+### Grove
+
+Grove is a real estate-specific CRM built for the experienced solo agent whose business comes from past clients and referrals. The agent's main reason to hesitate is that the product is still new and unproven.
+
+Its strengths are simplicity and trust. It excels at staying in touch with little effort; its price is published, its monthly plan can be canceled at any time, and its contract protects agents' client data and any CRM in this category. Its weaknesses are limited features and its relative newness. It does far less than a full real estate CRM, and no second person can work in an agent's database.
+
+There is no independent evidence yet of Grove's performance for customers. Several promised capabilities are still listed as upcoming. The parent company's public record is weak, and Elm Street still sells an older sister CRM to the same agents, leaving real estate agents unsure which CRM will receive long-term attention.
+
+Grove is a fair value for a solo agent focused on past clients and referrals who prizes simplicity and is willing to be an early adopter, starting on a monthly plan until the product proves itself. Agents who want more capability for the money, or who expect to add an assistant, will find stronger options today.
+
+[Read the full Grove report](../reports/grove.md)
+
 ## Scores
 
 |  | RealtyJuggler | Grove |

@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Wise Agent** scores 8.4 to 6.3 and wins 5 of the 6 categories; Realvolve wins terms of service.
 
+## Wise Agent and Realvolve in brief
+
+### Wise Agent
+
+Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well. A real estate office can make it work, but a franchise needs more than it offers.
+
+Its strengths are its broad feature set, affordable price, and top-notch, responsive technical support. The everyday toolkit goes well beyond what most rivals include at this price. Reviewers praise the staff who answer the phone quickly, and the founders who started the company still run it, with no competing business on the side. Its weaknesses are an awkward user interface that can be inconsistent and sometimes difficult to learn. The system looks older than newer rivals and takes time to learn.
+
+There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
+
+At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+
+[Read the full Wise Agent report](../reports/wise-agent.md)
+
+### Realvolve
+
+Realvolve is a real estate specific CRM built for an unusual buyer: a detail-oriented agent willing to invest heavily in designing how every relationship and every deal should run, then letting the system carry it out. That investment pays off best when dedicated staff set up and manage the system, making Realvolve a strong choice for an agent with an assistant or a high-volume team. An agent working alone will find the learning curve and configuration overwhelming.
+
+Its strengths include deep automation for staying in touch with clients and moving deals to closing, clear published prices with an easy trial and month-to-month billing, and privacy terms that keep an agent's client data the agent's own.
+
+The red flags include technical support available only in writing (no phone support) and extra costs to get started. Recent reviewers have also flagged issues with system reliability stemming from the redesign of the user interface and backend software. Customers report automations that stopped running, problems that remain unfixed, and disputed renewal charges. As a result, the company’s BBB standing is poor. These risks hit buyers who rely on Realvolve's automation the hardest, since they depend on it every day.
+
+At a modest price for an above-average feature set, Realvolve is a good value for an agent with an assistant or a team prepared to configure it carefully. Such a buyer should test the automation against their own process during the trial, get every setup cost in writing, and note the cancellation deadline before committing.
+
+[Read the full Realvolve report](../reports/realvolve.md)
+
 ## Scores
 
 |  | Wise Agent | Realvolve |

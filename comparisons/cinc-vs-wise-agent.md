@@ -17,6 +17,34 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Wise Agent** scores 8.4 to 4.3 and wins 5 of the 6 categories.
 
+## Wise Agent and CINC in brief
+
+### Wise Agent
+
+Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well. A real estate office can make it work, but a franchise needs more than it offers.
+
+Its strengths are its broad feature set, affordable price, and top-notch, responsive technical support. The everyday toolkit goes well beyond what most rivals include at this price. Reviewers praise the staff who answer the phone quickly, and the founders who started the company still run it, with no competing business on the side. Its weaknesses are an awkward user interface that can be inconsistent and sometimes difficult to learn. The system looks older than newer rivals and takes time to learn.
+
+There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
+
+At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+
+[Read the full Wise Agent report](../reports/wise-agent.md)
+
+### CINC
+
+CINC is real estate software built first for busy teams that grow by buying online leads, and it can also serve an agent with an assistant or a real estate office that wants the same flow of new prospects. All of them should weigh how hard it is to learn and how little it helps with business from past clients and referrals.
+
+Its strengths are the speed at which new leads are handled and CINC's excellent customer support. New inquiries are assigned to an agent quickly and continue to receive attention until they respond. Its weaknesses include a pricing model set for teams rather than individuals and a narrow focus on new leads at the expense of past clients and referrals. There have also been persistent complaints about the low quality of the leads CINC generated. There have also been longstanding issues with the mobile app, with problems that remain unfixed.
+
+Two additional red flags stand out. The contract is one-sided, with hidden pricing and no option to try the product first. While CINC retains broad discretion to cancel your service, similar flexibility is not afforded to you if you decide to cancel. The privacy terms are equally lopsided: CINC may retain agents' client records for its own use after they leave and may share them, and agents have no way to say no.
+
+That risk is heightened by how CINC is paid and who owns it. A client pays CINC in three ways: the subscription, a management fee on advertising, and the agent's work turning raw inquiries into qualified buyers and sellers. CINC builds and hosts the websites where those inquiries arrive, and the policy covering them allows CINC to pass your leads to its affiliates and business partners. Since the parent company of CINC is affiliated with the country's largest title insurer, mortgage services, and insurance businesses, you should expect your leads to be shared with these organizations. This creates a clear conflict of interest. A client you have worked hard to qualify becomes a valuable prospect, and you are never compensated or even informed of these sideways relationships.
+
+As a value proposition, CINC makes sense only at scale. For a single agent or an agent with an assistant, the software and the advertising it depends on cost more than the results are likely to justify; for a team or office large enough to spread that cost across many seats and turn a steady flow of paid leads into closings, it can pay its way, provided the contract and privacy terms are negotiated carefully before signing.
+
+[Read the full CINC report](../reports/cinc.md)
+
 ## Scores
 
 |  | Wise Agent | CINC |

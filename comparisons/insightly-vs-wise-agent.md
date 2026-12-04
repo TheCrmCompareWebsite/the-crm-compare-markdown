@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Wise Agent** scores 8.4 to 6.4 and wins 5 of the 6 categories; Insightly wins terms of service.
 
+## Wise Agent and Insightly in brief
+
+### Wise Agent
+
+Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well. A real estate office can make it work, but a franchise needs more than it offers.
+
+Its strengths are its broad feature set, affordable price, and top-notch, responsive technical support. The everyday toolkit goes well beyond what most rivals include at this price. Reviewers praise the staff who answer the phone quickly, and the founders who started the company still run it, with no competing business on the side. Its weaknesses are an awkward user interface that can be inconsistent and sometimes difficult to learn. The system looks older than newer rivals and takes time to learn.
+
+There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
+
+At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+
+[Read the full Wise Agent report](../reports/wise-agent.md)
+
+### Insightly
+
+Insightly is a generic business CRM rather than a real estate system, and it suits no type of real estate buyer well: agents, teams, and offices would have to adapt it to their work at their own expense and would still lack some of the everyday tools a real estate CRM provides.
+
+It does well at the core business of selling. Most users find it quick to learn; it handles shared work and supervision across a team effectively; the subscription is moderately priced, and its written terms are fair regarding trials, month-to-month billing, support, and the privacy of the records customers store. What holds it back is the distance between that general design and real estate work, and the gap between the company's written promises and what customers describe in practice, where slow or absent help, billing trouble, and lingering problems come up again and again, more so since the 2024 merger.
+
+Two red flags deserve attention. Support is generous on paper but, according to many independent accounts, slow to respond in practice. And a customer's data can disappear quickly when a subscription ends because the company's own documents set different rules for how long it is kept; anyone leaving should export everything first.
+
+As a purchase, the subscription is reasonable for what it does, but the paid setup and support a real estate buyer would likely need to adapt it would raise the first-year cost several times over, and the result would still be a general tool. Insightly is a sensible choice for a small business outside real estate; agents and brokerages will get more for their money from a CRM built for their work.
+
+[Read the full Insightly report](../reports/insightly.md)
+
 ## Scores
 
 |  | Wise Agent | Insightly |

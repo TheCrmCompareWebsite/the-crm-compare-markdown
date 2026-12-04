@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **RealtyJuggler** scores 9.8 to 6.6 and wins 6 of the 6 categories.
 
+## RealtyJuggler and Pipedrive in brief
+
+### RealtyJuggler
+
+RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+
+RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
+
+No critical red flags were identified. The company is long established, still run by its founder, and has no mortgage, title, or brokerage business that could compete for an agent's clients.
+
+With setup, training, and support included in a low annual fee, RealtyJuggler is an excellent value for the agents it is built for, and an office pays the same low rate for each agent.
+
+[Read the full RealtyJuggler report](../reports/realtyjuggler.md)
+
+### Pipedrive
+
+Pipedrive is a general-purpose CRM built for salespeople across industries, not an ideal fit for any type of real estate buyer. An agent can adapt it into a workable real estate system, but doing so requires significant setup, and some real estate tasks will still fall outside its scope.
+
+As software, it is good. It is easy to learn and effective at keeping deals and follow-ups moving. It is sold month to month after a genuine free trial, and its terms treat an agent's client data as the agent's own. Its weaknesses show up after the sale: help is hard to reach when something goes wrong, billing and cancellation cause more trouble than the written terms suggest, and several tools an agent would want cost extra on the typical plan.
+
+The red flags concern the company's direction more than the product: rapid turnover at the top, rising prices, a push to sell upgrades from within the software, and a support model moving away from live support.
+
+At its modest price, Pipedrive is a good value as a general sales tool. It suits an agent who mainly wants a simple way to track deals and is willing to build the rest, but most agents will get more for the same money from a CRM built for real estate.
+
+[Read the full Pipedrive report](../reports/pipedrive.md)
+
 ## Scores
 
 |  | RealtyJuggler | Pipedrive |

@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Apptivo** scores 7.7 to 6.7 and wins 3 of the 6 categories; IXACT Contact wins features, value and support.
 
+## Apptivo and IXACT Contact in brief
+
+### Apptivo
+
+Apptivo is a general business CRM, not a real estate product, so it is a poor fit for every kind of real estate buyer, from a new agent to a franchise: whoever chooses it has to design their own real estate processes and keep part of the work in other software.
+
+It offers what you’d expect from a well-run small-business suite: straightforward month-to-month terms and a free trial with no credit card required. The company is an established, founder-led company. Every plan includes live help, and most customers find the product easy to use and well supported. Its documents clearly state that customers own their data and can have it deleted or returned. On the downside, it lacks the real estate depth agents need; many users find the interface dated, and a consistent minority report billing disputes after canceling and unresolved issues.
+
+The clearest warning sign is the lack of momentum. Product announcements stopped at the end of 2024, and recent releases have focused on maintenance, giving little reason to expect the product to evolve to meet agents’ needs.
+
+Judged on price, Apptivo is good value, but for most agents, much of that value lies in business tools they will not use. It makes sense mainly for someone who runs a broader business alongside real estate and is prepared to build a real estate workflow manually.
+
+[Read the full Apptivo report](../reports/apptivo.md)
+
+### IXACT Contact
+
+IXACT Contact is a real estate CRM built for solo agents as well as agents in teams. It works well for both referral and repeat business, as well as for incubating fresh leads. The feature set is solid, and customers generally regard the product as reasonably bug-free. The software serves those agents well; what gives them pause is the company behind it.
+
+Agents find IXACT easy to learn. The vendor provides extensive assistance with data loading, configuration, and training. The cost is modest, especially for what it offers. Its terms of service and privacy policy treat an agent's client data as the agent's own and limit the company's use of it to running the service.
+
+Two red flags stand out. For several years, customers have reported that the company is hard to reach. Although recent experiences have improved, the advertised support still can't be relied on. And the product's development has slowed just as its parent has launched a newer CRM for the same agents, so it is hard to know how much attention IXACT will get from here. This is particularly notable given that the parent company has just released a new competing CRM called Grove. It is likely that attention will shift from IXACT to Grove over time.
+
+Taken as a whole, IXACT is good value for the agents it was built for: a referral-based agent, alone or with an assistant, gets a broad, largely self-running system for a modest yearly price, and a team gets a capable shared system at a modest price per seat. They should test how quickly support responds during the trial and watch what Elm Street does next with upgrades. New agents and brokerages can make it work, though it is not built around them, and franchises will be better served by products designed for their scale.
+
+[Read the full IXACT Contact report](../reports/ixact-contact.md)
+
 ## Scores
 
 |  | Apptivo | IXACT Contact |

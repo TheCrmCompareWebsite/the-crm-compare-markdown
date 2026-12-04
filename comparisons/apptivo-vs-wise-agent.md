@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Wise Agent** scores 8.4 to 7.7 and wins 4 of the 6 categories; Apptivo wins terms of service and governance.
 
+## Wise Agent and Apptivo in brief
+
+### Wise Agent
+
+Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well. A real estate office can make it work, but a franchise needs more than it offers.
+
+Its strengths are its broad feature set, affordable price, and top-notch, responsive technical support. The everyday toolkit goes well beyond what most rivals include at this price. Reviewers praise the staff who answer the phone quickly, and the founders who started the company still run it, with no competing business on the side. Its weaknesses are an awkward user interface that can be inconsistent and sometimes difficult to learn. The system looks older than newer rivals and takes time to learn.
+
+There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
+
+At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+
+[Read the full Wise Agent report](../reports/wise-agent.md)
+
+### Apptivo
+
+Apptivo is a general business CRM, not a real estate product, so it is a poor fit for every kind of real estate buyer, from a new agent to a franchise: whoever chooses it has to design their own real estate processes and keep part of the work in other software.
+
+It offers what you’d expect from a well-run small-business suite: straightforward month-to-month terms and a free trial with no credit card required. The company is an established, founder-led company. Every plan includes live help, and most customers find the product easy to use and well supported. Its documents clearly state that customers own their data and can have it deleted or returned. On the downside, it lacks the real estate depth agents need; many users find the interface dated, and a consistent minority report billing disputes after canceling and unresolved issues.
+
+The clearest warning sign is the lack of momentum. Product announcements stopped at the end of 2024, and recent releases have focused on maintenance, giving little reason to expect the product to evolve to meet agents’ needs.
+
+Judged on price, Apptivo is good value, but for most agents, much of that value lies in business tools they will not use. It makes sense mainly for someone who runs a broader business alongside real estate and is prepared to build a real estate workflow manually.
+
+[Read the full Apptivo report](../reports/apptivo.md)
+
 ## Scores
 
 |  | Wise Agent | Apptivo |

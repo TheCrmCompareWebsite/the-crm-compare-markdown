@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **Wise Agent** scores 8.4 to 6.2 and wins 4 of the 6 categories.
 
+## Wise Agent and Brivity in brief
+
+### Wise Agent
+
+Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well. A real estate office can make it work, but a franchise needs more than it offers.
+
+Its strengths are its broad feature set, affordable price, and top-notch, responsive technical support. The everyday toolkit goes well beyond what most rivals include at this price. Reviewers praise the staff who answer the phone quickly, and the founders who started the company still run it, with no competing business on the side. Its weaknesses are an awkward user interface that can be inconsistent and sometimes difficult to learn. The system looks older than newer rivals and takes time to learn.
+
+There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
+
+At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+
+[Read the full Wise Agent report](../reports/wise-agent.md)
+
+### Brivity
+
+Brivity is a real estate platform rather than a generic CRM, built for high-volume teams. Offices and franchises can make it work, but they are not its natural customers. New agents, solo agents, and agents with a single assistant are better served elsewhere.
+
+Its strengths are depth, accountability, and service. A team leader gains real control over a sales operation, the vendor handles setup and keeps answering the phone, and agents' client data is held under strict terms. The weaknesses include a mobile app that frustrates agents. Numerous agents also report that Brivity salespeople have a history of overpromising what the product can deliver, along with trouble stopping charges and no free trial. Add to this hidden pricing and a help center open only to current paying customers, and prospective buyers are left unable to confirm much of what they would pay for before they sign up.
+
+Another red flag is ownership. Brivity's owners run brokerage and mortgage, title, and escrow businesses; its parent owns a mortgage lender, has been buying more mortgage technology this year, and also owns a competing agent platform. The written terms bar using agents' client data for those businesses, which is the protection that matters most, but the conflict of interest is real.
+
+For the customer it targets, Brivity is a reasonable purchase: a team that will use most of the system and values the service gets a good deal for its money. For anyone who would use it as a single-user CRM, the price is hard to justify.
+
+[Read the full Brivity report](../reports/brivity.md)
+
 ## Scores
 
 |  | Wise Agent | Brivity |

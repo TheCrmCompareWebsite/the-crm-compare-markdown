@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **IXACT Contact** scores 6.7 to 6.4 and wins 2 of the 6 categories; Referral Maker CRM wins reviews, terms of service and governance.
 
+## IXACT Contact and Referral Maker CRM in brief
+
+### IXACT Contact
+
+IXACT Contact is a real estate CRM built for solo agents as well as agents in teams. It works well for both referral and repeat business, as well as for incubating fresh leads. The feature set is solid, and customers generally regard the product as reasonably bug-free. The software serves those agents well; what gives them pause is the company behind it.
+
+Agents find IXACT easy to learn. The vendor provides extensive assistance with data loading, configuration, and training. The cost is modest, especially for what it offers. Its terms of service and privacy policy treat an agent's client data as the agent's own and limit the company's use of it to running the service.
+
+Two red flags stand out. For several years, customers have reported that the company is hard to reach. Although recent experiences have improved, the advertised support still can't be relied on. And the product's development has slowed just as its parent has launched a newer CRM for the same agents, so it is hard to know how much attention IXACT will get from here. This is particularly notable given that the parent company has just released a new competing CRM called Grove. It is likely that attention will shift from IXACT to Grove over time.
+
+Taken as a whole, IXACT is good value for the agents it was built for: a referral-based agent, alone or with an assistant, gets a broad, largely self-running system for a modest yearly price, and a team gets a capable shared system at a modest price per seat. They should test how quickly support responds during the trial and watch what Elm Street does next with upgrades. New agents and brokerages can make it work, though it is not built around them, and franchises will be better served by products designed for their scale.
+
+[Read the full IXACT Contact report](../reports/ixact-contact.md)
+
+### Referral Maker CRM
+
+Referral Maker CRM is a real estate-specific CRM designed for established agents, with or without an assistant. It serves these customers well, provided their business comes primarily from past clients and referrals, and they are willing to follow Buffini's daily routine.
+
+What it does well is narrow but useful. It turns a referral habit into a short list of daily actions that agents find easy to maintain. Technical support is excellent, membership is month-to-month, and its privacy terms promise that agents' client records will not be sold. However, there are limitations. It offers little to agents who depend on internet leads and relies on a mobile app that has frustrated users for years. Reviewers report difficulty canceling memberships, with billing continuing for weeks after an agent gives notice.
+
+The largest red flag concerns the product's future. Buffini is switching its technology underpinnings to Inside Real Estate's BoldTrail platform. The new product is reportedly priced higher than the current product. It is unknown what the user interface or features will be once the transition is complete. The disruption and uncertainty make any recommendation of Referral Maker problematic. Add to this the lack of recent updates to the existing product, and current customers are feeling squeezed. Management at Referral Maker has changed twice in the last few years, and leadership changes add to the uncertainty. ReferralMaker should be treated as software in transition.
+
+At its price, it is fair value rather than a bargain: the cost is moderate, and so is what it delivers. It makes the most sense for referral-minded agents already in Buffini's coaching who will use it as intended. Agents who rely on online leads or need firm control over an assistant will find more complete options. Anyone who signs up should plan to reconsider when the new platform arrives.
+
+[Read the full Referral Maker CRM report](../reports/referral-maker-crm.md)
+
 ## Scores
 
 |  | IXACT Contact | Referral Maker CRM |

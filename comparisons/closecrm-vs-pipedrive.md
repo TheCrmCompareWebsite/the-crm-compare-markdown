@@ -17,6 +17,32 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 **CloseCRM** scores 6.9 to 6.6 and wins 2 of the 6 categories; Pipedrive wins features, value and support.
 
+## CloseCRM and Pipedrive in brief
+
+### CloseCRM
+
+Close is a generic CRM sold to sales teams across many industries, and it is a poor fit for any real estate buyer: an agent would have to build the real estate side of the business around it or keep that work elsewhere.
+
+As sales software, Close gets a lot right. Customers find it easy to learn, and its support staff respond quickly and resolve problems. It’s simple to try and cancel, and the stable, founder-led company continues to improve the product. But for agents, the gaps are more significant: Close offers little help with staying in touch with past clients or managing a sale through closing. There’s no one to call when something goes wrong, and the mobile apps remain the product’s weakest point.
+
+Close intends for the client information agents store to remain private, and it promises to return and delete that information when an account ends. Its contract does not yet rule out using that information for marketing, so agents rely on the company's stated intent rather than a binding promise.
+
+For a sales team that lives on the phone, Close offers reasonable value. An agent who primarily works with fresh leads by phone could make it work with some effort, but for most agents, the same budget or less would buy a real estate CRM that already handles the work Close leaves out, making it hard to recommend for real estate.
+
+[Read the full CloseCRM report](../reports/closecrm.md)
+
+### Pipedrive
+
+Pipedrive is a general-purpose CRM built for salespeople across industries, not an ideal fit for any type of real estate buyer. An agent can adapt it into a workable real estate system, but doing so requires significant setup, and some real estate tasks will still fall outside its scope.
+
+As software, it is good. It is easy to learn and effective at keeping deals and follow-ups moving. It is sold month to month after a genuine free trial, and its terms treat an agent's client data as the agent's own. Its weaknesses show up after the sale: help is hard to reach when something goes wrong, billing and cancellation cause more trouble than the written terms suggest, and several tools an agent would want cost extra on the typical plan.
+
+The red flags concern the company's direction more than the product: rapid turnover at the top, rising prices, a push to sell upgrades from within the software, and a support model moving away from live support.
+
+At its modest price, Pipedrive is a good value as a general sales tool. It suits an agent who mainly wants a simple way to track deals and is willing to build the rest, but most agents will get more for the same money from a CRM built for real estate.
+
+[Read the full Pipedrive report](../reports/pipedrive.md)
+
 ## Scores
 
 |  | CloseCRM | Pipedrive |
