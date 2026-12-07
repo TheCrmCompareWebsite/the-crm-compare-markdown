@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # IXACT Contact vs Real Geeks
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-real-geeks)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-real-geeks)*
 
 **IXACT Contact** scores 6.7 to 5.6 and wins 4 of the 6 categories; Real Geeks wins reviews and support.
 
@@ -61,10 +61,10 @@ As a CRM alone, RealGeeks is poor value, priced near the top of the market for a
 
 |  | IXACT Contact | Real Geeks |
 | --- | --- | --- |
-| Typical plan | **IXACT Contact $561/yr** ✓ | Real Geeks Platform $3,990/yr |
-| Cost per feature point | **$79.95** ✓ | $637.33 |
-| All plans | IXACT Contact: $561/yr *(typical)*<br>Broker Program: | Real Geeks Platform: $3,990/yr *(typical)* |
-| Add-ons | IDX Broker Core (listings on the agent website) ($50)<br>IDX setup ($69)<br>Website domain registration ($2)<br>Social Stream (automated social media posts) ($20)<br>Custom texting number (includes 100 credits a month) ($5)<br>Extra texting credits ($15 for 500)<br>Extra mass emails ($10 for 1,000) | Platform setup fee ($500.00)<br>Additional user (3rd to 10th; $10 for 11th to 40th, less beyond) ($25.00 per user)<br>IDX feed (per MLS board, 1 to 3 boards) ($10.00 per board)<br>Social Lead Package (12-month term) ($299.00)<br>Search Lead Package (12-month term) ($599.00)<br>Seller Lead Package (12-month term) ($599.00)<br>Geek AI Text (included with any lead package) ($49.00)<br>Domain transfer ($50.00) |
+| Typical plan | **IXACT Contact $561 USD/year** ✓ | Real Geeks Platform $3,990 USD/year |
+| Cost per feature point | **$79.95 USD** ✓ | $637.33 USD |
+| All plans | IXACT Contact: $561 USD/year *(typical)*<br>Broker Program: | Real Geeks Platform: $3,990 USD/year *(typical)* |
+| Add-ons | IDX Broker Core (listings on the agent website) ($50 USD)<br>IDX setup ($69 USD)<br>Website domain registration ($2 USD)<br>Social Stream (automated social media posts) ($20 USD)<br>Custom texting number (includes 100 credits a month) ($5 USD)<br>Extra texting credits ($15 USD for 500)<br>Extra mass emails ($10 USD for 1,000) | Platform setup fee ($500.00 USD)<br>Additional user (3rd to 10th; $10 USD for 11th to 40th, less beyond) ($25.00 USD per user)<br>IDX feed (per MLS board, 1 to 3 boards) ($10.00 USD per board)<br>Social Lead Package (12-month term) ($299.00 USD)<br>Search Lead Package (12-month term) ($599.00 USD)<br>Seller Lead Package (12-month term) ($599.00 USD)<br>Geek AI Text (included with any lead package) ($49.00 USD)<br>Domain transfer ($50.00 USD) |
 
 ## Free trial
 
@@ -351,7 +351,7 @@ IXACT Contact scores higher overall: 6.7 to 5.6 out of 10. It wins on features, 
 
 ### Which is cheaper, IXACT Contact or Real Geeks?
 
-IXACT Contact: its typical plan costs $561 a year, against $3,990 for Real Geeks (Real Geeks Platform).
+IXACT Contact: its typical plan costs $561 USD/year, against $3,990 USD for Real Geeks (Real Geeks Platform).
 
 ### Which has more features, IXACT Contact or Real Geeks?
 

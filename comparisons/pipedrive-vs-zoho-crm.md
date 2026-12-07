@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # Pipedrive vs Zoho CRM
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/pipedrive-vs-zoho-crm)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/pipedrive-vs-zoho-crm)*
 
 **Pipedrive** scores 6.6 to 6.3 and wins 3 of the 6 categories; Zoho CRM wins features, value and terms of service.
 
@@ -59,10 +59,10 @@ Few CRMs offer as much for the money, but the savings apply only to a do-it-your
 
 |  | Pipedrive | Zoho CRM |
 | --- | --- | --- |
-| Typical plan | Growth $468/yr | **Professional $276/yr** ✓ |
-| Cost per feature point | $89.83 | **$46.92** ✓ |
-| All plans | Lite: $168/yr<br>Growth: $468/yr *(typical)*<br>Premium: $708/yr<br>Ultimate: $948/yr | Free: $0/yr<br>Standard: $168/yr<br>Professional: $276/yr *(typical)*<br>Enterprise: $480/yr<br>Ultimate: $624/yr |
-| Add-ons | LeadBooster (web forms, chatbot, Prospector) ($32.50)<br>Smart Docs (documents and e-signatures) ($32.50)<br>Projects ($16)<br>Campaigns (email marketing) ($13.33)<br>Web Visitors ($41) | Premium Support (20% of the subscription (about $4.60 for one Professional user))<br>Jumpstart setup by a Zoho expert ($2,000 (10-hour minimum at $200 an hour))<br>Additional data storage ($4 per 100 MB)<br>Additional file storage ($4.60 per 5 GB)<br>Extra data backup ($12 per backup request) |
+| Typical plan | Growth $468 USD/year | **Professional $276 USD/year** ✓ |
+| Cost per feature point | $89.83 USD | **$46.92 USD** ✓ |
+| All plans | Lite: $168 USD/year<br>Growth: $468 USD/year *(typical)*<br>Premium: $708 USD/year<br>Ultimate: $948 USD/year | Free: $0 USD/year<br>Standard: $168 USD/year<br>Professional: $276 USD/year *(typical)*<br>Enterprise: $480 USD/year<br>Ultimate: $624 USD/year |
+| Add-ons | LeadBooster (web forms, chatbot, Prospector) ($32.50 USD)<br>Smart Docs (documents and e-signatures) ($32.50 USD)<br>Projects ($16 USD)<br>Campaigns (email marketing) ($13.33 USD)<br>Web Visitors ($41 USD) | Premium Support (20% of the subscription (about $4.60 USD for one Professional user))<br>Jumpstart setup by a Zoho expert ($2,000 USD (10-hour minimum at $200 USD an hour))<br>Additional data storage ($4 USD per 100 MB)<br>Additional file storage ($4.60 USD per 5 GB)<br>Extra data backup ($12 USD per backup request) |
 
 ## Free trial
 
@@ -319,7 +319,7 @@ Pipedrive scores higher overall: 6.6 to 6.3 out of 10. It wins on reviews, suppo
 
 ### Which is cheaper, Pipedrive or Zoho CRM?
 
-Zoho CRM: its typical plan (Professional) costs $276 a year, against $468 for Pipedrive (Growth).
+Zoho CRM: its typical plan (Professional) costs $276 USD/year, against $468 USD for Pipedrive (Growth).
 
 ### Which has more features, Pipedrive or Zoho CRM?
 
@@ -334,6 +334,8 @@ Pipedrive has a 14-day free trial (no credit card needed); Zoho CRM has a 15-day
 - [Pipedrive vs RealtyJuggler](pipedrive-vs-realtyjuggler.md)
 - [Pipedrive vs Wise Agent](pipedrive-vs-wise-agent.md)
 - [Pipedrive vs CloseCRM](closecrm-vs-pipedrive.md)
+- [Pipedrive vs Follow Up Boss](follow-up-boss-vs-pipedrive.md)
+- [Pipedrive vs Insightly](insightly-vs-pipedrive.md)
+- [Pipedrive vs Realvolve](pipedrive-vs-realvolve.md)
 - [Pipedrive vs HubSpot Sales Hub](hubspot-sales-hub-vs-pipedrive.md)
-- [Zoho CRM vs RealtyJuggler](realtyjuggler-vs-zoho-crm.md)
-- [Zoho CRM vs Wise Agent](wise-agent-vs-zoho-crm.md)
+- [Pipedrive vs Lofty](lofty-vs-pipedrive.md)

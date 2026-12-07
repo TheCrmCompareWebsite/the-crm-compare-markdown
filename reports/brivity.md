@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # Brivity Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/brivity)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/brivity)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | Brivity, Inc. (part of PLACE) |
 | Location | Bellingham, Washington, United States |
 | Website | [brivity.com](https://www.brivity.com/) |
-| Price | $3,588 per year (Growth, Solo Agent) |
+| Price | $3,588 USD/year (Growth, Solo Agent) |
 | Final Score | **6.2/10** (#12 of 26 CRMs) |
 | Best For | High-volume team |
 | Type | Built for real estate |
@@ -61,7 +61,7 @@ Its pitch is that it was built for working agents by working agents. Instead of 
 **Cons**
 
 - The lack of a free trial *(Terms of Service)*
-- Poor value: about $589 a year per feature point *(Value)*
+- Poor value: about $589 USD/year per feature point *(Value)*
 - Salespeople overpromising and underdelivering *(Reviews)*
 - Persistent billing and cancellation problems *(Reviews)*
 - 50 of the 208 reviews in the ratings table (24%) give one or two stars *(Reviews)*
@@ -73,7 +73,7 @@ Its pitch is that it was built for working agents by working agents. Instead of 
 | --- | ---: | --- |
 | [Features](#features) | 6.1/10 | Deep automation, team and transaction tools, but several tools stop short, Google sync relies on outside add-ons, and much of the platform is not publicly documented. |
 | [Reviews](#reviews) | 5/10 | Reviewers praise fast support and steady improvements, but about a quarter of the reviews are one or two stars, driven by mobile-app bugs, sales overpromising and billing problems. |
-| [Value](#value) | 3.1/10 | At $3,588 a year for the solo plan, Brivity costs far more than most CRMs with a similar confirmed feature set. |
+| [Value](#value) | 3.1/10 | At $3,588 USD/year for the solo plan, Brivity costs far more than most CRMs with a similar confirmed feature set. |
 | [Terms of Service](#terms-of-service) | 4.5/10 | Month-to-month billing helps, but there is no free trial, five plans with prices given only on request or in the FAQ, and reviewers report trouble cancelling. |
 | [Support](#support) | 10/10 | US-based phone support on every plan, free guided onboarding with data import, and a large video library. |
 | [Governance](#governance) | 8.5/10 | Strong privacy commitments offset conflicts of interest from the owners' brokerage, title and mortgage businesses and a competing product. |
@@ -91,7 +91,7 @@ Category scores: Features 6.1 · Reviews 5 · Value 3.1 · Terms of Service 4.5 
 > - Governance: 8.5
 > - Total: 37.2
 >
-> 37.2 ÷ 6 = **6.2**.
+> 37.2 ÷ 6 = **6.2**
 
 ## Fit
 
@@ -370,17 +370,17 @@ Brivity earns Niche credit for its IDX website, hosted landing pages, social med
 > - Niche group: 5.5 (up to 7)
 > - Total: 72.5 of 119 points
 >
-> 72.5 ÷ 119 × 10 = **6.1**.
+> 72.5 ÷ 119 × 10 = **6.1**
 
 ## Price
 
-Brivity's typical plan, Growth (Solo Agent), costs **$3,588 per year** ($299 per month). The other four plans are sized for larger teams, and their prices are given only on request.
+Brivity's typical plan, Growth (Solo Agent), costs **$3,588 USD/year** ($299 USD/month). The other four plans are sized for larger teams, and their prices are given only on request.
 
-**Typical price: $3,588 per year** (Growth (Solo Agent), one of 5 plans) · $299 a month
+**Typical price: $3,588 USD/year** (Growth (Solo Agent), one of 5 plans) · $299 USD/month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| Growth (Solo Agent) *(typical plan)* | $299 | **$3,588** | Up to 2 users; the full platform, including a website |
+| Growth (Solo Agent) *(typical plan)* | $299 USD | **$3,588 USD** | Up to 2 users; the full platform, including a website |
 | Accelerate (Small Team) | — | **Custom quote** | Up to 5 users; adds team lead management |
 | Expand (Mid-Size Team) | — | **Custom quote** | Up to 10 users; adds more team management tools and a dedicated success manager |
 | Mega (Large Team) | — | **Custom quote** | Up to 25 users; adds an account manager |
@@ -397,11 +397,11 @@ Brivity's typical plan, Growth (Solo Agent), costs **$3,588 per year** ($299 per
 | AI Write | — | — |
 | Text lead capture (Solo plan) | — | — |
 
-The typical first-year cost is also **$3,588**. Onboarding with a dedicated project manager, data import, group training, and US-based phone support are included at no additional charge. The [Terms of Service](https://www.brivity.com/brivity-terms-of-service/) state that setup fees are nonrefundable once work begins, but no setup fee amount is published, so none is included.
+The typical first-year cost is also **$3,588 USD**. Onboarding with a dedicated project manager, data import, group training, and US-based phone support are included at no additional charge. The [Terms of Service](https://www.brivity.com/brivity-terms-of-service/) state that setup fees are nonrefundable once work begins, but no setup fee amount is published, so none is included.
 
 This review uses single-user pricing for most calculations and comparisons. On the Growth plan, which includes up to two users, adding an assistant is free. Brivity does not publish a price for a team of 10, which would require the Expand plan; buyers must request a quote.
 
-> **How we calculated the price:** Brivity's plans differ primarily by the number of users, so the single-user Growth (Solo Agent) plan was selected as the typical option. Its $299 monthly price is from Brivity's [FAQ](https://www.brivity.com/faq/) because the [plans page](https://www.brivity.com/plans/) lists no prices, and G2's vendor-supplied listing starts at $299.99. The annual figure is the monthly price multiplied by 12. Billing is month-to-month with no annual contract required; an annual discount is available through sales, but the amount is not published. Add-on prices must also be requested.
+> **How we calculated the price:** Brivity's plans differ primarily by the number of users, so the single-user Growth (Solo Agent) plan was selected as the typical option. Its $299 USD monthly price is from Brivity's [FAQ](https://www.brivity.com/faq/) because the [plans page](https://www.brivity.com/plans/) lists no prices, and G2's vendor-supplied listing starts at $299.99 USD. The annual figure is the monthly price multiplied by 12. Billing is month-to-month with no annual contract required; an annual discount is available through sales, but the amount is not published. Add-on prices must also be requested.
 
 ## Reviews
 
@@ -438,7 +438,7 @@ The glowing reviews tend to arrive in bursts, such as those on Capterra in 2021 
 > - −1: Persistent billing and cancellation problems
 > - −1: 50 of the 208 reviews in the ratings table (24%) give one or two stars
 >
-> 7 + 1 − 3 = **5**.
+> 7 + 1 − 3 = **5**
 
 ### Positive
 
@@ -456,16 +456,16 @@ Billing and cancellation complaints appear on BBB, Capterra, and G2, including r
 
 **Score: 3.1/10**
 
-Brivity's typical plan, Growth (Solo Agent), costs $3,588 per year, and its normalized feature score is 6.1, so each feature point costs about $589. The feature set is solid, but the price is near the top of the market for a single agent, and the features don't justify the cost.
+Brivity's typical plan, Growth (Solo Agent), costs $3,588 USD/year, and its normalized feature score is 6.1, so each feature point costs about $589 USD. The feature set is solid, but the price is near the top of the market for a single agent, and the features don't justify the cost.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $3,588 a year
+> - Typical plan: $3,588 USD/year
 > - Feature score: 6.092
-> - Cost per point: $3,588 ÷ 6.092 = $588.93
+> - Cost per point: $3,588 USD ÷ 6.092 = $588.93 USD
 > - Value formula: 17 − 5 × log₁₀(588.93) = 3.15
 >
-> 3.15 rounds to **3.1**.
+> 3.15 rounds to **3.1**
 
 Value 3.1 against reviews 5: poor value and poor reviews.
 
@@ -475,7 +475,7 @@ Value 3.1 against reviews 5: poor value and poor reviews.
 
 Brivity's terms of service score is held down mainly by the lack of a free trial and by pricing that buyers have to request.
 
-There is no free trial. Every one of the five plans on Brivity's [plans page](https://www.brivity.com/plans/) leads to a demo request, and the only published price, $299 per month for solo agents, appears in the [FAQ](https://www.brivity.com/faq/). Buyers must commit before trying the software, and teams must request a quote to learn what they would pay.
+There is no free trial. Every one of the five plans on Brivity's [plans page](https://www.brivity.com/plans/) leads to a demo request, and the only published price, $299 USD/month for solo agents, appears in the [FAQ](https://www.brivity.com/faq/). Buyers must commit before trying the software, and teams must request a quote to learn what they would pay.
 
 Once you sign up, the contract is flexible. The [Terms of Service](https://www.brivity.com/brivity-terms-of-service/) say the core subscription "renews monthly" unless the order specifies otherwise, and Brivity says it doesn’t require a long-term contract. To cancel, customers must email support at least 30 days before the current term ends. Cancellation usually costs one additional month, with no prorated refund for a partial month. Price changes require 30 days' notice, and setup fees are nonrefundable once work begins. One 2026 Google reviewer said he was steered toward a contract, so buyers should confirm that their order form specifies month-to-month.
 
@@ -490,7 +490,7 @@ Reviews suggest that canceling may not be as straightforward as the terms imply.
 > - −0.5: Complex pricing (five plans)
 > - +0.5: The shortest plan term being monthly
 >
-> 7 + 0.5 − 3 = **4.5**.
+> 7 + 0.5 − 3 = **4.5**
 
 ## Support
 
@@ -512,7 +512,7 @@ The middling review score and top support score are less contradictory than they
 > - +1: Onboarding is included at no extra cost on all plans
 > - +1: Free help importing data
 >
-> 7 + 3 = **10**.
+> 7 + 3 = **10**
 
 ## Governance
 
@@ -526,9 +526,9 @@ Brivity's governance score is the average of its company score and its privacy p
 
 Brivity is an established, founder-led company, but its ownership structure creates conflicts of interest.
 
-Ben Kinney founded Brivity in 2012 to lead his own real estate team. Kinney is a top-producing agent and author, and his Ben Kinney Companies include brokerage, mortgage, title, and escrow businesses. Brivity is headquartered in Bellingham, Washington, and David Wiggs signs customer replies as its president. In 2021, Brivity [announced](https://www.brivity.com/news/) a $100 million investment led by Goldman Sachs at a $1 billion valuation. It is now part of PLACE, which Kinney co-founded with Chris Suarez and which provides brokerage, marketing, and support services to agents and teams.
+Ben Kinney founded Brivity in 2012 to lead his own real estate team. Kinney is a top-producing agent and author, and his Ben Kinney Companies include brokerage, mortgage, title, and escrow businesses. Brivity is headquartered in Bellingham, Washington, and David Wiggs signs customer replies as its president. In 2021, Brivity [announced](https://www.brivity.com/news/) a $100 million USD investment led by Goldman Sachs at a $1 billion USD valuation. It is now part of PLACE, which Kinney co-founded with Chris Suarez and which provides brokerage, marketing, and support services to agents and teams.
 
-This structure creates conflicts, and they have grown in 2026. PLACE owns the mortgage lender Envoy Mortgage and agreed in October to buy Ardley, which makes software to help lenders win back past borrowers ([National Mortgage News](https://www.nationalmortgagenews.com/news/place-rivals-mortgage-fintechs-with-ardley-acquisition)). A month earlier, it bought the mortgage technology company Maxwell ([HousingWire](https://www.housingwire.com/articles/place-acquires-maxwell/)), and it is buying the real estate services and title businesses of the mortgage insurer Radian ([Real Estate News, Aug 2026](https://www.realestatenews.com/2026/08/12/place-poised-to-dramatically-expand-amid-new-acquisition)). In 2025, PLACE also bought Remine, an MLS-delivered agent platform, for $1.5 million at auction ([HousingWire](https://www.housingwire.com/articles/place-buys-remine-for-1-5-million-in-cash-at-auction/)), so the parent company owns a second product that competes with Brivity. So far, Brivity shows no sign of neglect: it released new AI tools in 2026, and its blog and partnerships are active.
+This structure creates conflicts, and they have grown in 2026. PLACE owns the mortgage lender Envoy Mortgage and agreed in October to buy Ardley, which makes software to help lenders win back past borrowers ([National Mortgage News](https://www.nationalmortgagenews.com/news/place-rivals-mortgage-fintechs-with-ardley-acquisition)). A month earlier, it bought the mortgage technology company Maxwell ([HousingWire](https://www.housingwire.com/articles/place-acquires-maxwell/)), and it is buying the real estate services and title businesses of the mortgage insurer Radian ([Real Estate News, Aug 2026](https://www.realestatenews.com/2026/08/12/place-poised-to-dramatically-expand-amid-new-acquisition)). In 2025, PLACE also bought Remine, an MLS-delivered agent platform, for $1.5 million USD at auction ([HousingWire](https://www.housingwire.com/articles/place-buys-remine-for-1-5-million-in-cash-at-auction/)), so the parent company owns a second product that competes with Brivity. So far, Brivity shows no sign of neglect: it released new AI tools in 2026, and its blog and partnerships are active.
 
 Brivity has a 4.7-star Google Business Profile listing and an A+ BBB rating, though it is not BBB-accredited. Its domain dates to 2011. Glassdoor rates it 4.1 stars based on 68 employee reviews, with complaints about management and the virtual assistant program, which uses contractors in the Philippines.
 
@@ -541,7 +541,7 @@ Brivity has a 4.7-star Google Business Profile listing and an A+ BBB rating, tho
 > - −1: The parent company owns a competing product (Remine)
 > - −1: Its owners run brokerage, mortgage, and title businesses
 >
-> 7 + 2 − 2 = **7**.
+> 7 + 2 − 2 = **7**
 
 ### Privacy Policy
 
@@ -568,7 +568,7 @@ One document could not be read. The App Store listing for Brivity Home, the app 
 > - +0.5: An ambiguous commitment to return data after the account ends
 > - +1: It deletes client data on request
 >
-> 7 + 3 = **10**.
+> 7 + 3 = **10**
 
 ## Conclusion
 
@@ -582,16 +582,16 @@ For the customer it targets, Brivity is a reasonable purchase: a team that will 
 
 ## Alternatives
 
-- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A long-established, real estate-specific CRM sold as a single $179-per-year plan with phone support, onboarding, and training included. It costs a small fraction of Brivity's price and has customer-friendly terms. Still, it offers less lead automation, so it suits individual agents, agents with an assistant, and offices rather than the lead-driven teams Brivity targets.
-- **[WiseAgent](wise-agent.md)** *(our score: 8.4/10)*: A real estate-specific CRM sold at a flat price of $499 per year, with round-the-clock phone support, onboarding, and personal coaching included. It serves solo agents, agents with an assistant, and high-volume teams at a small fraction of Brivity's cost, though its trial requires a credit card and its terms allow it to close an account for any reason.
-- **[iXactContact](ixact-contact.md)** *(our score: 6.7/10)*: A real estate CRM focused on staying in touch with an agent's sphere and past clients, priced at $561 per year with strong privacy terms. It suits average agents and those with an assistant far better than Brivity does, but it is not built to run a lead-driven team, and its owner, Elm Street, now also sells a competing CRM.
-- **[FollowUpBoss](follow-up-boss.md)** *(our score: 6.5/10)*: A lead-conversion CRM owned by Zillow, priced at about $700 per year for one user and offered with a free trial. It competes with Brivity for high-volume teams and also suits agents with an assistant at a much lower price, but its privacy terms allow its brokerage-and-lender parent to share and market to agents' contacts.
-- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A highly customizable real estate CRM for agents who want to design every client and deal process, priced at $790 per year with a 14-day free trial and strong privacy promises. It suits agents with an assistant and teams with staff, at a fraction of Brivity's price. Still, it offers only written support, and reviewers report unreliable automation and refused refunds.
+- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A long-established, real estate-specific CRM sold as a single $179 USD/year plan with phone support, onboarding, and training included. It costs a small fraction of Brivity's price and has customer-friendly terms. Still, it offers less lead automation, so it suits individual agents, agents with an assistant, and offices rather than the lead-driven teams Brivity targets.
+- **[WiseAgent](wise-agent.md)** *(our score: 8.4/10)*: A real estate-specific CRM sold at a flat price of $499 USD/year, with round-the-clock phone support, onboarding, and personal coaching included. It serves solo agents, agents with an assistant, and high-volume teams at a small fraction of Brivity's cost, though its trial requires a credit card and its terms allow it to close an account for any reason.
+- **[iXactContact](ixact-contact.md)** *(our score: 6.7/10)*: A real estate CRM focused on staying in touch with an agent's sphere and past clients, priced at $561 USD/year with strong privacy terms. It suits average agents and those with an assistant far better than Brivity does, but it is not built to run a lead-driven team, and its owner, Elm Street, now also sells a competing CRM.
+- **[FollowUpBoss](follow-up-boss.md)** *(our score: 6.5/10)*: A lead-conversion CRM owned by Zillow, priced at about $700 USD/year for one user and offered with a free trial. It competes with Brivity for high-volume teams and also suits agents with an assistant at a much lower price, but its privacy terms allow its brokerage-and-lender parent to share and market to agents' contacts.
+- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A highly customizable real estate CRM for agents who want to design every client and deal process, priced at $790 USD/year with a 14-day free trial and strong privacy promises. It suits agents with an assistant and teams with staff, at a fraction of Brivity's price. Still, it offers only written support, and reviewers report unreliable automation and refused refunds.
 - **[RealGeeks](real-geeks.md)** *(our score: 5.6/10)*: A website-plus-CRM platform for teams handling fresh online leads, with excellent support and onboarding. Like Brivity, it suits high-volume teams, but it costs more, requires a six-month minimum term, and its website privacy policy allows leads to be shared with partners under a title-and-mortgage parent that also owns CINC. It has no free trial.
-- **[Lofty](lofty.md)** *(our score: 5.1/10)*: A very complete real estate platform priced at the same $299 per month as Brivity, with a broader confirmed feature set and strong privacy terms. Its weaknesses are commercial: hidden pricing, no trial, and renewal terms that are hard to exit, so teams that value Brivity's month-to-month billing and support may find Lofty riskier to commit to.
-- **[TopProducer](top-producer.md)** *(our score: 4.8/10)*: One of the oldest real estate CRMs, now owned by Constellation and aimed at experienced solo agents, agents with an assistant, and teams, at $2,148 per year for one user. It costs less than Brivity but offers no free trial, has a one-year term that cannot be canceled early, provides no phone support, and has sharply negative recent reviews.
-- **[BoldTrail](boldtrail.md)** *(our score: 4.5/10)*: A broad brokerage platform, formerly kvCORE, that fits franchises and large offices buying seats at scale. For a single agent, it costs about $6,000 a year, with auto-renewing contracts and poorly rated service. It is a stronger candidate than Brivity only for a brokerage choosing one system for many agents.
-- **[CINC](cinc.md)** *(our score: 4.3/10)*: An advertising and lead-generation service with a capable CRM, built for high-volume teams that buy online leads. It overlaps with Brivity's target buyer but costs about $12,000 per year for one agent before advertising, has one-sided contract and privacy terms, and shares a parent company with RealGeeks that owns title-and-mortgage services.
+- **[Lofty](lofty.md)** *(our score: 5.1/10)*: A very complete real estate platform priced at the same $299 USD/month as Brivity, with a broader confirmed feature set and strong privacy terms. Its weaknesses are commercial: hidden pricing, no trial, and renewal terms that are hard to exit, so teams that value Brivity's month-to-month billing and support may find Lofty riskier to commit to.
+- **[TopProducer](top-producer.md)** *(our score: 4.8/10)*: One of the oldest real estate CRMs, now owned by Constellation and aimed at experienced solo agents, agents with an assistant, and teams, at $2,148 USD/year for one user. It costs less than Brivity but offers no free trial, has a one-year term that cannot be canceled early, provides no phone support, and has sharply negative recent reviews.
+- **[BoldTrail](boldtrail.md)** *(our score: 4.5/10)*: A broad brokerage platform, formerly kvCORE, that fits franchises and large offices buying seats at scale. For a single agent, it costs about $6,000 USD/year, with auto-renewing contracts and poorly rated service. It is a stronger candidate than Brivity only for a brokerage choosing one system for many agents.
+- **[CINC](cinc.md)** *(our score: 4.3/10)*: An advertising and lead-generation service with a capable CRM, built for high-volume teams that buy online leads. It overlaps with Brivity's target buyer but costs about $12,000 USD/year for one agent before advertising, has one-sided contract and privacy terms, and shares a parent company with RealGeeks that owns title-and-mortgage services.
 
 ## Timeline
 
@@ -606,12 +606,19 @@ For the customer it targets, Brivity is a reasonable purchase: a team that will 
 - [Brivity vs RealtyJuggler](../comparisons/brivity-vs-realtyjuggler.md)
 - [Brivity vs Wise Agent](../comparisons/brivity-vs-wise-agent.md)
 - [Brivity vs IXACT Contact](../comparisons/brivity-vs-ixact-contact.md)
+- [Brivity vs Follow Up Boss](../comparisons/brivity-vs-follow-up-boss.md)
+- [Brivity vs Realvolve](../comparisons/brivity-vs-realvolve.md)
+- [Brivity vs Real Geeks](../comparisons/brivity-vs-real-geeks.md)
+- [Brivity vs Lofty](../comparisons/brivity-vs-lofty.md)
+- [Brivity vs Top Producer](../comparisons/brivity-vs-top-producer.md)
+- [Brivity vs BoldTrail](../comparisons/boldtrail-vs-brivity.md)
+- [Brivity vs CINC](../comparisons/brivity-vs-cinc.md)
 
 ## Frequently asked questions
 
 ### How much does Brivity cost?
 
-Brivity's typical plan, Growth (Solo Agent), costs $3,588 a year, more than the median of $1,044 a year across the 26 CRMs we scored. Add-ons such as Setup fee, Phone System and Opportunities (expired and FSBO leads) cost extra.
+Brivity's typical plan, Growth (Solo Agent), costs $3,588 USD/year, more than the median of $1,044 USD/year across the 26 CRMs we scored. Add-ons such as Setup fee, Phone System and Opportunities (expired and FSBO leads) cost extra.
 
 ### Does Brivity have a free trial?
 

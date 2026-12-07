@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # RealtyJuggler vs Lone Wolf Front Office
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/lone-wolf-front-office-vs-realtyjuggler)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/lone-wolf-front-office-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 4.3 and wins 6 of the 6 categories.
 
@@ -39,7 +39,7 @@ For a brokerage, the product makes sense if you are loyal to Lone Wolf’s other
 
 Two red flags stand out. Lone Wolf sells two other CRMs, has retired one it previously acquired, and most of its senior leadership is new as of early 2026. Its data commitments are better than most, but because the brokerage’s websites feed leads into a system whose terms allow Lone Wolf to use that data to present its own and partners’ products, a broker should ask to narrow that license.
 
-At about $4,188 a year, Front Office is poor value as a CRM alone, though a brokerage that also needs its websites rebuilt may view the package differently. It suits a brokerage that wants a single vendor and can negotiate its contract and setup commitments up front; others will find better-supported options at lower cost.
+At about $4,188 USD/year, Front Office is poor value as a CRM alone, though a brokerage that also needs its websites rebuilt may view the package differently. It suits a brokerage that wants a single vendor and can negotiate its contract and setup commitments up front; others will find better-supported options at lower cost.
 
 [Read the full Lone Wolf Front Office report](../reports/lone-wolf-front-office.md)
 
@@ -59,9 +59,9 @@ At about $4,188 a year, Front Office is poor value as a CRM alone, though a brok
 
 |  | RealtyJuggler | Lone Wolf Front Office |
 | --- | --- | --- |
-| Typical plan | **RealtyJuggler $179/yr** ✓ | Website + CRM $4,188/yr |
-| Cost per feature point | **$20.58** ✓ | $823.76 |
-| All plans | RealtyJuggler: $179/yr *(typical)* | Website + CRM: $4,188/yr *(typical)*<br>Website + CRM + Leads + Text Concierge: $10,188/yr |
+| Typical plan | **RealtyJuggler $179 USD/year** ✓ | Website + CRM $4,188 USD/year |
+| Cost per feature point | **$20.58 USD** ✓ | $823.76 USD |
+| All plans | RealtyJuggler: $179 USD/year *(typical)* | Website + CRM: $4,188 USD/year *(typical)*<br>Website + CRM + Leads + Text Concierge: $10,188 USD/year |
 | Add-ons | None listed | None listed |
 
 ## Free trial
@@ -372,7 +372,7 @@ RealtyJuggler scores higher overall: 9.8 to 4.3 out of 10. It wins on features, 
 
 ### Which is cheaper, RealtyJuggler or Lone Wolf Front Office?
 
-RealtyJuggler: its typical plan costs $179 a year, against $4,188 for Lone Wolf Front Office (Website + CRM).
+RealtyJuggler: its typical plan costs $179 USD/year, against $4,188 USD for Lone Wolf Front Office (Website + CRM).
 
 ### Which has more features, RealtyJuggler or Lone Wolf Front Office?
 

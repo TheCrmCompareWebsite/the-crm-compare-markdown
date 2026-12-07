@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # IXACT Contact vs Lone Wolf Relationships
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-lone-wolf-relationships)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-lone-wolf-relationships)*
 
 **IXACT Contact** scores 6.7 to 5.1 and wins 4 of the 6 categories; Lone Wolf Relationships wins terms of service and governance.
 
@@ -59,10 +59,10 @@ For an office or franchise already committed to Lone Wolf, Relationships is a re
 
 |  | IXACT Contact | Lone Wolf Relationships |
 | --- | --- | --- |
-| Typical plan | IXACT Contact $561/yr | **Relationships $399/yr** ✓ |
-| Cost per feature point | **$79.95** ✓ | $158.27 |
-| All plans | IXACT Contact: $561/yr *(typical)*<br>Broker Program: | Relationships: $399/yr *(typical)* |
-| Add-ons | IDX Broker Core (listings on the agent website) ($50)<br>IDX setup ($69)<br>Website domain registration ($2)<br>Social Stream (automated social media posts) ($20)<br>Custom texting number (includes 100 credits a month) ($5)<br>Extra texting credits ($15 for 500)<br>Extra mass emails ($10 for 1,000) | EZ Texting (texting add-on) () |
+| Typical plan | IXACT Contact $561 USD/year | **Relationships $399 USD/year** ✓ |
+| Cost per feature point | **$79.95 USD** ✓ | $158.27 USD |
+| All plans | IXACT Contact: $561 USD/year *(typical)*<br>Broker Program: | Relationships: $399 USD/year *(typical)* |
+| Add-ons | IDX Broker Core (listings on the agent website) ($50 USD)<br>IDX setup ($69 USD)<br>Website domain registration ($2 USD)<br>Social Stream (automated social media posts) ($20 USD)<br>Custom texting number (includes 100 credits a month) ($5 USD)<br>Extra texting credits ($15 USD for 500)<br>Extra mass emails ($10 USD for 1,000) | EZ Texting (texting add-on) () |
 
 ## Free trial
 
@@ -374,7 +374,7 @@ IXACT Contact scores higher overall: 6.7 to 5.1 out of 10. It wins on features, 
 
 ### Which is cheaper, IXACT Contact or Lone Wolf Relationships?
 
-Lone Wolf Relationships: its typical plan (Relationships) costs $399 a year, against $561 for IXACT Contact.
+Lone Wolf Relationships: its typical plan (Relationships) costs $399 USD/year, against $561 USD for IXACT Contact.
 
 ### Which has more features, IXACT Contact or Lone Wolf Relationships?
 

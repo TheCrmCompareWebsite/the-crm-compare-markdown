@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # RealtyJuggler vs Lofty
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/lofty-vs-realtyjuggler)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/lofty-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 5.1 and wins 6 of the 6 categories.
 
@@ -39,7 +39,7 @@ The software is the strong part. Nearly everything an agent or team needs, from 
 
 The contract is the critical red flag. There is no trial, prices and terms are set privately, committed terms renew for a year unless canceled months in advance, and Lofty can end an account while still collecting for the rest of the term. Many online complaints come from customers caught by exactly these clauses. The Better Business Bureau's F grade and the forced move to a new version add to the risk, while the privacy terms are a genuine strength that keeps the agent's leads under the agent's control.
 
-At about $3,600 per agent per year, Lofty is poor value for anyone who will not use most of its features, which is why new agents, solo agents, and agents with an assistant should look elsewhere. A high-volume team that spreads the cost across several people, designates someone to manage the system, and negotiates renewal and notice terms before signing can get its money's worth. Offices and franchises can too, if they plan carefully for the software's training and support needs.
+At about $3,600 USD per agent per year, Lofty is poor value for anyone who will not use most of its features, which is why new agents, solo agents, and agents with an assistant should look elsewhere. A high-volume team that spreads the cost across several people, designates someone to manage the system, and negotiates renewal and notice terms before signing can get its money's worth. Offices and franchises can too, if they plan carefully for the software's training and support needs.
 
 [Read the full Lofty report](../reports/lofty.md)
 
@@ -59,10 +59,10 @@ At about $3,600 per agent per year, Lofty is poor value for anyone who will not 
 
 |  | RealtyJuggler | Lofty |
 | --- | --- | --- |
-| Typical plan | **RealtyJuggler $179/yr** ✓ | Lofty Agent $3,588/yr |
-| Cost per feature point | **$20.58** ✓ | $418.60 |
-| All plans | RealtyJuggler: $179/yr *(typical)* | Lofty Agent: $3,588/yr *(typical)*<br>Lofty Team: $7,788/yr<br>Lofty Broker 15: $11,988/yr<br>Lofty Broker 50: $15,588/yr<br>Lofty Enterprise: $27,588/yr |
-| Add-ons | None listed | Account activation (setup) fee ($500)<br>Additional user (beyond the 2 included) ($99)<br>Growth call package (500 minutes) ($15)<br>Elite call package (unlimited minutes, power dialer) ($79)<br>Growth text package (5,000 texts) ($49)<br>Elite text package (10,000 texts) ($89)<br>AI Sales Agent (200 leads) ($60)<br>Lofty Present listing presentations ($19.99)<br>Branding Bundle Growth (per user) ($99)<br>Branding Bundle Elite (per user) ($149)<br>Additional lead pond ($50)<br>Office or team add-on (each) ($299) |
+| Typical plan | **RealtyJuggler $179 USD/year** ✓ | Lofty Agent $3,588 USD/year |
+| Cost per feature point | **$20.58 USD** ✓ | $418.60 USD |
+| All plans | RealtyJuggler: $179 USD/year *(typical)* | Lofty Agent: $3,588 USD/year *(typical)*<br>Lofty Team: $7,788 USD/year<br>Lofty Broker 15: $11,988 USD/year<br>Lofty Broker 50: $15,588 USD/year<br>Lofty Enterprise: $27,588 USD/year |
+| Add-ons | None listed | Account activation (setup) fee ($500 USD)<br>Additional user (beyond the 2 included) ($99 USD)<br>Growth call package (500 minutes) ($15 USD)<br>Elite call package (unlimited minutes, power dialer) ($79 USD)<br>Growth text package (5,000 texts) ($49 USD)<br>Elite text package (10,000 texts) ($89 USD)<br>AI Sales Agent (200 leads) ($60 USD)<br>Lofty Present listing presentations ($19.99 USD)<br>Branding Bundle Growth (per user) ($99 USD)<br>Branding Bundle Elite (per user) ($149 USD)<br>Additional lead pond ($50 USD)<br>Office or team add-on (each) ($299 USD) |
 
 ## Free trial
 
@@ -349,7 +349,7 @@ RealtyJuggler scores higher overall: 9.8 to 5.1 out of 10. It wins on features, 
 
 ### Which is cheaper, RealtyJuggler or Lofty?
 
-RealtyJuggler: its typical plan costs $179 a year, against $3,588 for Lofty (Lofty Agent).
+RealtyJuggler: its typical plan costs $179 USD/year, against $3,588 USD for Lofty (Lofty Agent).
 
 ### Which has more features, RealtyJuggler or Lofty?
 

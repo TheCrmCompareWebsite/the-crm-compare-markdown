@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # Wise Agent vs Top Producer
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/top-producer-vs-wise-agent)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/top-producer-vs-wise-agent)*
 
 **Wise Agent** scores 8.4 to 4.8 and wins 6 of the 6 categories.
 
@@ -27,7 +27,7 @@ Its strengths are its broad feature set, affordable price, and top-notch, respon
 
 There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
 
-At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+At $499 USD/year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
 
 [Read the full Wise Agent report](../reports/wise-agent.md)
 
@@ -59,10 +59,10 @@ At its price, Top Producer is below average in value, and familiarity determines
 
 |  | Wise Agent | Top Producer |
 | --- | --- | --- |
-| Typical plan | **CRM $499/yr** ✓ | Pro $2,148/yr |
-| Cost per feature point | **$62.18** ✓ | $373.16 |
-| All plans | CRM: $499/yr *(typical)*<br>CRM + WiseSocial: $699/yr<br>Enterprise: | Pro: $2,148/yr *(typical)*<br>Pro + Leads: $5,748/yr<br>Pro + Farming: $7,188/yr<br>Pro Teams 5: $4,788/yr<br>Pro Teams 10: $8,388/yr<br>Pro Teams 25: $14,388/yr |
-| Add-ons | Additional team members (batch of 5) ($20)<br>Additional login with permissions ($20 per login)<br>Lead Enhancement (unlimited credits) ($5)<br>WiseText SMS (1,000 credits) ($11)<br>Additional landing page ($5 per page)<br>WiseSocial account ($20)<br>AI Bot texting assistant ($1.50 per conversation)<br>Built-in Power Dialer by WAVV () | Top Producer Website ($35 per user)<br>FiveStreet lead routing ($25 per user)<br>Onboarding: Standard ($99)<br>Onboarding: Concierge ($299)<br>Onboarding: Team Concierge ($499) |
+| Typical plan | **CRM $499 USD/year** ✓ | Pro $2,148 USD/year |
+| Cost per feature point | **$62.18 USD** ✓ | $373.16 USD |
+| All plans | CRM: $499 USD/year *(typical)*<br>CRM + WiseSocial: $699 USD/year<br>Enterprise: | Pro: $2,148 USD/year *(typical)*<br>Pro + Leads: $5,748 USD/year<br>Pro + Farming: $7,188 USD/year<br>Pro Teams 5: $4,788 USD/year<br>Pro Teams 10: $8,388 USD/year<br>Pro Teams 25: $14,388 USD/year |
+| Add-ons | Additional team members (batch of 5) ($20 USD)<br>Additional login with permissions ($20 USD per login)<br>Lead Enhancement (unlimited credits) ($5 USD)<br>WiseText SMS (1,000 credits) ($11 USD)<br>Additional landing page ($5 USD per page)<br>WiseSocial account ($20 USD)<br>AI Bot texting assistant ($1.50 USD per conversation)<br>Built-in Power Dialer by WAVV () | Top Producer Website ($35 USD per user)<br>FiveStreet lead routing ($25 USD per user)<br>Onboarding: Standard ($99 USD)<br>Onboarding: Concierge ($299 USD)<br>Onboarding: Team Concierge ($499 USD) |
 
 ## Free trial
 
@@ -353,7 +353,7 @@ Wise Agent scores higher overall: 8.4 to 4.8 out of 10. It wins on features, rev
 
 ### Which is cheaper, Wise Agent or Top Producer?
 
-Wise Agent: its typical plan (CRM) costs $499 a year, against $2,148 for Top Producer (Pro).
+Wise Agent: its typical plan (CRM) costs $499 USD/year, against $2,148 USD for Top Producer (Pro).
 
 ### Which has more features, Wise Agent or Top Producer?
 

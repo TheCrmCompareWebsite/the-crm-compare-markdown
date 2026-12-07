@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # Referral Maker CRM Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/referral-maker-crm)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/referral-maker-crm)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | Buffini & Company |
 | Location | Carlsbad, California, United States |
 | Website | [buffini.com/solutions/referral-maker-crm](https://www.buffini.com/solutions/referral-maker-crm/) |
-| Price | $468 per year (Referral Maker CRM, billed yearly) |
+| Price | $468 USD/year (Referral Maker CRM, billed yearly) |
 | Final Score | **6.4/10** (#9 of 26 CRMs) |
 | Best For | Average agents, agents with an assistant |
 | Type | Built for real estate |
@@ -91,7 +91,7 @@ Category scores: Features 2.6 · Reviews 6 · Value 5.7 · Terms of Service 6.5 
 > - Governance: 8.3
 > - Total: 38.1
 >
-> 38.1 ÷ 6 = 6.35, rounded to **6.4**.
+> 38.1 ÷ 6 = 6.35, rounded to **6.4**
 
 ## Fit
 
@@ -188,7 +188,7 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 | Schedule a bulk mail-merged email | ✓ 1 | Bulk email campaigns can be scheduled to a group or the whole database. ([source](https://blog.buffini.com/referral-maker-crm-is-your-new-best-friend/)) |
 | Schedule drip mail-merged emails | ✕ 0 |  |
 | Open and Link-Click Tracking | ◐ 0.5 | Campaign tracking is described; open and click detail is not documented. ([source](https://blog.buffini.com/referral-maker-crm-is-your-new-best-friend/)) |
-| Embed video | ◐ 0.5 | Video Messaging, powered by BombBomb, embeds video in emails for an extra $29 a month. ([source](https://press.buffini.com/buffini-company-announces-partnership-with-bombbomb-to-offer-video-messaging-to-all-membership-levels/)) |
+| Embed video | ◐ 0.5 | Video Messaging, powered by BombBomb, embeds video in emails for an extra $29 USD/month. ([source](https://press.buffini.com/buffini-company-announces-partnership-with-bombbomb-to-offer-video-messaging-to-all-membership-levels/)) |
 | Track spam complaints using feedback loop | ✕ 0 |  |
 | Hard bounce tracking | ✕ 0 |  |
 | Opt-out Handling | ✕ 0 |  |
@@ -354,7 +354,7 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 | --- | ---: | --- |
 | Pop-By map of nearby clients | ◐ 0.5 | The mobile app maps nearby relationships for quick in-person visits and logs them. ([source](https://blog.buffini.com/the-number-one-app-to-build-your-business-referral-maker-crm/)) |
 
-Several features earn half credit because they cost extra, are part of a higher plan, or are only partially available. Video email, powered by BombBomb, is a $29-a-month add-on. The monthly eReport newsletter and the done-for-you marketing kit are preloaded only for Referral Maker PRO and coaching members, and Buffini will print and mail those pieces for an added monthly fee, available only with PRO Personalized. Envelopes can be printed for mailings, but label printing is not documented. Team leaders can assign leads and review each member's contacts, transactions, and goals, but they route leads by hand. Google Calendar syncs with the app, though users have noticed delays, and reviewers report no link to Microsoft 365.
+Several features earn half credit because they cost extra, are part of a higher plan, or are only partially available. Video email, powered by BombBomb, is a $29 USD/month add-on. The monthly eReport newsletter and the done-for-you marketing kit are preloaded only for Referral Maker PRO and coaching members, and Buffini will print and mail those pieces for an added monthly fee, available only with PRO Personalized. Envelopes can be printed for mailings, but label printing is not documented. Team leaders can assign leads and review each member's contacts, transactions, and goals, but they route leads by hand. Google Calendar syncs with the app, though users have noticed delays, and reviewers report no link to Microsoft 365.
 
 The Pop-By map is the feature that sets Referral Maker apart. The app uses the agent's location to show nearby ranked clients, so agents can schedule a visit between appointments and log it on the spot, earning Niche credit. The goal engine is similarly distinctive: an agent enters an income target, and the CRM works backward to determine the number of calls, notes, and visits needed each week.
 
@@ -367,35 +367,35 @@ Two higher-tier extras are worth noting, but they earn no credit on the typical 
 > - Niche group: 0.5 (up to 7)
 > - Total: 30.5 of 119 points
 >
-> 30.5 ÷ 119 × 10 = **2.6**.
+> 30.5 ÷ 119 × 10 = **2.6**
 
 ## Price
 
-Buffini sells Referral Maker CRM on its own for $49 per month, or $468 per year when paid annually. The same CRM is included in five Buffini memberships that include training, monthly marketing materials, and coaching, priced from $99 to $1,499 per month.
+Buffini sells Referral Maker CRM on its own for $49 USD/month, or $468 USD/year when paid annually. The same CRM is included in five Buffini memberships that include training, monthly marketing materials, and coaching, priced from $99 to $1,499 USD/month.
 
-**Typical price: $468 per year** (Referral Maker CRM, one of 6 plans) · $49 a month
+**Typical price: $468 USD/year** (Referral Maker CRM, one of 6 plans) · $49 USD/month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| Referral Maker CRM *(typical plan)* | $49 | **$468** | The CRM on its own; yearly billing saves $120 |
-| Referral Maker CORE | $99 | **$999** | CRM plus The Blitz training, monthly marketing content and resource library |
-| Referral Maker PRO | $149 | **$1,590** | CRM plus daily plan, monthly marketing kit and Social Suite |
-| Referral Maker PRO Personalized | $179 | **$1,940** | PRO with personalized monthly mailers |
-| One2One Coaching | $549 | **$5,870** | Two coaching calls a month plus PRO |
-| Leadership Coaching | $1,499 | **$15,740** | Leadership coaching; up to 50 team CRM licenses |
+| Referral Maker CRM *(typical plan)* | $49 USD | **$468 USD** | The CRM on its own; yearly billing saves $120 USD |
+| Referral Maker CORE | $99 USD | **$999 USD** | CRM plus The Blitz training, monthly marketing content and resource library |
+| Referral Maker PRO | $149 USD | **$1,590 USD** | CRM plus daily plan, monthly marketing kit and Social Suite |
+| Referral Maker PRO Personalized | $179 USD | **$1,940 USD** | PRO with personalized monthly mailers |
+| One2One Coaching | $549 USD | **$5,870 USD** | Two coaching calls a month plus PRO |
+| Leadership Coaching | $1,499 USD | **$15,740 USD** | Leadership coaching; up to 50 team CRM licenses |
 
 | Add-on | Monthly | One-time |
 | --- | --- | --- |
-| Referral Maker CRM \| Team seat (per user) | $39 | — |
-| Video Messaging (BombBomb) | $29 | — |
+| Referral Maker CRM \| Team seat (per user) | $39 USD | — |
+| Video Messaging (BombBomb) | $29 USD | — |
 | Activation fee (monthly billing only; amount not published) | — | — |
 | Buffini Referral Network listing (CRM-only members; price not published) | — | — |
 
-The typical first-year cost is $468, the same as the annual price. Paying yearly waives Buffini's activation fee for monthly memberships, and Buffini lists no separate charge for onboarding, training, or phone support.
+The typical first-year cost is $468 USD, the same as the annual price. Paying yearly waives Buffini's activation fee for monthly memberships, and Buffini lists no separate charge for onboarding, training, or phone support.
 
-This review uses single-user pricing for its calculations and comparisons. Adding an assistant requires a Referral Maker CRM | Team seat at $39 per month, or $468 per year. Buffini does not publish a team price, but a team of 10, built from a team leader on the yearly plan plus nine team seats, totals about $4,680 per year. Leadership Coaching includes up to 50 team licenses for brokers and team leaders.
+This review uses single-user pricing for its calculations and comparisons. Adding an assistant requires a Referral Maker CRM | Team seat at $39 USD/month, or $468 USD/year. Buffini does not publish a team price, but a team of 10, built from a team leader on the yearly plan plus nine team seats, totals about $4,680 USD/year. Leadership Coaching includes up to 50 team licenses for brokers and team leaders.
 
-> **How we calculated the price:** Buffini labels the no plan as the most popular. Referral Maker CRM is the only plan sold as the CRM alone and is the cheapest current plan; memberships add training, marketing content, and coaching at roughly two to thirty-four times the price, so Referral Maker CRM was selected as typical. Buffini publishes both monthly and yearly prices for every plan, so no conversion was needed; the annual price uses the yearly-billed figure. Memberships run month to month, so there is no long contract, and prepaying for a year is optional. Prices come from Buffini's [Referral Maker CRM page](https://www.buffini.com/solutions/referral-maker-crm/) and [membership page](https://www.buffini.com/solutions/product-journey/); team pricing is based on the published $39 per-seat price.
+> **How we calculated the price:** Buffini labels the no plan as the most popular. Referral Maker CRM is the only plan sold as the CRM alone and is the cheapest current plan; memberships add training, marketing content, and coaching at roughly two to thirty-four times the price, so Referral Maker CRM was selected as typical. Buffini publishes both monthly and yearly prices for every plan, so no conversion was needed; the annual price uses the yearly-billed figure. Memberships run month to month, so there is no long contract, and prepaying for a year is optional. Prices come from Buffini's [Referral Maker CRM page](https://www.buffini.com/solutions/referral-maker-crm/) and [membership page](https://www.buffini.com/solutions/product-journey/); team pricing is based on the published $39 USD per-seat price.
 
 ## Reviews
 
@@ -434,7 +434,7 @@ Reviews of the CRM itself on software directories have nearly stopped: G2's newe
 > - −1: Reported mobile app bugs that remain unfixed
 > - −1: 58 of the 212 ratings studied (27%) are one or two stars
 >
-> 7 + 2 − 3 = **6**.
+> 7 + 2 − 3 = **6**
 
 ### Positive
 
@@ -452,16 +452,16 @@ Opinions on support are mixed rather than negative: a minority describe long hol
 
 **Score: 5.7/10**
 
-Referral Maker CRM's typical plan, Referral Maker CRM, costs $468 per year, and its normalized feature score is 2.6, so each feature point costs about $183. The price is moderate for a real estate CRM, but the verified feature set is thin, leaving its value score in the middle of the scale.
+Referral Maker CRM's typical plan, Referral Maker CRM, costs $468 USD/year, and its normalized feature score is 2.6, so each feature point costs about $183 USD. The price is moderate for a real estate CRM, but the verified feature set is thin, leaving its value score in the middle of the scale.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $468 a year
+> - Typical plan: $468 USD/year
 > - Feature score: 2.563
-> - Cost per point: $468 ÷ 2.563 = $182.60
+> - Cost per point: $468 USD ÷ 2.563 = $182.60 USD
 > - Value formula: 17 − 5 × log₁₀(182.60) = 5.69
 >
-> 5.69 rounds to **5.7**.
+> 5.69 rounds to **5.7**
 
 Value 5.7 against reviews 6: a best buy (good value and well reviewed).
 
@@ -477,7 +477,7 @@ Leaving takes longer than a month's notice suggests. Canceling "shall require th
 
 The Terms are lopsided. An agent must give 30 days' notice and pay through the end of the month in which that notice expires, while Buffini may end a membership without cause on five days' written notice. The Terms state that termination for any reason does not change the fee owed for the rest of that month, and they offer no refund of a prepaid year when Buffini ends it. The Terms also allow Buffini to change or discontinue features at any time without notice.
 
-Change is on the horizon. Buffini plans to run its system on [BoldTrail + Buffini Mode](https://www.buffini.com/solutions/boldtrail/), a platform built by Inside Real Estate, and says no member will need to switch. The [Referral Maker PRO page](https://www.buffini.com/solutions/referral-maker-pro/) already states that the PRO plan will increase from $149 to $349 per month when the new platform launches, with today's sign-ups retaining the lower rate. Buffini has not said what will happen to agents who buy the CRM alone.
+Change is on the horizon. Buffini plans to run its system on [BoldTrail + Buffini Mode](https://www.buffini.com/solutions/boldtrail/), a platform built by Inside Real Estate, and says no member will need to switch. The [Referral Maker PRO page](https://www.buffini.com/solutions/referral-maker-pro/) already states that the PRO plan will increase from $149 to $349 USD/month when the new platform launches, with today's sign-ups retaining the lower rate. Buffini has not said what will happen to agents who buy the CRM alone.
 
 > **How the score was calculated:** Starts at 7, then:
 >
@@ -488,7 +488,7 @@ Change is on the horizon. Buffini plans to run its system on [BoldTrail + Buffin
 > - −0.5: The cancellation notice can run well past 30 days
 > - −1: Buffini can end a membership without cause and keep that month's fee
 >
-> 7 + 2 − 2.5 = **6.5**.
+> 7 + 2 − 2.5 = **6.5**
 
 ## Support
 
@@ -498,7 +498,7 @@ Referral Maker CRM includes phone and chat support with every plan, plus onboard
 
 Buffini's Client Care team answers the phone weekdays from 6 a.m. to 5 p.m. Pacific time, and the number is listed on the [contact page](https://www.buffini.com/company/contact-us/). Since the 2019 redesign, the CRM has also offered live chat directly in the browser, which recent reviewers highlight for quick answers. Buffini says it aims to respond to written inquiries within one business day.
 
-New members can get an onboarding call, which reviewers describe as patient and thorough. Buffini's Terms include an activation fee for monthly memberships that covers set-up, so onboarding is effectively free only with annual prepayment. One-on-one help beyond support requires the One2One Coaching membership at $549 a month, which pairs agents with a coach for two calls a month; several reviewers say their coach taught them to get more from the CRM. Buffini also points to self-paced training videos, though its written help center is open only to members.
+New members can get an onboarding call, which reviewers describe as patient and thorough. Buffini's Terms include an activation fee for monthly memberships that covers set-up, so onboarding is effectively free only with annual prepayment. One-on-one help beyond support requires the One2One Coaching membership at $549 USD/month, which pairs agents with a coach for two calls a month; several reviewers say their coach taught them to get more from the CRM. Buffini also points to self-paced training videos, though its written help center is open only to members.
 
 Reviews largely support these promises. Praise for support far outweighs complaints, but a minority report long hold times, callbacks that are easy to miss, and client care that cannot resolve app problems. Those complaints cluster around the mobile app and cancellations rather than everyday questions.
 
@@ -527,7 +527,7 @@ The CRM's direction is the main concern. In May 2026, Buffini announced that its
 > - +2: Company age over 10 years, a Google Business Profile listing, a BBB grade of A+ (not a member), and a domain older than 10 years (0.5 each)
 > - −1: Company leadership changed three or more times in the past two years
 >
-> 7 + 2 − 1 = **8**.
+> 7 + 2 − 1 = **8**
 
 ### Privacy Policy
 
@@ -556,7 +556,7 @@ The end-of-membership rules also conflict with the Privacy Policy's rights secti
 > - +0.5: The policy states that personal information, which it defines to include agents' client information, is not sold and is shared only as needed to provide the service
 > - +1: Buffini commits to deleting data on request
 >
-> 7 + 1.5 = **8.5**.
+> 7 + 1.5 = **8.5**
 
 ## Conclusion
 
@@ -570,16 +570,16 @@ At its price, it is fair value rather than a bargain: the cost is moderate, and 
 
 ## Alternatives
 
-- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A low-priced real estate CRM with strong reviews and some of the most customer-friendly contract and privacy terms in this comparison. It covers the same sphere and referral work as Referral Maker, with a far broader feature set, and includes phone support, onboarding, and training, for about $179 a year. However, it looks dated and does little to automate online leads.
-- **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM sold at a flat price that serves solo agents, assistants, and high-volume teams alike, with getting-started help, coaching, and round-the-clock phone support included. Compared with Referral Maker, it adds lead capture and automation for about $499 a year, though its trial requires a card and its terms allow no refunds.
-- **[IXACT Contact](ixact-contact.md)** *(our score: 6.7/10)*: An easy, sphere-focused real estate CRM that handles much of an agent's client marketing using vendor-written content, under a contract that keeps client data private and deletes it on request. It suits the same referral-minded agents as Referral Maker for about $561 a year, but its support has been hard to reach, and its owner, Elm Street Technology, now also sells the competing Grove.
-- **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: An easy-to-learn lead-conversion CRM owned by Zillow, built for agents with an assistant and for high-volume teams that work a steady stream of online leads. It is the stronger choice for agents who buy leads at about $696 a year, but its privacy terms allow its owner to use, share, and market many of its clients' records, with no way to opt out.
-- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A highly configurable real estate CRM for detail-oriented agents who want to shape every relationship and transaction process, best run by an agent with an assistant or a team with staff. It offers far more automation and deal management than Referral Maker, with strong privacy promises, for about $790 a year. However, its automation draws reliability complaints, and its support is available only in writing.
-- **[Grove](grove.md)** *(our score: 6.2/10)*: A simple, low-cost CRM that Elm Street Technology launched in November 2026 for solo agents who work a sphere of past clients. Like Referral Maker, it centers on relationships rather than lead buying and costs about $600 a year. However, it is brand new, has no reviews yet, and can’t be used by a team yet.
-- **[Lofty](lofty.md)** *(our score: 5.1/10)*: An all-in-one real estate platform, formerly called Chime, that pairs a CRM with agent websites and automation for high-volume teams working a steady flow of fresh leads. It does far more for online leads than Referral Maker, but it costs about $3,588 a year under a one-sided, year-long contract with no trial. Reviewers report slow support and buggy apps.
-- **[Top Producer](top-producer.md)** *(our score: 4.8/10)*: A long-running real estate CRM for experienced agents who work a sphere, owned by Constellation and split into two product versions. It covers more ground than Referral Maker but costs about $2,148 per year on a non-refundable one-year term. Its reviews have turned sharply negative since 2025.
-- **[BoldTrail](boldtrail.md)** *(our score: 4.5/10)*: A broad, actively developed platform from Inside Real Estate, built for franchises and large brokerages that license it at scale, and the technology behind Buffini's announced BoldTrail + Buffini Mode. It does far more than Referral Maker, but it costs about $5,988 a year, has no trial, unpublished pricing, auto-renewing contracts, and poor reviews.
-- **[CINC](cinc.md)** *(our score: 4.3/10)*: A lead-generation service with a capable CRM, built for high-volume teams that buy online advertising, and owned by Fidelity National Financial, which also sells title, mortgage, and insurance services. It is the opposite of Referral Maker's referral approach, costing about $11,988 per year for one agent before any advertising budget, under a one-sided contract and privacy terms.
+- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A low-priced real estate CRM with strong reviews and some of the most customer-friendly contract and privacy terms in this comparison. It covers the same sphere and referral work as Referral Maker, with a far broader feature set, and includes phone support, onboarding, and training, for about $179 USD/year. However, it looks dated and does little to automate online leads.
+- **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM sold at a flat price that serves solo agents, assistants, and high-volume teams alike, with getting-started help, coaching, and round-the-clock phone support included. Compared with Referral Maker, it adds lead capture and automation for about $499 USD/year, though its trial requires a card and its terms allow no refunds.
+- **[IXACT Contact](ixact-contact.md)** *(our score: 6.7/10)*: An easy, sphere-focused real estate CRM that handles much of an agent's client marketing using vendor-written content, under a contract that keeps client data private and deletes it on request. It suits the same referral-minded agents as Referral Maker for about $561 USD/year, but its support has been hard to reach, and its owner, Elm Street Technology, now also sells the competing Grove.
+- **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: An easy-to-learn lead-conversion CRM owned by Zillow, built for agents with an assistant and for high-volume teams that work a steady stream of online leads. It is the stronger choice for agents who buy leads at about $696 USD/year, but its privacy terms allow its owner to use, share, and market many of its clients' records, with no way to opt out.
+- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A highly configurable real estate CRM for detail-oriented agents who want to shape every relationship and transaction process, best run by an agent with an assistant or a team with staff. It offers far more automation and deal management than Referral Maker, with strong privacy promises, for about $790 USD/year. However, its automation draws reliability complaints, and its support is available only in writing.
+- **[Grove](grove.md)** *(our score: 6.2/10)*: A simple, low-cost CRM that Elm Street Technology launched in November 2026 for solo agents who work a sphere of past clients. Like Referral Maker, it centers on relationships rather than lead buying and costs about $600 USD/year. However, it is brand new, has no reviews yet, and can’t be used by a team yet.
+- **[Lofty](lofty.md)** *(our score: 5.1/10)*: An all-in-one real estate platform, formerly called Chime, that pairs a CRM with agent websites and automation for high-volume teams working a steady flow of fresh leads. It does far more for online leads than Referral Maker, but it costs about $3,588 USD/year under a one-sided, year-long contract with no trial. Reviewers report slow support and buggy apps.
+- **[Top Producer](top-producer.md)** *(our score: 4.8/10)*: A long-running real estate CRM for experienced agents who work a sphere, owned by Constellation and split into two product versions. It covers more ground than Referral Maker but costs about $2,148 USD/year on a non-refundable one-year term. Its reviews have turned sharply negative since 2025.
+- **[BoldTrail](boldtrail.md)** *(our score: 4.5/10)*: A broad, actively developed platform from Inside Real Estate, built for franchises and large brokerages that license it at scale, and the technology behind Buffini's announced BoldTrail + Buffini Mode. It does far more than Referral Maker, but it costs about $5,988 USD/year, has no trial, unpublished pricing, auto-renewing contracts, and poor reviews.
+- **[CINC](cinc.md)** *(our score: 4.3/10)*: A lead-generation service with a capable CRM, built for high-volume teams that buy online advertising, and owned by Fidelity National Financial, which also sells title, mortgage, and insurance services. It is the opposite of Referral Maker's referral approach, costing about $11,988 USD/year for one agent before any advertising budget, under a one-sided contract and privacy terms.
 
 ## Timeline
 
@@ -594,12 +594,19 @@ At its price, it is fair value rather than a bargain: the cost is moderate, and 
 - [Referral Maker CRM vs RealtyJuggler](../comparisons/realtyjuggler-vs-referral-maker-crm.md)
 - [Referral Maker CRM vs Wise Agent](../comparisons/referral-maker-crm-vs-wise-agent.md)
 - [Referral Maker CRM vs IXACT Contact](../comparisons/ixact-contact-vs-referral-maker-crm.md)
+- [Referral Maker CRM vs Follow Up Boss](../comparisons/follow-up-boss-vs-referral-maker-crm.md)
+- [Referral Maker CRM vs Realvolve](../comparisons/realvolve-vs-referral-maker-crm.md)
+- [Referral Maker CRM vs Grove](../comparisons/grove-vs-referral-maker-crm.md)
+- [Referral Maker CRM vs Lofty](../comparisons/lofty-vs-referral-maker-crm.md)
+- [Referral Maker CRM vs Top Producer](../comparisons/referral-maker-crm-vs-top-producer.md)
+- [Referral Maker CRM vs BoldTrail](../comparisons/boldtrail-vs-referral-maker-crm.md)
+- [Referral Maker CRM vs CINC](../comparisons/cinc-vs-referral-maker-crm.md)
 
 ## Frequently asked questions
 
 ### How much does Referral Maker CRM cost?
 
-Referral Maker CRM's typical plan costs $468 a year, less than the median of $1,044 a year across the 26 CRMs we scored. Its plans run from $468 a year (Referral Maker CRM) to $15,740 a year (Leadership Coaching). Add-ons such as Referral Maker CRM | Team seat (per user), Video Messaging (BombBomb) and Activation fee (monthly billing only; amount not published) cost extra.
+Referral Maker CRM's typical plan costs $468 USD/year, less than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $468 USD/year (Referral Maker CRM) to $15,740 USD/year (Leadership Coaching). Add-ons such as Referral Maker CRM | Team seat (per user), Video Messaging (BombBomb) and Activation fee (monthly billing only; amount not published) cost extra.
 
 ### Does Referral Maker CRM have a free trial?
 

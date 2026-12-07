@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # RealtyJuggler vs IXACT Contact
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-realtyjuggler)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 6.7 and wins 6 of the 6 categories.
 
@@ -59,10 +59,10 @@ Taken as a whole, IXACT is good value for the agents it was built for: a referra
 
 |  | RealtyJuggler | IXACT Contact |
 | --- | --- | --- |
-| Typical plan | **RealtyJuggler $179/yr** ✓ | IXACT Contact $561/yr |
-| Cost per feature point | **$20.58** ✓ | $79.95 |
-| All plans | RealtyJuggler: $179/yr *(typical)* | IXACT Contact: $561/yr *(typical)*<br>Broker Program: |
-| Add-ons | None listed | IDX Broker Core (listings on the agent website) ($50)<br>IDX setup ($69)<br>Website domain registration ($2)<br>Social Stream (automated social media posts) ($20)<br>Custom texting number (includes 100 credits a month) ($5)<br>Extra texting credits ($15 for 500)<br>Extra mass emails ($10 for 1,000) |
+| Typical plan | **RealtyJuggler $179 USD/year** ✓ | IXACT Contact $561 USD/year |
+| Cost per feature point | **$20.58 USD** ✓ | $79.95 USD |
+| All plans | RealtyJuggler: $179 USD/year *(typical)* | IXACT Contact: $561 USD/year *(typical)*<br>Broker Program: |
+| Add-ons | None listed | IDX Broker Core (listings on the agent website) ($50 USD)<br>IDX setup ($69 USD)<br>Website domain registration ($2 USD)<br>Social Stream (automated social media posts) ($20 USD)<br>Custom texting number (includes 100 credits a month) ($5 USD)<br>Extra texting credits ($15 USD for 500)<br>Extra mass emails ($10 USD for 1,000) |
 
 ## Free trial
 
@@ -331,7 +331,7 @@ RealtyJuggler scores higher overall: 9.8 to 6.7 out of 10. It wins on features, 
 
 ### Which is cheaper, RealtyJuggler or IXACT Contact?
 
-RealtyJuggler: its typical plan costs $179 a year, against $561 for IXACT Contact.
+RealtyJuggler: its typical plan costs $179 USD/year, against $561 USD for IXACT Contact.
 
 ### Which has more features, RealtyJuggler or IXACT Contact?
 

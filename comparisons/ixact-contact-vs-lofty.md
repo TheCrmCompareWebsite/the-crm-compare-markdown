@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # IXACT Contact vs Lofty
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-lofty)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-lofty)*
 
 **IXACT Contact** scores 6.7 to 5.1 and wins 4 of the 6 categories; Lofty wins features and governance.
 
@@ -39,7 +39,7 @@ The software is the strong part. Nearly everything an agent or team needs, from 
 
 The contract is the critical red flag. There is no trial, prices and terms are set privately, committed terms renew for a year unless canceled months in advance, and Lofty can end an account while still collecting for the rest of the term. Many online complaints come from customers caught by exactly these clauses. The Better Business Bureau's F grade and the forced move to a new version add to the risk, while the privacy terms are a genuine strength that keeps the agent's leads under the agent's control.
 
-At about $3,600 per agent per year, Lofty is poor value for anyone who will not use most of its features, which is why new agents, solo agents, and agents with an assistant should look elsewhere. A high-volume team that spreads the cost across several people, designates someone to manage the system, and negotiates renewal and notice terms before signing can get its money's worth. Offices and franchises can too, if they plan carefully for the software's training and support needs.
+At about $3,600 USD per agent per year, Lofty is poor value for anyone who will not use most of its features, which is why new agents, solo agents, and agents with an assistant should look elsewhere. A high-volume team that spreads the cost across several people, designates someone to manage the system, and negotiates renewal and notice terms before signing can get its money's worth. Offices and franchises can too, if they plan carefully for the software's training and support needs.
 
 [Read the full Lofty report](../reports/lofty.md)
 
@@ -59,10 +59,10 @@ At about $3,600 per agent per year, Lofty is poor value for anyone who will not 
 
 |  | IXACT Contact | Lofty |
 | --- | --- | --- |
-| Typical plan | **IXACT Contact $561/yr** ✓ | Lofty Agent $3,588/yr |
-| Cost per feature point | **$79.95** ✓ | $418.60 |
-| All plans | IXACT Contact: $561/yr *(typical)*<br>Broker Program: | Lofty Agent: $3,588/yr *(typical)*<br>Lofty Team: $7,788/yr<br>Lofty Broker 15: $11,988/yr<br>Lofty Broker 50: $15,588/yr<br>Lofty Enterprise: $27,588/yr |
-| Add-ons | IDX Broker Core (listings on the agent website) ($50)<br>IDX setup ($69)<br>Website domain registration ($2)<br>Social Stream (automated social media posts) ($20)<br>Custom texting number (includes 100 credits a month) ($5)<br>Extra texting credits ($15 for 500)<br>Extra mass emails ($10 for 1,000) | Account activation (setup) fee ($500)<br>Additional user (beyond the 2 included) ($99)<br>Growth call package (500 minutes) ($15)<br>Elite call package (unlimited minutes, power dialer) ($79)<br>Growth text package (5,000 texts) ($49)<br>Elite text package (10,000 texts) ($89)<br>AI Sales Agent (200 leads) ($60)<br>Lofty Present listing presentations ($19.99)<br>Branding Bundle Growth (per user) ($99)<br>Branding Bundle Elite (per user) ($149)<br>Additional lead pond ($50)<br>Office or team add-on (each) ($299) |
+| Typical plan | **IXACT Contact $561 USD/year** ✓ | Lofty Agent $3,588 USD/year |
+| Cost per feature point | **$79.95 USD** ✓ | $418.60 USD |
+| All plans | IXACT Contact: $561 USD/year *(typical)*<br>Broker Program: | Lofty Agent: $3,588 USD/year *(typical)*<br>Lofty Team: $7,788 USD/year<br>Lofty Broker 15: $11,988 USD/year<br>Lofty Broker 50: $15,588 USD/year<br>Lofty Enterprise: $27,588 USD/year |
+| Add-ons | IDX Broker Core (listings on the agent website) ($50 USD)<br>IDX setup ($69 USD)<br>Website domain registration ($2 USD)<br>Social Stream (automated social media posts) ($20 USD)<br>Custom texting number (includes 100 credits a month) ($5 USD)<br>Extra texting credits ($15 USD for 500)<br>Extra mass emails ($10 USD for 1,000) | Account activation (setup) fee ($500 USD)<br>Additional user (beyond the 2 included) ($99 USD)<br>Growth call package (500 minutes) ($15 USD)<br>Elite call package (unlimited minutes, power dialer) ($79 USD)<br>Growth text package (5,000 texts) ($49 USD)<br>Elite text package (10,000 texts) ($89 USD)<br>AI Sales Agent (200 leads) ($60 USD)<br>Lofty Present listing presentations ($19.99 USD)<br>Branding Bundle Growth (per user) ($99 USD)<br>Branding Bundle Elite (per user) ($149 USD)<br>Additional lead pond ($50 USD)<br>Office or team add-on (each) ($299 USD) |
 
 ## Free trial
 
@@ -347,7 +347,7 @@ IXACT Contact scores higher overall: 6.7 to 5.1 out of 10. It wins on reviews, v
 
 ### Which is cheaper, IXACT Contact or Lofty?
 
-IXACT Contact: its typical plan costs $561 a year, against $3,588 for Lofty (Lofty Agent).
+IXACT Contact: its typical plan costs $561 USD/year, against $3,588 USD for Lofty (Lofty Agent).
 
 ### Which has more features, IXACT Contact or Lofty?
 

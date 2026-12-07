@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # CloseCRM vs Pipedrive
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/closecrm-vs-pipedrive)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/closecrm-vs-pipedrive)*
 
 **CloseCRM** scores 6.9 to 6.6 and wins 2 of the 6 categories; Pipedrive wins features, value and support.
 
@@ -59,10 +59,10 @@ At its modest price, Pipedrive is a good value as a general sales tool. It suits
 
 |  | CloseCRM | Pipedrive |
 | --- | --- | --- |
-| Typical plan | Growth $1,188/yr | **Growth $468/yr** ✓ |
-| Cost per feature point | $254.72 | **$89.83** ✓ |
-| All plans | Solo: $108/yr<br>Essentials: $420/yr<br>Growth: $1,188/yr *(typical)*<br>Scale: $1,668/yr | Lite: $168/yr<br>Growth: $468/yr *(typical)*<br>Premium: $708/yr<br>Ultimate: $948/yr |
-| Add-ons | Call Assistant (call transcripts and summaries) ($50 per organization, plus $0.02 per transcribed minute)<br>Additional organization (one included with Growth and Scale) ($50 per organization)<br>AI credit packs ($20 and up)<br>Premium Support (priority email queue and screen-share sessions) ($750 per month minimum (15% of the monthly subscription))<br>Onboarding and implementation ()<br>Complex data migration (simple migrations are free) () | LeadBooster (web forms, chatbot, Prospector) ($32.50)<br>Smart Docs (documents and e-signatures) ($32.50)<br>Projects ($16)<br>Campaigns (email marketing) ($13.33)<br>Web Visitors ($41) |
+| Typical plan | Growth $1,188 USD/year | **Growth $468 USD/year** ✓ |
+| Cost per feature point | $254.72 USD | **$89.83 USD** ✓ |
+| All plans | Solo: $108 USD/year<br>Essentials: $420 USD/year<br>Growth: $1,188 USD/year *(typical)*<br>Scale: $1,668 USD/year | Lite: $168 USD/year<br>Growth: $468 USD/year *(typical)*<br>Premium: $708 USD/year<br>Ultimate: $948 USD/year |
+| Add-ons | Call Assistant (call transcripts and summaries) ($50 USD per organization, plus $0.02 USD per transcribed minute)<br>Additional organization (one included with Growth and Scale) ($50 USD per organization)<br>AI credit packs ($20 USD and up)<br>Premium Support (priority email queue and screen-share sessions) ($750 USD/month minimum (15% of the monthly subscription))<br>Onboarding and implementation ()<br>Complex data migration (simple migrations are free) () | LeadBooster (web forms, chatbot, Prospector) ($32.50 USD)<br>Smart Docs (documents and e-signatures) ($32.50 USD)<br>Projects ($16 USD)<br>Campaigns (email marketing) ($13.33 USD)<br>Web Visitors ($41 USD) |
 
 ## Free trial
 
@@ -334,7 +334,7 @@ CloseCRM scores higher overall: 6.9 to 6.6 out of 10. It wins on reviews and ter
 
 ### Which is cheaper, CloseCRM or Pipedrive?
 
-Pipedrive: its typical plan (Growth) costs $468 a year, against $1,188 for CloseCRM (Growth).
+Pipedrive: its typical plan (Growth) costs $468 USD/year, against $1,188 USD for CloseCRM (Growth).
 
 ### Which has more features, CloseCRM or Pipedrive?
 
@@ -348,9 +348,9 @@ CloseCRM has a 14-day free trial (no credit card needed); Pipedrive has a 14-day
 
 - [CloseCRM vs RealtyJuggler](closecrm-vs-realtyjuggler.md)
 - [CloseCRM vs Wise Agent](closecrm-vs-wise-agent.md)
+- [CloseCRM vs Follow Up Boss](closecrm-vs-follow-up-boss.md)
 - [CloseCRM vs Insightly](closecrm-vs-insightly.md)
+- [CloseCRM vs Realvolve](closecrm-vs-realvolve.md)
+- [CloseCRM vs Zoho CRM](closecrm-vs-zoho-crm.md)
+- [CloseCRM vs Brivity](brivity-vs-closecrm.md)
 - [CloseCRM vs HubSpot Sales Hub](closecrm-vs-hubspot-sales-hub.md)
-- [Pipedrive vs RealtyJuggler](pipedrive-vs-realtyjuggler.md)
-- [Pipedrive vs Wise Agent](pipedrive-vs-wise-agent.md)
-- [Pipedrive vs Zoho CRM](pipedrive-vs-zoho-crm.md)
-- [Pipedrive vs HubSpot Sales Hub](hubspot-sales-hub-vs-pipedrive.md)

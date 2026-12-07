@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # RealtyJuggler vs Lone Wolf Relationships
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/lone-wolf-relationships-vs-realtyjuggler)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/lone-wolf-relationships-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 5.1 and wins 6 of the 6 categories.
 
@@ -59,9 +59,9 @@ For an office or franchise already committed to Lone Wolf, Relationships is a re
 
 |  | RealtyJuggler | Lone Wolf Relationships |
 | --- | --- | --- |
-| Typical plan | **RealtyJuggler $179/yr** ✓ | Relationships $399/yr |
-| Cost per feature point | **$20.58** ✓ | $158.27 |
-| All plans | RealtyJuggler: $179/yr *(typical)* | Relationships: $399/yr *(typical)* |
+| Typical plan | **RealtyJuggler $179 USD/year** ✓ | Relationships $399 USD/year |
+| Cost per feature point | **$20.58 USD** ✓ | $158.27 USD |
+| All plans | RealtyJuggler: $179 USD/year *(typical)* | Relationships: $399 USD/year *(typical)* |
 | Add-ons | None listed | EZ Texting (texting add-on) () |
 
 ## Free trial
@@ -377,7 +377,7 @@ RealtyJuggler scores higher overall: 9.8 to 5.1 out of 10. It wins on features, 
 
 ### Which is cheaper, RealtyJuggler or Lone Wolf Relationships?
 
-RealtyJuggler: its typical plan costs $179 a year, against $399 for Lone Wolf Relationships (Relationships).
+RealtyJuggler: its typical plan costs $179 USD/year, against $399 USD for Lone Wolf Relationships (Relationships).
 
 ### Which has more features, RealtyJuggler or Lone Wolf Relationships?
 

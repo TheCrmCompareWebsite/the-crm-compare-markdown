@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # Grove Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/grove)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/grove)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | Elm Street Technology, LLC |
 | Location | Frisco, Texas, United States |
 | Website | [getgrove.com](https://getgrove.com/) |
-| Price | $600 per year (Grove, billed annually) |
+| Price | $600 USD/year (Grove, billed annually) |
 | Final Score | **6.2/10** (#13 of 26 CRMs) |
 | Best For | Average agent |
 | Type | Built for real estate |
@@ -73,7 +73,7 @@ Elm Street Technology has built software and marketing services for real estate 
 | --- | ---: | --- |
 | [Features](#features) | 3.1/10 | A narrow toolkit centered on staying in touch with past clients and referrals, with wide gaps in communication, automation, lead handling and team use. |
 | [Reviews](#reviews) | 6/10 | Grove itself has no reviews yet; the score reflects six BBB complaints about the parent company's other products. |
-| [Value](#value) | 5.6/10 | A modest price partly offsets a thin feature set, at about $193 per feature point. |
+| [Value](#value) | 5.6/10 | A modest price partly offsets a thin feature set, at about $193 USD per feature point. |
 | [Terms of Service](#terms-of-service) | 9/10 | One published price, monthly billing and cancel-any-time terms, held back only by a free trial that requires a credit card. |
 | [Support](#support) | 7/10 | Phone support from a real estate-focused team is included, but tutorial videos are few and new customers are offered no onboarding. |
 | [Governance](#governance) | 6.5/10 | Contract terms that protect client data very well are offset by a parent with a C- BBB grade, a recent ownership change and a competing CRM. |
@@ -91,7 +91,7 @@ Category scores: Features 3.1 · Reviews 6 · Value 5.6 · Terms of Service 9 ·
 > - Governance: 6.5
 > - Total: 37.2
 >
-> 37.2 ÷ 6 = **6.2**.
+> 37.2 ÷ 6 = **6.2**
 
 ## Fit
 
@@ -365,23 +365,23 @@ Grove's own help center lists texting, calendar integration, keep-in-touch autom
 > - Niche group: 3 (up to 7)
 > - Total: 37 of 119 points
 >
-> 37 ÷ 119 × 10 = **3.1**.
+> 37 ÷ 119 × 10 = **3.1**
 
 ## Price
 
-Grove has one plan with every feature included, priced at $60 per month on monthly billing or $600 per year on annual billing, which works out to $50 per month. Annual billing is the typical price used in this report, so the typical annual price is $600.
+Grove has one plan with every feature included, priced at $60 USD/month on monthly billing or $600 USD/year on annual billing, which works out to $50 USD/month. Annual billing is the typical price used in this report, so the typical annual price is $600 USD.
 
-**Typical price: $600 per year** (Grove, the only plan) · $60 a month
+**Typical price: $600 USD/year** (Grove, the only plan) · $60 USD/month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| Grove *(typical plan)* | $60 | **$600** | Unlimited contacts and every feature; $60 a month billed monthly or $600 a year billed annually |
+| Grove *(typical plan)* | $60 USD | **$600 USD** | Unlimited contacts and every feature; $60 USD/month billed monthly or $600 USD/year billed annually |
 
-The typical first-year cost is also $600. Elm Street charges no setup, onboarding, or training fees. Phone support is included, and there are no add-ons.
+The typical first-year cost is also $600 USD. Elm Street charges no setup, onboarding, or training fees. Phone support is included, and there are no add-ons.
 
 This review uses single-user pricing for its calculations and comparisons. Grove does not publish prices for adding an assistant or for a team of 10, and its pricing page and help center do not describe a multi-user plan.
 
-> **How we calculated the price:** Grove offers a single plan, so it is the standard plan. The vendor lists both a $60 monthly price and a $600 annual price on its [pricing page](https://getgrove.com/pricing), so no conversion was needed; we used the annual price because Grove preselects annual billing at sign-up. The annual plan is paid up front for the year, while the monthly plan is billed month to month.
+> **How we calculated the price:** Grove offers a single plan, so it is the standard plan. The vendor lists both a $60 USD monthly price and a $600 USD annual price on its [pricing page](https://getgrove.com/pricing), so no conversion was needed; we used the annual price because Grove preselects annual billing at sign-up. The annual plan is paid up front for the year, while the monthly plan is billed month to month.
 
 ## Reviews
 
@@ -408,7 +408,7 @@ The table counts the six complaints on the BBB profile of Elm Street Technology,
 >
 > - −1: 2 of the 6 ratings in the table (33%) are 1 or 2 stars
 >
-> 7 − 1 = **6**.
+> 7 − 1 = **6**
 
 ### Positive
 
@@ -422,16 +422,16 @@ The two complaints that were not settled both describe customers who could not r
 
 **Score: 5.6/10**
 
-Grove's typical plan, Grove on annual billing, costs $600 per year, and its normalized feature score is 3.1, so each feature point costs about $193. The price is modest, but the feature set is thin, so each point of capability costs more than the low sticker price suggests.
+Grove's typical plan, Grove on annual billing, costs $600 USD/year, and its normalized feature score is 3.1, so each feature point costs about $193 USD. The price is modest, but the feature set is thin, so each point of capability costs more than the low sticker price suggests.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $600 a year
+> - Typical plan: $600 USD/year
 > - Feature score: 3.109
-> - Cost per point: $600 ÷ 3.109 = $192.97
+> - Cost per point: $600 USD ÷ 3.109 = $192.97 USD
 > - Value formula: 17 − 5 × log₁₀(192.97) = 5.57
 >
-> 5.57 rounds to **5.6**.
+> 5.57 rounds to **5.6**
 
 Value 5.6 against reviews 6: a best buy (good value and well reviewed).
 
@@ -454,7 +454,7 @@ The annual plan carries the main risk. It is paid up front; the terms make all f
 > - +0.5: The shortest plan is monthly
 > - −0.5: The free trial requires a credit card
 >
-> 7 + 2.5 − 0.5 = **9**.
+> 7 + 2.5 − 0.5 = **9**
 
 ## Support
 
@@ -473,7 +473,7 @@ One-on-one onboarding and training appear only in the [migration guide](https://
 > - +1: Phone support is included in the plan
 > - −1: There are fewer than 20 video tutorials
 >
-> 7 + 1 − 1 = **7**.
+> 7 + 1 − 1 = **7**
 
 ## Governance
 
@@ -500,7 +500,7 @@ Elm Street's public footprint is uneven. Grove's site lists only a private mailb
 > - −1: There is no Google Business Profile
 > - −1: A BBB grade of C-
 >
-> 7 + 0.5 − 4.5 = **3**.
+> 7 + 0.5 − 4.5 = **3**
 
 ### Privacy Policy
 
@@ -525,7 +525,7 @@ Section 7.2 promises that Elm Street will not retain, use, or disclose contact d
 > - +1: The vendor commits to deleting it afterward
 > - +0.5: It states that the data is not sold or shared
 >
-> 7 + 3.5 = 10.5, above the top of the scale, so **10**.
+> 7 + 3.5 = 10.5, above the top of the scale, so **10**
 
 ## Conclusion
 
@@ -539,14 +539,14 @@ Grove is a fair value for a solo agent focused on past clients and referrals who
 
 ## Alternatives
 
-- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A real estate CRM sold as a single plan for about $179 per year, rated ideal for new agents, individual agents, agents with an assistant, and real estate offices. It scores far higher than Grove on features, reviews, and value, at under a third of the price. Unlike Grove, it can serve an agent who adds an assistant.
-- **[WiseAgent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM priced at about $499 per year, rated ideal for new agents, average agents, agents with an assistant, and high-volume teams. It offers a more comprehensive feature set, stronger reviews, and support at less than Grove's cost, and it can scale as an agent adds staff.
-- **[iXactContact](ixact-contact.md)** *(our score: 6.7/10)*: Elm Street's older CRM, owned by the same parent as Grove, sells for about $561 per year and is suited to average agents and those with an assistant. It scores more than twice as high on features at a lower price, though buyers should weigh which of the two products Elm Street will favor.
-- **[FollowUpBoss](follow-up-boss.md)** *(our score: 6.5/10)*: A real estate CRM priced at about $696 per year, rated ideal for high-volume teams and agents with an assistant rather than for solo agents. It offers a much fuller feature set and stronger support for a modest premium, but its governance score is far weaker than Grove's.
-- **[ReferralMaker](referral-maker-crm.md)** *(our score: 6.4/10)*: A real estate CRM priced at about $468 per year, rated ideal for average agents and those with an assistant. It costs less than Grove and scores higher on support and governance, though its feature score is still lower.
-- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A real estate CRM priced at about $790 per year, rated ideal for agents with an assistant and for high-volume teams. It doubles Grove's feature score and serves teams Grove cannot, though its reviews score lower.
-- **[TopProducer](top-producer.md)** *(our score: 4.8/10)*: A real estate CRM priced at about $2,148 per year, rated ideal for experienced solo agents, agents with an assistant, and high-volume teams. It offers a much fuller feature set than Grove, but at more than three times the price and with weaker reviews and terms.
-- **[BoldTrail](boldtrail.md)** *(our score: 4.5/10)*: A real estate CRM priced at about $5,988 per year for a single seat, rated ideal for franchises and real estate offices. It is built for large brokerages rather than the solo agent Grove serves, with a much fuller feature set but weaker reviews and value.
+- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A real estate CRM sold as a single plan for about $179 USD/year, rated ideal for new agents, individual agents, agents with an assistant, and real estate offices. It scores far higher than Grove on features, reviews, and value, at under a third of the price. Unlike Grove, it can serve an agent who adds an assistant.
+- **[WiseAgent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM priced at about $499 USD/year, rated ideal for new agents, average agents, agents with an assistant, and high-volume teams. It offers a more comprehensive feature set, stronger reviews, and support at less than Grove's cost, and it can scale as an agent adds staff.
+- **[iXactContact](ixact-contact.md)** *(our score: 6.7/10)*: Elm Street's older CRM, owned by the same parent as Grove, sells for about $561 USD/year and is suited to average agents and those with an assistant. It scores more than twice as high on features at a lower price, though buyers should weigh which of the two products Elm Street will favor.
+- **[FollowUpBoss](follow-up-boss.md)** *(our score: 6.5/10)*: A real estate CRM priced at about $696 USD/year, rated ideal for high-volume teams and agents with an assistant rather than for solo agents. It offers a much fuller feature set and stronger support for a modest premium, but its governance score is far weaker than Grove's.
+- **[ReferralMaker](referral-maker-crm.md)** *(our score: 6.4/10)*: A real estate CRM priced at about $468 USD/year, rated ideal for average agents and those with an assistant. It costs less than Grove and scores higher on support and governance, though its feature score is still lower.
+- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A real estate CRM priced at about $790 USD/year, rated ideal for agents with an assistant and for high-volume teams. It doubles Grove's feature score and serves teams Grove cannot, though its reviews score lower.
+- **[TopProducer](top-producer.md)** *(our score: 4.8/10)*: A real estate CRM priced at about $2,148 USD/year, rated ideal for experienced solo agents, agents with an assistant, and high-volume teams. It offers a much fuller feature set than Grove, but at more than three times the price and with weaker reviews and terms.
+- **[BoldTrail](boldtrail.md)** *(our score: 4.5/10)*: A real estate CRM priced at about $5,988 USD/year for a single seat, rated ideal for franchises and real estate offices. It is built for large brokerages rather than the solo agent Grove serves, with a much fuller feature set but weaker reviews and value.
 
 ## Timeline
 
@@ -560,12 +560,17 @@ Grove is a fair value for a solo agent focused on past clients and referrals who
 - [Grove vs RealtyJuggler](../comparisons/grove-vs-realtyjuggler.md)
 - [Grove vs Wise Agent](../comparisons/grove-vs-wise-agent.md)
 - [Grove vs IXACT Contact](../comparisons/grove-vs-ixact-contact.md)
+- [Grove vs Follow Up Boss](../comparisons/follow-up-boss-vs-grove.md)
+- [Grove vs Referral Maker CRM](../comparisons/grove-vs-referral-maker-crm.md)
+- [Grove vs Realvolve](../comparisons/grove-vs-realvolve.md)
+- [Grove vs Top Producer](../comparisons/grove-vs-top-producer.md)
+- [Grove vs BoldTrail](../comparisons/boldtrail-vs-grove.md)
 
 ## Frequently asked questions
 
 ### How much does Grove cost?
 
-Grove's typical plan costs $600 a year, less than the median of $1,044 a year across the 26 CRMs we scored.
+Grove's typical plan costs $600 USD/year, less than the median of $1,044 USD/year across the 26 CRMs we scored.
 
 ### Does Grove have a free trial?
 

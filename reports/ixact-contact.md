@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # IXACT Contact Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/ixact-contact)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/ixact-contact)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | IXACT Contact Solutions Inc., part of Elm Street Technology |
 | Location | Frisco, Texas, United States |
 | Website | [ixactcontact.com](https://www.ixactcontact.com) |
-| Price | $561 per year (IXACT Contact, billed annually) |
+| Price | $561 USD/year (IXACT Contact, billed annually) |
 | Final Score | **6.7/10** (#5 of 26 CRMs) |
 | Best For | Average agent; Agent with an assistant; High-volume team |
 | Type | Built for real estate |
@@ -73,7 +73,7 @@ Its appeal is that the marketing comes with the software. The company writes the
 | --- | ---: | --- |
 | [Features](#features) | 7/10 | A deep, ready-made toolkit for staying in touch with past clients and referral sources, with little for phone prospecting or tracking expenses. |
 | [Reviews](#reviews) | 5/10 | Agents like the software and its content, but a quarter of the reviews studied give one or two stars, mostly over support that is hard to reach. |
-| [Value](#value) | 7.5/10 | A broad feature set for $561 a year works out to about $80 per feature point. |
+| [Value](#value) | 7.5/10 | A broad feature set for $561 USD/year works out to about $80 USD per feature point. |
 | [Terms of Service](#terms-of-service) | 5/10 | Month-to-month billing and a free trial, offset by a trial that needs a card, no refunds even if the vendor ends the account, and disputes heard in Ontario courts. |
 | [Support](#support) | 9/10 | Free setup and data import are promised in writing, though reviewers report that the support line often goes unanswered. |
 | [Governance](#governance) | 6.8/10 | Contract terms keep client data private and the agent's own, but the company names no leaders and its parent has just launched a competing CRM. |
@@ -91,7 +91,7 @@ Category scores: Features 7 · Reviews 5 · Value 7.5 · Terms of Service 5 · S
 > - Governance: 6.8
 > - Total: 40.3
 >
-> 40.3 ÷ 6 = 6.72, rounded to **6.7**.
+> 40.3 ÷ 6 = 6.72, rounded to **6.7**
 
 ## Fit
 
@@ -218,7 +218,7 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 
 | Feature | Points | Notes |
 | --- | ---: | --- |
-| Text Message Chat | ✓ 1 | Two-way texting with each contact from a $5/month texting number. ([source](https://services.ixactcontact.com/apphelpv2/Text_Marketing/Texting_Individual_Contacts.htm)) |
+| Text Message Chat | ✓ 1 | Two-way texting with each contact from a $5 USD/month texting number. ([source](https://services.ixactcontact.com/apphelpv2/Text_Marketing/Texting_Individual_Contacts.htm)) |
 | MMS texting | ✓ 1 | Picture messages. ([source](https://services.ixactcontact.com/apphelpv2/Text_Marketing/Texting_Individual_Contacts.htm)) |
 | STOP compliance | ✓ 1 | STOP and START replies handled automatically. ([source](https://services.ixactcontact.com/apphelpv2/Text_Marketing/Unsubscribes_%26_Resubscribes.htm)) |
 | Tasks / Appointments Notifications | ✕ 0 |  |
@@ -295,7 +295,7 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 | Feature | Points | Notes |
 | --- | ---: | --- |
 | Automatic MLS/IDX Listing ingestion | ✕ 0 |  |
-| Real-Time Listing Alerts | ◐ 0.5 | Saved-search and price-change alerts through the $50/month IDX add-on. ([source](https://www.ixactcontact.com/idx-options-comparison-table/)) |
+| Real-Time Listing Alerts | ◐ 0.5 | Saved-search and price-change alerts through the $50 USD/month IDX add-on. ([source](https://www.ixactcontact.com/idx-options-comparison-table/)) |
 | Properties/Homes database | ✓ 1 | Property records with purchase details and photos. ([source](https://services.ixactcontact.com/apphelpv2/Contacts/Keeping_Track_of_a_Contact_s_Properties.htm)) |
 
 ### Sync (2 of 3 points)
@@ -374,34 +374,34 @@ Some capabilities come from outside the product. Video email requires a separate
 > - Niche group: 1.5 (up to 7)
 > - Total: 83.5 of 119 points
 >
-> 83.5 ÷ 119 × 10 = **7**.
+> 83.5 ÷ 119 × 10 = **7**
 
 ## Price
 
-IXACT Contact sells one plan to individual agents. It costs $55 per month billed monthly, or $46.75 per month billed annually ($561 per year), and every subscriber receives the full product. Brokerages buy through a Broker Program, with pricing available on request.
+IXACT Contact sells one plan to individual agents. It costs $55 USD/month billed monthly, or $46.75 USD/month billed annually ($561 USD/year), and every subscriber receives the full product. Brokerages buy through a Broker Program, with pricing available on request.
 
-**Typical price: $561 per year** (IXACT Contact, one of 2 plans) · $55 a month
+**Typical price: $561 USD/year** (IXACT Contact, one of 2 plans) · $55 USD/month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| IXACT Contact *(typical plan)* | $55 | **$561 ($46.75 a month, billed annually)** | CRM, email marketing, monthly e-newsletter, agent website without IDX listings, mobile app |
+| IXACT Contact *(typical plan)* | $55 USD | **$561 USD ($46.75 USD/month, billed annually)** | CRM, email marketing, monthly e-newsletter, agent website without IDX listings, mobile app |
 | Broker Program | — | **Custom quote** | Branded version for brokerages with a custom implementation plan; price on request |
 
 | Add-on | Monthly | One-time |
 | --- | --- | --- |
-| IDX Broker Core (listings on the agent website) | $50 | — |
-| IDX setup | — | $69 |
-| Website domain registration | $2 | — |
-| Social Stream (automated social media posts) | $20 | — |
-| Custom texting number (includes 100 credits a month) | $5 | — |
-| Extra texting credits | — | $15 for 500 |
-| Extra mass emails | — | $10 for 1,000 |
+| IDX Broker Core (listings on the agent website) | $50 USD | — |
+| IDX setup | — | $69 USD |
+| Website domain registration | $2 USD | — |
+| Social Stream (automated social media posts) | $20 USD | — |
+| Custom texting number (includes 100 credits a month) | $5 USD | — |
+| Extra texting credits | — | $15 USD for 500 |
+| Extra mass emails | — | $10 USD for 1,000 |
 
-The typical first-year cost is also $561. The CRM has no setup, onboarding, training, or support fees; the only one-time fee on the price list is the IDX setup charge, which applies only to agents who add listings to their website.
+The typical first-year cost is also $561 USD. The CRM has no setup, onboarding, training, or support fees; the only one-time fee on the price list is the IDX setup charge, which applies only to agents who add listings to their website.
 
-This review compares single-user prices. An agent who adds an assistant pays $28.90 more per month with annual billing ($346.80 a year) or $34 more per month with monthly billing, bringing the pair to $907.80 a year with annual billing. A team of 10 on the Teams version, consisting of one team leader and nine team members, costs $3,682.20 a year billed annually or $4,332 billed monthly; brokerages can request Broker Program pricing instead.
+This review compares single-user prices. An agent who adds an assistant pays $28.90 USD more per month with annual billing ($346.80 USD/year) or $34 USD more per month with monthly billing, bringing the pair to $907.80 USD/year with annual billing. A team of 10 on the Teams version, consisting of one team leader and nine team members, costs $3,682.20 USD/year billed annually or $4,332 USD billed monthly; brokerages can request Broker Program pricing instead.
 
-> **How we calculated the price:** IXACT Contact offers a single plan for individual agents, so it is the standard plan. We sourced prices from the vendor's [pricing](https://www.ixactcontact.com/real-estate-crm-pricing/) and [sign-up pages](https://signup.ixactcontact.com/); the annual price is 12 × $46.75. Monthly billing has no contract and can be canceled at any time, while the annual option is paid up front and isn't refunded if canceled. With no first-year charges beyond the plan, the typical first-year cost equals the annual price: **$561**.
+> **How we calculated the price:** IXACT Contact offers a single plan for individual agents, so it is the standard plan. We sourced prices from the vendor's [pricing](https://www.ixactcontact.com/real-estate-crm-pricing/) and [sign-up pages](https://signup.ixactcontact.com/); the annual price is 12 × $46.75 USD. Monthly billing has no contract and can be canceled at any time, while the annual option is paid up front and isn't refunded if canceled. With no first-year charges beyond the plan, the typical first-year cost equals the annual price: **$561 USD**.
 
 ## Reviews
 
@@ -438,7 +438,7 @@ The shift in tone follows the 2021 sale to Elm Street Technology: reviews from 2
 > - −1: Bug reports that go unanswered (websites, listings, and listing feeds left broken for weeks)
 > - −1: 20% or more of the reviews in the ratings table are one or two stars (47 of 183, or 25.7%)
 >
-> 7 + 1 − 3 = **5**.
+> 7 + 1 − 3 = **5**
 
 ### Positive
 
@@ -456,16 +456,16 @@ Problems that require staff to fix tend to linger. Reviewers describe agent webs
 
 **Score: 7.5/10**
 
-IXACT Contact's typical plan, IXACT Contact, costs $561 per year, and its normalized feature score is 7.0, so each feature point costs about $80. The price sits in the lower-middle range of the real estate CRM market, while the feature set is broader than most at that price, especially for keeping in touch with past clients, which keeps the cost per point low.
+IXACT Contact's typical plan, IXACT Contact, costs $561 USD/year, and its normalized feature score is 7.0, so each feature point costs about $80 USD. The price sits in the lower-middle range of the real estate CRM market, while the feature set is broader than most at that price, especially for keeping in touch with past clients, which keeps the cost per point low.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $561 a year
+> - Typical plan: $561 USD/year
 > - Feature score: 7.017
-> - Cost per point: $561 ÷ 7.017 = $79.95
+> - Cost per point: $561 USD ÷ 7.017 = $79.95 USD
 > - Value formula: 17 − 5 × log₁₀(79.95) = 7.49
 >
-> 7.49 rounds to **7.5**.
+> 7.49 rounds to **7.5**
 
 Value 7.5 against reviews 5: good value, poor reviews.
 
@@ -491,7 +491,7 @@ Agents who buy a web address through the website add-on should also review the d
 > - −1: The vendor can end an account for any reason and retain prepaid fees
 > - −2: Disputes are governed by the laws and courts of Ontario, Canada, rather than the United States
 >
-> 7 + 1.5 − 3.5 = **5**.
+> 7 + 1.5 − 3.5 = **5**
 
 ## Support
 
@@ -510,7 +510,7 @@ Training is limited to setup assistance for individual agents; we found no one-o
 > - +1: Onboarding is included at no extra cost on every plan
 > - +1: Free help importing data
 >
-> 7 + 2 = **9**.
+> 7 + 2 = **9**
 
 ## Governance
 
@@ -526,7 +526,7 @@ IXACT Contact is an established product from a parent that has just launched a c
 
 IXACT Contact Solutions Inc. was founded in Toronto in 2007 and operates as a division of Morris Marketing Group, a real estate marketing firm. In July 2021, Elm Street Technology of Frisco, Texas, backed by the private equity firm Aquiline Capital Partners, acquired both companies ([Aquiline](https://aquiline.com/news/elm-street-technology-acquires-canadian-technology-and-marketing-services/)). At the time, Allan Goldstein ran Morris Marketing and IXACT. Elm Street's [leadership page](https://elmstreet.com/leadership) lists Keith Beeman as chief executive, but IXACT's website lists no one in charge, and PitchBook lists about 20 employees.
 
-Elm Street retired its earlier CRM, Elevate, and an [IDX Broker guide](https://support.idxbroker.com/hc/en-us/articles/37077679691803-Transitioning-from-Elevate-CRM-to-IXACT-Contact-IDX-Broker-Feature-Comparison-Guide) published in May 2025 moved Elevate customers to IXACT Contact. That consolidation has now been reversed. On November 2, 2026, Elm Street [announced Grove](https://elmstreet.com/blog/grove-by-elm-street-technology), a real estate CRM for agents whose business comes from their sphere and referrals, sold under its own brand at [getgrove.com](https://getgrove.com/) and offered free until December 31, 2026, then at $60 a month. It is pitched to the same agent with the same promise of keep-in-touch marketing, so Elm Street now sells two CRMs that compete with each other. Its newest investment is going into Grove, and it is hard to tell whether IXACT will continue to get the same level of attention.
+Elm Street retired its earlier CRM, Elevate, and an [IDX Broker guide](https://support.idxbroker.com/hc/en-us/articles/37077679691803-Transitioning-from-Elevate-CRM-to-IXACT-Contact-IDX-Broker-Feature-Comparison-Guide) published in May 2025 moved Elevate customers to IXACT Contact. That consolidation has now been reversed. On November 2, 2026, Elm Street [announced Grove](https://elmstreet.com/blog/grove-by-elm-street-technology), a real estate CRM for agents whose business comes from their sphere and referrals, sold under its own brand at [getgrove.com](https://getgrove.com/) and offered free until December 31, 2026, then at $60 USD/month. It is pitched to the same agent with the same promise of keep-in-touch marketing, so Elm Street now sells two CRMs that compete with each other. Its newest investment is going into Grove, and it is hard to tell whether IXACT will continue to get the same level of attention.
 
 IXACT's own development has slowed. The blog shifted from dozens of product posts a year to marketing articles. The help guide dates from 2019, and the iPhone app is no longer in the App Store. The Android app was updated in August 2026, but the latest product announcement, from [August 2025](https://www.ixactcontact.com/blog/automated-marketing-campaigns-real-estate-15-plans/), is more than a year old.
 
@@ -556,7 +556,7 @@ One clause in the Terms of Service contradicts how the service actually works. S
 > - +0.5: It states that client data is private, never sold, and never shared (but says nothing about AI training)
 > - +1: It deletes the data on request or after an 18-month holding period
 >
-> 7 + 2.5 = **9.5**.
+> 7 + 2.5 = **9.5**
 
 ## Conclusion
 
@@ -570,16 +570,16 @@ Taken as a whole, IXACT is good value for the agents it was built for: a referra
 
 ## Alternatives
 
-- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A real estate CRM for new and individual agents, agents with an assistant, and offices, built around simplicity, low price, and included support. At $179 a year, it costs about a third as much as IXACT Contact and scores higher in every section, though it is not aimed at high-volume teams like IXACT.
-- **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM priced at $499 per year that covers nearly everything IXACT Contact does, from new agents to high-volume teams. It costs slightly less and scores higher across features, reviews, value, terms of service, support, and governance.
-- **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: A Zillow-owned CRM built for agents and high-volume teams who work a steady flow of new leads, priced at $696 per year on its typical plan. It scores better on terms of service, but its governance score is far lower because its privacy terms allow much broader use of client data.
-- **[Referral Maker CRM](referral-maker-crm.md)** *(our score: 6.4/10)*: Buffini & Company's CRM for agents who, like IXACT Contact's core customers, build their business on referrals, priced at $468 a year. It costs a little less and earns a slightly better review score, but its feature set is far thinner.
-- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A real estate CRM priced at $790 per year, aimed at agents with an assistant and high-volume teams, two of the groups IXACT Contact also serves. It costs more and scores lower on features and in reviews, but its terms of service are friendlier to the agent.
-- **[Grove](grove.md)** *(our score: 6.2/10)*: The new CRM from Elm Street Technology, IXACT Contact's parent company, launched in November 2026 for sphere and referral agents at $600 per year. It has well under half of IXACT's features and no reviews yet, so it is mainly worth watching as a sign of where the parent company is heading.
-- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A real estate platform from PLACE built for high-volume teams. Its typical plan costs $3,588 a year and includes a second user. It costs more than six times as much as IXACT Contact for fewer features, though it scores higher on support and privacy.
-- **[Real Geeks](real-geeks.md)** *(our score: 5.6/10)*: An agent-website and CRM platform owned by Fidelity National Financial and built for high-volume teams, priced at $3,990 per year. It scores better on reviews and support, but costs about seven times as much, and its privacy terms score far lower.
-- **[Top Producer](top-producer.md)** *(our score: 4.8/10)*: A long-established CRM in Constellation's real estate group, aimed at the same experienced solo agents, agents with an assistant, and high-volume teams as IXACT Contact. Its typical plan costs $2,148 a year, nearly four times as much, and it scores lower on reviews, value, and terms of service.
-- **[Market Leader](market-leader.md)** *(our score: 4.4/10)*: A real estate CRM owned by Constellation Software, which also owns Top Producer, aimed at agents with an assistant and high-volume teams, priced at $2,268 per year. It scores higher on governance but far lower on features, reviews, value, and terms of service.
+- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A real estate CRM for new and individual agents, agents with an assistant, and offices, built around simplicity, low price, and included support. At $179 USD/year, it costs about a third as much as IXACT Contact and scores higher in every section, though it is not aimed at high-volume teams like IXACT.
+- **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM priced at $499 USD/year that covers nearly everything IXACT Contact does, from new agents to high-volume teams. It costs slightly less and scores higher across features, reviews, value, terms of service, support, and governance.
+- **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: A Zillow-owned CRM built for agents and high-volume teams who work a steady flow of new leads, priced at $696 USD/year on its typical plan. It scores better on terms of service, but its governance score is far lower because its privacy terms allow much broader use of client data.
+- **[Referral Maker CRM](referral-maker-crm.md)** *(our score: 6.4/10)*: Buffini & Company's CRM for agents who, like IXACT Contact's core customers, build their business on referrals, priced at $468 USD/year. It costs a little less and earns a slightly better review score, but its feature set is far thinner.
+- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A real estate CRM priced at $790 USD/year, aimed at agents with an assistant and high-volume teams, two of the groups IXACT Contact also serves. It costs more and scores lower on features and in reviews, but its terms of service are friendlier to the agent.
+- **[Grove](grove.md)** *(our score: 6.2/10)*: The new CRM from Elm Street Technology, IXACT Contact's parent company, launched in November 2026 for sphere and referral agents at $600 USD/year. It has well under half of IXACT's features and no reviews yet, so it is mainly worth watching as a sign of where the parent company is heading.
+- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A real estate platform from PLACE built for high-volume teams. Its typical plan costs $3,588 USD/year and includes a second user. It costs more than six times as much as IXACT Contact for fewer features, though it scores higher on support and privacy.
+- **[Real Geeks](real-geeks.md)** *(our score: 5.6/10)*: An agent-website and CRM platform owned by Fidelity National Financial and built for high-volume teams, priced at $3,990 USD/year. It scores better on reviews and support, but costs about seven times as much, and its privacy terms score far lower.
+- **[Top Producer](top-producer.md)** *(our score: 4.8/10)*: A long-established CRM in Constellation's real estate group, aimed at the same experienced solo agents, agents with an assistant, and high-volume teams as IXACT Contact. Its typical plan costs $2,148 USD/year, nearly four times as much, and it scores lower on reviews, value, and terms of service.
+- **[Market Leader](market-leader.md)** *(our score: 4.4/10)*: A real estate CRM owned by Constellation Software, which also owns Top Producer, aimed at agents with an assistant and high-volume teams, priced at $2,268 USD/year. It scores higher on governance but far lower on features, reviews, value, and terms of service.
 
 ## Timeline
 
@@ -608,7 +608,7 @@ Taken as a whole, IXACT is good value for the agents it was built for: a referra
 
 ### How much does IXACT Contact cost?
 
-IXACT Contact's typical plan costs $561 a year, less than the median of $1,044 a year across the 26 CRMs we scored. Add-ons such as IDX Broker Core (listings on the agent website), IDX setup and Website domain registration cost extra.
+IXACT Contact's typical plan costs $561 USD/year, less than the median of $1,044 USD/year across the 26 CRMs we scored. Add-ons such as IDX Broker Core (listings on the agent website), IDX setup and Website domain registration cost extra.
 
 ### Does IXACT Contact have a free trial?
 
@@ -636,7 +636,7 @@ Not that we could find.
 
 ### Can you text clients from IXACT Contact?
 
-Yes. Two-way texting with each contact from a $5/month texting number.
+Yes. Two-way texting with each contact from a $5 USD/month texting number.
 
 ### Can I import my contacts into IXACT Contact?
 

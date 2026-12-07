@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # RealtyJuggler vs Top Producer
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/realtyjuggler-vs-top-producer)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/realtyjuggler-vs-top-producer)*
 
 **RealtyJuggler** scores 9.8 to 4.8 and wins 6 of the 6 categories.
 
@@ -59,10 +59,10 @@ At its price, Top Producer is below average in value, and familiarity determines
 
 |  | RealtyJuggler | Top Producer |
 | --- | --- | --- |
-| Typical plan | **RealtyJuggler $179/yr** ✓ | Pro $2,148/yr |
-| Cost per feature point | **$20.58** ✓ | $373.16 |
-| All plans | RealtyJuggler: $179/yr *(typical)* | Pro: $2,148/yr *(typical)*<br>Pro + Leads: $5,748/yr<br>Pro + Farming: $7,188/yr<br>Pro Teams 5: $4,788/yr<br>Pro Teams 10: $8,388/yr<br>Pro Teams 25: $14,388/yr |
-| Add-ons | None listed | Top Producer Website ($35 per user)<br>FiveStreet lead routing ($25 per user)<br>Onboarding: Standard ($99)<br>Onboarding: Concierge ($299)<br>Onboarding: Team Concierge ($499) |
+| Typical plan | **RealtyJuggler $179 USD/year** ✓ | Pro $2,148 USD/year |
+| Cost per feature point | **$20.58 USD** ✓ | $373.16 USD |
+| All plans | RealtyJuggler: $179 USD/year *(typical)* | Pro: $2,148 USD/year *(typical)*<br>Pro + Leads: $5,748 USD/year<br>Pro + Farming: $7,188 USD/year<br>Pro Teams 5: $4,788 USD/year<br>Pro Teams 10: $8,388 USD/year<br>Pro Teams 25: $14,388 USD/year |
+| Add-ons | None listed | Top Producer Website ($35 USD per user)<br>FiveStreet lead routing ($25 USD per user)<br>Onboarding: Standard ($99 USD)<br>Onboarding: Concierge ($299 USD)<br>Onboarding: Team Concierge ($499 USD) |
 
 ## Free trial
 
@@ -364,7 +364,7 @@ RealtyJuggler scores higher overall: 9.8 to 4.8 out of 10. It wins on features, 
 
 ### Which is cheaper, RealtyJuggler or Top Producer?
 
-RealtyJuggler: its typical plan costs $179 a year, against $2,148 for Top Producer (Pro).
+RealtyJuggler: its typical plan costs $179 USD/year, against $2,148 USD for Top Producer (Pro).
 
 ### Which has more features, RealtyJuggler or Top Producer?
 

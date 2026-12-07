@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # Market Leader Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/market-leader)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/market-leader)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | Market Leader Group Inc., part of Constellation Real Estate Group, a division of Constellation Software (TSX: CSU) |
 | Location | Bellevue, Washington, United States |
 | Website | [marketleader.com](https://www.marketleader.com/) |
-| Price | $2,268 per year (Market Leader Professional) |
+| Price | $2,268 USD/year (Market Leader Professional) |
 | Final Score | **4.4/10** (#24 of 26 CRMs) |
 | Best For | Agent with an assistant, high-volume team |
 | Type | Built for real estate |
@@ -62,7 +62,7 @@ Its main selling point is that one company provides both the leads and the tools
 
 - A pattern of slow, unresponsive support (43 reviewers against 13 praising support) *(Reviews)*
 - No free trial *(Terms of Service)*
-- Poor value: about $529 a year per feature point *(Value)*
+- Poor value: about $529 USD/year per feature point *(Value)*
 - Salespeople overpromising and underdelivering (58 reviewers across ten sites, none saying the opposite) *(Reviews)*
 - Persistent billing problems and difficulty canceling (70 reviewers) *(Reviews)*
 - Bug reports left unanswered or unfixed (47 reviewers, none reporting fixes) *(Reviews)*
@@ -73,7 +73,7 @@ Its main selling point is that one company provides both the leads and the tools
 | --- | ---: | --- |
 | [Features](#features) | 4.3/10 | Strong at capturing and marketing to the leads the company sells, but thin on transaction work and on keeping up with a sphere of past clients. |
 | [Reviews](#reviews) | 1/10 | Reviewers across nearly every site describe poor leads, oversold promises, hard cancellations and slow support, and more than three-quarters of ratings are one or two stars. |
-| [Value](#value) | 3.4/10 | About $2,268 a year buys a mid-range feature set, so each feature point is expensive. |
+| [Value](#value) | 3.4/10 | About $2,268 USD/year buys a mid-range feature set, so each feature point is expensive. |
 | [Terms of Service](#terms-of-service) | 1/10 | No trial, an unpublished price and term, more than a month’s notice to cancel and a company right to end the agreement without cause. |
 | [Support](#support) | 8.5/10 | Phone support, onboarding calls and free import help are offered, though reviewers often report slow responses. |
 | [Governance](#governance) | 8.3/10 | A long-established company with a stable owner whose agreements treat it as a processor of the agent’s data and promise deletion at the end, though it can take back purchased leads after a breach. |
@@ -91,7 +91,7 @@ Category scores: Features 4.3 · Reviews 1 · Value 3.4 · Terms of Service 1 ·
 > - Governance: 8.3
 > - Total: 26.5
 >
-> 26.5 ÷ 6 = 4.42, rounded to **4.4**.
+> 26.5 ÷ 6 = 4.42, rounded to **4.4**
 
 ## Fit
 
@@ -367,31 +367,31 @@ Many rows are blank because Market Leader’s help center does not document them
 > - Niche group: 2.5 (up to 7)
 > - Total: 51 of 119 points
 >
-> 51 ÷ 119 × 10 = **4.3**.
+> 51 ÷ 119 × 10 = **4.3**
 
 ## Price
 
-Market Leader does not publish prices for its main plans; buyers are asked to call or book a consultation. Independent reviews list Market Leader Professional, the single-agent plan, at $189 per month ($2,268 per year). The vendor does publish the Teams plan at $329 per month for up to 10 users. Leads are sold separately and are the highest cost for most customers.
+Market Leader does not publish prices for its main plans; buyers are asked to call or book a consultation. Independent reviews list Market Leader Professional, the single-agent plan, at $189 USD/month ($2,268 USD/year). The vendor does publish the Teams plan at $329 USD/month for up to 10 users. Leads are sold separately and are the highest cost for most customers.
 
-**Typical price: $2,268 per year** (Market Leader Professional, one of 3 plans) · $189 a month
+**Typical price: $2,268 USD/year** (Market Leader Professional, one of 3 plans) · $189 USD/month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| Market Leader Professional *(typical plan)* | $189 | **$2,268** | Single agent: CRM, IDX website, marketing center and app; price reported by third parties, includes a $20 data fee |
-| Market Leader Teams | $329 | **$3,948** | Up to 10 users sharing one contact database and marketing library |
+| Market Leader Professional *(typical plan)* | $189 USD | **$2,268 USD** | Single agent: CRM, IDX website, marketing center and app; price reported by third parties, includes a $20 USD data fee |
+| Market Leader Teams | $329 USD | **$3,948 USD** | Up to 10 users sharing one contact database and marketing library |
 | Market Leader Business Suite | — | **Custom quote** | For brokerages and larger teams; custom pricing, not published |
 
 | Add-on | Monthly | One-time |
 | --- | --- | --- |
-| Network Boost (social media leads) | $150 per 10 leads | — |
-| HouseValues and Leads Direct leads | $25 per lead | — |
+| Network Boost (social media leads) | $150 USD per 10 leads | — |
+| HouseValues and Leads Direct leads | $25 USD per lead | — |
 | Setup or activation fee | — | — |
 
-The typical first-year cost is $2,268, the same as the annual price, because no onboarding, training, or support fees apply. The user agreement mentions non-refundable setup and activation fees but doesn't disclose their amount, so they aren't included; most customers also pay for leads.
+The typical first-year cost is $2,268 USD, the same as the annual price, because no onboarding, training, or support fees apply. The user agreement mentions non-refundable setup and activation fees but doesn't disclose their amount, so they aren't included; most customers also pay for leads.
 
-This review uses single-user pricing for its comparisons. Market Leader does not publish a price for adding a single assistant to Professional. Additional users come through the Teams plan, which covers a team of 10 for $329 a month or $3,948 a year.
+This review uses single-user pricing for its comparisons. Market Leader does not publish a price for adding a single assistant to Professional. Additional users come through the Teams plan, which covers a team of 10 for $329 USD/month or $3,948 USD/year.
 
-> **How we calculated the price:** Market Leader Professional is the vendor’s single-agent plan, so we selected it as the typical plan; Teams differs mainly in the number of users. The $189 monthly price comes from [The Close](https://theclose.com/market-leader-review/) and [HousingWire](https://www.housingwire.com/articles/market-leader-review/), and an October 2026 review by [AgentCRMHub](https://agentcrmhub.com/reviews/market-leader/) confirms that Professional is sold only by quote. [AgentAdvice](https://www.agentadvice.com/market-leader-review/) reports $139 a month plus per-lead charges, but its team figures contradict the vendor’s published Teams price, so the higher figure was used. Lead prices are minimums from The Close. Annual figures are calculated by multiplying monthly prices by 12. Prices are quoted monthly, but the [user agreement](https://www.marketleader.com/user-agreement/) makes payment obligations non-cancellable for the initial term, which reviewers report as six months.
+> **How we calculated the price:** Market Leader Professional is the vendor’s single-agent plan, so we selected it as the typical plan; Teams differs mainly in the number of users. The $189 USD monthly price comes from [The Close](https://theclose.com/market-leader-review/) and [HousingWire](https://www.housingwire.com/articles/market-leader-review/), and an October 2026 review by [AgentCRMHub](https://agentcrmhub.com/reviews/market-leader/) confirms that Professional is sold only by quote. [AgentAdvice](https://www.agentadvice.com/market-leader-review/) reports $139 USD/month plus per-lead charges, but its team figures contradict the vendor’s published Teams price, so the higher figure was used. Lead prices are minimums from The Close. Annual figures are calculated by multiplying monthly prices by 12. Prices are quoted monthly, but the [user agreement](https://www.marketleader.com/user-agreement/) makes payment obligations non-cancellable for the initial term, which reviewers report as six months.
 
 ## Reviews
 
@@ -434,7 +434,7 @@ The nature of the complaints has shifted over time. Reviews from 2016 to 2019 ma
 > - −1: 239 of the 305 ratings in the table (78%) are one or two stars
 > - −2: A pattern of slow, unresponsive support (43 reviewers against 13 praising support)
 >
-> 7 − 6 = **1**.
+> 7 − 6 = **1**
 
 ### Positive
 
@@ -452,16 +452,16 @@ Technical complaints are longstanding. App-store reviews, mostly from 2016 to 20
 
 **Score: 3.4/10**
 
-Market Leader’s typical plan, Market Leader Professional, costs $2,268 per year, and its normalized feature score is 4.3, so each feature point costs about $529. The price sits well above the middle of the real estate CRM market, while the feature set lands below the middle, leaving too little to offset the cost. The bill grows further for agents who buy the leads the product is designed around.
+Market Leader’s typical plan, Market Leader Professional, costs $2,268 USD/year, and its normalized feature score is 4.3, so each feature point costs about $529 USD. The price sits well above the middle of the real estate CRM market, while the feature set lands below the middle, leaving too little to offset the cost. The bill grows further for agents who buy the leads the product is designed around.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $2,268 a year
+> - Typical plan: $2,268 USD/year
 > - Feature score: 4.286
-> - Cost per point: $2,268 ÷ 4.286 = $529.20
+> - Cost per point: $2,268 USD ÷ 4.286 = $529.20 USD
 > - Value formula: 17 − 5 × log₁₀(529.20) = 3.38
 >
-> 3.38 rounds to **3.4**.
+> 3.38 rounds to **3.4**
 
 Value 3.4 against reviews 1: poor value and poor reviews.
 
@@ -471,7 +471,7 @@ Value 3.4 against reviews 1: poor value and poor reviews.
 
 Market Leader offers no free trial, the main plan’s price is not published, and the [user agreement](https://www.marketleader.com/user-agreement/) converts a monthly price into a fixed commitment: “payment obligations are non-cancellable, and Fees paid are non-refundable.” The only exit is a three-business-day window after signing, and only before the product is used.
 
-The agreement does not specify how long a customer must stay; the initial term is whatever the order form states. Reviewers consistently report six-month terms for the lead products, and the agreement’s own cancellation example uses six months. After the initial term, the account renews month to month, but leaving still requires more than a month’s notice: the customer must sign and return a cancellation form by the 25th day of the month before the last month to be billed, and many reviewers describe being billed another month after missing that date. Fees are fixed only for the initial term; the company may raise them before any renewal with 10 days’ notice, and two longtime customers report increases, one from $159 to $189 a month within about a year ([Trustpilot, Apr 2026](https://www.trustpilot.com/reviews/69cd694e2755494b385d5d2d)).
+The agreement does not specify how long a customer must stay; the initial term is whatever the order form states. Reviewers consistently report six-month terms for the lead products, and the agreement’s own cancellation example uses six months. After the initial term, the account renews month to month, but leaving still requires more than a month’s notice: the customer must sign and return a cancellation form by the 25th day of the month before the last month to be billed, and many reviewers describe being billed another month after missing that date. Fees are fixed only for the initial term; the company may raise them before any renewal with 10 days’ notice, and two longtime customers report increases, one from $159 to $189 USD/month within about a year ([Trustpilot, Apr 2026](https://www.trustpilot.com/reviews/69cd694e2755494b385d5d2d)).
 
 The obligations run mostly one way. A customer may leave early only if Market Leader defaults. If the company ends the agreement for the customer’s breach, including non-payment, the remaining fees for the term become due immediately. The company, by contrast, “may terminate this Agreement at any time, without cause” with 30 days’ notice, and the agreement provides no refund when it does. It also retains ownership of any website domain it provides, so an agent who leaves loses the address clients know unless the agent registered it.
 
@@ -487,7 +487,7 @@ The agreement allows Market Leader to change or decommission features at its dis
 > - −0.5: A recent price increase reported by two customers
 > - −0.5: Recent changes that removed features (the HomeIntel report and texting)
 >
-> 7 − 6.5 = 0.5, below the bottom of the scale, so **1**.
+> 7 − 6.5 = 0.5, below the bottom of the scale, so **1**
 
 ## Support
 
@@ -506,7 +506,7 @@ The written policies and the customer experience differ sharply, which is why th
 > - +1: Free help importing data
 > - −1: One-on-one training or coaching is not available
 >
-> 7 + 2.5 − 1 = **8.5**.
+> 7 + 2.5 − 1 = **8.5**
 
 ## Governance
 
@@ -520,7 +520,7 @@ Market Leader’s governance score is the average of its company score and its p
 
 Market Leader is a long-established business with a clear owner, a published address and phone numbers, and a steady record of product updates.
 
-Founded in 1999 as HouseValues and based in Bellevue, Washington, Market Leader was acquired by Trulia in 2013, passed to Zillow when Zillow acquired Trulia, and sold to the Perseus division of Constellation Software in 2015 for $23 million ([HousingWire](https://www.housingwire.com/articles/34984-zillow-sells-market-leader-for-massive-loss/)). It now sits within Constellation Real Estate Group, which unified its brands under the Constellation1 name in December 2024 ([Constellation1](https://www.constellation1.com/news/)); its president, Brant Morwald, signs Market Leader’s product announcements. The same group owns Top Producer and Zurple, two competing CRMs, along with IDX and lead-data brands ([HousingWire](https://www.housingwire.com/articles/constellation-real-estate-group-adds-four-new-executives/)).
+Founded in 1999 as HouseValues and based in Bellevue, Washington, Market Leader was acquired by Trulia in 2013, passed to Zillow when Zillow acquired Trulia, and sold to the Perseus division of Constellation Software in 2015 for $23 million USD ([HousingWire](https://www.housingwire.com/articles/34984-zillow-sells-market-leader-for-massive-loss/)). It now sits within Constellation Real Estate Group, which unified its brands under the Constellation1 name in December 2024 ([Constellation1](https://www.constellation1.com/news/)); its president, Brant Morwald, signs Market Leader’s product announcements. The same group owns Top Producer and Zurple, two competing CRMs, along with IDX and lead-data brands ([HousingWire](https://www.housingwire.com/articles/constellation-real-estate-group-adds-four-new-executives/)).
 
 The product is still being improved. Market Leader announced the largest upgrade in HouseValues’ history in May 2026, including monthly equity reports for homeowners and more leads with validated phone numbers ([Market Leader](https://www.marketleader.com/blog/the-next-evolution-of-housevalues-real-homeowner-intel-right-moment-outreach/)). The help center continues to receive new articles, and the mobile app was updated in October 2026 ([Google Play](https://play.google.com/store/apps/details?id=com.marketleader.crm&hl=en_US&gl=US)). However, investment flows mainly into the lead products rather than the CRM. In August 2026, the group also began offering HouseValues leads inside Top Producer, its sister CRM ([Constellation1](https://www.constellation1.com/press-releases/constellation1-brings-housevalues-seller-leads-to-top-producer/)), as part of a plan to bring its seller leads across the whole portfolio. As a result, the lead product that once set Market Leader apart is no longer reserved for it. The company holds an A− rating from the Better Business Bureau but is not accredited, and its BBB, Google Business Profile, and Yelp pages are dominated by the complaints described in the Reviews section.
 
@@ -532,7 +532,7 @@ The product is still being improved. Market Leader announced the largest upgrade
 > - +0.5: A domain registered in 1997
 > - −1: The parent group also sells competing CRMs (Top Producer and Zurple)
 >
-> 7 + 2 − 1 = **8**.
+> 7 + 2 − 1 = **8**
 
 ### Privacy Policy
 
@@ -559,7 +559,7 @@ The data processing agreement also states that Market Leader becomes a third par
 > - +0.5: It states that the agent’s data belongs to the agent and is not sold
 > - +1: It commits to deleting the agent’s data when the account ends
 >
-> 7 + 2.5 − 1 = **8.5**.
+> 7 + 2.5 − 1 = **8.5**
 
 ## Conclusion
 
@@ -573,16 +573,16 @@ As a value proposition, Market Leader falls short. It can make sense for a team 
 
 ## Alternatives
 
-- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A low-cost real estate CRM from a small, privately owned company, sold as a single $179 annual plan that includes onboarding, training, and phone support. It scores far higher than Market Leader on reviews, value, and contract terms. It is aimed at new and solo agents and at offices that grow through past clients rather than purchased leads, not at high-volume teams.
-- **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM run by its founder, a former Realtor, priced at $499 per year with free phone support, onboarding, and one-on-one training. It serves agents with assistants and teams at a fraction of Market Leader’s cost and with much stronger reviews. Unlike Market Leader, it also suits new and solo agents.
-- **[IXACT Contact](ixact-contact.md)** *(our score: 6.7/10)*: A real estate CRM from Elm Street Technology built around staying in touch with past clients, priced at $561 a year. It costs a quarter of Market Leader’s price, scores higher on value and privacy, and suits solo agents who build their business through referrals rather than paid leads.
-- **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: Zillow’s lead-management CRM, priced at $696 per year, offers a free trial and integrates with hundreds of lead sources and tools. It handles incoming leads at a fraction of Market Leader’s price, with better reviews and contract terms, but its privacy terms score at the bottom of the scale.
-- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A workflow-focused real estate CRM led by its founder, priced at $790 per year with a 14-day free trial. It costs about a third of Market Leader’s price and scores much higher on value, contract terms, and privacy, though it offers no phone support and its reviews are weak.
-- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A real estate platform founded by Ben Kinney and now part of PLACE, priced at $3,588 per year for its solo plan. It scores better than Market Leader in reviews and earns top marks for support and privacy, but it costs more, offers no free trial, and is geared more toward larger teams and brokerages than to an agent working with one assistant.
-- **[Real Geeks](real-geeks.md)** *(our score: 5.6/10)*: An IDX website and CRM platform owned by Fidelity National Financial, priced at $3,990 per year with two users included. Like Market Leader, it focuses on capturing website leads and scores far better on reviews and support, but its privacy terms score at the bottom of the scale, and its contract terms are also weak.
-- **[Lofty](lofty.md)** *(our score: 5.1/10)*: An all-in-one real estate platform, formerly known as Chime, that combines a CRM, IDX websites, and automation for $3,588 per year, with two users included. It offers a much broader feature set than Market Leader, but its reviews are poor, its contract terms score low, and it offers no free trial.
-- **[Top Producer](top-producer.md)** *(our score: 4.8/10)*: A long-running real estate CRM that is Market Leader’s sister product under Constellation1, priced at $2,148 per year. Since August 2026, it has also delivered HouseValues seller leads. It scores higher than Market Leader on features and reviews but lower on support, with no phone line. Unlike Market Leader, it also suits experienced solo agents.
-- **[CINC](cinc.md)** *(our score: 4.3/10)*: A lead-generation platform owned by Fidelity National Financial that pairs a CRM and IDX websites with paid advertising, priced at $11,988 per year for its solo plan before ad spend. It most closely matches Market Leader’s model and ranks highest in support, but it costs about five times as much, and its privacy and contract terms rank at the bottom of the scale.
+- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A low-cost real estate CRM from a small, privately owned company, sold as a single $179 USD annual plan that includes onboarding, training, and phone support. It scores far higher than Market Leader on reviews, value, and contract terms. It is aimed at new and solo agents and at offices that grow through past clients rather than purchased leads, not at high-volume teams.
+- **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM run by its founder, a former Realtor, priced at $499 USD/year with free phone support, onboarding, and one-on-one training. It serves agents with assistants and teams at a fraction of Market Leader’s cost and with much stronger reviews. Unlike Market Leader, it also suits new and solo agents.
+- **[IXACT Contact](ixact-contact.md)** *(our score: 6.7/10)*: A real estate CRM from Elm Street Technology built around staying in touch with past clients, priced at $561 USD/year. It costs a quarter of Market Leader’s price, scores higher on value and privacy, and suits solo agents who build their business through referrals rather than paid leads.
+- **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: Zillow’s lead-management CRM, priced at $696 USD/year, offers a free trial and integrates with hundreds of lead sources and tools. It handles incoming leads at a fraction of Market Leader’s price, with better reviews and contract terms, but its privacy terms score at the bottom of the scale.
+- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A workflow-focused real estate CRM led by its founder, priced at $790 USD/year with a 14-day free trial. It costs about a third of Market Leader’s price and scores much higher on value, contract terms, and privacy, though it offers no phone support and its reviews are weak.
+- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A real estate platform founded by Ben Kinney and now part of PLACE, priced at $3,588 USD/year for its solo plan. It scores better than Market Leader in reviews and earns top marks for support and privacy, but it costs more, offers no free trial, and is geared more toward larger teams and brokerages than to an agent working with one assistant.
+- **[Real Geeks](real-geeks.md)** *(our score: 5.6/10)*: An IDX website and CRM platform owned by Fidelity National Financial, priced at $3,990 USD/year with two users included. Like Market Leader, it focuses on capturing website leads and scores far better on reviews and support, but its privacy terms score at the bottom of the scale, and its contract terms are also weak.
+- **[Lofty](lofty.md)** *(our score: 5.1/10)*: An all-in-one real estate platform, formerly known as Chime, that combines a CRM, IDX websites, and automation for $3,588 USD/year, with two users included. It offers a much broader feature set than Market Leader, but its reviews are poor, its contract terms score low, and it offers no free trial.
+- **[Top Producer](top-producer.md)** *(our score: 4.8/10)*: A long-running real estate CRM that is Market Leader’s sister product under Constellation1, priced at $2,148 USD/year. Since August 2026, it has also delivered HouseValues seller leads. It scores higher than Market Leader on features and reviews but lower on support, with no phone line. Unlike Market Leader, it also suits experienced solo agents.
+- **[CINC](cinc.md)** *(our score: 4.3/10)*: A lead-generation platform owned by Fidelity National Financial that pairs a CRM and IDX websites with paid advertising, priced at $11,988 USD/year for its solo plan before ad spend. It most closely matches Market Leader’s model and ranks highest in support, but it costs about five times as much, and its privacy and contract terms rank at the bottom of the scale.
 
 ## Timeline
 
@@ -598,12 +598,19 @@ As a value proposition, Market Leader falls short. It can make sense for a team 
 - [Market Leader vs RealtyJuggler](../comparisons/market-leader-vs-realtyjuggler.md)
 - [Market Leader vs Wise Agent](../comparisons/market-leader-vs-wise-agent.md)
 - [Market Leader vs IXACT Contact](../comparisons/ixact-contact-vs-market-leader.md)
+- [Market Leader vs Follow Up Boss](../comparisons/follow-up-boss-vs-market-leader.md)
+- [Market Leader vs Realvolve](../comparisons/market-leader-vs-realvolve.md)
+- [Market Leader vs Brivity](../comparisons/brivity-vs-market-leader.md)
+- [Market Leader vs Real Geeks](../comparisons/market-leader-vs-real-geeks.md)
+- [Market Leader vs Lofty](../comparisons/lofty-vs-market-leader.md)
+- [Market Leader vs Top Producer](../comparisons/market-leader-vs-top-producer.md)
+- [Market Leader vs CINC](../comparisons/cinc-vs-market-leader.md)
 
 ## Frequently asked questions
 
 ### How much does Market Leader cost?
 
-Market Leader's typical plan, Market Leader Professional, costs $2,268 a year, more than the median of $1,044 a year across the 26 CRMs we scored. Its plans run from $2,268 a year (Market Leader Professional) to $3,948 a year (Market Leader Teams). Add-ons such as Network Boost (social media leads), HouseValues and Leads Direct leads and Setup or activation fee cost extra.
+Market Leader's typical plan, Market Leader Professional, costs $2,268 USD/year, more than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $2,268 USD/year (Market Leader Professional) to $3,948 USD/year (Market Leader Teams). Add-ons such as Network Boost (social media leads), HouseValues and Leads Direct leads and Setup or activation fee cost extra.
 
 ### Does Market Leader have a free trial?
 

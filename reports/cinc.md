@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # CINC Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/cinc)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/cinc)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | Commissions, Inc. (HBN Media, Inc. d/b/a Commissions, Inc.), a subsidiary of Fidelity National Financial (NYSE: FNF) |
 | Location | Atlanta, Georgia, United States |
 | Website | [cincpro.com](https://www.cincpro.com) |
-| Price | $11,988 per year (Solo) |
+| Price | $11,988 USD/year (Solo) |
 | Final Score | **4.3/10** (#25 of 26 CRMs) |
 | Best For | High-volume team |
 | Type | Built for real estate |
@@ -64,7 +64,7 @@ CINC's pitch is that it delivers new business and the means to convert it in one
 - Sharing end-customer data with affiliates and business partners (the Privacy Policy's partners and Prime RE, LLC) *(Privacy Policy)*
 - Using that data to promote partners' products and to refer home buyers to brokers and lenders *(Privacy Policy)*
 - Agents have no way to opt out of that sharing *(Privacy Policy)*
-- Poor value: about $2,053 a year per feature point *(Value)*
+- Poor value: about $2,053 USD/year per feature point *(Value)*
 - Salespeople overpromising *(Reviews)*
 
 ## Overall Score
@@ -73,7 +73,7 @@ CINC's pitch is that it delivers new business and the means to convert it in one
 | --- | ---: | --- |
 | [Features](#features) | 5.8/10 | Strong lead capture, scoring, texting and team controls, but little for printed mail, transaction detail, client-relationship content or calculators. |
 | [Reviews](#reviews) | 4/10 | Support and lead flow earn praise, but almost a quarter of ratings are one or two stars, and sales promises, contract exits and unfixed app bugs draw repeated complaints. |
-| [Value](#value) | 1/10 | About $12,000 a year for a single agent, before advertising, puts each feature point above $2,000. |
+| [Value](#value) | 1/10 | About $12,000 USD/year for a single agent, before advertising, puts each feature point above $2,000 USD. |
 | [Terms of Service](#terms-of-service) | 1/10 | No trial, quote-only pricing, a year-long first term and one-sided termination rights hold the score at the floor. |
 | [Support](#support) | 10/10 | Phone support, account-manager coaching, import help and a large help library are all included. |
 | [Governance](#governance) | 4/10 | A long-established, A+ rated company owned by a title insurer, whose terms let affiliates and business partners reach agents' lead data with no way for agents to opt out. |
@@ -91,7 +91,7 @@ Category scores: Features 5.8 · Reviews 4 · Value 1 · Terms of Service 1 · S
 > - Governance: 4
 > - Total: 25.8
 >
-> 25.8 ÷ 6 = **4.3**.
+> 25.8 ÷ 6 = **4.3**
 
 ## Fit
 
@@ -364,7 +364,7 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 
 Several tools that require more than one user start on Ramp, CINC's smallest team plan: shared calendars, task assignment, advanced lead routing, claim pools for unworked leads, a shared template library, and the Zapier connection. Other half credits are partial versions: a single secondary contact rather than full household records, reminders that cannot repeat, Gmail-only email sync, record access that follows lead assignment rather than per-record sharing, and Spanish content limited to holiday campaigns. Birthdays and anniversaries can be tracked only by adding custom fields, which the help center explains but which earns no credit.
 
-Several of CINC's most promoted tools cost extra and do not earn Niche credit. CINC AI, the assistant that texts new leads, starts at $200 a month, and the three-line dialer is $75 a month. Only calls placed through that dialer are transcribed and summarized by the AI note-taker ([help center](https://help.cincpro.com/s/article/Call-Transcript-and-Summary)). The AI Brand Accelerator, a second website filled with AI-written local pages, is also sold separately ([help center](https://help.cincpro.com/s/article/AI-Brand-Accelerator-Product-Hub)), as are the advertising campaigns that bring in leads.
+Several of CINC's most promoted tools cost extra and do not earn Niche credit. CINC AI, the assistant that texts new leads, starts at $200 USD/month, and the three-line dialer is $75 USD/month. Only calls placed through that dialer are transcribed and summarized by the AI note-taker ([help center](https://help.cincpro.com/s/article/Call-Transcript-and-Summary)). The AI Brand Accelerator, a second website filled with AI-written local pages, is also sold separately ([help center](https://help.cincpro.com/s/article/AI-Brand-Accelerator-Product-Hub)), as are the advertising campaigns that bring in leads.
 
 What sets CINC apart is the lead-qualification layer included with every plan: phone verification that flags leads whose numbers do not check out, behavior scores that surface the leads browsing most, automated home-value and market reports, and a hosted IDX site with landing pages for sellers. A team that buys leads gets more help distinguishing real prospects from casual browsers than most CRMs offer.
 
@@ -375,36 +375,36 @@ What sets CINC apart is the lead-qualification layer included with every plan: p
 > - Niche group: 6 (up to 7)
 > - Total: 69.5 of 119 points
 >
-> 69.5 ÷ 119 × 10 = **5.8**.
+> 69.5 ÷ 119 × 10 = **5.8**
 
 ## Price
 
 CINC does not publish plan prices. Its [pricing page](https://www.cincpro.com/pricing) lists Solo, Ramp, Pro, and Select behind a "Request Pricing" button and only lists prices for the AI and dialer add-ons, so the plan prices below are based on recent third-party reports. Solo, the single-user plan, is the typical plan.
 
-The subscription is only part of what a CINC client pays. In practice, CINC is a digital marketing agency with its own CRM: clients pay it to run Google and Facebook advertising that drives buyers and sellers to the website it builds for them, and the CRM captures, routes, and nurtures that traffic. The [Terms & Conditions](https://www.cincpro.com/terms-conditions) bill an advertising fee "comprised of ad spend and management fee" each month alongside the platform fees, and [TechRadar](https://www.techradar.com/reviews/cinc-crm) reports a mandatory minimum ad spend of about $500 a month. CINC does not publish its management fee, and clients who depend on the platform for their pipeline spend well above the minimum, so advertising is usually the largest and most variable part of the cost; [Luxury Presence](https://www.luxurypresence.com/blogs/cinc-pricing/) estimates a solo agent's realistic monthly outlay at $1,800 to $3,500 or more once advertising and add-ons are included.
+The subscription is only part of what a CINC client pays. In practice, CINC is a digital marketing agency with its own CRM: clients pay it to run Google and Facebook advertising that drives buyers and sellers to the website it builds for them, and the CRM captures, routes, and nurtures that traffic. The [Terms & Conditions](https://www.cincpro.com/terms-conditions) bill an advertising fee "comprised of ad spend and management fee" each month alongside the platform fees, and [TechRadar](https://www.techradar.com/reviews/cinc-crm) reports a mandatory minimum ad spend of about $500 USD/month. CINC does not publish its management fee, and clients who depend on the platform for their pipeline spend well above the minimum, so advertising is usually the largest and most variable part of the cost; [Luxury Presence](https://www.luxurypresence.com/blogs/cinc-pricing/) estimates a solo agent's realistic monthly outlay at $1,800 to $3,500 USD or more once advertising and add-ons are included.
 
-**Typical price: $11,988 per year** (Solo, one of 4 plans) · $999 a month
+**Typical price: $11,988 USD/year** (Solo, one of 4 plans) · $999 USD/month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| Solo *(typical plan)* | $999 | **$11,988** | 1 user |
-| Ramp | $1,299 | **$15,588** | Up to 4 users |
-| Pro | $1,500 | **$18,000** | Up to 49 users |
+| Solo *(typical plan)* | $999 USD | **$11,988 USD** | 1 user |
+| Ramp | $1,299 USD | **$15,588 USD** | Up to 4 users |
+| Pro | $1,500 USD | **$18,000 USD** | Up to 49 users |
 | Select | — | **Custom quote** | 50+ users; custom quote |
 
 | Add-on | Monthly | One-time |
 | --- | --- | --- |
-| Advertising (minimum ad spend) | $500 | — |
+| Advertising (minimum ad spend) | $500 USD | — |
 | Ad management fee | — | — |
-| CINC AI | $200 | — |
-| Dialer (3 lines) | $75 | — |
-| Set-up fee | — | $1,000 |
+| CINC AI | $200 USD | — |
+| Dialer (3 lines) | $75 USD | — |
+| Set-up fee | — | $1,000 USD |
 
-A typical first year on Solo costs about $12,988: twelve months at $999 plus a setup fee of at least $1,000. That figure covers the software alone. Adding the minimum advertising budget of $500 per month brings the first year to at least $18,988 before CINC's management fee. A team buying leads at the volume CINC is designed for will spend considerably more.
+A typical first year on Solo costs about $12,988 USD: twelve months at $999 USD plus a setup fee of at least $1,000 USD. That figure covers the software alone. Adding the minimum advertising budget of $500 USD/month brings the first year to at least $18,988 USD before CINC's management fee. A team buying leads at the volume CINC is designed for will spend considerably more.
 
-This review uses single-user pricing for its calculations and comparisons. Solo allows one user, so adding an assistant requires moving to Ramp, about $300 more per month, or $15,588 a year. A team of 10 needs the Pro plan, reported at about $1,500 per month, or $18,000 a year, before any per-seat charges, which CINC does not publish. For a team of 10, that works out to about $1,800 per agent per year, compared with nearly $12,000 for a single agent on Solo.
+This review uses single-user pricing for its calculations and comparisons. Solo allows one user, so adding an assistant requires moving to Ramp, about $300 USD more per month, or $15,588 USD/year. A team of 10 needs the Pro plan, reported at about $1,500 USD/month, or $18,000 USD/year, before any per-seat charges, which CINC does not publish. For a team of 10, that works out to about $1,800 USD per agent per year, compared with nearly $12,000 USD for a single agent on Solo.
 
-> **How we calculated the price:** CINC tags Pro as "Most Popular," but its plans differ mainly by the number of users, so the one-user Solo plan was selected as typical. CINC publishes no plan prices, so Solo's $999 per month comes from TechRadar (July 2026), a solo agent's quote on [Reddit](https://www.reddit.com/r/RealEstateTechnology/comments/1lxfk4l/thinking_of_signing_up_for_cinc_anyone_here_using/) (July 2025), and [GetApp](https://www.getapp.com/customer-management-software/a/cinc-1/). [HousingWire](https://www.housingwire.com/articles/best-real-estate-crm/) and [The Close](https://theclose.com/cinc-review/) still quote $899, and [AgentCRMHub](https://agentcrmhub.com/reviews/cinc/) confirmed in October 2026 that every plan is quote-only. Ramp comes from [AgentAdvice](https://www.agentadvice.com/cinc-review/), and Pro from [Hooquest](https://hooquest.com/platform/commissions-inc/). Annual figures are monthly prices multiplied by 12. The Terms confirm a nonrefundable set-up fee but publish no amount, so the minimum of a reported $1,000–$5,000 range ([CostBench](https://costbench.com/software/real-estate-crm/cinc/hidden-costs/)) was used. The minimum ad spend comes from TechRadar and Luxury Presence; it includes add-ons but is excluded from the typical first-year cost, which covers the software, set-up, training, and support. Prices are quoted monthly, but each client signs an order form with an initial term, and leaving early still obligates the client to pay for the rest of that term.
+> **How we calculated the price:** CINC tags Pro as "Most Popular," but its plans differ mainly by the number of users, so the one-user Solo plan was selected as typical. CINC publishes no plan prices, so Solo's $999 USD/month comes from TechRadar (July 2026), a solo agent's quote on [Reddit](https://www.reddit.com/r/RealEstateTechnology/comments/1lxfk4l/thinking_of_signing_up_for_cinc_anyone_here_using/) (July 2025), and [GetApp](https://www.getapp.com/customer-management-software/a/cinc-1/). [HousingWire](https://www.housingwire.com/articles/best-real-estate-crm/) and [The Close](https://theclose.com/cinc-review/) still quote $899 USD, and [AgentCRMHub](https://agentcrmhub.com/reviews/cinc/) confirmed in October 2026 that every plan is quote-only. Ramp comes from [AgentAdvice](https://www.agentadvice.com/cinc-review/), and Pro from [Hooquest](https://hooquest.com/platform/commissions-inc/). Annual figures are monthly prices multiplied by 12. The Terms confirm a nonrefundable set-up fee but publish no amount, so the minimum of a reported $1,000–$5,000 USD range ([CostBench](https://costbench.com/software/real-estate-crm/cinc/hidden-costs/)) was used. The minimum ad spend comes from TechRadar and Luxury Presence; it includes add-ons but is excluded from the typical first-year cost, which covers the software, set-up, training, and support. Prices are quoted monthly, but each client signs an order form with an initial term, and leaving early still obligates the client to pay for the rest of that term.
 
 ## Reviews
 
@@ -443,7 +443,7 @@ Ratings have climbed over time. Reviews from 2023 and earlier, mostly on the app
 > - −1: Bug reports that go unfixed, each supported by reviewers on more than one site
 > - −1: We also, because 61 of the 259 reviews in the ratings table (23.6%) are one or two stars
 >
-> 7 + 1 − 4 = **4**.
+> 7 + 1 − 4 = **4**
 
 ### Positive
 
@@ -455,7 +455,7 @@ Agents also value the steady flow of leads, the automatic follow-up that keeps t
 
 The most common complaint is lead quality. Reviewers across all rated sites describe fake phone numbers, unregistered users, and casual browsers. A Coldwell Banker broker wrote that "The vast majority of the contacts generated contained completely false information (fake phone numbers and emails)" ([Capterra, Jun 2026](https://www.capterra.com/p/152829/CINC/reviews/)), and a Trustpilot reviewer who had paid for the service called it money thrown away.
 
-Several reviewers say the sales pitch did not match what they received, and that leaving was difficult once they realized the discrepancy. One agent reported that "actual lead volume came in 27.3% below what I'd been promised" ([Google Business Profile, Sep 2026](https://www.google.com/maps/place/?q=place_id:ChIJ1W3mZnMR9YgRAjGY5Sxfpj8)), and another said a salesperson "stated I could cancel my contract by paying $1000" before CINC required the full year ([BBB, May 2025](https://www.bbb.org/us/ga/atlanta/profile/customer-relationship-management/cinc-0443-27595166/customer-reviews)). BBB complaints repeat a pattern of refused early exits and charges that continued even after clients asked to leave.
+Several reviewers say the sales pitch did not match what they received, and that leaving was difficult once they realized the discrepancy. One agent reported that "actual lead volume came in 27.3% below what I'd been promised" ([Google Business Profile, Sep 2026](https://www.google.com/maps/place/?q=place_id:ChIJ1W3mZnMR9YgRAjGY5Sxfpj8)), and another said a salesperson "stated I could cancel my contract by paying $1000 USD" before CINC required the full year ([BBB, May 2025](https://www.bbb.org/us/ga/atlanta/profile/customer-relationship-management/cinc-0443-27595166/customer-reviews)). BBB complaints repeat a pattern of refused early exits and charges that continued even after clients asked to leave.
 
 Reviewers consider the mobile apps the weakest part of the product. App Store and Google Play reviews cite freezing and missing notifications. The need to reinstall, and recent ones say the problems persist: "lots of problems that are easily fixed, but they won't fix them" ([Google Play, May 2026](https://play.google.com/store/apps/details?id=com.commissionsinc.cincagent)), and "even when I reported issues 6+ months ago they said 'we're aware & working on it'" ([App Store, Mar 2026](https://apps.apple.com/us/app/cinc-agent/id587498044)).
 
@@ -463,16 +463,16 @@ Reviewers consider the mobile apps the weakest part of the product. App Store an
 
 **Score: 1/10**
 
-CINC's typical plan, Solo, costs $11,988 per year, and its normalized feature score is 5.8, so each feature point costs about $2,053. For a single agent, an agent with an assistant, or a small team, that price is hard to justify: the feature set is solid for working online leads but thin elsewhere, and the subscription is priced like a marketing service, with the advertising budget on top. The economics change with headcount: on the Pro plan, the cost per seat falls to $75 or less per month once a team passes 20 users, which is where CINC starts to make financial sense.
+CINC's typical plan, Solo, costs $11,988 USD/year, and its normalized feature score is 5.8, so each feature point costs about $2,053 USD. For a single agent, an agent with an assistant, or a small team, that price is hard to justify: the feature set is solid for working online leads but thin elsewhere, and the subscription is priced like a marketing service, with the advertising budget on top. The economics change with headcount: on the Pro plan, the cost per seat falls to $75 USD or less per month once a team passes 20 users, which is where CINC starts to make financial sense.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $11,988 a year
+> - Typical plan: $11,988 USD/year
 > - Feature score: 5.840
-> - Cost per point: $11,988 ÷ 5.840 = $2,052.62
+> - Cost per point: $11,988 USD ÷ 5.840 = $2,052.62 USD
 > - Value formula: 17 − 5 × log₁₀(2,052.62) = 0.44
 >
-> 0.44 is below the bottom of the scale, so **1**.
+> 0.44 is below the bottom of the scale, so **1**
 
 Value 1 against reviews 4: poor value and poor reviews.
 
@@ -497,7 +497,7 @@ Reviews show how these terms play out. Clients on BBB and Capterra report asking
 > - −1: CINC can end an account at its sole discretion and keep prepaid fees
 > - −1: An initial term of 12 months
 >
-> 7 − 6 = **1**.
+> 7 − 6 = **1**
 
 ## Support
 
@@ -518,7 +518,7 @@ The perfect support score sits alongside a low reviews score, and the two measur
 > - +0.5: Email deliverability help
 > - +1: Free help importing data
 >
-> 7 + 3.5 = 10.5, above the top of the scale, so **10**.
+> 7 + 3.5 = 10.5, above the top of the scale, so **10**
 
 ## Governance
 
@@ -546,7 +546,7 @@ Otherwise, the company appears stable and active. It holds an A+ rating as a [BB
 > - −1: Conflicts of interest (FNF is a title insurer, and the affiliate Prime RE, LLC is a real estate brokerage)
 > - −0.5: The physical address appears only in the legal documents
 >
-> 7 + 2.5 − 2.5 = **7**.
+> 7 + 2.5 − 2.5 = **7**
 
 ### Privacy Policy
 
@@ -581,7 +581,7 @@ Who owns the leads is equally unclear. Section 11(a) makes everything received f
 > - −0.5: Information CINC provides through the platform must be returned or destroyed when the agreement ends (half the rule, because the clause does not name leads)
 > - *When the service-provider clause conflicts with these rights, the reading less favorable to the agent was scored.*
 >
-> 7 − 7.5 = −0.5, below the bottom of the scale, so **1**.
+> 7 − 7.5 = −0.5, below the bottom of the scale, so **1**
 
 ## Conclusion
 
@@ -597,16 +597,16 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 ## Alternatives
 
-- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A low-cost real estate CRM for new agents, individual agents, agents with an assistant, and real estate offices, sold as a single plan at $179 per year, with top marks in reviews, contract terms, and privacy. It suits agents and offices that want to keep past clients and referral business organized without CINC's price, contract, or data-sharing terms, though it is not built for a team handling a large volume of purchased leads.
-- **[WiseAgent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM rated as well-suited for new agents, experienced solo agents, agents with an assistant, and high-volume teams, priced at $499 per year with free phone support and one-on-one training. It serves far more types of buyers than CINC for a small fraction of the price, with much stronger reviews and contract terms.
-- **[iXactContact](ixact-contact.md)** *(our score: 6.7/10)*: A real estate CRM focused on staying in touch with past clients and referral sources, best suited for experienced solo agents and agents with an assistant, priced at $561 per year. It is strong where CINC is weakest and offers far better privacy terms, though its owner also sells a competing CRM.
-- **[FollowUpBoss](follow-up-boss.md)** *(our score: 6.5/10)*: A lead-management CRM built for high-volume teams and agents, with an assistant, on a typical plan of $696 a year. It gives a team that buys or generates its own leads a far cheaper system for working them than CINC, though its privacy terms score as poorly as CINC's.
-- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A real estate CRM for agents with an assistant and high-volume teams, at $790 a year on its Professional plan. It costs a fraction of CINC and has much stronger privacy and contract terms, though reviewers rate it less favorably and support is by email and chat only.
-- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A real estate CRM aimed at high-volume teams, with a typical single-agent plan of $3,588 a year and a top privacy score. It serves the same team customer as CINC for about a third of the price, with far stronger protection for agents' data.
-- **[RealGeeks](real-geeks.md)** *(our score: 5.6/10)*: A lead-generation platform that builds agents' websites and pairs them with a CRM, aimed at high-volume teams at a typical price of $3,990 per year. It most closely matches CINC's model at about a third of the price, but it shares CINC's owner, Fidelity National Financial, and its privacy terms score just as low.
-- **[Lofty](lofty.md)** *(our score: 5.1/10)*: An all-in-one platform for high-volume teams, with a feature score of 8.6 and a typical plan priced at $3,588 per year. It covers much of what CINC does for far less money, but its contract terms score as low as CINC's.
-- **[TopProducer](top-producer.md)** *(our score: 4.8/10)*: A long-established real estate CRM for experienced solo agents, agents with an assistant, and high-volume teams, priced at $2,148 per year on its Pro plan. It costs a fraction of CINC and has stronger privacy terms, but like CINC, it requires a year-long first contract, with no free trial and no phone support.
-- **[MarketLeader](market-leader.md)** *(our score: 4.4/10)*: A lead-generation CRM for agents and high-volume teams, with an assistant, priced at a typical plan of $2,268 per year. It offers a more affordable entry into paid leads than CINC for a smaller operation, though its features are more limited and its contract terms are just as strict.
+- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A low-cost real estate CRM for new agents, individual agents, agents with an assistant, and real estate offices, sold as a single plan at $179 USD/year, with top marks in reviews, contract terms, and privacy. It suits agents and offices that want to keep past clients and referral business organized without CINC's price, contract, or data-sharing terms, though it is not built for a team handling a large volume of purchased leads.
+- **[WiseAgent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM rated as well-suited for new agents, experienced solo agents, agents with an assistant, and high-volume teams, priced at $499 USD/year with free phone support and one-on-one training. It serves far more types of buyers than CINC for a small fraction of the price, with much stronger reviews and contract terms.
+- **[iXactContact](ixact-contact.md)** *(our score: 6.7/10)*: A real estate CRM focused on staying in touch with past clients and referral sources, best suited for experienced solo agents and agents with an assistant, priced at $561 USD/year. It is strong where CINC is weakest and offers far better privacy terms, though its owner also sells a competing CRM.
+- **[FollowUpBoss](follow-up-boss.md)** *(our score: 6.5/10)*: A lead-management CRM built for high-volume teams and agents, with an assistant, on a typical plan of $696 USD/year. It gives a team that buys or generates its own leads a far cheaper system for working them than CINC, though its privacy terms score as poorly as CINC's.
+- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A real estate CRM for agents with an assistant and high-volume teams, at $790 USD/year on its Professional plan. It costs a fraction of CINC and has much stronger privacy and contract terms, though reviewers rate it less favorably and support is by email and chat only.
+- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A real estate CRM aimed at high-volume teams, with a typical single-agent plan of $3,588 USD/year and a top privacy score. It serves the same team customer as CINC for about a third of the price, with far stronger protection for agents' data.
+- **[RealGeeks](real-geeks.md)** *(our score: 5.6/10)*: A lead-generation platform that builds agents' websites and pairs them with a CRM, aimed at high-volume teams at a typical price of $3,990 USD/year. It most closely matches CINC's model at about a third of the price, but it shares CINC's owner, Fidelity National Financial, and its privacy terms score just as low.
+- **[Lofty](lofty.md)** *(our score: 5.1/10)*: An all-in-one platform for high-volume teams, with a feature score of 8.6 and a typical plan priced at $3,588 USD/year. It covers much of what CINC does for far less money, but its contract terms score as low as CINC's.
+- **[TopProducer](top-producer.md)** *(our score: 4.8/10)*: A long-established real estate CRM for experienced solo agents, agents with an assistant, and high-volume teams, priced at $2,148 USD/year on its Pro plan. It costs a fraction of CINC and has stronger privacy terms, but like CINC, it requires a year-long first contract, with no free trial and no phone support.
+- **[MarketLeader](market-leader.md)** *(our score: 4.4/10)*: A lead-generation CRM for agents and high-volume teams, with an assistant, priced at a typical plan of $2,268 USD/year. It offers a more affordable entry into paid leads than CINC for a smaller operation, though its features are more limited and its contract terms are just as strict.
 
 ## Timeline
 
@@ -623,12 +623,19 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 - [CINC vs RealtyJuggler](../comparisons/cinc-vs-realtyjuggler.md)
 - [CINC vs Wise Agent](../comparisons/cinc-vs-wise-agent.md)
 - [CINC vs IXACT Contact](../comparisons/cinc-vs-ixact-contact.md)
+- [CINC vs Follow Up Boss](../comparisons/cinc-vs-follow-up-boss.md)
+- [CINC vs Realvolve](../comparisons/cinc-vs-realvolve.md)
+- [CINC vs Brivity](../comparisons/brivity-vs-cinc.md)
+- [CINC vs Real Geeks](../comparisons/cinc-vs-real-geeks.md)
+- [CINC vs Lofty](../comparisons/cinc-vs-lofty.md)
+- [CINC vs Top Producer](../comparisons/cinc-vs-top-producer.md)
+- [CINC vs Market Leader](../comparisons/cinc-vs-market-leader.md)
 
 ## Frequently asked questions
 
 ### How much does CINC cost?
 
-CINC's typical plan, Solo, costs $11,988 a year, more than the median of $1,044 a year across the 26 CRMs we scored. Its plans run from $11,988 a year (Solo) to $18,000 a year (Pro). Add-ons such as Advertising (minimum ad spend), Ad management fee and CINC AI cost extra.
+CINC's typical plan, Solo, costs $11,988 USD/year, more than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $11,988 USD/year (Solo) to $18,000 USD/year (Pro). Add-ons such as Advertising (minimum ad spend), Ad management fee and CINC AI cost extra.
 
 ### Does CINC have a free trial?
 

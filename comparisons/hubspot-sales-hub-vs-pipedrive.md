@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # Pipedrive vs HubSpot Sales Hub
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/hubspot-sales-hub-vs-pipedrive)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/hubspot-sales-hub-vs-pipedrive)*
 
 **Pipedrive** scores 6.6 to 5.4 and wins 4 of the 6 categories; HubSpot Sales Hub wins features.
 
@@ -59,10 +59,10 @@ On value, it sits in the middle: the price is fair for the software, but an agen
 
 |  | Pipedrive | HubSpot Sales Hub |
 | --- | --- | --- |
-| Typical plan | **Growth $468/yr** ✓ | Sales Hub Professional $1,080/yr |
-| Cost per feature point | **$89.83** ✓ | $182.30 |
-| All plans | Lite: $168/yr<br>Growth: $468/yr *(typical)*<br>Premium: $708/yr<br>Ultimate: $948/yr | Sales Hub Free: $0/yr<br>Sales Hub Starter: $84/yr<br>Sales Hub Professional: $1,080/yr *(typical)*<br>Sales Hub Enterprise: $1,800/yr |
-| Add-ons | LeadBooster (web forms, chatbot, Prospector) ($32.50)<br>Smart Docs (documents and e-signatures) ($32.50)<br>Projects ($16)<br>Campaigns (email marketing) ($13.33)<br>Web Visitors ($41) | Professional Onboarding (required with Professional) ($1,500)<br>Enterprise Onboarding (required with Enterprise) ($3,500)<br>Additional Sales Seat (Professional) ($100 ($90 billed annually))<br>Core Seat (Professional, without full sales tools) ($50)<br>HubSpot Credits pack (1,000 credits) ($10)<br>Revenue Hub Professional seat (quotes) ($95)<br>Marketing Hub Professional (3 seats; needed for text messaging) ($890 ($800 billed annually)) |
+| Typical plan | **Growth $468 USD/year** ✓ | Sales Hub Professional $1,080 USD/year |
+| Cost per feature point | **$89.83 USD** ✓ | $182.30 USD |
+| All plans | Lite: $168 USD/year<br>Growth: $468 USD/year *(typical)*<br>Premium: $708 USD/year<br>Ultimate: $948 USD/year | Sales Hub Free: $0 USD/year<br>Sales Hub Starter: $84 USD/year<br>Sales Hub Professional: $1,080 USD/year *(typical)*<br>Sales Hub Enterprise: $1,800 USD/year |
+| Add-ons | LeadBooster (web forms, chatbot, Prospector) ($32.50 USD)<br>Smart Docs (documents and e-signatures) ($32.50 USD)<br>Projects ($16 USD)<br>Campaigns (email marketing) ($13.33 USD)<br>Web Visitors ($41 USD) | Professional Onboarding (required with Professional) ($1,500 USD)<br>Enterprise Onboarding (required with Enterprise) ($3,500 USD)<br>Additional Sales Seat (Professional) ($100 USD ($90 USD billed annually))<br>Core Seat (Professional, without full sales tools) ($50 USD)<br>HubSpot Credits pack (1,000 credits) ($10 USD)<br>Revenue Hub Professional seat (quotes) ($95 USD)<br>Marketing Hub Professional (3 seats; needed for text messaging) ($890 USD ($800 USD billed annually)) |
 
 ## Free trial
 
@@ -341,7 +341,7 @@ Pipedrive scores higher overall: 6.6 to 5.4 out of 10. It wins on reviews, value
 
 ### Which is cheaper, Pipedrive or HubSpot Sales Hub?
 
-Pipedrive: its typical plan (Growth) costs $468 a year, against $1,080 for HubSpot Sales Hub (Sales Hub Professional).
+Pipedrive: its typical plan (Growth) costs $468 USD/year, against $1,080 USD for HubSpot Sales Hub (Sales Hub Professional).
 
 ### Which has more features, Pipedrive or HubSpot Sales Hub?
 
@@ -356,6 +356,8 @@ Pipedrive has a 14-day free trial (no credit card needed); HubSpot Sales Hub has
 - [Pipedrive vs RealtyJuggler](pipedrive-vs-realtyjuggler.md)
 - [Pipedrive vs Wise Agent](pipedrive-vs-wise-agent.md)
 - [Pipedrive vs CloseCRM](closecrm-vs-pipedrive.md)
+- [Pipedrive vs Follow Up Boss](follow-up-boss-vs-pipedrive.md)
+- [Pipedrive vs Insightly](insightly-vs-pipedrive.md)
 - [Pipedrive vs Zoho CRM](pipedrive-vs-zoho-crm.md)
-- [HubSpot Sales Hub vs RealtyJuggler](hubspot-sales-hub-vs-realtyjuggler.md)
-- [HubSpot Sales Hub vs CloseCRM](closecrm-vs-hubspot-sales-hub.md)
+- [Pipedrive vs Realvolve](pipedrive-vs-realvolve.md)
+- [Pipedrive vs Lofty](lofty-vs-pipedrive.md)

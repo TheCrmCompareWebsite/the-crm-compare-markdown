@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # IXACT Contact vs RethinkCRM
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-rethinkcrm)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-rethinkcrm)*
 
 **IXACT Contact** scores 6.7 to 5.4 and wins 5 of the 6 categories; RethinkCRM wins reviews.
 
@@ -59,10 +59,10 @@ Judged on features for the price, Rethink is below average in value. It makes mo
 
 |  | IXACT Contact | RethinkCRM |
 | --- | --- | --- |
-| Typical plan | **IXACT Contact $561/yr** ✓ | Rethink $1,548/yr |
-| Cost per feature point | **$79.95** ✓ | $297.12 |
-| All plans | IXACT Contact: $561/yr *(typical)*<br>Broker Program: | Rethink: $1,548/yr<br>Rethink+: $3,588/yr |
-| Add-ons | IDX Broker Core (listings on the agent website) ($50)<br>IDX setup ($69)<br>Website domain registration ($2)<br>Social Stream (automated social media posts) ($20)<br>Custom texting number (includes 100 credits a month) ($5)<br>Extra texting credits ($15 for 500)<br>Extra mass emails ($10 for 1,000) | Additional user (Rethink) ($129)<br>Onboarding and data migration (—)<br>Platform maintenance (Not published)<br>Additional data storage (500 MB block) (Not published) |
+| Typical plan | **IXACT Contact $561 USD/year** ✓ | Rethink $1,548 USD/year |
+| Cost per feature point | **$79.95 USD** ✓ | $297.12 USD |
+| All plans | IXACT Contact: $561 USD/year *(typical)*<br>Broker Program: | Rethink: $1,548 USD/year<br>Rethink+: $3,588 USD/year |
+| Add-ons | IDX Broker Core (listings on the agent website) ($50 USD)<br>IDX setup ($69 USD)<br>Website domain registration ($2 USD)<br>Social Stream (automated social media posts) ($20 USD)<br>Custom texting number (includes 100 credits a month) ($5 USD)<br>Extra texting credits ($15 USD for 500)<br>Extra mass emails ($10 USD for 1,000) | Additional user (Rethink) ($129 USD)<br>Onboarding and data migration (—)<br>Platform maintenance (Not published)<br>Additional data storage (500 MB block) (Not published) |
 
 ## Free trial
 
@@ -348,7 +348,7 @@ IXACT Contact scores higher overall: 6.7 to 5.4 out of 10. It wins on features, 
 
 ### Which is cheaper, IXACT Contact or RethinkCRM?
 
-IXACT Contact: its typical plan costs $561 a year, against $1,548 for RethinkCRM (Rethink).
+IXACT Contact: its typical plan costs $561 USD/year, against $1,548 USD for RethinkCRM (Rethink).
 
 ### Which has more features, IXACT Contact or RethinkCRM?
 

@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # RealtyJuggler vs RethinkCRM
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/realtyjuggler-vs-rethinkcrm)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/realtyjuggler-vs-rethinkcrm)*
 
 **RealtyJuggler** scores 9.8 to 5.4 and wins 6 of the 6 categories.
 
@@ -59,10 +59,10 @@ Judged on features for the price, Rethink is below average in value. It makes mo
 
 |  | RealtyJuggler | RethinkCRM |
 | --- | --- | --- |
-| Typical plan | **RealtyJuggler $179/yr** ✓ | Rethink $1,548/yr |
-| Cost per feature point | **$20.58** ✓ | $297.12 |
-| All plans | RealtyJuggler: $179/yr *(typical)* | Rethink: $1,548/yr<br>Rethink+: $3,588/yr |
-| Add-ons | None listed | Additional user (Rethink) ($129)<br>Onboarding and data migration (—)<br>Platform maintenance (Not published)<br>Additional data storage (500 MB block) (Not published) |
+| Typical plan | **RealtyJuggler $179 USD/year** ✓ | Rethink $1,548 USD/year |
+| Cost per feature point | **$20.58 USD** ✓ | $297.12 USD |
+| All plans | RealtyJuggler: $179 USD/year *(typical)* | Rethink: $1,548 USD/year<br>Rethink+: $3,588 USD/year |
+| Add-ons | None listed | Additional user (Rethink) ($129 USD)<br>Onboarding and data migration (—)<br>Platform maintenance (Not published)<br>Additional data storage (500 MB block) (Not published) |
 
 ## Free trial
 
@@ -369,7 +369,7 @@ RealtyJuggler scores higher overall: 9.8 to 5.4 out of 10. It wins on features, 
 
 ### Which is cheaper, RealtyJuggler or RethinkCRM?
 
-RealtyJuggler: its typical plan costs $179 a year, against $1,548 for RethinkCRM (Rethink).
+RealtyJuggler: its typical plan costs $179 USD/year, against $1,548 USD for RethinkCRM (Rethink).
 
 ### Which has more features, RealtyJuggler or RethinkCRM?
 

@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # Real Geeks vs PropertyBase Salesforce Edition
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/propertybase-salesforce-edition-vs-real-geeks)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/propertybase-salesforce-edition-vs-real-geeks)*
 
 **Real Geeks** scores 5.6 to 4.6 and wins 5 of the 6 categories; PropertyBase Salesforce Edition wins governance.
 
@@ -41,7 +41,7 @@ Its strengths are organizational: it follows a deal from first inquiry to closin
 
 Two red flags stand out. The product shows little public sign of development, while its owner is focusing its efforts on two other CRMs. That owner has also replaced most of its senior leadership this year, making the product's future harder to read. The customer evidence is also old, with no reviews on any site in the past two years, so buyers have no recent outside account of how the product performs today.
 
-At more than $10,000 per year for the smallest purchase, it is poor value for anyone who will not fill all ten seats. For a brokerage or franchise that will, the cost per agent is reasonable, and the platform earns a place on a shortlist, provided a product roadmap, support response times, and a plan for exporting the data are agreed in writing before signing.
+At more than $10,000 USD/year for the smallest purchase, it is poor value for anyone who will not fill all ten seats. For a brokerage or franchise that will, the cost per agent is reasonable, and the platform earns a place on a shortlist, provided a product roadmap, support response times, and a plan for exporting the data are agreed in writing before signing.
 
 [Read the full PropertyBase Salesforce Edition report](../reports/propertybase-salesforce-edition.md)
 
@@ -61,10 +61,10 @@ At more than $10,000 per year for the smallest purchase, it is poor value for an
 
 |  | Real Geeks | PropertyBase Salesforce Edition |
 | --- | --- | --- |
-| Typical plan | **Real Geeks Platform $3,990/yr** ✓ | Propertybase Salesforce Edition $10,680/yr |
-| Cost per feature point | **$637.33** ✓ | $1,717.46 |
-| All plans | Real Geeks Platform: $3,990/yr *(typical)* | Propertybase Salesforce Edition: $10,680/yr *(typical)* |
-| Add-ons | Platform setup fee ($500.00)<br>Additional user (3rd to 10th; $10 for 11th to 40th, less beyond) ($25.00 per user)<br>IDX feed (per MLS board, 1 to 3 boards) ($10.00 per board)<br>Social Lead Package (12-month term) ($299.00)<br>Search Lead Package (12-month term) ($599.00)<br>Seller Lead Package (12-month term) ($599.00)<br>Geek AI Text (included with any lead package) ($49.00)<br>Domain transfer ($50.00) | Additional user ($89 per month)<br>Implementation (professional services) ()<br>Premier onboarding () |
+| Typical plan | **Real Geeks Platform $3,990 USD/year** ✓ | Propertybase Salesforce Edition $10,680 USD/year |
+| Cost per feature point | **$637.33 USD** ✓ | $1,717.46 USD |
+| All plans | Real Geeks Platform: $3,990 USD/year *(typical)* | Propertybase Salesforce Edition: $10,680 USD/year *(typical)* |
+| Add-ons | Platform setup fee ($500.00 USD)<br>Additional user (3rd to 10th; $10 USD for 11th to 40th, less beyond) ($25.00 USD per user)<br>IDX feed (per MLS board, 1 to 3 boards) ($10.00 USD per board)<br>Social Lead Package (12-month term) ($299.00 USD)<br>Search Lead Package (12-month term) ($599.00 USD)<br>Seller Lead Package (12-month term) ($599.00 USD)<br>Geek AI Text (included with any lead package) ($49.00 USD)<br>Domain transfer ($50.00 USD) | Additional user ($89 USD/month)<br>Implementation (professional services) ()<br>Premier onboarding () |
 
 ## Free trial
 
@@ -366,7 +366,7 @@ Real Geeks scores higher overall: 5.6 to 4.6 out of 10. It wins on features, rev
 
 ### Which is cheaper, Real Geeks or PropertyBase Salesforce Edition?
 
-Real Geeks: its typical plan (Real Geeks Platform) costs $3,990 a year, against $10,680 for PropertyBase Salesforce Edition (Propertybase Salesforce Edition).
+Real Geeks: its typical plan (Real Geeks Platform) costs $3,990 USD/year, against $10,680 USD for PropertyBase Salesforce Edition (Propertybase Salesforce Edition).
 
 ### Which has more features, Real Geeks or PropertyBase Salesforce Edition?
 
@@ -385,5 +385,8 @@ Real Geeks is the better fit for agents with an assistant and high-volume teams;
 - [Real Geeks vs RealtyJuggler](real-geeks-vs-realtyjuggler.md)
 - [Real Geeks vs Wise Agent](real-geeks-vs-wise-agent.md)
 - [Real Geeks vs IXACT Contact](ixact-contact-vs-real-geeks.md)
-- [PropertyBase Salesforce Edition vs RealtyJuggler](propertybase-salesforce-edition-vs-realtyjuggler.md)
-- [PropertyBase Salesforce Edition vs Brivity](brivity-vs-propertybase-salesforce-edition.md)
+- [Real Geeks vs Follow Up Boss](follow-up-boss-vs-real-geeks.md)
+- [Real Geeks vs Realvolve](real-geeks-vs-realvolve.md)
+- [Real Geeks vs Zoho CRM](real-geeks-vs-zoho-crm.md)
+- [Real Geeks vs Brivity](brivity-vs-real-geeks.md)
+- [Real Geeks vs HubSpot Sales Hub](hubspot-sales-hub-vs-real-geeks.md)

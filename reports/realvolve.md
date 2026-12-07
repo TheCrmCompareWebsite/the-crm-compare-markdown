@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # Realvolve Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/realvolve)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/realvolve)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | Realvolve, Inc. |
 | Location | Greenwood Village, Colorado, United States |
 | Website | [realvolve.com](https://www.realvolve.com/) |
-| Price | $790 per year (Professional, billed annually) |
+| Price | $790 USD/year (Professional, billed annually) |
 | Final Score | **6.3/10** (#10 of 26 CRMs) |
 | Best For | Agent with an assistant; high-volume team |
 | Type | Built for real estate |
@@ -73,7 +73,7 @@ Its appeal is control. Rather than handing an agent a fixed routine, Realvolve l
 | --- | ---: | --- |
 | [Features](#features) | 6.3/10 | Deep automation for relationship and transaction work, with gaps in lead handling, printed mail and mobile use. |
 | [Reviews](#reviews) | 3/10 | Long-time users praise the automation, but more than one review in five gives one or two stars, citing renewal charges, unresolved bugs and slow pages. |
-| [Value](#value) | 6.5/10 | A modest annual price for an above-average feature set works out to about $126 per feature point. |
+| [Value](#value) | 6.5/10 | A modest annual price for an above-average feature set works out to about $126 USD per feature point. |
 | [Terms of Service](#terms-of-service) | 8/10 | Published prices, a 14-day trial that can start without a credit card and monthly billing, offset by a disruptive move to new software and the right to close an account without cause or refund. |
 | [Support](#support) | 6/10 | Help comes only in writing, the terms withhold support until an account is paid, and setup and coaching cost extra. |
 | [Governance](#governance) | 7.8/10 | A founder-led company with a long history and an F grade from the BBB, paired with clear promises that an agent's contact lists stay the agent's and are never sold or shared. |
@@ -91,7 +91,7 @@ Category scores: Features 6.3 · Reviews 3 · Value 6.5 · Terms of Service 8 ·
 > - Governance: 7.8
 > - Total: 37.6
 >
-> 37.6 ÷ 6 = 6.27, rounded to **6.3**.
+> 37.6 ÷ 6 = 6.27, rounded to **6.3**
 
 ## Fit
 
@@ -368,33 +368,33 @@ Lead intake is the clearest gap for agents who buy leads. Realvolve documents re
 > - Niche group: 2.5 (up to 7)
 > - Total: 74.5 of 119 points
 >
-> 74.5 ÷ 119 × 10 = **6.3**.
+> 74.5 ÷ 119 × 10 = **6.3**
 
 ## Price
 
-Realvolve's typical plan is Professional, priced at $79 per month or $790 per year when billed annually. Since the company redesigned its [website](https://www.realvolve.com/), it lists both plans and its one-time Smart Launch setup fees on the home page. The cheaper Essential plan costs $49 per month or $490 per year but omits several of Professional's features.
+Realvolve's typical plan is Professional, priced at $79 USD/month or $790 USD/year when billed annually. Since the company redesigned its [website](https://www.realvolve.com/), it lists both plans and its one-time Smart Launch setup fees on the home page. The cheaper Essential plan costs $49 USD/month or $490 USD/year but omits several of Professional's features.
 
-**Typical price: $790 per year** (Professional, one of 2 plans) · $79 a month
+**Typical price: $790 USD/year** (Professional, one of 2 plans) · $79 USD/month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| Essential | $49 | **$490** | One user; fewer features than Professional; $99 Smart Launch fee |
-| Professional *(typical plan)* | $79 | **$790** | One user; all features; $199 Smart Launch fee; $948 a year if billed monthly |
+| Essential | $49 USD | **$490 USD** | One user; fewer features than Professional; $99 USD Smart Launch fee |
+| Professional *(typical plan)* | $79 USD | **$790 USD** | One user; all features; $199 USD Smart Launch fee; $948 USD/year if billed monthly |
 
 | Add-on | Monthly | One-time |
 | --- | --- | --- |
-| Smart Launch setup fee (Professional) | — | $199 |
-| Smart Launch setup fee (Essential) | — | $99 |
+| Smart Launch setup fee (Professional) | — | $199 USD |
+| Smart Launch setup fee (Essential) | — | $99 USD |
 | Hands-on coaching | — | — |
 | Additional user seat | — | — |
 | Additional workflow packages | — | — |
-| Extra text messages | $15 per 1,000 texts | — |
+| Extra text messages | $15 USD per 1,000 texts | — |
 
-The typical first-year cost is $989: $790 for a year of Professional plus the $199 Smart Launch setup fee. Realvolve also offers optional hands-on coaching, but it doesn't publish the price, so the first-year cost will be higher for an agent who wants one-on-one help.
+The typical first-year cost is $989 USD: $790 USD for a year of Professional plus the $199 USD Smart Launch setup fee. Realvolve also offers optional hands-on coaching, but it doesn't publish the price, so the first-year cost will be higher for an agent who wants one-on-one help.
 
 This review compares single-user pricing. Realvolve does not publish pricing for adding an assistant or equipping a team of 10: the home page asks buyers to contact its team about additional seats, and the teams page offers only a consultation form.
 
-> **How we calculated the price:** Realvolve sells two single-user plans. Every free-trial button on its site leads to Professional, the plan the vendor promotes. Essential is more than 30% cheaper, but it lacks well over five of the features scored here, so Professional was selected as typical. Prices come from the vendor's home page. The annual figure is the vendor's annual-billing price; billed monthly, the same plan costs $948 a year. No annual contract is required, since both plans can be paid month to month. The prices are lower than before: a year earlier, the vendor's [pricing page](https://web.archive.org/web/20251014235322/https://www.realvolve.com/pricing/) listed one plan at $99 per month, and [The Close](https://theclose.com/realvolve-review/) reported $94 and $99 plans. The typical annual price is **$790**.
+> **How we calculated the price:** Realvolve sells two single-user plans. Every free-trial button on its site leads to Professional, the plan the vendor promotes. Essential is more than 30% cheaper, but it lacks well over five of the features scored here, so Professional was selected as typical. Prices come from the vendor's home page. The annual figure is the vendor's annual-billing price; billed monthly, the same plan costs $948 USD/year. No annual contract is required, since both plans can be paid month to month. The prices are lower than before: a year earlier, the vendor's [pricing page](https://web.archive.org/web/20251014235322/https://www.realvolve.com/pricing/) listed one plan at $99 USD/month, and [The Close](https://theclose.com/realvolve-review/) reported $94 USD and $99 USD plans. The typical annual price is **$790 USD**.
 
 ## Reviews
 
@@ -429,7 +429,7 @@ Ratings have changed sharply over time. Of the 58 reviews written from 2016 thro
 > - −1: Bug reports go unresolved (12 reviews, against one report of a quick fix)
 > - −1: 28 of the 120 reviews in the ratings table (23%) give one or two stars
 >
-> 7 − 4 = **3**.
+> 7 − 4 = **3**
 
 ### Positive
 
@@ -447,16 +447,16 @@ Support itself draws mixed opinions. Many reviewers praise individual trainers a
 
 **Score: 6.5/10**
 
-Realvolve's typical plan, Professional, costs $790 per year, and its normalized feature score is 6.3, so each feature point costs about $126. The price sits toward the low end of the real estate CRM market, while the feature set is stronger than average, so buyers get good capability per dollar.
+Realvolve's typical plan, Professional, costs $790 USD/year, and its normalized feature score is 6.3, so each feature point costs about $126 USD. The price sits toward the low end of the real estate CRM market, while the feature set is stronger than average, so buyers get good capability per dollar.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $790 a year
+> - Typical plan: $790 USD/year
 > - Feature score: 6.261
-> - Cost per point: $790 ÷ 6.261 = $126.19
+> - Cost per point: $790 USD ÷ 6.261 = $126.19 USD
 > - Value formula: 17 − 5 × log₁₀(126.19) = 6.49
 >
-> 6.49 rounds to **6.5**.
+> 6.49 rounds to **6.5**
 
 Value 6.5 against reviews 3: good value, poor reviews.
 
@@ -482,7 +482,7 @@ The move to new software has been disruptive. Realvolve ran its old and rebuilt 
 > - −1: The vendor can close an account for any reason and retain prepaid fees
 > - −0.5: The move to the rebuilt software in 2025 and 2026 disrupted the product
 >
-> 7 + 2.5 − 1.5 = **8**.
+> 7 + 2.5 − 1.5 = **8**
 
 ## Support
 
@@ -502,7 +502,7 @@ Getting started now costs extra. The plan Realvolve sold in 2025 included import
 > - −1: The terms provide no support during the free trial
 > - +2: Onboarding (sold as a one-time setup fee), 1-on-1 coaching (an extra charge), email deliverability assistance, and help importing data (now part of the paid setup) (0.5 each)
 >
-> 7 + 2 − 3 = **6**.
+> 7 + 2 − 3 = **6**
 
 ## Governance
 
@@ -531,7 +531,7 @@ The BBB gives Realvolve an F because the company did not respond to three of the
 > - −0.5: Its only address appears in the Terms rather than on the website
 > - −1: A BBB grade of F
 >
-> 7 + 1.5 − 2.5 = **6**.
+> 7 + 1.5 − 2.5 = **6**
 
 ### Privacy Policy
 
@@ -553,7 +553,7 @@ The documents omit any statement about how client data may be used to train or i
 > - +1: The Terms of Use state that Realvolve owns the application while the agent owns the data, so Realvolve holds that data only as a service provider
 > - +1: The Privacy Policy commits to removing data on request
 >
-> 7 + 2.5 = **9.5**.
+> 7 + 2.5 = **9.5**
 
 ## Conclusion
 
@@ -574,7 +574,7 @@ At a modest price for an above-average feature set, Realvolve is a good value fo
 - **[Referral Maker](referral-maker-crm.md)** *(our score: 6.4/10)*: A focused referral CRM that turns Buffini's Work by Referral method into an easy daily routine, with well-regarded support, month-to-month terms, and a lower price than Realvolve. It does far less beyond working an agent's sphere, and its members are being steered toward a successor product while the current apps go without updates.
 - **[Brivity](brivity.md)** *(our score: 6.2/10)*: A platform built by a team leader to run a high-volume team, with strong US-based support and a vendor-led setup. It costs several times as much as Realvolve for a single agent, offers no free trial, and its owners also run brokerage, title, and mortgage businesses.
 - **[Real Geeks](real-geeks.md)** *(our score: 5.6/10)*: A website-plus-CRM platform for high-volume teams handling fresh internet leads, with excellent support and onboarding. While Realvolve relies on outside services for new leads, Real Geeks provides the website and lead engine itself. It costs about five times as much, requires a six-month minimum, and lets teams share leads from its websites with partners such as lenders.
-- **[Lofty](lofty.md)** *(our score: 5.1/10)*: A broad all-in-one platform with agent websites and lead tools, designed for high-volume teams working a steady flow of fresh leads. It is far stronger than Realvolve at bringing in new leads, but it costs about $3,600 a year, has a one-sided contract with no trial, and renews automatically for a year.
+- **[Lofty](lofty.md)** *(our score: 5.1/10)*: A broad all-in-one platform with agent websites and lead tools, designed for high-volume teams working a steady flow of fresh leads. It is far stronger than Realvolve at bringing in new leads, but it costs about $3,600 USD/year, has a one-sided contract with no trial, and renews automatically for a year.
 - **[Top Producer](top-producer.md)** *(our score: 4.8/10)*: A long-established CRM for experienced agents and those with an assistant who work their sphere, available in both a newer and a classic version. It costs more than twice as much as Realvolve, offers no trial, and locks buyers into a non-refundable one-year term, making it easier to justify for agents who already know it.
 - **[Propertybase](propertybase-salesforce-edition.md)** *(our score: 4.6/10)*: A brokerage-scale real estate CRM built on Salesforce for offices and franchises rather than individual agents. It requires at least ten licenses, a yearlong term, and paid onboarding, and shows little sign of new development, so it serves a very different buyer than Realvolve.
 
@@ -592,12 +592,19 @@ At a modest price for an above-average feature set, Realvolve is a good value fo
 - [Realvolve vs RealtyJuggler](../comparisons/realtyjuggler-vs-realvolve.md)
 - [Realvolve vs Wise Agent](../comparisons/realvolve-vs-wise-agent.md)
 - [Realvolve vs IXACT Contact](../comparisons/ixact-contact-vs-realvolve.md)
+- [Realvolve vs Follow Up Boss](../comparisons/follow-up-boss-vs-realvolve.md)
+- [Realvolve vs Referral Maker CRM](../comparisons/realvolve-vs-referral-maker-crm.md)
+- [Realvolve vs Brivity](../comparisons/brivity-vs-realvolve.md)
+- [Realvolve vs Real Geeks](../comparisons/real-geeks-vs-realvolve.md)
+- [Realvolve vs Lofty](../comparisons/lofty-vs-realvolve.md)
+- [Realvolve vs Top Producer](../comparisons/realvolve-vs-top-producer.md)
+- [Realvolve vs PropertyBase Salesforce Edition](../comparisons/propertybase-salesforce-edition-vs-realvolve.md)
 
 ## Frequently asked questions
 
 ### How much does Realvolve cost?
 
-Realvolve's typical plan, Professional, costs $790 a year, less than the median of $1,044 a year across the 26 CRMs we scored. Its plans run from $490 a year (Essential) to $790 a year (Professional). Add-ons such as Smart Launch setup fee (Professional), Smart Launch setup fee (Essential) and Hands-on coaching cost extra.
+Realvolve's typical plan, Professional, costs $790 USD/year, less than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $490 USD/year (Essential) to $790 USD/year (Professional). Add-ons such as Smart Launch setup fee (Professional), Smart Launch setup fee (Essential) and Hands-on coaching cost extra.
 
 ### Does Realvolve have a free trial?
 

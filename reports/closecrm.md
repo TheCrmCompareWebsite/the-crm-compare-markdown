@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # CloseCRM Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/closecrm)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/closecrm)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | Elastic Inc, doing business as Close |
 | Location | Austin, Texas, United States |
 | Website | [close.com](https://www.close.com) |
-| Price | $1,188 per year (Growth, billed annually) |
+| Price | $1,188 USD/year (Growth, billed annually) |
 | Final Score | **6.9/10** (#4 of 26 CRMs) |
 | Best For | None: a generic sales CRM with no real estate tools |
 | Type | General business CRM |
@@ -73,7 +73,7 @@ Close's pitch is that salespeople should spend their day in conversations rather
 | --- | ---: | --- |
 | [Features](#features) | 4.7/10 | Strong calling, texting and email automation, but almost none of the real estate tools agents rely on, such as transactions, listings, content and calculators. |
 | [Reviews](#reviews) | 8/10 | Reviewers praise ease of use and quick, helpful support; the mobile apps draw a steady stream of unfixed calling-bug complaints. |
-| [Value](#value) | 5/10 | Growth's $1,188 a year buys a middling feature score, about $255 per feature point. |
+| [Value](#value) | 5/10 | Growth's $1,188 USD/year buys a middling feature score, about $255 USD per feature point. |
 | [Terms of Service](#terms-of-service) | 10/10 | A 14-day free trial with no credit card, published prices and monthly plans that can be canceled at any time. |
 | [Support](#support) | 5.5/10 | Email-only support from a team spread over three continents, partly offset by free data migration and paid onboarding and training. |
 | [Governance](#governance) | 8/10 | A founder-led company that clearly intends client data in the CRM to stay private, held back by selling a generic CRM and by contract wording that does not rule out marketing use. |
@@ -91,7 +91,7 @@ Category scores: Features 4.7 · Reviews 8 · Value 5 · Terms of Service 10 · 
 > - Governance: 8
 > - Total: 41.2
 >
-> 41.2 ÷ 6 = 6.87, rounded to **6.9**.
+> 41.2 ÷ 6 = 6.87, rounded to **6.9**
 
 ## Fit
 
@@ -350,7 +350,7 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 | AI assistant for the agent | ✓ 1 | Chloe Chat answers questions and takes actions, and Growth adds AI lead and email-thread summaries, email rewriting and suggested next steps. ([source](https://help.close.com/feature-guide/chloe/chat)) |
 | Lead Data Enrichment | ✓ 1 | Enrichment fills in contact and company fields from outside data, using included AI credits. ([source](https://help.close.com/feature-guide/enrichment)) |
 | Unlimited Contacts | ✓ 1 | Growth allows unlimited contacts and leads. ([source](https://www.close.com/pricing)) |
-| Multi-Office Management | ◐ 0.5 | Growth includes one extra linked organization for a separate office or division; more cost $50 a month each. ([source](https://help.close.com/account-management/secondary-organization)) |
+| Multi-Office Management | ◐ 0.5 | Growth includes one extra linked organization for a separate office or division; more cost $50 USD/month each. ([source](https://help.close.com/account-management/secondary-organization)) |
 | Automatic Inbound/Outbound Call Recording | ◐ 0.5 | Calls can be recorded automatically; Growth keeps recordings for 90 days. ([source](https://help.close.com/feature-guide/calling)) |
 | Public API and outbound event webhooks | ◐ 0.5 | Documented REST API with webhooks on every plan. ([source](https://developer.close.com/)) |
 | Native MCP API server access | ◐ 0.5 | Close runs its own MCP server for AI tools such as Claude and ChatGPT. ([source](https://help.close.com/integrations/close-mcp-server)) |
@@ -368,35 +368,35 @@ Many rows are left blank because Close's own documentation neither confirms nor 
 > - Niche group: 6 (up to 7)
 > - Total: 55.5 of 119 points
 >
-> 55.5 ÷ 119 × 10 = **4.7**.
+> 55.5 ÷ 119 × 10 = **4.7**
 
 ## Price
 
-Close publishes all four of its plans, each priced per user, with a discount for annual billing. The Growth plan is the typical plan for this review, priced at $1,188 per user per year with annual billing or $109 per month with monthly billing. Calling, texting, and AI use are billed separately by usage on every plan.
+Close publishes all four of its plans, each priced per user, with a discount for annual billing. The Growth plan is the typical plan for this review, priced at $1,188 USD per user per year with annual billing or $109 USD/month with monthly billing. Calling, texting, and AI use are billed separately by usage on every plan.
 
-**Typical price: $1,188 per year** (Growth, one of 4 plans) · $109 per user per month a month
+**Typical price: $1,188 USD/year** (Growth, one of 4 plans) · $109 USD per user per month a month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| Solo | $19 per month | **$108 per year ($9/month billed annually)** | One user and up to 10,000 leads; no workflows, bulk email or email scheduling. |
-| Essentials | $49 per user per month | **$420 per user per year ($35/month billed annually)** | Unlimited contacts and leads; no workflows, bulk email, power dialer or email scheduling. |
-| Growth *(typical plan)* | $109 per user per month | **$1,188 per user per year ($99/month billed annually)** | Adds workflows, the power dialer, bulk email and email scheduling, leaderboards and AI features. |
-| Scale | $149 per user per month | **$1,668 per user per year ($139/month billed annually)** | Adds custom roles, lead visibility rules, a predictive dialer, call coaching and custom objects. |
+| Solo | $19 USD/month | **$108 USD/year ($9 USD/month billed annually)** | One user and up to 10,000 leads; no workflows, bulk email or email scheduling. |
+| Essentials | $49 USD per user per month | **$420 USD per user per year ($35 USD/month billed annually)** | Unlimited contacts and leads; no workflows, bulk email, power dialer or email scheduling. |
+| Growth *(typical plan)* | $109 USD per user per month | **$1,188 USD per user per year ($99 USD/month billed annually)** | Adds workflows, the power dialer, bulk email and email scheduling, leaderboards and AI features. |
+| Scale | $149 USD per user per month | **$1,668 USD per user per year ($139 USD/month billed annually)** | Adds custom roles, lead visibility rules, a predictive dialer, call coaching and custom objects. |
 
 | Add-on | Monthly | One-time |
 | --- | --- | --- |
-| Call Assistant (call transcripts and summaries) | $50 per organization, plus $0.02 per transcribed minute | — |
-| Additional organization (one included with Growth and Scale) | $50 per organization | — |
-| AI credit packs | $20 and up | — |
-| Premium Support (priority email queue and screen-share sessions) | $750 per month minimum (15% of the monthly subscription) | — |
+| Call Assistant (call transcripts and summaries) | $50 USD per organization, plus $0.02 USD per transcribed minute | — |
+| Additional organization (one included with Growth and Scale) | $50 USD per organization | — |
+| AI credit packs | $20 USD and up | — |
+| Premium Support (priority email queue and screen-share sessions) | $750 USD/month minimum (15% of the monthly subscription) | — |
 | Onboarding and implementation | — | — |
 | Complex data migration (simple migrations are free) | — | — |
 
-The typical first-year cost is **$1,188**, the same as the annual price. Onboarding and implementation have no published price, and Close does not offer phone support, so nothing is added to the first-year figure.
+The typical first-year cost is **$1,188 USD**, the same as the annual price. Onboarding and implementation have no published price, and Close does not offer phone support, so nothing is added to the first-year figure.
 
-This review compares single-user pricing. Close bills each plan per user, so adding an assistant on Growth costs an additional $1,188 per year on annual billing, or $109 per month. A team of 10 on Growth pays $11,880 per year at list price on annual billing; Close says teams of 10 or more that commit to 12 months qualify for discounts, but it does not publish them.
+This review compares single-user pricing. Close bills each plan per user, so adding an assistant on Growth costs an additional $1,188 USD/year on annual billing, or $109 USD/month. A team of 10 on Growth pays $11,880 USD/year at list price on annual billing; Close says teams of 10 or more that commit to 12 months qualify for discounts, but it does not publish them.
 
-> **How we calculated the price:** Close labels Growth "Most popular." Essentials costs more than 30% less but lacks workflows, the power dialer, bulk email, email scheduling, and several other Growth features, so the cheaper-plan test does not apply. Growth is the typical plan. The annual price is the annual-billing rate of $99 per month, as listed on [Close's pricing page, times 12 months](https://www.close.com/pricing). Monthly plans can be canceled at any time, but annual plans are paid in advance, and cancellations or downgrades take effect only at the end of the term.
+> **How we calculated the price:** Close labels Growth "Most popular." Essentials costs more than 30% less but lacks workflows, the power dialer, bulk email, email scheduling, and several other Growth features, so the cheaper-plan test does not apply. Growth is the typical plan. The annual price is the annual-billing rate of $99 USD/month, as listed on [Close's pricing page, times 12 months](https://www.close.com/pricing). Monthly plans can be canceled at any time, but annual plans are paid in advance, and cancellations or downgrades take effect only at the end of the term.
 
 ## Reviews
 
@@ -434,7 +434,7 @@ Ratings on business review sites have stayed high for years, but recent star ave
 > - +1: Repeated praise for the product's ease of use
 > - −1: Bug reports remain unfixed: Android users have reported the same calling problems for more than a year
 >
-> 7 + 2 − 1 = **8**.
+> 7 + 2 − 1 = **8**
 
 ### Positive
 
@@ -452,16 +452,16 @@ Some reviewers find Close too narrow when they need more than outbound selling. 
 
 **Score: 5/10**
 
-Close's typical plan, Growth, costs $1,188 per year, and its normalized feature score is 4.7, so each feature point costs about $255. The price sits in the middle of the real estate CRM market, but the feature set, strong in calling and automation yet missing real estate tools, gives agents only middling value.
+Close's typical plan, Growth, costs $1,188 USD/year, and its normalized feature score is 4.7, so each feature point costs about $255 USD. The price sits in the middle of the real estate CRM market, but the feature set, strong in calling and automation yet missing real estate tools, gives agents only middling value.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $1,188 a year
+> - Typical plan: $1,188 USD/year
 > - Feature score: 4.664
-> - Cost per point: $1,188 ÷ 4.664 = $254.72
+> - Cost per point: $1,188 USD ÷ 4.664 = $254.72 USD
 > - Value formula: 17 − 5 × log₁₀(254.72) = 4.97
 >
-> 4.97 rounds to **5**.
+> 4.97 rounds to **5**
 
 Value 5 against reviews 8: well reviewed, poor value.
 
@@ -483,7 +483,7 @@ Disputes are subject to binding arbitration in San Francisco under California la
 > - +0.5: The shortest plan is monthly
 > - −0.5: Complex pricing (four plans: Solo, Essentials, Growth, and Scale)
 >
-> 7 + 3.5 − 0.5 = **10**.
+> 7 + 3.5 − 0.5 = **10**
 
 ## Support
 
@@ -504,7 +504,7 @@ For self-service, the help center offers more than 200 articles and an [onboardi
 > - +0.5: One-on-one training (also through Professional Services)
 > - +0.5: Help creating custom data importers, which costs extra
 >
-> 7 + 2.5 − 4 = **5.5**.
+> 7 + 2.5 − 4 = **5.5**
 
 ## Governance
 
@@ -529,7 +529,7 @@ Development is active. Close posts [product updates](https://close.com/changelog
 > - +0.5: Its domain being more than 10 years old
 > - −1: Close sells a generic CRM
 >
-> 7 + 1.5 − 1 = **7.5**.
+> 7 + 1.5 − 1 = **7.5**
 
 ### Privacy Policy
 
@@ -558,7 +558,7 @@ Section 6 of the Terms says that content "may be permanently deleted by Close up
 > - +1: Close commits to permanently deleting an organization's lead data after cancellation
 > - +0.5: Close states that CRM data is visible only to the agent's team, is not shared with third parties, and is not used to train its AI models
 >
-> 7 + 2.5 − 1 = **8.5**.
+> 7 + 2.5 − 1 = **8.5**
 
 ## Conclusion
 
@@ -572,16 +572,16 @@ For a sales team that lives on the phone, Close offers reasonable value. An agen
 
 ## Alternatives
 
-- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A broad real estate CRM sold as a single $179-per-year plan with phone support, onboarding, training, and data import included, plus customer-friendly terms. It covers the real estate work that Close leaves out for a small fraction of Close's price, though its dated look and limited lead automation make it a poor match for teams that rely on fresh leads.
-- **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM priced at a flat $499 per year, which a small team can share, with setup help, personal coaching, and round-the-clock phone support included in every membership. Where Close offers email-only support and no real estate tools, Wise Agent provides both, though its terms are less forgiving than Close's on trials, refunds, and account closure.
-- **[Pipedrive](pipedrive.md)** *(our score: 6.6/10)*: Another general-purpose sales CRM, quick to learn and effective at keeping deals moving, with a typical Growth plan priced at $468 per year. It costs well under half as much as Close and has stronger privacy terms, but it is just as generic, and reviewers report difficulty reaching a person when billing or cancellation goes wrong.
-- **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: An easy-to-learn real estate lead-conversion system with a typical plan at $696 a year, aimed primarily at high-volume teams and agents with an assistant. It suits the same fast, lead-driven selling style as Close while being built for real estate, but its owner, Zillow, may share, market to, and continue using contact data without an opt-out, a far greater privacy risk than Close's terms allow.
-- **[Insightly](insightly.md)** *(our score: 6.4/10)*: Another general-purpose CRM for small and mid-sized businesses, part of Unbounce since a 2024 merger, with a typical Professional plan priced at $588 per year and phone support on every plan. It costs about half as much as Close and has slightly stronger privacy terms, but it is just as generic, and reviewers on open review sites report slow support and billing issues.
-- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A real estate CRM for the meticulous agent who wants to design every relationship and deal process, priced at $790 per year for its Professional plan. It offers client and transaction workflows that Close lacks, at less than Close's typical plan price. Still, its support is also written-only, and reviewers report unreliable automation, renewal charges, and refused refunds.
-- **[Zoho CRM](zoho-crm.md)** *(our score: 6.3/10)*: A broad, adaptable general business CRM from a privately held company founded in 1996, priced at $276 per year for its Professional plan. It costs less than a quarter of Close's price and has a stronger privacy policy, but it is just as generic, requires more setup, and reviewers report slow support and charges after canceling.
-- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A platform built by a team leader to run a real estate team, with excellent US-based support, vendor-led setup, and strict client-data terms, priced at $3,588 per year for a solo agent. It fits high-volume teams far better than Close, but it costs about three times as much, offers no free trial, and is part of a group that also runs brokerage, title, and mortgage businesses.
-- **[HubSpot](hubspot-sales-hub.md)** *(our score: 5.4/10)*: A capable, easy-to-learn general sales platform whose typical Sales Hub Professional plan costs $1,080 a year, close to Close's price, plus a required $1,500 onboarding fee. It is no more built for real estate than Close, and it adds a one-year commitment that renews annually and support reviewers find hard to reach.
-- **[Lofty](lofty.md)** *(our score: 5.1/10)*: A very complete real estate-only platform best suited to high-volume teams, priced at $3,588 per year for one agent, with strong privacy terms. Its software covers far more of an agent's work than Close, but hidden prices, no trial, and hard-to-exit renewals make it much harder to try and to leave.
+- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A broad real estate CRM sold as a single $179 USD/year plan with phone support, onboarding, training, and data import included, plus customer-friendly terms. It covers the real estate work that Close leaves out for a small fraction of Close's price, though its dated look and limited lead automation make it a poor match for teams that rely on fresh leads.
+- **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM priced at a flat $499 USD/year, which a small team can share, with setup help, personal coaching, and round-the-clock phone support included in every membership. Where Close offers email-only support and no real estate tools, Wise Agent provides both, though its terms are less forgiving than Close's on trials, refunds, and account closure.
+- **[Pipedrive](pipedrive.md)** *(our score: 6.6/10)*: Another general-purpose sales CRM, quick to learn and effective at keeping deals moving, with a typical Growth plan priced at $468 USD/year. It costs well under half as much as Close and has stronger privacy terms, but it is just as generic, and reviewers report difficulty reaching a person when billing or cancellation goes wrong.
+- **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: An easy-to-learn real estate lead-conversion system with a typical plan at $696 USD/year, aimed primarily at high-volume teams and agents with an assistant. It suits the same fast, lead-driven selling style as Close while being built for real estate, but its owner, Zillow, may share, market to, and continue using contact data without an opt-out, a far greater privacy risk than Close's terms allow.
+- **[Insightly](insightly.md)** *(our score: 6.4/10)*: Another general-purpose CRM for small and mid-sized businesses, part of Unbounce since a 2024 merger, with a typical Professional plan priced at $588 USD/year and phone support on every plan. It costs about half as much as Close and has slightly stronger privacy terms, but it is just as generic, and reviewers on open review sites report slow support and billing issues.
+- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A real estate CRM for the meticulous agent who wants to design every relationship and deal process, priced at $790 USD/year for its Professional plan. It offers client and transaction workflows that Close lacks, at less than Close's typical plan price. Still, its support is also written-only, and reviewers report unreliable automation, renewal charges, and refused refunds.
+- **[Zoho CRM](zoho-crm.md)** *(our score: 6.3/10)*: A broad, adaptable general business CRM from a privately held company founded in 1996, priced at $276 USD/year for its Professional plan. It costs less than a quarter of Close's price and has a stronger privacy policy, but it is just as generic, requires more setup, and reviewers report slow support and charges after canceling.
+- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A platform built by a team leader to run a real estate team, with excellent US-based support, vendor-led setup, and strict client-data terms, priced at $3,588 USD/year for a solo agent. It fits high-volume teams far better than Close, but it costs about three times as much, offers no free trial, and is part of a group that also runs brokerage, title, and mortgage businesses.
+- **[HubSpot](hubspot-sales-hub.md)** *(our score: 5.4/10)*: A capable, easy-to-learn general sales platform whose typical Sales Hub Professional plan costs $1,080 USD/year, close to Close's price, plus a required $1,500 USD onboarding fee. It is no more built for real estate than Close, and it adds a one-year commitment that renews annually and support reviewers find hard to reach.
+- **[Lofty](lofty.md)** *(our score: 5.1/10)*: A very complete real estate-only platform best suited to high-volume teams, priced at $3,588 USD/year for one agent, with strong privacy terms. Its software covers far more of an agent's work than Close, but hidden prices, no trial, and hard-to-exit renewals make it much harder to try and to leave.
 
 ## Timeline
 
@@ -597,14 +597,19 @@ For a sales team that lives on the phone, Close offers reasonable value. An agen
 - [CloseCRM vs RealtyJuggler](../comparisons/closecrm-vs-realtyjuggler.md)
 - [CloseCRM vs Wise Agent](../comparisons/closecrm-vs-wise-agent.md)
 - [CloseCRM vs Pipedrive](../comparisons/closecrm-vs-pipedrive.md)
+- [CloseCRM vs Follow Up Boss](../comparisons/closecrm-vs-follow-up-boss.md)
 - [CloseCRM vs Insightly](../comparisons/closecrm-vs-insightly.md)
+- [CloseCRM vs Realvolve](../comparisons/closecrm-vs-realvolve.md)
+- [CloseCRM vs Zoho CRM](../comparisons/closecrm-vs-zoho-crm.md)
+- [CloseCRM vs Brivity](../comparisons/brivity-vs-closecrm.md)
 - [CloseCRM vs HubSpot Sales Hub](../comparisons/closecrm-vs-hubspot-sales-hub.md)
+- [CloseCRM vs Lofty](../comparisons/closecrm-vs-lofty.md)
 
 ## Frequently asked questions
 
 ### How much does CloseCRM cost?
 
-CloseCRM's typical plan, Growth, costs $1,188 a year per user, more than the median of $1,044 a year across the 26 CRMs we scored. Its plans run from $108 a year (Solo) to $1,668 a year per user (Scale). Add-ons such as Call Assistant (call transcripts and summaries), Additional organization (one included with Growth and Scale) and AI credit packs cost extra.
+CloseCRM's typical plan, Growth, costs $1,188 USD/year per user, more than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $108 USD/year (Solo) to $1,668 USD/year per user (Scale). Add-ons such as Call Assistant (call transcripts and summaries), Additional organization (one included with Growth and Scale) and AI credit packs cost extra.
 
 ### Does CloseCRM have a free trial?
 

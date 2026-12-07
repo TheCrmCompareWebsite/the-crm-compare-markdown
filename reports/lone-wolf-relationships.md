@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # Lone Wolf Relationships Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/lone-wolf-relationships)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/lone-wolf-relationships)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | Lone Wolf Real Estate Technologies, Inc. |
 | Location | Dallas, Texas, United States |
 | Website | [lwolf.com/products/relationships](https://www.lwolf.com/products/relationships) |
-| Price | $399 per year (Relationships, billed yearly) |
+| Price | $399 USD/year (Relationships, billed yearly) |
 | Final Score | **5.1/10** (#19 of 26 CRMs) |
 | Best For | Real estate offices and franchises |
 | Type | Built for real estate |
@@ -91,7 +91,7 @@ Category scores: Features 2.5 · Reviews 1 · Value 6 · Terms of Service 5.5 ·
 > - Governance: 7.3
 > - Total: 30.3
 >
-> 30.3 ÷ 6 = 5.05, rounded to **5.1**.
+> 30.3 ÷ 6 = 5.05, rounded to **5.1**
 
 ## Fit
 
@@ -367,27 +367,27 @@ The contact export is the most significant practical limitation. It produces a C
 > - Niche group: 1 (up to 7)
 > - Total: 30 of 119 points
 >
-> 30 ÷ 119 × 10 = **2.5**.
+> 30 ÷ 119 × 10 = **2.5**
 
 ## Price
 
-Lone Wolf rarely sells Relationships on its own. It is usually part of a larger purchase that includes other Lone Wolf modules, priced as a package and signed for a one-year term. For a single agent buying it alone, third parties report **$399 per year**, billed upfront ($33.25 per month); some also quote $39 per month, though the contract is still likely to run a full year. Lone Wolf charges no setup or onboarding fee.
+Lone Wolf rarely sells Relationships on its own. It is usually part of a larger purchase that includes other Lone Wolf modules, priced as a package and signed for a one-year term. For a single agent buying it alone, third parties report **$399 USD/year**, billed upfront ($33.25 USD/month); some also quote $39 USD/month, though the contract is still likely to run a full year. Lone Wolf charges no setup or onboarding fee.
 
-**Typical price: $399 per year** (Relationships, the only plan) · $33.25 (billed yearly) a month
+**Typical price: $399 USD/year** (Relationships, the only plan) · $33.25 USD (billed yearly) a month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| Relationships *(typical plan)* | $33.25 (billed yearly) | **$399** | One agent; 14-day free trial set up through a sales demo; annual Sales Order |
+| Relationships *(typical plan)* | $33.25 USD (billed yearly) | **$399 USD** | One agent; 14-day free trial set up through a sales demo; annual Sales Order |
 
 | Add-on | Monthly | One-time |
 | --- | --- | --- |
 | EZ Texting (texting add-on) | — | — |
 
-The typical first-year cost is **$399**, the same as the annual price, because Lone Wolf charges nothing extra for setup, onboarding, training, or phone support. Texting requires a separate EZ Texting subscription, billed by EZ Texting, which is not included here.
+The typical first-year cost is **$399 USD**, the same as the annual price, because Lone Wolf charges nothing extra for setup, onboarding, training, or phone support. Texting requires a separate EZ Texting subscription, billed by EZ Texting, which is not included here.
 
 This review uses single-user pricing for its calculations and comparisons. Relationships has no option to add an assistant to an agent's account: each subscription is for one agent with their own contacts. Lone Wolf publishes no team pricing. Brokerages and franchises usually get Relationships as part of a package with Lone Wolf's other products. Lone Wolf quotes these individually rather than publishing prices ([Placester](https://placester.com/real-estate-marketing-academy/lone-wolf-review)). Lone Wolf also offers an enterprise plan to MLSs and associations on request.
 
-> **How we calculated the price:** Relationships is the only plan, so it is typical, and we use the yearly price of $399 because Lone Wolf sells its packages on annual agreements; the $39 monthly figure some sources quote is not treated as a month-to-month option. Lone Wolf shows prices only inside its checkout after a visitor enters a name and email, so the figures come from [The Lending Stars](https://www.thelendingstars.com/blog/the-9-best-real-estate-crms-for-every-budget-in-2026) (April 2026), which lists $33.25 a month paid yearly and $39 paid monthly, and from [GetApp](https://www.getapp.com/real-estate-property-software/a/lone-wolf-relationships/) and [Software Advice](https://www.softwareadvice.com/product/527741-Lone-Wolf-Relationships/), which list $399 per year. Under the [Terms of Service](https://lwolf.com/terms-of-service), fees for each term are non-cancelable and non-refundable, so an agent who stops early still owes the rest of the year.
+> **How we calculated the price:** Relationships is the only plan, so it is typical, and we use the yearly price of $399 USD because Lone Wolf sells its packages on annual agreements; the $39 USD/month figure some sources quote is not treated as a month-to-month option. Lone Wolf shows prices only inside its checkout after a visitor enters a name and email, so the figures come from [The Lending Stars](https://www.thelendingstars.com/blog/the-9-best-real-estate-crms-for-every-budget-in-2026) (April 2026), which lists $33.25 USD/month paid yearly and $39 USD paid monthly, and from [GetApp](https://www.getapp.com/real-estate-property-software/a/lone-wolf-relationships/) and [Software Advice](https://www.softwareadvice.com/product/527741-Lone-Wolf-Relationships/), which list $399 USD/year. Under the [Terms of Service](https://lwolf.com/terms-of-service), fees for each term are non-cancelable and non-refundable, so an agent who stops early still owes the rest of the year.
 
 ## Reviews
 
@@ -422,7 +422,7 @@ The ratings have fallen sharply over time. Google reviews from 2016 to 2019 are 
 > - −1: Bug reports going unfixed
 > - −1: 66% of the reviews in the ratings table are 1 or 2 stars
 >
-> 7 − 6 = **1**.
+> 7 − 6 = **1**
 
 ### Positive
 
@@ -442,16 +442,16 @@ The only reviews of Relationships itself come from agents who moved over from Li
 
 **Score: 6/10**
 
-Lone Wolf Relationships' typical plan, Relationships, costs $399 per year, and its normalized feature score is 2.5, so each feature point costs about $158. The feature set is very thin, but the price is low enough that the cost per feature point remains moderate; an agent pays little and gets little.
+Lone Wolf Relationships' typical plan, Relationships, costs $399 USD/year, and its normalized feature score is 2.5, so each feature point costs about $158 USD. The feature set is very thin, but the price is low enough that the cost per feature point remains moderate; an agent pays little and gets little.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $399 a year
+> - Typical plan: $399 USD/year
 > - Feature score: 2.521
-> - Cost per point: $399 ÷ 2.521 = $158.27
+> - Cost per point: $399 USD ÷ 2.521 = $158.27 USD
 > - Value formula: 17 − 5 × log₁₀(158.27) = 6.00
 >
-> 6.00 rounds to **6**.
+> 6.00 rounds to **6**
 
 Value 6 against reviews 1: good value, poor reviews.
 
@@ -477,7 +477,7 @@ Relationships itself is the product of a disruptive change: Lone Wolf wound down
 > - −1: Each renewal is also 12 months
 > - −0.5: The disruptive move from LionDesk to Relationships
 >
-> 7 + 2 − 3.5 = **5.5**.
+> 7 + 2 − 3.5 = **5.5**
 
 ## Support
 
@@ -494,7 +494,7 @@ The low review score and high support score point in different directions becaus
 > - +1: Free onboarding webinars are included
 > - *Phone support is offered but earns nothing because reviews show a pattern of unanswered calls.*
 >
-> 7 + 1 = **8**.
+> 7 + 1 = **8**
 
 ## Governance
 
@@ -545,7 +545,7 @@ The documents also conflict on what happens at cancellation. Section 6.4 of the 
 > - +0.5: Describing itself as only a processor of client data, since the license extends beyond running the service
 > - *Where wording is loose but intent is clear, we applied half of each adjustment.*
 >
-> 7 + 2 − 1.5 = **7.5**.
+> 7 + 2 − 1.5 = **7.5**
 
 ## Conclusion
 
@@ -579,12 +579,17 @@ For an office or franchise already committed to Lone Wolf, Relationships is a re
 - [Lone Wolf Relationships vs RealtyJuggler](../comparisons/lone-wolf-relationships-vs-realtyjuggler.md)
 - [Lone Wolf Relationships vs Wise Agent](../comparisons/lone-wolf-relationships-vs-wise-agent.md)
 - [Lone Wolf Relationships vs IXACT Contact](../comparisons/ixact-contact-vs-lone-wolf-relationships.md)
+- [Lone Wolf Relationships vs Follow Up Boss](../comparisons/follow-up-boss-vs-lone-wolf-relationships.md)
+- [Lone Wolf Relationships vs Brivity](../comparisons/brivity-vs-lone-wolf-relationships.md)
+- [Lone Wolf Relationships vs Lofty](../comparisons/lofty-vs-lone-wolf-relationships.md)
+- [Lone Wolf Relationships vs Top Producer](../comparisons/lone-wolf-relationships-vs-top-producer.md)
+- [Lone Wolf Relationships vs BoldTrail](../comparisons/boldtrail-vs-lone-wolf-relationships.md)
 
 ## Frequently asked questions
 
 ### How much does Lone Wolf Relationships cost?
 
-Lone Wolf Relationships's typical plan, Relationships, costs $399 a year, less than the median of $1,044 a year across the 26 CRMs we scored. Add-ons such as EZ Texting (texting add-on) cost extra.
+Lone Wolf Relationships's typical plan, Relationships, costs $399 USD/year, less than the median of $1,044 USD/year across the 26 CRMs we scored. Add-ons such as EZ Texting (texting add-on) cost extra.
 
 ### Does Lone Wolf Relationships have a free trial?
 

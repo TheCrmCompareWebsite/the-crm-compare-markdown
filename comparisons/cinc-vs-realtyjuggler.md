@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # RealtyJuggler vs CINC
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/cinc-vs-realtyjuggler)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/cinc-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 4.3 and wins 5 of the 6 categories.
 
@@ -61,10 +61,10 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 |  | RealtyJuggler | CINC |
 | --- | --- | --- |
-| Typical plan | **RealtyJuggler $179/yr** ✓ | Solo $11,988/yr |
-| Cost per feature point | **$20.58** ✓ | $2,052.62 |
-| All plans | RealtyJuggler: $179/yr *(typical)* | Solo: $11,988/yr *(typical)*<br>Ramp: $15,588/yr<br>Pro: $18,000/yr<br>Select: |
-| Add-ons | None listed | Advertising (minimum ad spend) ($500)<br>Ad management fee ()<br>CINC AI ($200)<br>Dialer (3 lines) ($75)<br>Set-up fee ($1,000) |
+| Typical plan | **RealtyJuggler $179 USD/year** ✓ | Solo $11,988 USD/year |
+| Cost per feature point | **$20.58 USD** ✓ | $2,052.62 USD |
+| All plans | RealtyJuggler: $179 USD/year *(typical)* | Solo: $11,988 USD/year *(typical)*<br>Ramp: $15,588 USD/year<br>Pro: $18,000 USD/year<br>Select: |
+| Add-ons | None listed | Advertising (minimum ad spend) ($500 USD)<br>Ad management fee ()<br>CINC AI ($200 USD)<br>Dialer (3 lines) ($75 USD)<br>Set-up fee ($1,000 USD) |
 
 ## Free trial
 
@@ -359,7 +359,7 @@ RealtyJuggler scores higher overall: 9.8 to 4.3 out of 10. It wins on features, 
 
 ### Which is cheaper, RealtyJuggler or CINC?
 
-RealtyJuggler: its typical plan costs $179 a year, against $11,988 for CINC (Solo).
+RealtyJuggler: its typical plan costs $179 USD/year, against $11,988 USD for CINC (Solo).
 
 ### Which has more features, RealtyJuggler or CINC?
 

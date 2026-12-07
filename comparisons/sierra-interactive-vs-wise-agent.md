@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # Wise Agent vs Sierra Interactive
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/sierra-interactive-vs-wise-agent)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/sierra-interactive-vs-wise-agent)*
 
 **Wise Agent** scores 8.4 to 4.5 and wins 5 of the 6 categories.
 
@@ -27,7 +27,7 @@ Its strengths are its broad feature set, affordable price, and top-notch, respon
 
 There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
 
-At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+At $499 USD/year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
 
 [Read the full Wise Agent report](../reports/wise-agent.md)
 
@@ -57,10 +57,10 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 
 |  | Wise Agent | Sierra Interactive |
 | --- | --- | --- |
-| Typical plan | **CRM $499/yr** ✓ | Starter $3,599/yr |
-| Cost per feature point | **$62.18** ✓ | $771.76 |
-| All plans | CRM: $499/yr *(typical)*<br>CRM + WiseSocial: $699/yr<br>Enterprise: | Starter: $3,599/yr *(typical)*<br>Essential: $4,799/yr<br>Growth: $7,199/yr |
-| Add-ons | Additional team members (batch of 5) ($20)<br>Additional login with permissions ($20 per login)<br>Lead Enhancement (unlimited credits) ($5)<br>WiseText SMS (1,000 credits) ($11)<br>Additional landing page ($5 per page)<br>WiseSocial account ($20)<br>AI Bot texting assistant ($1.50 per conversation)<br>Built-in Power Dialer by WAVV () | Setup fee (monthly billing only) ($500)<br>Sierra Dialer (Starter) ($100)<br>Additional user (Starter) ($75 per user)<br>Additional user (Essential, users 4-10) ($60 per user)<br>Additional user (Growth, users 6-10) ($20 per user)<br>Additional MLS feed ($25)<br>Website design upgrade (Starter, Essential) ($100)<br>Seller lead site (Starter) ($25 per site)<br>Single property site (Starter) ($25 per site)<br>100 extra website pages (Starter) ($25)<br>Agent Site Manager ($50)<br>Lead Engage AI nurture (Essential and Growth only) ($199)<br>Facebook ad management, Lite ($75)<br>Facebook ad management, Full ($200)<br>Google PPC management (10% of ad spend) () |
+| Typical plan | **CRM $499 USD/year** ✓ | Starter $3,599 USD/year |
+| Cost per feature point | **$62.18 USD** ✓ | $771.76 USD |
+| All plans | CRM: $499 USD/year *(typical)*<br>CRM + WiseSocial: $699 USD/year<br>Enterprise: | Starter: $3,599 USD/year *(typical)*<br>Essential: $4,799 USD/year<br>Growth: $7,199 USD/year |
+| Add-ons | Additional team members (batch of 5) ($20 USD)<br>Additional login with permissions ($20 USD per login)<br>Lead Enhancement (unlimited credits) ($5 USD)<br>WiseText SMS (1,000 credits) ($11 USD)<br>Additional landing page ($5 USD per page)<br>WiseSocial account ($20 USD)<br>AI Bot texting assistant ($1.50 USD per conversation)<br>Built-in Power Dialer by WAVV () | Setup fee (monthly billing only) ($500 USD)<br>Sierra Dialer (Starter) ($100 USD)<br>Additional user (Starter) ($75 USD per user)<br>Additional user (Essential, users 4-10) ($60 USD per user)<br>Additional user (Growth, users 6-10) ($20 USD per user)<br>Additional MLS feed ($25 USD)<br>Website design upgrade (Starter, Essential) ($100 USD)<br>Seller lead site (Starter) ($25 USD per site)<br>Single property site (Starter) ($25 USD per site)<br>100 extra website pages (Starter) ($25 USD)<br>Agent Site Manager ($50 USD)<br>Lead Engage AI nurture (Essential and Growth only) ($199 USD)<br>Facebook ad management, Lite ($75 USD)<br>Facebook ad management, Full ($200 USD)<br>Google PPC management (10% of ad spend) () |
 
 ## Free trial
 
@@ -349,7 +349,7 @@ Wise Agent scores higher overall: 8.4 to 4.5 out of 10. It wins on features, rev
 
 ### Which is cheaper, Wise Agent or Sierra Interactive?
 
-Wise Agent: its typical plan (CRM) costs $499 a year, against $3,599 for Sierra Interactive (Starter).
+Wise Agent: its typical plan (CRM) costs $499 USD/year, against $3,599 USD for Sierra Interactive (Starter).
 
 ### Which has more features, Wise Agent or Sierra Interactive?
 

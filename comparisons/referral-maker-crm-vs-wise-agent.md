@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # Wise Agent vs Referral Maker CRM
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/referral-maker-crm-vs-wise-agent)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/referral-maker-crm-vs-wise-agent)*
 
 **Wise Agent** scores 8.4 to 6.4 and wins 6 of the 6 categories.
 
@@ -27,7 +27,7 @@ Its strengths are its broad feature set, affordable price, and top-notch, respon
 
 There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
 
-At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+At $499 USD/year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
 
 [Read the full Wise Agent report](../reports/wise-agent.md)
 
@@ -59,10 +59,10 @@ At its price, it is fair value rather than a bargain: the cost is moderate, and 
 
 |  | Wise Agent | Referral Maker CRM |
 | --- | --- | --- |
-| Typical plan | CRM $499/yr | **Referral Maker CRM $468/yr** ✓ |
-| Cost per feature point | **$62.18** ✓ | $182.60 |
-| All plans | CRM: $499/yr *(typical)*<br>CRM + WiseSocial: $699/yr<br>Enterprise: | Referral Maker CRM: $468/yr *(typical)*<br>Referral Maker CORE: $999/yr<br>Referral Maker PRO: $1,590/yr<br>Referral Maker PRO Personalized: $1,940/yr<br>One2One Coaching: $5,870/yr<br>Leadership Coaching: $15,740/yr |
-| Add-ons | Additional team members (batch of 5) ($20)<br>Additional login with permissions ($20 per login)<br>Lead Enhancement (unlimited credits) ($5)<br>WiseText SMS (1,000 credits) ($11)<br>Additional landing page ($5 per page)<br>WiseSocial account ($20)<br>AI Bot texting assistant ($1.50 per conversation)<br>Built-in Power Dialer by WAVV () | Referral Maker CRM \| Team seat (per user) ($39)<br>Video Messaging (BombBomb) ($29)<br>Activation fee (monthly billing only; amount not published) ()<br>Buffini Referral Network listing (CRM-only members; price not published) () |
+| Typical plan | CRM $499 USD/year | **Referral Maker CRM $468 USD/year** ✓ |
+| Cost per feature point | **$62.18 USD** ✓ | $182.60 USD |
+| All plans | CRM: $499 USD/year *(typical)*<br>CRM + WiseSocial: $699 USD/year<br>Enterprise: | Referral Maker CRM: $468 USD/year *(typical)*<br>Referral Maker CORE: $999 USD/year<br>Referral Maker PRO: $1,590 USD/year<br>Referral Maker PRO Personalized: $1,940 USD/year<br>One2One Coaching: $5,870 USD/year<br>Leadership Coaching: $15,740 USD/year |
+| Add-ons | Additional team members (batch of 5) ($20 USD)<br>Additional login with permissions ($20 USD per login)<br>Lead Enhancement (unlimited credits) ($5 USD)<br>WiseText SMS (1,000 credits) ($11 USD)<br>Additional landing page ($5 USD per page)<br>WiseSocial account ($20 USD)<br>AI Bot texting assistant ($1.50 USD per conversation)<br>Built-in Power Dialer by WAVV () | Referral Maker CRM \| Team seat (per user) ($39 USD)<br>Video Messaging (BombBomb) ($29 USD)<br>Activation fee (monthly billing only; amount not published) ()<br>Buffini Referral Network listing (CRM-only members; price not published) () |
 
 ## Free trial
 
@@ -365,7 +365,7 @@ Wise Agent scores higher overall: 8.4 to 6.4 out of 10. It wins on features, rev
 
 ### Which is cheaper, Wise Agent or Referral Maker CRM?
 
-Referral Maker CRM: its typical plan costs $468 a year, against $499 for Wise Agent (CRM).
+Referral Maker CRM: its typical plan costs $468 USD/year, against $499 USD for Wise Agent (CRM).
 
 ### Which has more features, Wise Agent or Referral Maker CRM?
 

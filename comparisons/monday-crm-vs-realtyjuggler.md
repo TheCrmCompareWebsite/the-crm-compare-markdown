@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # RealtyJuggler vs monday CRM
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/monday-crm-vs-realtyjuggler)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/monday-crm-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 5.2 and wins 6 of the 6 categories.
 
@@ -59,10 +59,10 @@ As a value proposition, it sits in the middle: the price is fair for a polished 
 
 |  | RealtyJuggler | monday CRM |
 | --- | --- | --- |
-| Typical plan | **RealtyJuggler $179/yr** ✓ | Pro $1,008/yr |
-| Cost per feature point | **$20.58** ✓ | $201.60 |
-| All plans | RealtyJuggler: $179/yr *(typical)* | Basic: $432/yr<br>Standard: $612/yr<br>Pro: $1,008/yr *(typical)*<br>Ultimate: |
-| Add-ons | None listed | Additional AI credits ($0.01 per credit)<br>Smart Call connected minutes ($0.05 per minute) |
+| Typical plan | **RealtyJuggler $179 USD/year** ✓ | Pro $1,008 USD/year |
+| Cost per feature point | **$20.58 USD** ✓ | $201.60 USD |
+| All plans | RealtyJuggler: $179 USD/year *(typical)* | Basic: $432 USD/year<br>Standard: $612 USD/year<br>Pro: $1,008 USD/year *(typical)*<br>Ultimate: |
+| Add-ons | None listed | Additional AI credits ($0.01 USD per credit)<br>Smart Call connected minutes ($0.05 USD per minute) |
 
 ## Free trial
 
@@ -375,7 +375,7 @@ RealtyJuggler scores higher overall: 9.8 to 5.2 out of 10. It wins on features, 
 
 ### Which is cheaper, RealtyJuggler or monday CRM?
 
-RealtyJuggler: its typical plan costs $179 a year, against $1,008 for monday CRM (Pro).
+RealtyJuggler: its typical plan costs $179 USD/year, against $1,008 USD for monday CRM (Pro).
 
 ### Which has more features, RealtyJuggler or monday CRM?
 

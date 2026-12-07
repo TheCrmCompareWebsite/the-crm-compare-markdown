@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # Brivity vs PropertyBase Salesforce Edition
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/brivity-vs-propertybase-salesforce-edition)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/brivity-vs-propertybase-salesforce-edition)*
 
 **Brivity** scores 6.2 to 4.6 and wins 5 of the 6 categories; PropertyBase Salesforce Edition wins features.
 
@@ -39,7 +39,7 @@ Its strengths are organizational: it follows a deal from first inquiry to closin
 
 Two red flags stand out. The product shows little public sign of development, while its owner is focusing its efforts on two other CRMs. That owner has also replaced most of its senior leadership this year, making the product's future harder to read. The customer evidence is also old, with no reviews on any site in the past two years, so buyers have no recent outside account of how the product performs today.
 
-At more than $10,000 per year for the smallest purchase, it is poor value for anyone who will not fill all ten seats. For a brokerage or franchise that will, the cost per agent is reasonable, and the platform earns a place on a shortlist, provided a product roadmap, support response times, and a plan for exporting the data are agreed in writing before signing.
+At more than $10,000 USD/year for the smallest purchase, it is poor value for anyone who will not fill all ten seats. For a brokerage or franchise that will, the cost per agent is reasonable, and the platform earns a place on a shortlist, provided a product roadmap, support response times, and a plan for exporting the data are agreed in writing before signing.
 
 [Read the full PropertyBase Salesforce Edition report](../reports/propertybase-salesforce-edition.md)
 
@@ -59,10 +59,10 @@ At more than $10,000 per year for the smallest purchase, it is poor value for an
 
 |  | Brivity | PropertyBase Salesforce Edition |
 | --- | --- | --- |
-| Typical plan | **Growth (Solo Agent) $3,588/yr** ✓ | Propertybase Salesforce Edition $10,680/yr |
-| Cost per feature point | **$588.93** ✓ | $1,717.46 |
-| All plans | Growth (Solo Agent): $3,588/yr *(typical)*<br>Accelerate (Small Team): <br>Expand (Mid-Size Team): <br>Mega (Large Team): <br>Custom: | Propertybase Salesforce Edition: $10,680/yr *(typical)* |
-| Add-ons | Setup fee ()<br>Phone System ()<br>Opportunities (expired and FSBO leads) ()<br>Lead Generation ()<br>Virtual Assistant ()<br>Recruiter.ai ()<br>AI Write ()<br>Text lead capture (Solo plan) () | Additional user ($89 per month)<br>Implementation (professional services) ()<br>Premier onboarding () |
+| Typical plan | **Growth (Solo Agent) $3,588 USD/year** ✓ | Propertybase Salesforce Edition $10,680 USD/year |
+| Cost per feature point | **$588.93 USD** ✓ | $1,717.46 USD |
+| All plans | Growth (Solo Agent): $3,588 USD/year *(typical)*<br>Accelerate (Small Team): <br>Expand (Mid-Size Team): <br>Mega (Large Team): <br>Custom: | Propertybase Salesforce Edition: $10,680 USD/year *(typical)* |
+| Add-ons | Setup fee ()<br>Phone System ()<br>Opportunities (expired and FSBO leads) ()<br>Lead Generation ()<br>Virtual Assistant ()<br>Recruiter.ai ()<br>AI Write ()<br>Text lead capture (Solo plan) () | Additional user ($89 USD/month)<br>Implementation (professional services) ()<br>Premier onboarding () |
 
 ## Free trial
 
@@ -365,7 +365,7 @@ Brivity scores higher overall: 6.2 to 4.6 out of 10. It wins on reviews, value, 
 
 ### Which is cheaper, Brivity or PropertyBase Salesforce Edition?
 
-Brivity: its typical plan (Growth (Solo Agent)) costs $3,588 a year, against $10,680 for PropertyBase Salesforce Edition (Propertybase Salesforce Edition).
+Brivity: its typical plan (Growth (Solo Agent)) costs $3,588 USD/year, against $10,680 USD for PropertyBase Salesforce Edition (Propertybase Salesforce Edition).
 
 ### Which has more features, Brivity or PropertyBase Salesforce Edition?
 
@@ -383,6 +383,9 @@ Brivity is the better fit for high-volume teams; PropertyBase Salesforce Edition
 
 - [Brivity vs RealtyJuggler](brivity-vs-realtyjuggler.md)
 - [Brivity vs Wise Agent](brivity-vs-wise-agent.md)
+- [Brivity vs CloseCRM](brivity-vs-closecrm.md)
 - [Brivity vs IXACT Contact](brivity-vs-ixact-contact.md)
-- [PropertyBase Salesforce Edition vs RealtyJuggler](propertybase-salesforce-edition-vs-realtyjuggler.md)
-- [PropertyBase Salesforce Edition vs Real Geeks](propertybase-salesforce-edition-vs-real-geeks.md)
+- [Brivity vs Follow Up Boss](brivity-vs-follow-up-boss.md)
+- [Brivity vs Insightly](brivity-vs-insightly.md)
+- [Brivity vs Realvolve](brivity-vs-realvolve.md)
+- [Brivity vs Real Geeks](brivity-vs-real-geeks.md)

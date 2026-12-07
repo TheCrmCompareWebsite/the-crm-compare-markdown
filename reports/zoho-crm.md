@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # Zoho CRM Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/zoho-crm)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/zoho-crm)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | Zoho Corporation Pvt. Ltd. (privately held) |
 | Location | Chennai, Tamil Nadu, India |
 | Website | [zoho.com/crm](https://www.zoho.com/crm/) |
-| Price | $276 per year (Professional) |
+| Price | $276 USD/year (Professional) |
 | Final Score | **6.3/10** (#11 of 26 CRMs) |
 | Best For | None ideal: a general business CRM without real estate tools |
 | Type | General business CRM |
@@ -52,7 +52,7 @@ Its appeal is a capable sales system at a price well below most rivals, which a 
 **Pros**
 
 - A free trial that runs for 30 days *(Terms of Service)*
-- Strong value: about $47 a year per feature point *(Value)*
+- Strong value: about $47 USD/year per feature point *(Value)*
 - The trial requires no credit card *(Terms of Service)*
 - Free data migration *(Support)*
 - Zoho processes the agent's customer data only as a processor, on the agent's instructions *(Privacy Policy)*
@@ -73,7 +73,7 @@ Its appeal is a capable sales system at a price well below most rivals, which a 
 | --- | ---: | --- |
 | [Features](#features) | 5.9/10 | Strong automation, AI, reporting and team controls, but almost no real estate tools and no US text messaging from Zoho itself. |
 | [Reviews](#reviews) | 2/10 | Praised for value and flexibility, but slow support, billing and cancellation trouble, and a buggy mobile app; about three in ten reviews are one or two stars. |
-| [Value](#value) | 8.6/10 | A low $276-a-year price for a mid-range feature score keeps the cost per feature point low. |
+| [Value](#value) | 8.6/10 | A low $276 USD/year price for a mid-range feature score keeps the cost per feature point low. |
 | [Terms of Service](#terms-of-service) | 9/10 | A free trial of up to 30 days with no card and monthly plans, though reviewers report charges after cancelling and refused refunds. |
 | [Support](#support) | 5.5/10 | Phone, chat, free onboarding and free data migration with every paid plan, but support is run from India and reviewers say help is slow and hard to reach. |
 | [Governance](#governance) | 6.8/10 | A strong privacy policy offsets a weak company score: BBB grade F, Indian headquarters, competing CRMs and negative founder news. |
@@ -91,7 +91,7 @@ Category scores: Features 5.9 · Reviews 2 · Value 8.6 · Terms of Service 9 ·
 > - Governance: 6.8
 > - Total: 37.8
 >
-> 37.8 ÷ 6 = **6.3**.
+> 37.8 ÷ 6 = **6.3**
 
 ## Fit
 
@@ -367,35 +367,35 @@ What sets Zoho CRM apart is how far it can be customized and integrated. Bluepri
 > - Niche group: 5 (up to 7)
 > - Total: 70 of 119 points
 >
-> 70 ÷ 119 × 10 = **5.9**.
+> 70 ÷ 119 × 10 = **5.9**
 
 ## Price
 
 Zoho CRM publishes all of its prices. There is a free edition for up to three users and four paid editions, each priced per user and discounted when billed annually. We treat Professional, which Zoho marks as Most Popular, as the typical plan for a single agent.
 
-**Typical price: $276 per year** (Professional, one of 5 plans) · $35 a month
+**Typical price: $276 USD/year** (Professional, one of 5 plans) · $35 USD/month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| Free | $0 | **$0** | Up to 3 users and 5,000 records; basic contact, lead and deal management |
-| Standard | $20 | **$168 ($14/month)** | Pipelines, mass email, scoring rules, workflows and dashboards; about 100,000 records |
-| Professional *(typical plan)* | $35 | **$276 ($23/month)** | Adds Blueprint processes, Zia predictions and writing assistant, inventory, Google Ads integration and validation rules; about 5 million records |
-| Enterprise | $50 | **$480 ($40/month)** | Adds Email Parser, record sharing, territory management and advanced customization |
-| Ultimate | $65 | **$624 ($52/month)** | Adds advanced BI analytics and higher limits |
+| Free | $0 USD | **$0 USD** | Up to 3 users and 5,000 records; basic contact, lead and deal management |
+| Standard | $20 USD | **$168 USD ($14 USD/month)** | Pipelines, mass email, scoring rules, workflows and dashboards; about 100,000 records |
+| Professional *(typical plan)* | $35 USD | **$276 USD ($23 USD/month)** | Adds Blueprint processes, Zia predictions and writing assistant, inventory, Google Ads integration and validation rules; about 5 million records |
+| Enterprise | $50 USD | **$480 USD ($40 USD/month)** | Adds Email Parser, record sharing, territory management and advanced customization |
+| Ultimate | $65 USD | **$624 USD ($52 USD/month)** | Adds advanced BI analytics and higher limits |
 
 | Add-on | Monthly | One-time |
 | --- | --- | --- |
-| Premium Support | 20% of the subscription (about $4.60 for one Professional user) | — |
-| Jumpstart setup by a Zoho expert | — | $2,000 (10-hour minimum at $200 an hour) |
-| Additional data storage | $4 per 100 MB | — |
-| Additional file storage | $4.60 per 5 GB | — |
-| Extra data backup | — | $12 per backup request |
+| Premium Support | 20% of the subscription (about $4.60 USD for one Professional user) | — |
+| Jumpstart setup by a Zoho expert | — | $2,000 USD (10-hour minimum at $200 USD an hour) |
+| Additional data storage | $4 USD per 100 MB | — |
+| Additional file storage | $4.60 USD per 5 GB | — |
+| Extra data backup | — | $12 USD per backup request |
 
-For one agent on the Professional plan billed annually, the first-year cost is $276. No additional requirements: onboarding includes Classic support at no charge, and Jumpstart setup and Premium Support are optional.
+For one agent on the Professional plan billed annually, the first-year cost is $276 USD. No additional requirements: onboarding includes Classic support at no charge, and Jumpstart setup and Premium Support are optional.
 
-This review uses single-user pricing. Adding an assistant adds one Professional license at $23 per month, billed annually ($276 per year, or $35 per month month-to-month). A team of 10 on Professional pays $230 per month, billed annually ($2,760 per year).
+This review uses single-user pricing. Adding an assistant adds one Professional license at $23 USD/month, billed annually ($276 USD/year, or $35 USD/month month-to-month). A team of 10 on Professional pays $230 USD/month, billed annually ($2,760 USD/year).
 
-> **How we calculated the price:** We chose Professional, Zoho's Most Popular edition, as the typical single-agent plan; the cheaper Standard edition lacks too many of the scored features to replace it. Its annual-billing price is $23 per user per month × 12 = **$276 per year**, from Zoho's US pricing page; billed monthly, it costs $35 per month, with no annual commitment.
+> **How we calculated the price:** We chose Professional, Zoho's Most Popular edition, as the typical single-agent plan; the cheaper Standard edition lacks too many of the scored features to replace it. Its annual-billing price is $23 USD per user per month × 12 = **$276 USD/year**, from Zoho's US pricing page; billed monthly, it costs $35 USD/month, with no annual commitment.
 
 ## Reviews
 
@@ -437,7 +437,7 @@ The table counts the 50 most recent reviews per site (Apple App Store, BBB, G2, 
 > - −1: Bug reports left unanswered or unfixed (54 against 4 reporting fixes)
 > - −1: 30% of the reviews in the ratings table give one or two stars
 >
-> 7 − 5 = **2**.
+> 7 − 5 = **2**
 
 ### Positive
 
@@ -455,16 +455,16 @@ The mobile apps receive the harshest ratings. Most recent App Store and Google P
 
 **Score: 8.6/10**
 
-Zoho CRM's typical plan, Professional, costs $276 per year, and its normalized feature score is 5.9, so each feature point costs about $47. The feature set is mid-range for a real estate agent because it lacks real estate-specific tools, but the price is among the lowest for a full CRM, keeping the cost per feature point low.
+Zoho CRM's typical plan, Professional, costs $276 USD/year, and its normalized feature score is 5.9, so each feature point costs about $47 USD. The feature set is mid-range for a real estate agent because it lacks real estate-specific tools, but the price is among the lowest for a full CRM, keeping the cost per feature point low.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $276 a year
+> - Typical plan: $276 USD/year
 > - Feature score: 5.882
-> - Cost per point: $276 ÷ 5.882 = $46.92
+> - Cost per point: $276 USD ÷ 5.882 = $46.92 USD
 > - Value formula: 17 − 5 × log₁₀(46.92) = 8.64
 >
-> 8.64 rounds to **8.6**.
+> 8.64 rounds to **8.6**
 
 Value 8.6 against reviews 2: good value, poor reviews.
 
@@ -491,7 +491,7 @@ US customers contract with Zoho's US subsidiary under California law, and disput
 > - −0.5: 2026 mobile app updates that reviewers on two app stores say made the app less usable
 > - *Canceling at any time and receiving a prorated refund would each add points, but review patterns contradict both, so they add nothing.*
 >
-> 7 + 3 − 1 = **9**.
+> 7 + 3 − 1 = **9**
 
 ## Support
 
@@ -513,7 +513,7 @@ The support Zoho describes does not match what reviewers report. Slow, canned, a
 > - −1: There is no support during the free trial
 > - *Phone support and onboarding are included with every paid plan, but review patterns contradict both, so those rules add nothing.*
 >
-> 7 + 1.5 − 3 = **5.5**.
+> 7 + 1.5 − 3 = **5.5**
 
 ## Governance
 
@@ -531,7 +531,7 @@ Zoho was founded in 1996 as AdventNet by Sridhar Vembu and Tony Thomas and renam
 
 Zoho also sells three other CRMs: Bigin, a simple pipeline CRM for small businesses; Zoho CRM Plus, a bundle built on Zoho CRM; and Zoho Real Estate CRM, a separate product for agents. Because Zoho CRM is its flagship, there is no indication it is being neglected, but an agent shopping within Zoho should compare them. The company's [BBB profile](https://www.bbb.org/us/tx/austin/profile/computer-software-developers/zoho-0825-1000195265/more-info) carries an F rating, with 54 complaints over three years, 11 unanswered, and an alert about a pattern of customer service complaints.
 
-In January 2026, [The News Minute](https://www.thenewsminute.com/news/vembus-lawyer-claims-17-billion-bond-order-invalid-pramilas-lawyer-says-it-remains-in-force) reported that a California court ordered Vembu to post a $1.7 billion bond in his divorce case, and [other reports](https://americanbazaaronline.com/?p=472896) said the court also halted a restructuring of Zoho's US subsidiary. The case does not involve Zoho CRM itself, but it raises questions about the ownership of Zoho's US business.
+In January 2026, [The News Minute](https://www.thenewsminute.com/news/vembus-lawyer-claims-17-billion-bond-order-invalid-pramilas-lawyer-says-it-remains-in-force) reported that a California court ordered Vembu to post a $1.7 billion USD bond in his divorce case, and [other reports](https://americanbazaaronline.com/?p=472896) said the court also halted a restructuring of Zoho's US subsidiary. The case does not involve Zoho CRM itself, but it raises questions about the ownership of Zoho's US business.
 
 > **How the company score was calculated:** Starts at 7, then:
 >
@@ -544,7 +544,7 @@ In January 2026, [The News Minute](https://www.thenewsminute.com/news/vembus-law
 > - −1: A BBB grade of F (one profile, F)
 > - −1: Zoho CRM being a generic CRM
 >
-> 7 + 1.5 − 5 = **3.5**.
+> 7 + 1.5 − 5 = **3.5**
 
 ### Privacy Policy
 
@@ -567,7 +567,7 @@ The Business Transfers paragraph is also unclear. After binding a buyer to Zoho'
 > - +0.5: The policy states the data is private and not sold (two of the four statements)
 > - +0.5: A commitment that a new owner must honor the policy (wording ambiguous)
 >
-> 7 + 3 = **10**.
+> 7 + 3 = **10**
 
 ## Conclusion
 
@@ -581,16 +581,16 @@ Few CRMs offer as much for the money, but the savings apply only to a do-it-your
 
 ## Alternatives
 
-- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A real estate CRM for individual agents, agents with an assistant, and real estate offices, priced at $179 per year, with top marks for reviews, terms, support, and privacy. It costs less than Zoho CRM and handles real estate work without custom setup.
-- **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM priced at $499 per year, rated ideal for new and average agents, agents with an assistant, and high-volume teams. It costs more than Zoho CRM but is built for real estate and scores far higher in reviews and support.
-- **[Pipedrive](pipedrive.md)** *(our score: 6.6/10)*: Another general-purpose sales CRM priced at $468 per year. Like Zoho CRM, it is not an ideal choice for real estate buyers. Its reviews and governance score better than Zoho's, though its feature score is lower and it costs more.
-- **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: A real estate CRM priced at $696 per year, ideal for high-volume teams and agents with an assistant. It brings the real estate focus Zoho CRM lacks, with far better reviews and support, though its privacy policy scores much lower.
-- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A real estate CRM priced at $790 per year, best suited for agents with an assistant and for high-volume teams. It is built for the real estate work that Zoho CRM leaves to the agent to configure, and its reviews, though weak, score above Zoho's.
-- **[Real Geeks](real-geeks.md)** *(our score: 5.6/10)*: A real estate platform with a CRM priced at about $3,990 per year, ideal for high-volume teams. It costs about fourteen times as much as Zoho CRM, is built for real estate teams, and earns much stronger reviews and support, though its privacy score is very low.
-- **[HubSpot](hubspot-sales-hub.md)** *(our score: 5.4/10)*: A general business CRM whose typical plan, Sales Hub Professional, costs $1,080 per year, nearly four times Zoho CRM's price. Like Zoho, it is not built for real estate, and its features and reviews score about the same, while its value scores lower.
-- **[Monday CRM](monday-crm.md)** *(our score: 5.2/10)*: A general sales CRM priced at $1,008 per year that, like Zoho CRM, is not built for real estate. It matches Zoho's privacy score and weak reviews but offers fewer features at a much higher price.
-- **[Lofty](lofty.md)** *(our score: 5.1/10)*: A feature-rich real estate platform priced at $3,588 per year, ideal for high-volume teams. Its feature score is far higher than Zoho CRM's, but it costs about thirteen times as much and has much less flexible contract terms.
-- **[BoldTrail](boldtrail.md)** *(our score: 4.5/10)*: A real estate platform priced at about $5,988 per year for one seat, ideal for franchises and real estate offices. It scores higher than Zoho CRM on features and support but far lower on reviews, value, and contract terms.
+- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A real estate CRM for individual agents, agents with an assistant, and real estate offices, priced at $179 USD/year, with top marks for reviews, terms, support, and privacy. It costs less than Zoho CRM and handles real estate work without custom setup.
+- **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM priced at $499 USD/year, rated ideal for new and average agents, agents with an assistant, and high-volume teams. It costs more than Zoho CRM but is built for real estate and scores far higher in reviews and support.
+- **[Pipedrive](pipedrive.md)** *(our score: 6.6/10)*: Another general-purpose sales CRM priced at $468 USD/year. Like Zoho CRM, it is not an ideal choice for real estate buyers. Its reviews and governance score better than Zoho's, though its feature score is lower and it costs more.
+- **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: A real estate CRM priced at $696 USD/year, ideal for high-volume teams and agents with an assistant. It brings the real estate focus Zoho CRM lacks, with far better reviews and support, though its privacy policy scores much lower.
+- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A real estate CRM priced at $790 USD/year, best suited for agents with an assistant and for high-volume teams. It is built for the real estate work that Zoho CRM leaves to the agent to configure, and its reviews, though weak, score above Zoho's.
+- **[Real Geeks](real-geeks.md)** *(our score: 5.6/10)*: A real estate platform with a CRM priced at about $3,990 USD/year, ideal for high-volume teams. It costs about fourteen times as much as Zoho CRM, is built for real estate teams, and earns much stronger reviews and support, though its privacy score is very low.
+- **[HubSpot](hubspot-sales-hub.md)** *(our score: 5.4/10)*: A general business CRM whose typical plan, Sales Hub Professional, costs $1,080 USD/year, nearly four times Zoho CRM's price. Like Zoho, it is not built for real estate, and its features and reviews score about the same, while its value scores lower.
+- **[Monday CRM](monday-crm.md)** *(our score: 5.2/10)*: A general sales CRM priced at $1,008 USD/year that, like Zoho CRM, is not built for real estate. It matches Zoho's privacy score and weak reviews but offers fewer features at a much higher price.
+- **[Lofty](lofty.md)** *(our score: 5.1/10)*: A feature-rich real estate platform priced at $3,588 USD/year, ideal for high-volume teams. Its feature score is far higher than Zoho CRM's, but it costs about thirteen times as much and has much less flexible contract terms.
+- **[BoldTrail](boldtrail.md)** *(our score: 4.5/10)*: A real estate platform priced at about $5,988 USD/year for one seat, ideal for franchises and real estate offices. It scores higher than Zoho CRM on features and support but far lower on reviews, value, and contract terms.
 
 ## Timeline
 
@@ -605,12 +605,19 @@ Few CRMs offer as much for the money, but the savings apply only to a do-it-your
 - [Zoho CRM vs RealtyJuggler](../comparisons/realtyjuggler-vs-zoho-crm.md)
 - [Zoho CRM vs Wise Agent](../comparisons/wise-agent-vs-zoho-crm.md)
 - [Zoho CRM vs Pipedrive](../comparisons/pipedrive-vs-zoho-crm.md)
+- [Zoho CRM vs Follow Up Boss](../comparisons/follow-up-boss-vs-zoho-crm.md)
+- [Zoho CRM vs Realvolve](../comparisons/realvolve-vs-zoho-crm.md)
+- [Zoho CRM vs Real Geeks](../comparisons/real-geeks-vs-zoho-crm.md)
+- [Zoho CRM vs HubSpot Sales Hub](../comparisons/hubspot-sales-hub-vs-zoho-crm.md)
+- [Zoho CRM vs monday CRM](../comparisons/monday-crm-vs-zoho-crm.md)
+- [Zoho CRM vs Lofty](../comparisons/lofty-vs-zoho-crm.md)
+- [Zoho CRM vs BoldTrail](../comparisons/boldtrail-vs-zoho-crm.md)
 
 ## Frequently asked questions
 
 ### How much does Zoho CRM cost?
 
-Zoho CRM's typical plan, Professional, costs $276 a year, less than the median of $1,044 a year across the 26 CRMs we scored. Its plans run from free (Free) to $624 a year (Ultimate). Add-ons such as Premium Support, Jumpstart setup by a Zoho expert and Additional data storage cost extra.
+Zoho CRM's typical plan, Professional, costs $276 USD/year, less than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from free (Free) to $624 USD/year (Ultimate). Add-ons such as Premium Support, Jumpstart setup by a Zoho expert and Additional data storage cost extra.
 
 ### Does Zoho CRM have a free trial?
 
@@ -660,8 +667,8 @@ The alternatives our report compares it with: [RealtyJuggler](../reports/realtyj
 - Review sites: [G2 reviews](https://www.g2.com/products/zoho-crm/reviews) · [Capterra reviews](https://www.capterra.com/p/155928/Zoho-CRM/reviews/) · [TrustRadius reviews](https://www.trustradius.com/products/zoho-crm/reviews) · [Trustpilot reviews](https://www.trustpilot.com/review/www.zoho.com) · [SourceForge reviews](https://sourceforge.net/software/product/Zoho-CRM/) · [Gartner Peer Insights reviews](https://www.gartner.com/reviews/product/zoho-crm) · [Software Finder reviews](https://softwarefinder.com/crm/zoho/reviews) · [Zoho CRM app (Google Play)](https://play.google.com/store/apps/details?id=com.zoho.crm) · [Zoho CRM app (Apple App Store)](https://apps.apple.com/us/app/zoho-crm-sales-marketing/id444908810) · [Yelp: Zoho, Pleasanton](https://www.yelp.com/biz/zoho-pleasanton) · [Google Business Profile: Zoho Corporation, Austin](https://www.google.com/maps/place/?q=place_id:ChIJPf0flI-0RIYRYDaq6j2ZgXs) · [PissedConsumer reviews](https://zoho.pissedconsumer.com/review.html)
 - BBB: [BBB complaints page 1](https://www.bbb.org/us/tx/austin/profile/computer-software-developers/zoho-0825-1000195265/complaints) · [BBB complaints page 6](https://www.bbb.org/us/tx/austin/profile/computer-software-developers/zoho-0825-1000195265/complaints?page=6) · [BBB complaints page 5](https://www.bbb.org/us/tx/austin/profile/computer-software-developers/zoho-0825-1000195265/complaints?page=5) · [BBB complaints page 2](https://www.bbb.org/us/tx/austin/profile/computer-software-developers/zoho-0825-1000195265/complaints?page=2) · [BBB complaints page 3](https://www.bbb.org/us/tx/austin/profile/computer-software-developers/zoho-0825-1000195265/complaints?page=3) · [BBB complaints page 4](https://www.bbb.org/us/tx/austin/profile/computer-software-developers/zoho-0825-1000195265/complaints?page=4) · [BBB profile (rating and alert)](https://www.bbb.org/us/tx/austin/profile/computer-software-developers/zoho-0825-1000195265/more-info) · [BBB customer reviews](https://www.bbb.org/us/tx/austin/profile/computer-software-developers/zoho-0825-1000195265/customer-reviews)
 - Community: [Zoho CRM Feature Requests and Review - Why To Add More Customization and Change CRM From a "Light ERP" to A Full-Fledged ERP (r/Zoho)](https://www.reddit.com/r/Zoho/comments/1r980wa/zoho_crm_feature_requests_and_review_why_to_add/) · [Zoho CRM Appreciation (r/Zoho)](https://www.reddit.com/r/Zoho/comments/1v35832/zoho_crm_appreciation/) · [What made you choose Zoho CRM over other CRM platforms? (r/Zoho)](https://www.reddit.com/r/Zoho/comments/1whqy4w/what_made_you_choose_zoho_crm_over_other_crm/) · [Will AI agents make traditional CRM workflows obsolete, or just smarter? (r/Zoho)](https://www.reddit.com/r/Zoho/comments/1x3tl0d/will_ai_agents_make_traditional_crm_workflows/) · [Zoho CRM vs HubSpot for a Small Business (r/CRMSoftware)](https://www.reddit.com/r/CRMSoftware/comments/1vug7a8/zoho_crm_vs_hubspot_for_a_small_business/) · [Stay away from ZoHo (r/Zoho)](https://www.reddit.com/r/Zoho/comments/1r6bxst/stay_away_from_zoho/)
-- News: [Vembu $1.7 billion bond order](https://www.thenewsminute.com/news/vembus-lawyer-claims-17-billion-bond-order-invalid-pramilas-lawyer-says-it-remains-in-force) · [Court halts Zoho US restructuring](https://americanbazaaronline.com/?p=472896) · [Vembu steps down as CEO](https://www.cxtoday.com/crm/sridhar-vembu-steps-down-as-zoho-ceo-shailesh-kumar-davey-takes-his-place/) · [Zoho Corporation 30th anniversary (BusinessWire, Feb 2026)](https://www.businesswire.com/news/home/20260218799668/en)
+- News: [Vembu $1.7 billion USD bond order](https://www.thenewsminute.com/news/vembus-lawyer-claims-17-billion-bond-order-invalid-pramilas-lawyer-says-it-remains-in-force) · [Court halts Zoho US restructuring](https://americanbazaaronline.com/?p=472896) · [Vembu steps down as CEO](https://www.cxtoday.com/crm/sridhar-vembu-steps-down-as-zoho-ceo-shailesh-kumar-davey-takes-his-place/) · [Zoho Corporation 30th anniversary (BusinessWire, Feb 2026)](https://www.businesswire.com/news/home/20260218799668/en)
 - Company: [Technical Support Engineers (India)](https://careers.zohorecruit.com/jobs/Careers/2803000614929125/) · [zoho.com domain record](https://www.urlert.com/domains/zoho.com) · [zoho.com WHOIS](https://who.is/whois/zoho.com) · [Zoho on LinkedIn](https://www.linkedin.com/company/zoho/) · [Zoho CRM YouTube channel](https://www.youtube.com/@ZohoCRMOfficial/videos)
 - Searched, nothing found: [TheClose](https://theclose.com/best-real-estate-crm/) · [RealEstateBees](https://www.realestatebees.com/software/crm/) · [Zapier blog](https://zapier.com/blog/crm-for-real-estate/) · [Inman](https://www.inman.com/?s=zoho)
 - Not searched (blocked or sign-in required): [accounts.zoho.com: Data Processing Addendum](https://accounts.zoho.com/u/h#privacy/dpa) · [Reddit: r/realtors (search for Zoho)](https://www.reddit.com/r/realtors/) · [Reddit: r/RealEstateTechnology (search for Zoho)](https://www.reddit.com/r/RealEstateTechnology/)
-- Not cited: [softwareconnect.com: Zoho CRM – Reviews, Pricing, Pros, & Cons](https://softwareconnect.com/reviews/zoho-crm/) · [crmreviews.co.uk: Zoho CRM Review UK 2026 - Features, Pros & Pricing](https://crmreviews.co.uk/reviews/zoho-crm-review/) · [thecxlead.com: Zoho CRM Review: Pros, Cons, Features & Pricing](https://thecxlead.com/tools/zoho-crm-review/) · [Zoho Community: Comments about Zoho CRM after one year of use](https://help.zoho.com/portal/en-gb/community/topic/comments-about-zoho-crm-after-one-year-of-use) · [thecfoclub.com: Zoho CRM Review: Pros, Cons, Features and Pricing](https://thecfoclub.com/tools/zoho-crm-review/) · [businessnewsdaily.com: Zoho CRM Review and Pricing in 2026](https://www.businessnewsdaily.com/10604-best-crm-software-overall.html) · [muncly.com: Zoho CRM Review: An Unfiltered Deep Dive](https://muncly.com/zoho-crm-review-an-unfiltered-deep-dive/) · [rings.ai: Zoho CRM Review: Features, Pricing & Best Alternatives in 2026](https://www.rings.ai/blog/zoho-crm-review) · [pcmag.com: Zoho CRM Review: A Feature-Packed CRM That Rewards Patience – PCMag](https://www.pcmag.com/reviews/zoho-crm) · [Reddit: Why Does Zoho CRM Suck So Much?? (r/Zoho)](https://www.reddit.com/r/Zoho/comments/1fbgxfj/why_does_zoho_crm_suck_so_much/) · [Quora: Who uses Zoho CRM? What do you like & dislike about it? - Quora](https://www.quora.com/Who-uses-Zoho-CRM-What-do-you-like-dislike-about-it) · [startups.co.uk: Zoho CRM Review: Pros, Cons & Costs for Businesses](https://startups.co.uk/crm-software/zoho-crm/) · [launchcrm.us: Zoho CRM Reviews: What Real Users Say About Features and Value](https://launchcrm.us/post/zoho-crm-reviews) · [saleshive.com: Zoho CRM Review 2026: Pricing, Features, Pros & Cons – SalesHive](https://saleshive.com/vendors/zoho-crm) · [firstsales.io: Zoho CRM Review: Features, Pricing, Pros & Cons – CRM](https://firstsales.io/brand-review/zoho-crm/) · [hackceleration.com: Zoho CRM Review 2026: Honest Verdict, Pros, Cons, Price – Hack'celeration](https://hackceleration.com/labs/review/zoho) · [ventureharbour.com: Zoho CRM Review: Pros & Cons (2026)](https://ventureharbour.com/zoho-crm-review/) · [Zoho Community: Our Review Of Zoho CRM after 60 Days](https://help.zoho.com/portal/en/community/topic/our-review-of-zoho-crm-after-60-days) · [techradar.com: Zoho CRM review 2025 – TechRadar](https://www.techradar.com/reviews/zoho-crm-review) · [Reddit: Zoho CRM Review: A Comprehensive 2024 Guide for Small: Medium Businesses (r/CRM)](https://www.reddit.com/r/CRM/comments/1gb8ayf/zoho_crm_review_a_comprehensive_2024_guide_for/) · [crm.org: Zoho CRM Review 2026 – In-Depth Analysis by CRM.org](https://crm.org/crmland/zoho-crm-review) · [techrepublic.com: The 6 Best Marketing CRM Software](https://www.techrepublic.com/article/best-marketing-crm/) · [inspectorjones.com: Zoho CRM – review by Inspector Jones](https://www.inspectorjones.com/reviews/crm/zoho-crm/) · [findmycrm.com: Zoho CRM Review - Features, Pricing, others at FindMyCRM](https://www.findmycrm.com/crm-directories/zoho-crm-review) · [Reddit: Pick one: Zoho or Insightly? (r/CRM)](https://www.reddit.com/r/CRM/comments/2fhfsl/pick_one_zoho_or_insightly/) · [techrepublic.com: What Is Social CRM? A Comprehensive Guide](https://www.techrepublic.com/article/social-crm/) · [techrepublic.com: What is CRM? A Comprehensive Guide for Businesses](https://www.techrepublic.com/article/what-is-crm/) · [techrepublic.com: CRM Reports: Key Features, Benefits & How to Create Them](https://www.techrepublic.com/article/crm-report/) · [housingwire.com: The 6 Best Free Real Estate CRMs for 2026 (+ Under $30 Alternatives)](https://www.housingwire.com/articles/best-free-real-estate-crm/) · [onepagecrm.com: In-Depth Zoho CRM Review 2026: Fully Tested and Rated](https://www.onepagecrm.com/crm-reviews/zoho/) · [Zoho Community: Zoho Sucks!](https://help.zoho.com/portal/en/community/topic/zoho-sucks) · [Zoho Community: Why is Zoho Support so bad these days?](https://help.zoho.com/portal/vi/community/topic/why-is-zoho-support-so-bad-these-days) · [Reddit: zoho: who the f*** are these clowns and why do they suck so bad (r/sysadmin)](https://www.reddit.com/r/sysadmin/comments/1c28dmi/zoho_who_the_f_are_these_clowns_and_why_do_they/) · [jibble.io: 5 Reasons Why Zoho Sucks in 2025](https://www.jibble.io/reviews/zoho/5-ways-zoho-sucks) · [Zoho Community: Zoho Sucks - they don't get better because we don't unsubscribe. So Unsubscribe.](https://help.zoho.com/portal/en/community/topic/zoho-sucks-they-don-t-get-better-because-we-don-t-unsubscribe-so-unsubscribe) · [Zoho Community: Why is Zoho support so terrible?](https://help.zoho.com/portal/en/community/topic/why-is-zoho-support-so-terrible) · [Zoho Community: I'm pissed as fuck](https://help.zoho.com/portal/pt/community/topic/im-pissed-as-fuck) · [Trustpilot: Trustpilot reviews (page 10)](https://ca.trustpilot.com/review/www.zoho.com?page=10) · [zoho.com: Zoho CRM Terms of Use](https://www.zoho.com/crm/terms.html) · [GetApp: GetApp Zoho CRM](https://www.getapp.com/customer-management-software/a/zoho-crm/) · [Law360: Zoho patent suit venue](https://www.law360.com/articles/2501490) · [Facebook: Zoho on Facebook](https://www.facebook.com/zoho) · [Glassdoor: Zoho employee reviews](https://www.glassdoor.com/Reviews/Zoho-Reviews-E328604.htm) · [PitchBook: Zoho Corporation profile](https://pitchbook.com/profiles/company/54021-43) · [Crunchbase: Zoho profile](https://www.crunchbase.com/organization/zoho) · [Zapier: Zoho CRM integrations](https://zapier.com/apps/zoho-crm/integrations) · [TechRadar: Best CRM for real estate](https://www.techradar.com/best/the-best-crm-for-real-estate) · [Forbes Advisor: Best real estate CRM](https://www.forbes.com/advisor/business/software/best-real-estate-crm/) · [FitSmallBusiness: Zoho CRM review](https://fitsmallbusiness.com/zoho-crm-review/) · [AlternativeTo: Zoho CRM on AlternativeTo](https://alternativeto.net/software/zoho-crm/about/) · [RealtyJuggler: RealtyJuggler on Zoho (unverified)](https://www.realtyjuggler.com/Zoho) · [Software Advice: Zoho CRM reviews (same reviews as Capterra)](https://www.softwareadvice.com/crm/zoho-crm-profile/reviews/) · [tech.co: Zoho CRM review (2018 prices)](https://tech.co/zoho-crm-review-2018-09) · [Zoho Community: Automated Import Field Assignment](https://help.zoho.com/portal/en/community/topic/automated-import-field-assignment)
+- Not cited: [softwareconnect.com: Zoho CRM – Reviews, Pricing, Pros, & Cons](https://softwareconnect.com/reviews/zoho-crm/) · [crmreviews.co.uk: Zoho CRM Review UK 2026 - Features, Pros & Pricing](https://crmreviews.co.uk/reviews/zoho-crm-review/) · [thecxlead.com: Zoho CRM Review: Pros, Cons, Features & Pricing](https://thecxlead.com/tools/zoho-crm-review/) · [Zoho Community: Comments about Zoho CRM after one year of use](https://help.zoho.com/portal/en-gb/community/topic/comments-about-zoho-crm-after-one-year-of-use) · [thecfoclub.com: Zoho CRM Review: Pros, Cons, Features and Pricing](https://thecfoclub.com/tools/zoho-crm-review/) · [businessnewsdaily.com: Zoho CRM Review and Pricing in 2026](https://www.businessnewsdaily.com/10604-best-crm-software-overall.html) · [muncly.com: Zoho CRM Review: An Unfiltered Deep Dive](https://muncly.com/zoho-crm-review-an-unfiltered-deep-dive/) · [rings.ai: Zoho CRM Review: Features, Pricing & Best Alternatives in 2026](https://www.rings.ai/blog/zoho-crm-review) · [pcmag.com: Zoho CRM Review: A Feature-Packed CRM That Rewards Patience – PCMag](https://www.pcmag.com/reviews/zoho-crm) · [Reddit: Why Does Zoho CRM Suck So Much?? (r/Zoho)](https://www.reddit.com/r/Zoho/comments/1fbgxfj/why_does_zoho_crm_suck_so_much/) · [Quora: Who uses Zoho CRM? What do you like & dislike about it? - Quora](https://www.quora.com/Who-uses-Zoho-CRM-What-do-you-like-dislike-about-it) · [startups.co.uk: Zoho CRM Review: Pros, Cons & Costs for Businesses](https://startups.co.uk/crm-software/zoho-crm/) · [launchcrm.us: Zoho CRM Reviews: What Real Users Say About Features and Value](https://launchcrm.us/post/zoho-crm-reviews) · [saleshive.com: Zoho CRM Review 2026: Pricing, Features, Pros & Cons – SalesHive](https://saleshive.com/vendors/zoho-crm) · [firstsales.io: Zoho CRM Review: Features, Pricing, Pros & Cons – CRM](https://firstsales.io/brand-review/zoho-crm/) · [hackceleration.com: Zoho CRM Review 2026: Honest Verdict, Pros, Cons, Price – Hack'celeration](https://hackceleration.com/labs/review/zoho) · [ventureharbour.com: Zoho CRM Review: Pros & Cons (2026)](https://ventureharbour.com/zoho-crm-review/) · [Zoho Community: Our Review Of Zoho CRM after 60 Days](https://help.zoho.com/portal/en/community/topic/our-review-of-zoho-crm-after-60-days) · [techradar.com: Zoho CRM review 2025 – TechRadar](https://www.techradar.com/reviews/zoho-crm-review) · [Reddit: Zoho CRM Review: A Comprehensive 2024 Guide for Small: Medium Businesses (r/CRM)](https://www.reddit.com/r/CRM/comments/1gb8ayf/zoho_crm_review_a_comprehensive_2024_guide_for/) · [crm.org: Zoho CRM Review 2026 – In-Depth Analysis by CRM.org](https://crm.org/crmland/zoho-crm-review) · [techrepublic.com: The 6 Best Marketing CRM Software](https://www.techrepublic.com/article/best-marketing-crm/) · [inspectorjones.com: Zoho CRM – review by Inspector Jones](https://www.inspectorjones.com/reviews/crm/zoho-crm/) · [findmycrm.com: Zoho CRM Review - Features, Pricing, others at FindMyCRM](https://www.findmycrm.com/crm-directories/zoho-crm-review) · [Reddit: Pick one: Zoho or Insightly? (r/CRM)](https://www.reddit.com/r/CRM/comments/2fhfsl/pick_one_zoho_or_insightly/) · [techrepublic.com: What Is Social CRM? A Comprehensive Guide](https://www.techrepublic.com/article/social-crm/) · [techrepublic.com: What is CRM? A Comprehensive Guide for Businesses](https://www.techrepublic.com/article/what-is-crm/) · [techrepublic.com: CRM Reports: Key Features, Benefits & How to Create Them](https://www.techrepublic.com/article/crm-report/) · [housingwire.com: The 6 Best Free Real Estate CRMs for 2026 (+ Under $30 USD Alternatives)](https://www.housingwire.com/articles/best-free-real-estate-crm/) · [onepagecrm.com: In-Depth Zoho CRM Review 2026: Fully Tested and Rated](https://www.onepagecrm.com/crm-reviews/zoho/) · [Zoho Community: Zoho Sucks!](https://help.zoho.com/portal/en/community/topic/zoho-sucks) · [Zoho Community: Why is Zoho Support so bad these days?](https://help.zoho.com/portal/vi/community/topic/why-is-zoho-support-so-bad-these-days) · [Reddit: zoho: who the f*** are these clowns and why do they suck so bad (r/sysadmin)](https://www.reddit.com/r/sysadmin/comments/1c28dmi/zoho_who_the_f_are_these_clowns_and_why_do_they/) · [jibble.io: 5 Reasons Why Zoho Sucks in 2025](https://www.jibble.io/reviews/zoho/5-ways-zoho-sucks) · [Zoho Community: Zoho Sucks - they don't get better because we don't unsubscribe. So Unsubscribe.](https://help.zoho.com/portal/en/community/topic/zoho-sucks-they-don-t-get-better-because-we-don-t-unsubscribe-so-unsubscribe) · [Zoho Community: Why is Zoho support so terrible?](https://help.zoho.com/portal/en/community/topic/why-is-zoho-support-so-terrible) · [Zoho Community: I'm pissed as fuck](https://help.zoho.com/portal/pt/community/topic/im-pissed-as-fuck) · [Trustpilot: Trustpilot reviews (page 10)](https://ca.trustpilot.com/review/www.zoho.com?page=10) · [zoho.com: Zoho CRM Terms of Use](https://www.zoho.com/crm/terms.html) · [GetApp: GetApp Zoho CRM](https://www.getapp.com/customer-management-software/a/zoho-crm/) · [Law360: Zoho patent suit venue](https://www.law360.com/articles/2501490) · [Facebook: Zoho on Facebook](https://www.facebook.com/zoho) · [Glassdoor: Zoho employee reviews](https://www.glassdoor.com/Reviews/Zoho-Reviews-E328604.htm) · [PitchBook: Zoho Corporation profile](https://pitchbook.com/profiles/company/54021-43) · [Crunchbase: Zoho profile](https://www.crunchbase.com/organization/zoho) · [Zapier: Zoho CRM integrations](https://zapier.com/apps/zoho-crm/integrations) · [TechRadar: Best CRM for real estate](https://www.techradar.com/best/the-best-crm-for-real-estate) · [Forbes Advisor: Best real estate CRM](https://www.forbes.com/advisor/business/software/best-real-estate-crm/) · [FitSmallBusiness: Zoho CRM review](https://fitsmallbusiness.com/zoho-crm-review/) · [AlternativeTo: Zoho CRM on AlternativeTo](https://alternativeto.net/software/zoho-crm/about/) · [RealtyJuggler: RealtyJuggler on Zoho (unverified)](https://www.realtyjuggler.com/Zoho) · [Software Advice: Zoho CRM reviews (same reviews as Capterra)](https://www.softwareadvice.com/crm/zoho-crm-profile/reviews/) · [tech.co: Zoho CRM review (2018 prices)](https://tech.co/zoho-crm-review-2018-09) · [Zoho Community: Automated Import Field Assignment](https://help.zoho.com/portal/en/community/topic/automated-import-field-assignment)

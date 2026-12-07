@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # Wise Agent vs BoldTrail
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/boldtrail-vs-wise-agent)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/boldtrail-vs-wise-agent)*
 
 **Wise Agent** scores 8.4 to 4.5 and wins 6 of the 6 categories.
 
@@ -27,7 +27,7 @@ Its strengths are its broad feature set, affordable price, and top-notch, respon
 
 There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
 
-At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+At $499 USD/year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
 
 [Read the full Wise Agent report](../reports/wise-agent.md)
 
@@ -59,10 +59,10 @@ For an individual agent, an agent with an assistant, or a small team, BoldTrail 
 
 |  | Wise Agent | BoldTrail |
 | --- | --- | --- |
-| Typical plan | **CRM $499/yr** ✓ | Base $5,988/yr |
-| Cost per feature point | **$62.18** ✓ | $896.32 |
-| All plans | CRM: $499/yr *(typical)*<br>CRM + WiseSocial: $699/yr<br>Enterprise: | Base: $5,988/yr *(typical)*<br>Plus: <br>Pro: |
-| Add-ons | Additional team members (batch of 5) ($20)<br>Additional login with permissions ($20 per login)<br>Lead Enhancement (unlimited credits) ($5)<br>WiseText SMS (1,000 credits) ($11)<br>Additional landing page ($5 per page)<br>WiseSocial account ($20)<br>AI Bot texting assistant ($1.50 per conversation)<br>Built-in Power Dialer by WAVV () | Implementation (setup) fee ($500)<br>1-on-1 Breakthrough coaching session ()<br>Streams (AI mobile app and assistant) ()<br>BoldTrail BackOffice ()<br>BoldTrail Recruit ()<br>Leads360 managed lead generation ()<br>PropertyBoost listing ads () |
+| Typical plan | **CRM $499 USD/year** ✓ | Base $5,988 USD/year |
+| Cost per feature point | **$62.18 USD** ✓ | $896.32 USD |
+| All plans | CRM: $499 USD/year *(typical)*<br>CRM + WiseSocial: $699 USD/year<br>Enterprise: | Base: $5,988 USD/year *(typical)*<br>Plus: <br>Pro: |
+| Add-ons | Additional team members (batch of 5) ($20 USD)<br>Additional login with permissions ($20 USD per login)<br>Lead Enhancement (unlimited credits) ($5 USD)<br>WiseText SMS (1,000 credits) ($11 USD)<br>Additional landing page ($5 USD per page)<br>WiseSocial account ($20 USD)<br>AI Bot texting assistant ($1.50 USD per conversation)<br>Built-in Power Dialer by WAVV () | Implementation (setup) fee ($500 USD)<br>1-on-1 Breakthrough coaching session ()<br>Streams (AI mobile app and assistant) ()<br>BoldTrail BackOffice ()<br>BoldTrail Recruit ()<br>Leads360 managed lead generation ()<br>PropertyBoost listing ads () |
 
 ## Free trial
 
@@ -329,7 +329,7 @@ Wise Agent scores higher overall: 8.4 to 4.5 out of 10. It wins on features, rev
 
 ### Which is cheaper, Wise Agent or BoldTrail?
 
-Wise Agent: its typical plan (CRM) costs $499 a year, against $5,988 for BoldTrail (Base).
+Wise Agent: its typical plan (CRM) costs $499 USD/year, against $5,988 USD for BoldTrail (Base).
 
 ### Which has more features, Wise Agent or BoldTrail?
 

@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # Top Producer Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/top-producer)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/top-producer)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | Top Producer Software Inc., part of Constellation1 (Constellation Software) |
 | Location | Hunt Valley, Maryland, United States |
 | Website | [topproducer.com](https://www.topproducer.com) |
-| Price | $2,148 per year (Pro) |
+| Price | $2,148 USD/year (Pro) |
 | Final Score | **4.8/10** (#20 of 26 CRMs) |
 | Best For | Experienced solo agents, agents with an assistant, high-volume teams |
 | Type | Built for real estate |
@@ -73,7 +73,7 @@ The pitch is that an agent's database should be worked on every day, not only wh
 | --- | ---: | --- |
 | [Features](#features) | 5.8/10 | Solid relationship follow-up and transaction tools, but much of the print and back-office depth lives only in the older Classic version. |
 | [Reviews](#reviews) | 3/10 | Long-time users like the CRM, but recent reviewers describe oversold lead packages, unfixed problems and trouble cancelling, and nearly two in five reviews are one or two stars. |
-| [Value](#value) | 4.1/10 | At $2,148 a year, each feature point costs about $373, a below-average return. |
+| [Value](#value) | 4.1/10 | At $2,148 USD/year, each feature point costs about $373 USD, a below-average return. |
 | [Terms of Service](#terms-of-service) | 2.5/10 | No free trial, a 12-month term with no early exit, and the vendor can end an account without cause and keep fees paid. |
 | [Support](#support) | 7/10 | A large help center and paid onboarding, but no phone support. |
 | [Governance](#governance) | 6.3/10 | A long-established company whose parent sells competing CRMs and has seen frequent leadership changes, with mixed BBB grades and privacy terms that protect agents' contacts but not purchased leads. |
@@ -91,7 +91,7 @@ Category scores: Features 5.8 · Reviews 3 · Value 4.1 · Terms of Service 2.5 
 > - Governance: 6.3
 > - Total: 28.7
 >
-> 28.7 ÷ 6 = 4.78, rounded to **4.8**.
+> 28.7 ÷ 6 = 4.78, rounded to **4.8**
 
 ## Fit
 
@@ -242,7 +242,7 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 | New-lead notification by email | ✓ 1 | Email lead alerts when a new lead arrives. ([source](https://www.topproducer.com/blog/top-producer-updates)) |
 | Call capture | ✕ 0 | ([source](https://support.topproducer.com/top-producer/setup/lead-providers/receive-ivr-leads/)) |
 | Call capture voice-message transcription | ✕ 0 | ([source](https://support.topproducer.com/top-producer/setup/lead-providers/receive-ivr-leads/)) |
-| Web lead-capture form / Contact me form | ◐ 0.5 | Web lead forms for any website are built in Classic (8i); Top Producer X relies on the agent formatting their own form or on the $35 website add-on. ([source](https://support.topproducer.com/top-producer/setup/lead-providers/create-lead-form/%0ahttps://support.topproducer.com/top-producer/setup/lead-providers/update-form/)) |
+| Web lead-capture form / Contact me form | ◐ 0.5 | Web lead forms for any website are built in Classic (8i); Top Producer X relies on the agent formatting their own form or on the $35 USD website add-on. ([source](https://support.topproducer.com/top-producer/setup/lead-providers/create-lead-form/%0ahttps://support.topproducer.com/top-producer/setup/lead-providers/update-form/)) |
 | Automatic assignment of drip sequences and tasks | ✓ 1 | Lead Response Rules automatically apply plans to new leads by source and type. ([source](https://support.topproducer.com/x/top-producer-x-crm-lead-response-plan/)) |
 | Lead source and conversion tracking | ◐ 0.5 | Lead source is recorded and the dashboard shows the pipeline by status; the source-by-status conversion report is in Classic (8i). ([source](https://support.topproducer.com/x/top-producer-x-crm-dashboard/%0ahttps://support.topproducer.com/top-producer/contacts/available-contact-reports/)) |
 | Automatic Lead Routing | ◐ 0.5 | FiveStreet routes leads to teams by type with manual, delayed and automatic forwarding. ([source](https://support.topproducer.com/fivestreet/lead-forwarding/%0ahttps://support.topproducer.com/fivestreet/teams/)) |
@@ -359,7 +359,7 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 
 Many of the half-credit rows reflect Top Producer's split between two products. Classic 8i, the system X replaced, still runs on the same data: X's own video library teaches agents to do mailouts in Classic; the X login page links to it; and a help article on Classic email setup was updated in January 2026. Classic holds a template library of hundreds of letters, emails, envelopes, labels, postcards, presentations, and flyers; action plans in English and Spanish that schedule letters and labels; buyer and seller net sheets, an income and expense tracker that exports for a tax preparer, referral tracking, a calendar feed that publishes appointments to Outlook or Apple Calendar, and listing and closing service reports published to password-protected client web pages. These earn half credit because they are not part of Top Producer X, and agents must switch between two interfaces to use them.
 
-Other half credits come from features that are partial or cost extra. Group email reaches up to 1,000 contacts but sends immediately rather than on a schedule. Contact sync with Google and Microsoft is two-way but limited to 20,000 contacts and basic fields. Transactions store links to files in Google Drive or Dropbox rather than storing documents. Lead routing and claimable lead pools come with FiveStreet ($25 per user per month), and web lead forms and an open house sign-in page come with the Top Producer Website add-on ($35 per user per month); neither add-on earns extra credit. Agent activity reports and a shared content library belong to Top Producer Broker, sold to brokerages. Contact files can be imported via a CSV tool, but the columns must be mapped by hand each time; neither version saves an import layout for a particular lead source.
+Other half credits come from features that are partial or cost extra. Group email reaches up to 1,000 contacts but sends immediately rather than on a schedule. Contact sync with Google and Microsoft is two-way but limited to 20,000 contacts and basic fields. Transactions store links to files in Google Drive or Dropbox rather than storing documents. Lead routing and claimable lead pools come with FiveStreet ($25 USD per user per month), and web lead forms and an open house sign-in page come with the Top Producer Website add-on ($35 USD per user per month); neither add-on earns extra credit. Agent activity reports and a shared content library belong to Top Producer Broker, sold to brokerages. Contact files can be imported via a CSV tool, but the columns must be mapped by hand each time; neither version saves an import layout for a particular lead source.
 
 Three extras are included in Pro. Market Snapshot sends branded neighborhood reports and new-listing, price-change, and sold alerts that clients can adjust themselves. These alerts can be sent automatically to new leads. AI Author drafts and rephrases emails and texts inside the CRM. Zillow Premier Agents get a two-way sync of leads, notes, status, and messages. The vendor's pages disagree on capacity: the pricing page promises unlimited contacts, while the FAQ sets the limit at 50,000.
 
@@ -370,36 +370,36 @@ Three extras are included in Pro. Market Snapshot sends branded neighborhood rep
 > - Niche group: 3 (up to 7)
 > - Total: 68.5 of 119 points
 >
-> 68.5 ÷ 119 × 10 = **5.8**.
+> 68.5 ÷ 119 × 10 = **5.8**
 
 ## Price
 
-Top Producer lists its prices monthly, but every plan requires a one-year commitment, paid in monthly installments. The typical plan is Pro at $2,148 per user per year, which covers the CRM itself. Pro + Leads and Pro + Farming add the company's paid lead-generation and farming services, and the Pro Teams plans cover five, ten, or 25 users for one flat price.
+Top Producer lists its prices monthly, but every plan requires a one-year commitment, paid in monthly installments. The typical plan is Pro at $2,148 USD per user per year, which covers the CRM itself. Pro + Leads and Pro + Farming add the company's paid lead-generation and farming services, and the Pro Teams plans cover five, ten, or 25 users for one flat price.
 
-**Typical price: $2,148 per year** (Pro, one of 6 plans) · $179 a month
+**Typical price: $2,148 USD/year** (Pro, one of 6 plans) · $179 USD/month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| Pro *(typical plan)* | $179 | **$2,148** | CRM, Market Snapshot, lead response, transaction management; per user |
-| Pro + Leads | $479 starting price | **$5,748 starting price** | Pro plus Social Connect social-media leads; price varies with lead volume |
-| Pro + Farming | $599 starting price | **$7,188 starting price** | Pro plus Smart Targeting farming and postcards; price varies with farm size |
-| Pro Teams 5 | $399 | **$4,788** | Up to 5 users with shared contacts |
-| Pro Teams 10 | $699 | **$8,388** | Up to 10 users |
-| Pro Teams 25 | $1,199 | **$14,388** | Up to 25 users; larger teams by quote |
+| Pro *(typical plan)* | $179 USD | **$2,148 USD** | CRM, Market Snapshot, lead response, transaction management; per user |
+| Pro + Leads | $479 USD starting price | **$5,748 USD starting price** | Pro plus Social Connect social-media leads; price varies with lead volume |
+| Pro + Farming | $599 USD starting price | **$7,188 USD starting price** | Pro plus Smart Targeting farming and postcards; price varies with farm size |
+| Pro Teams 5 | $399 USD | **$4,788 USD** | Up to 5 users with shared contacts |
+| Pro Teams 10 | $699 USD | **$8,388 USD** | Up to 10 users |
+| Pro Teams 25 | $1,199 USD | **$14,388 USD** | Up to 25 users; larger teams by quote |
 
 | Add-on | Monthly | One-time |
 | --- | --- | --- |
-| Top Producer Website | $35 per user | — |
-| FiveStreet lead routing | $25 per user | — |
-| Onboarding: Standard | — | $99 |
-| Onboarding: Concierge | — | $299 |
-| Onboarding: Team Concierge | — | $499 |
+| Top Producer Website | $35 USD per user | — |
+| FiveStreet lead routing | $25 USD per user | — |
+| Onboarding: Standard | — | $99 USD |
+| Onboarding: Concierge | — | $299 USD |
+| Onboarding: Team Concierge | — | $499 USD |
 
-The typical first-year cost is $2,247: a year of Pro ($2,148) plus the $99 Standard onboarding package, the cheapest option, which includes a one-on-one setup call and a data import.
+The typical first-year cost is $2,247 USD: a year of Pro ($2,148 USD) plus the $99 USD Standard onboarding package, the cheapest option, which includes a one-on-one setup call and a data import.
 
-This review uses single-user pricing for its calculations and comparisons. Because Pro is priced per user, adding an assistant on a separate Pro seat costs an additional $2,148 per year, whereas the Pro Teams 5 plan covers up to five users for $4,788 per year. A team of 10 would use Pro Teams 10 at $8,388 per year, far less than ten separate Pro seats.
+This review uses single-user pricing for its calculations and comparisons. Because Pro is priced per user, adding an assistant on a separate Pro seat costs an additional $2,148 USD/year, whereas the Pro Teams 5 plan covers up to five users for $4,788 USD/year. A team of 10 would use Pro Teams 10 at $8,388 USD/year, far less than ten separate Pro seats.
 
-> **How we calculated the price:** Top Producer labels Pro + Leads "Most Popular," but it is the same CRM plus the Social Connect lead service, priced $3,600 more per year. The cheaper Pro plan was selected as the typical option. Prices come from the vendor's [pricing](https://www.topproducer.com/pricing) and [onboarding pages](https://www.topproducer.com/onboarding); the vendor quotes monthly prices, and annual figures are those prices multiplied by 12. The [General Terms and Conditions](https://www.topproducer.com/hubfs/subscriberagreement/tp-tos.html) bind the customer for the initial term on the order form, reported as 12 months, and do not allow early cancellation, so the full annual price is owed even though it is paid monthly.
+> **How we calculated the price:** Top Producer labels Pro + Leads "Most Popular," but it is the same CRM plus the Social Connect lead service, priced $3,600 USD more per year. The cheaper Pro plan was selected as the typical option. Prices come from the vendor's [pricing](https://www.topproducer.com/pricing) and [onboarding pages](https://www.topproducer.com/onboarding); the vendor quotes monthly prices, and annual figures are those prices multiplied by 12. The [General Terms and Conditions](https://www.topproducer.com/hubfs/subscriberagreement/tp-tos.html) bind the customer for the initial term on the order form, reported as 12 months, and do not allow early cancellation, so the full annual price is owed even though it is paid monthly.
 
 ## Reviews
 
@@ -437,7 +437,7 @@ Ratings have fallen sharply over time. Of the 108 reviews and complaints from 20
 > - −1: Bug reports that went unanswered or unfixed
 > - −1: 20% or more of the reviews in the ratings table are one- or two-star reviews (58 of 152)
 >
-> 7 − 4 = **3**.
+> 7 − 4 = **3**
 
 ### Positive
 
@@ -453,16 +453,16 @@ Complaints filed with the Better Business Bureau tell the same story. The compan
 
 **Score: 4.1/10**
 
-Top Producer's typical plan, Pro, costs $2,148 per year, and its normalized feature score is 5.8, so each feature point costs about $373. The feature set is respectable, but the price sits in the middle of the real estate CRM market, and some feature depth comes from an older product, so the return per dollar is below average.
+Top Producer's typical plan, Pro, costs $2,148 USD/year, and its normalized feature score is 5.8, so each feature point costs about $373 USD. The feature set is respectable, but the price sits in the middle of the real estate CRM market, and some feature depth comes from an older product, so the return per dollar is below average.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $2,148 a year
+> - Typical plan: $2,148 USD/year
 > - Feature score: 5.756
-> - Cost per point: $2,148 ÷ 5.756 = $373.16
+> - Cost per point: $2,148 USD ÷ 5.756 = $373.16 USD
 > - Value formula: 17 − 5 × log₁₀(373.16) = 4.14
 >
-> 4.14 rounds to **4.1**.
+> 4.14 rounds to **4.1**
 
 Value 4.1 against reviews 3: poor value and poor reviews.
 
@@ -487,7 +487,7 @@ Pricing is published across six plans, two of which list only starting prices th
 > - −1: The company's ability to end an account without cause and retain fees already paid
 > - −0.5: Complex pricing (six plans)
 >
-> 7 − 4.5 = **2.5**.
+> 7 − 4.5 = **2.5**
 
 ## Support
 
@@ -497,7 +497,7 @@ Support is available via live chat and email, Monday to Friday, from 7:30 a.m. t
 
 Self-help is extensive. The [help center](https://support.topproducer.com/) holds more than 500 articles covering Top Producer X and Classic, plus Market Snapshot, websites, and FiveStreet, plus an 18-video library for X and many more videos on the company's YouTube channel, where recorded group coaching sessions ran into 2025. A help article walks agents through the email authentication records needed to send from their own domain.
 
-Onboarding costs extra. The [onboarding packages](https://www.topproducer.com/onboarding) are priced at $99, $299, or $499. Even the cheapest includes a 30-minute one-on-one setup call and an import of one contact file, while the larger packages add check-in calls and help with setting up plans and templates. Fees are non-refundable and must be used within 30 days.
+Onboarding costs extra. The [onboarding packages](https://www.topproducer.com/onboarding) are priced at $99 USD, $299 USD, or $499 USD. Even the cheapest includes a 30-minute one-on-one setup call and an import of one contact file, while the larger packages add check-in calls and help with setting up plans and templates. Fees are non-refundable and must be used within 30 days.
 
 The support score is higher than the review score because it reflects the company's written policies, which are sound except for the missing phone line. In practice, reviewers report slower help than those policies suggest, especially among customers of the lead programs.
 
@@ -509,7 +509,7 @@ The support score is higher than the review score because it reflects the compan
 > - +0.5: Data-import help (for an extra charge)
 > - +0.5: Email deliverability assistance
 >
-> 7 + 2 − 2 = **7**.
+> 7 + 2 − 2 = **7**
 
 ## Governance
 
@@ -536,7 +536,7 @@ The product is still being developed, but slowly. The X change log on the vendor
 > - −1: The website names no one in management
 > - *We averaged the company's three BBB grades (F in Santa Rosa, California; B- in Maryland; and A- in Ontario) on BBB's 13-step letter scale, from F (0) to A+ (12), yielding 5.7, which rounds to C+.*
 >
-> 7 + 1.5 − 4 = **4.5**.
+> 7 + 1.5 − 4 = **4.5**
 
 ### Privacy Policy
 
@@ -560,7 +560,7 @@ The privacy policy's statement that the company is not a controller of the agent
 > - +1: The company states that it handles agents' customer data only as a processor
 > - +1: It commits to deleting personal data when the subscription ends
 >
-> 7 + 2 − 1 = **8**.
+> 7 + 2 − 1 = **8**
 
 ## Conclusion
 
@@ -574,16 +574,16 @@ At its price, Top Producer is below average in value, and familiarity determines
 
 ## Alternatives
 
-- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A real estate CRM for individual agents, agents with an assistant, and small offices, priced at $179 per year with onboarding, one-on-one training, and phone support included. It covers the same sphere follow-up that Top Producer is built around, at a small fraction of the price, and offers a 90-day free trial, though each account is capped at 5,000 contacts and 5,000 prospects.
-- **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: A founder-run real estate CRM priced at $499 per year for a single plan that up to five team members can share, with round-the-clock phone support, onboarding, and one-on-one training included. It serves solo agents, agents with an assistant, and teams like Top Producer, but for under a quarter of the price and with far more hands-on help. However, the free trial requires a credit card, and fees aren’t refunded.
-- **[IXACT Contact](ixact-contact.md)** *(our score: 6.7/10)*: A real estate CRM built around keeping a sphere and past clients in touch with vendor-written content, priced at $561 a year. It targets the same experienced solo agents and agents with an assistant as Top Producer, but at about a quarter of the price. However, its support can be hard to reach, and its owner, Elm Street Technology, has just launched a competing CRM, Grove.
-- **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: Zillow's real estate CRM, strongest at capturing new leads from many sources and routing them across a team, is available from $696 a year with a free trial that requires no credit card and month-to-month billing. It is stronger than Top Producer at handling a steady flow of fresh leads and costs far less, but Zillow's terms allow it to use data about contacts who also use Zillow, with no practical way to opt out.
-- **[Referral Maker CRM](referral-maker-crm.md)** *(our score: 6.4/10)*: Buffini & Company's CRM for agents who build their business on referrals, priced at $468 a year. It shares Top Producer's focus on working a sphere for about a fifth of the price, but its feature set is much thinner, with no automatic lead intake or texting. The product is moving to BoldTrail.
-- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A highly configurable real estate CRM priced at $790 per year on its Professional plan, with a 14-day free trial, aimed at agents with an assistant and teams willing to invest in setup. Like Top Producer, it serves an agent with an assistant well, at well under half the price, but it is demanding to learn, offers no phone support, and requires Zapier to bring in and route leads.
-- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A real estate platform designed by a team leader for teams, priced at $3,588 per year for its solo plan, which includes a second user. It places more emphasis than Top Producer on team accountability and shared lead handling, but it costs more for a single agent and, like Top Producer, offers no free trial.
-- **[Real Geeks](real-geeks.md)** *(our score: 5.6/10)*: Fidelity National Financial's website-and-CRM platform for teams handling internet leads, priced at $3,990 per year plus a $500 setup fee. It provides a high-volume team with a lead-capturing website and strong onboarding, but it costs nearly twice as much as Top Producer, offers no free trial, requires at least a six-month commitment, and does little once a deal is under contract.
-- **[Market Leader](market-leader.md)** *(our score: 4.4/10)*: A CRM sold primarily through the company's own leads and owned by Constellation1, like Top Producer, is reported to cost $2,268 per year for its Professional plan. It suits an established agent with an assistant or a team buying those leads, but it does less than Top Producer for a similar price, publishes no prices, offers no free trial, and draws heavy criticism for its leads.
-- **[CINC](cinc.md)** *(our score: 4.3/10)*: A lead-generation platform owned by Fidelity National Financial that combines managed advertising, an agent website, and a CRM, priced at $11,988 per year for one agent before advertising spend. It is aimed at high-volume teams that convert purchased leads rather than agents working a sphere, and it costs more than five times as much as Top Producer under similarly restrictive contract terms.
+- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A real estate CRM for individual agents, agents with an assistant, and small offices, priced at $179 USD/year with onboarding, one-on-one training, and phone support included. It covers the same sphere follow-up that Top Producer is built around, at a small fraction of the price, and offers a 90-day free trial, though each account is capped at 5,000 contacts and 5,000 prospects.
+- **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: A founder-run real estate CRM priced at $499 USD/year for a single plan that up to five team members can share, with round-the-clock phone support, onboarding, and one-on-one training included. It serves solo agents, agents with an assistant, and teams like Top Producer, but for under a quarter of the price and with far more hands-on help. However, the free trial requires a credit card, and fees aren’t refunded.
+- **[IXACT Contact](ixact-contact.md)** *(our score: 6.7/10)*: A real estate CRM built around keeping a sphere and past clients in touch with vendor-written content, priced at $561 USD/year. It targets the same experienced solo agents and agents with an assistant as Top Producer, but at about a quarter of the price. However, its support can be hard to reach, and its owner, Elm Street Technology, has just launched a competing CRM, Grove.
+- **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: Zillow's real estate CRM, strongest at capturing new leads from many sources and routing them across a team, is available from $696 USD/year with a free trial that requires no credit card and month-to-month billing. It is stronger than Top Producer at handling a steady flow of fresh leads and costs far less, but Zillow's terms allow it to use data about contacts who also use Zillow, with no practical way to opt out.
+- **[Referral Maker CRM](referral-maker-crm.md)** *(our score: 6.4/10)*: Buffini & Company's CRM for agents who build their business on referrals, priced at $468 USD/year. It shares Top Producer's focus on working a sphere for about a fifth of the price, but its feature set is much thinner, with no automatic lead intake or texting. The product is moving to BoldTrail.
+- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A highly configurable real estate CRM priced at $790 USD/year on its Professional plan, with a 14-day free trial, aimed at agents with an assistant and teams willing to invest in setup. Like Top Producer, it serves an agent with an assistant well, at well under half the price, but it is demanding to learn, offers no phone support, and requires Zapier to bring in and route leads.
+- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A real estate platform designed by a team leader for teams, priced at $3,588 USD/year for its solo plan, which includes a second user. It places more emphasis than Top Producer on team accountability and shared lead handling, but it costs more for a single agent and, like Top Producer, offers no free trial.
+- **[Real Geeks](real-geeks.md)** *(our score: 5.6/10)*: Fidelity National Financial's website-and-CRM platform for teams handling internet leads, priced at $3,990 USD/year plus a $500 USD setup fee. It provides a high-volume team with a lead-capturing website and strong onboarding, but it costs nearly twice as much as Top Producer, offers no free trial, requires at least a six-month commitment, and does little once a deal is under contract.
+- **[Market Leader](market-leader.md)** *(our score: 4.4/10)*: A CRM sold primarily through the company's own leads and owned by Constellation1, like Top Producer, is reported to cost $2,268 USD/year for its Professional plan. It suits an established agent with an assistant or a team buying those leads, but it does less than Top Producer for a similar price, publishes no prices, offers no free trial, and draws heavy criticism for its leads.
+- **[CINC](cinc.md)** *(our score: 4.3/10)*: A lead-generation platform owned by Fidelity National Financial that combines managed advertising, an agent website, and a CRM, priced at $11,988 USD/year for one agent before advertising spend. It is aimed at high-volume teams that convert purchased leads rather than agents working a sphere, and it costs more than five times as much as Top Producer under similarly restrictive contract terms.
 
 ## Timeline
 
@@ -604,12 +604,19 @@ At its price, Top Producer is below average in value, and familiarity determines
 - [Top Producer vs RealtyJuggler](../comparisons/realtyjuggler-vs-top-producer.md)
 - [Top Producer vs Wise Agent](../comparisons/top-producer-vs-wise-agent.md)
 - [Top Producer vs IXACT Contact](../comparisons/ixact-contact-vs-top-producer.md)
+- [Top Producer vs Follow Up Boss](../comparisons/follow-up-boss-vs-top-producer.md)
+- [Top Producer vs Referral Maker CRM](../comparisons/referral-maker-crm-vs-top-producer.md)
+- [Top Producer vs Realvolve](../comparisons/realvolve-vs-top-producer.md)
+- [Top Producer vs Brivity](../comparisons/brivity-vs-top-producer.md)
+- [Top Producer vs Real Geeks](../comparisons/real-geeks-vs-top-producer.md)
+- [Top Producer vs Market Leader](../comparisons/market-leader-vs-top-producer.md)
+- [Top Producer vs CINC](../comparisons/cinc-vs-top-producer.md)
 
 ## Frequently asked questions
 
 ### How much does Top Producer cost?
 
-Top Producer's typical plan, Pro, costs $2,148 a year, more than the median of $1,044 a year across the 26 CRMs we scored. Its plans run from $2,148 a year (Pro) to $14,388 a year (Pro Teams 25). Add-ons such as Top Producer Website, FiveStreet lead routing and Onboarding: Standard cost extra.
+Top Producer's typical plan, Pro, costs $2,148 USD/year, more than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $2,148 USD/year (Pro) to $14,388 USD/year (Pro Teams 25). Add-ons such as Top Producer Website, FiveStreet lead routing and Onboarding: Standard cost extra.
 
 ### Does Top Producer have a free trial?
 

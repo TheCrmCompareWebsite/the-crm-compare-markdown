@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # Wise Agent vs Pipedrive
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/pipedrive-vs-wise-agent)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/pipedrive-vs-wise-agent)*
 
 **Wise Agent** scores 8.4 to 6.6 and wins 5 of the 6 categories; Pipedrive wins terms of service.
 
@@ -27,7 +27,7 @@ Its strengths are its broad feature set, affordable price, and top-notch, respon
 
 There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
 
-At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+At $499 USD/year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
 
 [Read the full Wise Agent report](../reports/wise-agent.md)
 
@@ -59,10 +59,10 @@ At its modest price, Pipedrive is a good value as a general sales tool. It suits
 
 |  | Wise Agent | Pipedrive |
 | --- | --- | --- |
-| Typical plan | CRM $499/yr | **Growth $468/yr** ✓ |
-| Cost per feature point | **$62.18** ✓ | $89.83 |
-| All plans | CRM: $499/yr *(typical)*<br>CRM + WiseSocial: $699/yr<br>Enterprise: | Lite: $168/yr<br>Growth: $468/yr *(typical)*<br>Premium: $708/yr<br>Ultimate: $948/yr |
-| Add-ons | Additional team members (batch of 5) ($20)<br>Additional login with permissions ($20 per login)<br>Lead Enhancement (unlimited credits) ($5)<br>WiseText SMS (1,000 credits) ($11)<br>Additional landing page ($5 per page)<br>WiseSocial account ($20)<br>AI Bot texting assistant ($1.50 per conversation)<br>Built-in Power Dialer by WAVV () | LeadBooster (web forms, chatbot, Prospector) ($32.50)<br>Smart Docs (documents and e-signatures) ($32.50)<br>Projects ($16)<br>Campaigns (email marketing) ($13.33)<br>Web Visitors ($41) |
+| Typical plan | CRM $499 USD/year | **Growth $468 USD/year** ✓ |
+| Cost per feature point | **$62.18 USD** ✓ | $89.83 USD |
+| All plans | CRM: $499 USD/year *(typical)*<br>CRM + WiseSocial: $699 USD/year<br>Enterprise: | Lite: $168 USD/year<br>Growth: $468 USD/year *(typical)*<br>Premium: $708 USD/year<br>Ultimate: $948 USD/year |
+| Add-ons | Additional team members (batch of 5) ($20 USD)<br>Additional login with permissions ($20 USD per login)<br>Lead Enhancement (unlimited credits) ($5 USD)<br>WiseText SMS (1,000 credits) ($11 USD)<br>Additional landing page ($5 USD per page)<br>WiseSocial account ($20 USD)<br>AI Bot texting assistant ($1.50 USD per conversation)<br>Built-in Power Dialer by WAVV () | LeadBooster (web forms, chatbot, Prospector) ($32.50 USD)<br>Smart Docs (documents and e-signatures) ($32.50 USD)<br>Projects ($16 USD)<br>Campaigns (email marketing) ($13.33 USD)<br>Web Visitors ($41 USD) |
 
 ## Free trial
 
@@ -368,7 +368,7 @@ Wise Agent scores higher overall: 8.4 to 6.6 out of 10. It wins on features, rev
 
 ### Which is cheaper, Wise Agent or Pipedrive?
 
-Pipedrive: its typical plan (Growth) costs $468 a year, against $499 for Wise Agent (CRM).
+Pipedrive: its typical plan (Growth) costs $468 USD/year, against $499 USD for Wise Agent (CRM).
 
 ### Which has more features, Wise Agent or Pipedrive?
 

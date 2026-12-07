@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # RealtyJuggler vs Market Leader
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/market-leader-vs-realtyjuggler)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/market-leader-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 4.4 and wins 6 of the 6 categories.
 
@@ -59,10 +59,10 @@ As a value proposition, Market Leader falls short. It can make sense for a team 
 
 |  | RealtyJuggler | Market Leader |
 | --- | --- | --- |
-| Typical plan | **RealtyJuggler $179/yr** ✓ | Market Leader Professional $2,268/yr |
-| Cost per feature point | **$20.58** ✓ | $529.20 |
-| All plans | RealtyJuggler: $179/yr *(typical)* | Market Leader Professional: $2,268/yr *(typical)*<br>Market Leader Teams: $3,948/yr<br>Market Leader Business Suite: |
-| Add-ons | None listed | Network Boost (social media leads) ($150 per 10 leads)<br>HouseValues and Leads Direct leads ($25 per lead)<br>Setup or activation fee () |
+| Typical plan | **RealtyJuggler $179 USD/year** ✓ | Market Leader Professional $2,268 USD/year |
+| Cost per feature point | **$20.58 USD** ✓ | $529.20 USD |
+| All plans | RealtyJuggler: $179 USD/year *(typical)* | Market Leader Professional: $2,268 USD/year *(typical)*<br>Market Leader Teams: $3,948 USD/year<br>Market Leader Business Suite: |
+| Add-ons | None listed | Network Boost (social media leads) ($150 USD per 10 leads)<br>HouseValues and Leads Direct leads ($25 USD per lead)<br>Setup or activation fee () |
 
 ## Free trial
 
@@ -377,7 +377,7 @@ RealtyJuggler scores higher overall: 9.8 to 4.4 out of 10. It wins on features, 
 
 ### Which is cheaper, RealtyJuggler or Market Leader?
 
-RealtyJuggler: its typical plan costs $179 a year, against $2,268 for Market Leader (Market Leader Professional).
+RealtyJuggler: its typical plan costs $179 USD/year, against $2,268 USD for Market Leader (Market Leader Professional).
 
 ### Which has more features, RealtyJuggler or Market Leader?
 

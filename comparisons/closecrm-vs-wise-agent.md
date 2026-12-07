@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # Wise Agent vs CloseCRM
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/closecrm-vs-wise-agent)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/closecrm-vs-wise-agent)*
 
 **Wise Agent** scores 8.4 to 6.9 and wins 5 of the 6 categories; CloseCRM wins terms of service.
 
@@ -27,7 +27,7 @@ Its strengths are its broad feature set, affordable price, and top-notch, respon
 
 There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
 
-At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+At $499 USD/year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
 
 [Read the full Wise Agent report](../reports/wise-agent.md)
 
@@ -59,10 +59,10 @@ For a sales team that lives on the phone, Close offers reasonable value. An agen
 
 |  | Wise Agent | CloseCRM |
 | --- | --- | --- |
-| Typical plan | **CRM $499/yr** ✓ | Growth $1,188/yr |
-| Cost per feature point | **$62.18** ✓ | $254.72 |
-| All plans | CRM: $499/yr *(typical)*<br>CRM + WiseSocial: $699/yr<br>Enterprise: | Solo: $108/yr<br>Essentials: $420/yr<br>Growth: $1,188/yr *(typical)*<br>Scale: $1,668/yr |
-| Add-ons | Additional team members (batch of 5) ($20)<br>Additional login with permissions ($20 per login)<br>Lead Enhancement (unlimited credits) ($5)<br>WiseText SMS (1,000 credits) ($11)<br>Additional landing page ($5 per page)<br>WiseSocial account ($20)<br>AI Bot texting assistant ($1.50 per conversation)<br>Built-in Power Dialer by WAVV () | Call Assistant (call transcripts and summaries) ($50 per organization, plus $0.02 per transcribed minute)<br>Additional organization (one included with Growth and Scale) ($50 per organization)<br>AI credit packs ($20 and up)<br>Premium Support (priority email queue and screen-share sessions) ($750 per month minimum (15% of the monthly subscription))<br>Onboarding and implementation ()<br>Complex data migration (simple migrations are free) () |
+| Typical plan | **CRM $499 USD/year** ✓ | Growth $1,188 USD/year |
+| Cost per feature point | **$62.18 USD** ✓ | $254.72 USD |
+| All plans | CRM: $499 USD/year *(typical)*<br>CRM + WiseSocial: $699 USD/year<br>Enterprise: | Solo: $108 USD/year<br>Essentials: $420 USD/year<br>Growth: $1,188 USD/year *(typical)*<br>Scale: $1,668 USD/year |
+| Add-ons | Additional team members (batch of 5) ($20 USD)<br>Additional login with permissions ($20 USD per login)<br>Lead Enhancement (unlimited credits) ($5 USD)<br>WiseText SMS (1,000 credits) ($11 USD)<br>Additional landing page ($5 USD per page)<br>WiseSocial account ($20 USD)<br>AI Bot texting assistant ($1.50 USD per conversation)<br>Built-in Power Dialer by WAVV () | Call Assistant (call transcripts and summaries) ($50 USD per organization, plus $0.02 USD per transcribed minute)<br>Additional organization (one included with Growth and Scale) ($50 USD per organization)<br>AI credit packs ($20 USD and up)<br>Premium Support (priority email queue and screen-share sessions) ($750 USD/month minimum (15% of the monthly subscription))<br>Onboarding and implementation ()<br>Complex data migration (simple migrations are free) () |
 
 ## Free trial
 
@@ -371,7 +371,7 @@ Wise Agent scores higher overall: 8.4 to 6.9 out of 10. It wins on features, rev
 
 ### Which is cheaper, Wise Agent or CloseCRM?
 
-Wise Agent: its typical plan (CRM) costs $499 a year, against $1,188 for CloseCRM (Growth).
+Wise Agent: its typical plan (CRM) costs $499 USD/year, against $1,188 USD for CloseCRM (Growth).
 
 ### Which has more features, Wise Agent or CloseCRM?
 

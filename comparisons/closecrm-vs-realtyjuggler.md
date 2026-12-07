@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # RealtyJuggler vs CloseCRM
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/closecrm-vs-realtyjuggler)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/closecrm-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 6.9 and wins 5 of the 6 categories.
 
@@ -59,10 +59,10 @@ For a sales team that lives on the phone, Close offers reasonable value. An agen
 
 |  | RealtyJuggler | CloseCRM |
 | --- | --- | --- |
-| Typical plan | **RealtyJuggler $179/yr** ✓ | Growth $1,188/yr |
-| Cost per feature point | **$20.58** ✓ | $254.72 |
-| All plans | RealtyJuggler: $179/yr *(typical)* | Solo: $108/yr<br>Essentials: $420/yr<br>Growth: $1,188/yr *(typical)*<br>Scale: $1,668/yr |
-| Add-ons | None listed | Call Assistant (call transcripts and summaries) ($50 per organization, plus $0.02 per transcribed minute)<br>Additional organization (one included with Growth and Scale) ($50 per organization)<br>AI credit packs ($20 and up)<br>Premium Support (priority email queue and screen-share sessions) ($750 per month minimum (15% of the monthly subscription))<br>Onboarding and implementation ()<br>Complex data migration (simple migrations are free) () |
+| Typical plan | **RealtyJuggler $179 USD/year** ✓ | Growth $1,188 USD/year |
+| Cost per feature point | **$20.58 USD** ✓ | $254.72 USD |
+| All plans | RealtyJuggler: $179 USD/year *(typical)* | Solo: $108 USD/year<br>Essentials: $420 USD/year<br>Growth: $1,188 USD/year *(typical)*<br>Scale: $1,668 USD/year |
+| Add-ons | None listed | Call Assistant (call transcripts and summaries) ($50 USD per organization, plus $0.02 USD per transcribed minute)<br>Additional organization (one included with Growth and Scale) ($50 USD per organization)<br>AI credit packs ($20 USD and up)<br>Premium Support (priority email queue and screen-share sessions) ($750 USD/month minimum (15% of the monthly subscription))<br>Onboarding and implementation ()<br>Complex data migration (simple migrations are free) () |
 
 ## Free trial
 
@@ -380,7 +380,7 @@ RealtyJuggler scores higher overall: 9.8 to 6.9 out of 10. It wins on features, 
 
 ### Which is cheaper, RealtyJuggler or CloseCRM?
 
-RealtyJuggler: its typical plan costs $179 a year, against $1,188 for CloseCRM (Growth).
+RealtyJuggler: its typical plan costs $179 USD/year, against $1,188 USD for CloseCRM (Growth).
 
 ### Which has more features, RealtyJuggler or CloseCRM?
 

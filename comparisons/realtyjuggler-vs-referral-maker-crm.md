@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # RealtyJuggler vs Referral Maker CRM
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/realtyjuggler-vs-referral-maker-crm)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/realtyjuggler-vs-referral-maker-crm)*
 
 **RealtyJuggler** scores 9.8 to 6.4 and wins 6 of the 6 categories.
 
@@ -59,10 +59,10 @@ At its price, it is fair value rather than a bargain: the cost is moderate, and 
 
 |  | RealtyJuggler | Referral Maker CRM |
 | --- | --- | --- |
-| Typical plan | **RealtyJuggler $179/yr** ✓ | Referral Maker CRM $468/yr |
-| Cost per feature point | **$20.58** ✓ | $182.60 |
-| All plans | RealtyJuggler: $179/yr *(typical)* | Referral Maker CRM: $468/yr *(typical)*<br>Referral Maker CORE: $999/yr<br>Referral Maker PRO: $1,590/yr<br>Referral Maker PRO Personalized: $1,940/yr<br>One2One Coaching: $5,870/yr<br>Leadership Coaching: $15,740/yr |
-| Add-ons | None listed | Referral Maker CRM \| Team seat (per user) ($39)<br>Video Messaging (BombBomb) ($29)<br>Activation fee (monthly billing only; amount not published) ()<br>Buffini Referral Network listing (CRM-only members; price not published) () |
+| Typical plan | **RealtyJuggler $179 USD/year** ✓ | Referral Maker CRM $468 USD/year |
+| Cost per feature point | **$20.58 USD** ✓ | $182.60 USD |
+| All plans | RealtyJuggler: $179 USD/year *(typical)* | Referral Maker CRM: $468 USD/year *(typical)*<br>Referral Maker CORE: $999 USD/year<br>Referral Maker PRO: $1,590 USD/year<br>Referral Maker PRO Personalized: $1,940 USD/year<br>One2One Coaching: $5,870 USD/year<br>Leadership Coaching: $15,740 USD/year |
+| Add-ons | None listed | Referral Maker CRM \| Team seat (per user) ($39 USD)<br>Video Messaging (BombBomb) ($29 USD)<br>Activation fee (monthly billing only; amount not published) ()<br>Buffini Referral Network listing (CRM-only members; price not published) () |
 
 ## Free trial
 
@@ -366,7 +366,7 @@ RealtyJuggler scores higher overall: 9.8 to 6.4 out of 10. It wins on features, 
 
 ### Which is cheaper, RealtyJuggler or Referral Maker CRM?
 
-RealtyJuggler: its typical plan costs $179 a year, against $468 for Referral Maker CRM.
+RealtyJuggler: its typical plan costs $179 USD/year, against $468 USD for Referral Maker CRM.
 
 ### Which has more features, RealtyJuggler or Referral Maker CRM?
 

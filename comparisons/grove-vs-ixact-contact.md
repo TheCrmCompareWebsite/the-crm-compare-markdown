@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # IXACT Contact vs Grove
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/grove-vs-ixact-contact)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/grove-vs-ixact-contact)*
 
 **IXACT Contact** scores 6.7 to 6.2 and wins 4 of the 6 categories; Grove wins reviews and terms of service.
 
@@ -59,10 +59,10 @@ Grove is a fair value for a solo agent focused on past clients and referrals who
 
 |  | IXACT Contact | Grove |
 | --- | --- | --- |
-| Typical plan | **IXACT Contact $561/yr** ✓ | Grove $600/yr |
-| Cost per feature point | **$79.95** ✓ | $192.97 |
-| All plans | IXACT Contact: $561/yr *(typical)*<br>Broker Program: | Grove: $600/yr *(typical)* |
-| Add-ons | IDX Broker Core (listings on the agent website) ($50)<br>IDX setup ($69)<br>Website domain registration ($2)<br>Social Stream (automated social media posts) ($20)<br>Custom texting number (includes 100 credits a month) ($5)<br>Extra texting credits ($15 for 500)<br>Extra mass emails ($10 for 1,000) | None listed |
+| Typical plan | **IXACT Contact $561 USD/year** ✓ | Grove $600 USD/year |
+| Cost per feature point | **$79.95 USD** ✓ | $192.97 USD |
+| All plans | IXACT Contact: $561 USD/year *(typical)*<br>Broker Program: | Grove: $600 USD/year *(typical)* |
+| Add-ons | IDX Broker Core (listings on the agent website) ($50 USD)<br>IDX setup ($69 USD)<br>Website domain registration ($2 USD)<br>Social Stream (automated social media posts) ($20 USD)<br>Custom texting number (includes 100 credits a month) ($5 USD)<br>Extra texting credits ($15 USD for 500)<br>Extra mass emails ($10 USD for 1,000) | None listed |
 
 ## Free trial
 
@@ -356,7 +356,7 @@ IXACT Contact scores higher overall: 6.7 to 6.2 out of 10. It wins on features, 
 
 ### Which is cheaper, IXACT Contact or Grove?
 
-IXACT Contact: its typical plan costs $561 a year, against $600 for Grove.
+IXACT Contact: its typical plan costs $561 USD/year, against $600 USD for Grove.
 
 ### Which has more features, IXACT Contact or Grove?
 

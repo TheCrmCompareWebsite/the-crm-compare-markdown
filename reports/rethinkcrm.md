@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # RethinkCRM Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/rethinkcrm)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/rethinkcrm)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | Buildout, Inc. (owned by The Riverside Company) |
 | Location | Rolling Meadows, Illinois, United States |
 | Website | [buildout.com/platform/rethink-by-buildout](https://www.buildout.com/platform/rethink-by-buildout) |
-| Price | $1,548 per year (Rethink) |
+| Price | $1,548 USD/year (Rethink) |
 | Final Score | **5.4/10** (#16 of 26 CRMs) |
 | Best For | Commercial real estate: individual agents, agents with an assistant, real estate offices |
 | Type | Built for real estate |
@@ -73,7 +73,7 @@ Rethink's appeal is that it speaks the language of commercial brokerage from day
 | --- | ---: | --- |
 | [Features](#features) | 5.2/10 | Deep property, deal and team tools for commercial brokers, but thin on the communication and lead tools residential agents rely on. |
 | [Reviews](#reviews) | 6/10 | Mixed and dated: older reviewers praise ease of use, but more than a fifth of ratings are 1 or 2 stars and recent reviewers say the product was oversold. |
-| [Value](#value) | 4.6/10 | $1,548 a year buys a middling feature score, about $297 per feature point. |
+| [Value](#value) | 4.6/10 | $1,548 USD/year buys a middling feature score, about $297 USD per feature point. |
 | [Terms of Service](#terms-of-service) | 2.5/10 | No free trial, an unpublished contract term that renews automatically, nonrefundable fees and unpublished extra fees. |
 | [Support](#support) | 7.5/10 | Phone, email and chat support and a large help center, but no live training. |
 | [Governance](#governance) | 6.5/10 | An established, PE-owned parent that also sells competing CRMs and takes a permanent licence to customer data. |
@@ -91,7 +91,7 @@ Category scores: Features 5.2 · Reviews 6 · Value 4.6 · Terms of Service 2.5 
 > - Governance: 6.5
 > - Total: 32.3
 >
-> 32.3 ÷ 6 = 5.38, rounded to **5.4**.
+> 32.3 ÷ 6 = 5.38, rounded to **5.4**
 
 ## Fit
 
@@ -374,31 +374,31 @@ Some capabilities exist only if a customer builds them or buys them from another
 > - Niche group: 6 (up to 7)
 > - Total: 62 of 119 points
 >
-> 62 ÷ 119 × 10 = **5.2**.
+> 62 ÷ 119 × 10 = **5.2**
 
 ## Price
 
 Buildout publishes two Rethink plans on its product page, Rethink and Rethink+, each priced per user per month. Both are sold only after a demo. Buildout's pricing page states that it prices "on a per-user seat count and platform maintenance," but it does not publish the maintenance fee.
 
-**Typical price: $1,548 per year** (Rethink, one of 2 plans) · $129 per user a month
+**Typical price: $1,548 USD/year** (Rethink, one of 2 plans) · $129 USD per user a month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| Rethink | $129 per user | **$1,548 per user** | Contacts, properties, comps, deal pipeline, prospecting console, mass email, map search, property sites, dashboards and workflow automation |
-| Rethink+ | $299 per user | **$3,588 per user** | Everything in Rethink plus property and ownership data, AI owner research, predictive analytics, 10 hours of premium support and priority data imports |
+| Rethink | $129 USD per user | **$1,548 USD per user** | Contacts, properties, comps, deal pipeline, prospecting console, mass email, map search, property sites, dashboards and workflow automation |
+| Rethink+ | $299 USD per user | **$3,588 USD per user** | Everything in Rethink plus property and ownership data, AI owner research, predictive analytics, 10 hours of premium support and priority data imports |
 
 | Add-on | Monthly | One-time |
 | --- | --- | --- |
-| Additional user (Rethink) | $129 | — |
+| Additional user (Rethink) | $129 USD | — |
 | Onboarding and data migration | — | Not published |
 | Platform maintenance | Not published | — |
 | Additional data storage (500 MB block) | Not published | — |
 
-The first-year cost we can confirm is $1,548 for one user on the Rethink plan. Two charges, Buildout lists as part of its pricing, platform maintenance and onboarding with data migration, have no published amounts so that the true first-year cost will be higher, with the exact amount revealed only in a sales quote.
+The first-year cost we can confirm is $1,548 USD for one user on the Rethink plan. Two charges, Buildout lists as part of its pricing, platform maintenance and onboarding with data migration, have no published amounts so that the true first-year cost will be higher, with the exact amount revealed only in a sales quote.
 
-This review prices Rethink for a single user. Adding an assistant means buying a second Rethink seat at $129 a month, or $1,548 a year. A team of 10 on the Rethink plan costs $1,290 a month, or $15,480 a year, before platform maintenance and onboarding.
+This review prices Rethink for a single user. Adding an assistant means buying a second Rethink seat at $129 USD/month, or $1,548 USD/year. A team of 10 on the Rethink plan costs $1,290 USD/month, or $15,480 USD/year, before platform maintenance and onboarding.
 
-> **How we calculated the price:** Rethink is the lower of the two plans and is priced per user, so one user costs $129 per month, or $1,548 for 12 months. Prices are from the Rethink product page and match PricingSaaS's June 2026 capture; Capterra's $159 flat monthly figure and G2's older $99 figure were not used. Platform maintenance and onboarding are excluded because their costs are not published.
+> **How we calculated the price:** Rethink is the lower of the two plans and is priced per user, so one user costs $129 USD/month, or $1,548 USD for 12 months. Prices are from the Rethink product page and match PricingSaaS's June 2026 capture; Capterra's $159 USD flat monthly figure and G2's older $99 USD figure were not used. Platform maintenance and onboarding are excluded because their costs are not published.
 
 ## Reviews
 
@@ -431,7 +431,7 @@ The trend is downward. The 27 reviews from 2012 to 2023 average 4.1 stars, while
 > - −1: Salespeople overpromised and underdelivered (three reviewers across three sites)
 > - −1: 20% or more of the ratings (7 of 32) are 1 or 2 stars
 >
-> 7 + 1 − 2 = **6**.
+> 7 + 1 − 2 = **6**
 
 ### Positive
 
@@ -447,16 +447,16 @@ Support draws praise and complaints in roughly equal measure, but the complaints
 
 **Score: 4.6/10**
 
-Rethink's typical plan, Rethink, costs $1,548 per year, and its normalized feature score is 5.2, so each feature point costs about $297. The feature set is respectable, but the per-seat price sits well above most single-agent CRMs, and the unpublished charges described under Price can only push the cost higher. Rethink+ more than doubles the price for data and AI tools that add few of the features we score.
+Rethink's typical plan, Rethink, costs $1,548 USD/year, and its normalized feature score is 5.2, so each feature point costs about $297 USD. The feature set is respectable, but the per-seat price sits well above most single-agent CRMs, and the unpublished charges described under Price can only push the cost higher. Rethink+ more than doubles the price for data and AI tools that add few of the features we score.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $1,548 a year
+> - Typical plan: $1,548 USD/year
 > - Feature score: 5.210
-> - Cost per point: $1,548 ÷ 5.210 = $297.12
+> - Cost per point: $1,548 USD ÷ 5.210 = $297.12 USD
 > - Value formula: 17 − 5 × log₁₀(297.12) = 4.64
 >
-> 4.64 rounds to **4.6**.
+> 4.64 rounds to **4.6**
 
 Value 4.6 against reviews 6: well reviewed, poor value.
 
@@ -479,7 +479,7 @@ The agreement also leans toward Buildout. A customer can leave only at the end o
 > - −1: Renewals run for the same length as the expiring term
 > - −0.5: Pricing is hard to find (platform maintenance and onboarding fees are not published)
 >
-> 7 − 4.5 = **2.5**.
+> 7 − 4.5 = **2.5**
 
 ## Support
 
@@ -501,7 +501,7 @@ The reviews temper this picture. Praise for a responsive, hands-on team comes fr
 > - −1: The lack of one-on-one training
 > - −0.5: The phone number not being on the contact page
 >
-> 7 + 2 − 1.5 = **7.5**.
+> 7 + 2 − 1.5 = **7.5**
 
 ## Governance
 
@@ -528,7 +528,7 @@ The main concern is that Buildout now competes with itself. In March 2026, it la
 > - −1: The website listing no one in management
 > - −0.5: The street address appearing only in the legal documents
 >
-> 7 + 1.5 − 2.5 = **6**.
+> 7 + 1.5 − 2.5 = **6**
 
 ### Privacy Policy
 
@@ -549,7 +549,7 @@ The same license allows Buildout to sublicense, transfer its rights, and distrib
 > - −1: The vendor may retain customer data for its own purposes after cancellation
 > - +1: Customers can export their data for 30 days after canceling
 >
-> 7 + 1 − 1 = **7**.
+> 7 + 1 − 1 = **7**
 
 ## Conclusion
 
@@ -563,16 +563,16 @@ Judged on features for the price, Rethink is below average in value. It makes mo
 
 ## Alternatives
 
-- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A low-cost real estate CRM priced at $179 per year, ideal for new agents, individual agents, agents with an assistant, and real estate offices. It costs a small fraction of Rethink's price and ranks at the top for terms and support, while Rethink remains the more specialized choice for commercial brokerage work.
-- **[WiseAgent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM priced at $499 per year, ideal for new agents, individual agents, agents with an assistant, and high-volume teams, with top marks for support and strong reviews. It costs about a third of Rethink's price and outscores it on terms and value, while Rethink remains the more specialized tool for commercial deals.
-- **[iXactContact](ixact-contact.md)** *(our score: 6.7/10)*: A real estate CRM priced at $561 per year, ideal for individual agents, agents with an assistant, and high-volume teams. It costs about a third as much as Rethink and scores higher on value, support, and privacy, though its company and review scores are lower.
-- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A real estate CRM priced at $790 per year, ideal for an agent with an assistant and for high-volume teams. It costs about half as much per user as Rethink and scores far better on terms of service and privacy, though its reviews are lower.
-- **[Zoho](zoho-crm.md)** *(our score: 6.3/10)*: A general-purpose CRM priced at $276 per year that is not built for real estate and is a poor fit for every type of agent without customization. It costs a fraction of Rethink's price and scores far higher on value and terms, but a commercial broker would have to build much of what Rethink offers as a ready-made solution.
-- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A real estate platform priced at $3,588 per year for a solo agent, ideal for high-volume teams and suitable for offices and franchises, with top scores for support and privacy. It costs more than twice as much as Rethink, and its terms of service score is only moderately better.
-- **[Monday](monday-crm.md)** *(our score: 5.2/10)*: A generic sales CRM priced at $1,008 per year is a poor fit for every type of agent. It is cheaper than Rethink and scores better on terms and privacy, but it lacks Rethink's commercial real estate design.
-- **[Lofty](lofty.md)** *(our score: 5.1/10)*: A real estate platform priced at $3,588 per year, ideal for high-volume teams, with a much higher feature score than Rethink. It costs more than twice as much and scores lower on service and reviews.
-- **[TopProducer](top-producer.md)** *(our score: 4.8/10)*: A real estate CRM priced at $2,148 per year, ideal for experienced solo agents, agents with an assistant, and high-volume teams. It costs about 40% more than Rethink and scores the same on terms of service, but has weaker reviews and value.
-- **[BoldTrail](boldtrail.md)** *(our score: 4.5/10)*: A brokerage platform priced at $5,988 per year for one seat, ideal for franchises and real estate offices. It competes with Rethink at the office level, with stronger feature and support scores but far weaker reviews and terms.
+- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A low-cost real estate CRM priced at $179 USD/year, ideal for new agents, individual agents, agents with an assistant, and real estate offices. It costs a small fraction of Rethink's price and ranks at the top for terms and support, while Rethink remains the more specialized choice for commercial brokerage work.
+- **[WiseAgent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM priced at $499 USD/year, ideal for new agents, individual agents, agents with an assistant, and high-volume teams, with top marks for support and strong reviews. It costs about a third of Rethink's price and outscores it on terms and value, while Rethink remains the more specialized tool for commercial deals.
+- **[iXactContact](ixact-contact.md)** *(our score: 6.7/10)*: A real estate CRM priced at $561 USD/year, ideal for individual agents, agents with an assistant, and high-volume teams. It costs about a third as much as Rethink and scores higher on value, support, and privacy, though its company and review scores are lower.
+- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A real estate CRM priced at $790 USD/year, ideal for an agent with an assistant and for high-volume teams. It costs about half as much per user as Rethink and scores far better on terms of service and privacy, though its reviews are lower.
+- **[Zoho](zoho-crm.md)** *(our score: 6.3/10)*: A general-purpose CRM priced at $276 USD/year that is not built for real estate and is a poor fit for every type of agent without customization. It costs a fraction of Rethink's price and scores far higher on value and terms, but a commercial broker would have to build much of what Rethink offers as a ready-made solution.
+- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A real estate platform priced at $3,588 USD/year for a solo agent, ideal for high-volume teams and suitable for offices and franchises, with top scores for support and privacy. It costs more than twice as much as Rethink, and its terms of service score is only moderately better.
+- **[Monday](monday-crm.md)** *(our score: 5.2/10)*: A generic sales CRM priced at $1,008 USD/year is a poor fit for every type of agent. It is cheaper than Rethink and scores better on terms and privacy, but it lacks Rethink's commercial real estate design.
+- **[Lofty](lofty.md)** *(our score: 5.1/10)*: A real estate platform priced at $3,588 USD/year, ideal for high-volume teams, with a much higher feature score than Rethink. It costs more than twice as much and scores lower on service and reviews.
+- **[TopProducer](top-producer.md)** *(our score: 4.8/10)*: A real estate CRM priced at $2,148 USD/year, ideal for experienced solo agents, agents with an assistant, and high-volume teams. It costs about 40% more than Rethink and scores the same on terms of service, but has weaker reviews and value.
+- **[BoldTrail](boldtrail.md)** *(our score: 4.5/10)*: A brokerage platform priced at $5,988 USD/year for one seat, ideal for franchises and real estate offices. It competes with Rethink at the office level, with stronger feature and support scores but far weaker reviews and terms.
 
 ## Timeline
 
@@ -587,12 +587,19 @@ Judged on features for the price, Rethink is below average in value. It makes mo
 - [RethinkCRM vs RealtyJuggler](../comparisons/realtyjuggler-vs-rethinkcrm.md)
 - [RethinkCRM vs Wise Agent](../comparisons/rethinkcrm-vs-wise-agent.md)
 - [RethinkCRM vs IXACT Contact](../comparisons/ixact-contact-vs-rethinkcrm.md)
+- [RethinkCRM vs Realvolve](../comparisons/realvolve-vs-rethinkcrm.md)
+- [RethinkCRM vs Zoho CRM](../comparisons/rethinkcrm-vs-zoho-crm.md)
+- [RethinkCRM vs Brivity](../comparisons/brivity-vs-rethinkcrm.md)
+- [RethinkCRM vs monday CRM](../comparisons/monday-crm-vs-rethinkcrm.md)
+- [RethinkCRM vs Lofty](../comparisons/lofty-vs-rethinkcrm.md)
+- [RethinkCRM vs Top Producer](../comparisons/rethinkcrm-vs-top-producer.md)
+- [RethinkCRM vs BoldTrail](../comparisons/boldtrail-vs-rethinkcrm.md)
 
 ## Frequently asked questions
 
 ### How much does RethinkCRM cost?
 
-RethinkCRM's typical plan, Rethink, costs $1,548 a year per user, more than the median of $1,044 a year across the 26 CRMs we scored. Its plans run from $1,548 a year per user (Rethink) to $3,588 a year per user (Rethink+). Add-ons such as Additional user (Rethink), Onboarding and data migration and Platform maintenance cost extra.
+RethinkCRM's typical plan, Rethink, costs $1,548 USD/year per user, more than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $1,548 USD/year per user (Rethink) to $3,588 USD/year per user (Rethink+). Add-ons such as Additional user (Rethink), Onboarding and data migration and Platform maintenance cost extra.
 
 ### Does RethinkCRM have a free trial?
 

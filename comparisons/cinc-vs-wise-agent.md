@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # Wise Agent vs CINC
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/cinc-vs-wise-agent)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/cinc-vs-wise-agent)*
 
 **Wise Agent** scores 8.4 to 4.3 and wins 5 of the 6 categories.
 
@@ -27,7 +27,7 @@ Its strengths are its broad feature set, affordable price, and top-notch, respon
 
 There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
 
-At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+At $499 USD/year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
 
 [Read the full Wise Agent report](../reports/wise-agent.md)
 
@@ -61,10 +61,10 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 |  | Wise Agent | CINC |
 | --- | --- | --- |
-| Typical plan | **CRM $499/yr** ✓ | Solo $11,988/yr |
-| Cost per feature point | **$62.18** ✓ | $2,052.62 |
-| All plans | CRM: $499/yr *(typical)*<br>CRM + WiseSocial: $699/yr<br>Enterprise: | Solo: $11,988/yr *(typical)*<br>Ramp: $15,588/yr<br>Pro: $18,000/yr<br>Select: |
-| Add-ons | Additional team members (batch of 5) ($20)<br>Additional login with permissions ($20 per login)<br>Lead Enhancement (unlimited credits) ($5)<br>WiseText SMS (1,000 credits) ($11)<br>Additional landing page ($5 per page)<br>WiseSocial account ($20)<br>AI Bot texting assistant ($1.50 per conversation)<br>Built-in Power Dialer by WAVV () | Advertising (minimum ad spend) ($500)<br>Ad management fee ()<br>CINC AI ($200)<br>Dialer (3 lines) ($75)<br>Set-up fee ($1,000) |
+| Typical plan | **CRM $499 USD/year** ✓ | Solo $11,988 USD/year |
+| Cost per feature point | **$62.18 USD** ✓ | $2,052.62 USD |
+| All plans | CRM: $499 USD/year *(typical)*<br>CRM + WiseSocial: $699 USD/year<br>Enterprise: | Solo: $11,988 USD/year *(typical)*<br>Ramp: $15,588 USD/year<br>Pro: $18,000 USD/year<br>Select: |
+| Add-ons | Additional team members (batch of 5) ($20 USD)<br>Additional login with permissions ($20 USD per login)<br>Lead Enhancement (unlimited credits) ($5 USD)<br>WiseText SMS (1,000 credits) ($11 USD)<br>Additional landing page ($5 USD per page)<br>WiseSocial account ($20 USD)<br>AI Bot texting assistant ($1.50 USD per conversation)<br>Built-in Power Dialer by WAVV () | Advertising (minimum ad spend) ($500 USD)<br>Ad management fee ()<br>CINC AI ($200 USD)<br>Dialer (3 lines) ($75 USD)<br>Set-up fee ($1,000 USD) |
 
 ## Free trial
 
@@ -345,7 +345,7 @@ Wise Agent scores higher overall: 8.4 to 4.3 out of 10. It wins on features, rev
 
 ### Which is cheaper, Wise Agent or CINC?
 
-Wise Agent: its typical plan (CRM) costs $499 a year, against $11,988 for CINC (Solo).
+Wise Agent: its typical plan (CRM) costs $499 USD/year, against $11,988 USD for CINC (Solo).
 
 ### Which has more features, Wise Agent or CINC?
 

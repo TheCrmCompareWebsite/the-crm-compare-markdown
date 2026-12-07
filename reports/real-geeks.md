@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # Real Geeks Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/real-geeks)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/real-geeks)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | Real Geeks LLC, a subsidiary of Fidelity National Financial (NYSE: FNF) |
 | Location | Dallas, Texas, United States |
 | Website | [realgeeks.com](https://www.realgeeks.com/) |
-| Price | $3,990 per year (Real Geeks Platform, billed annually) |
+| Price | $3,990 USD/year (Real Geeks Platform, billed annually) |
 | Final Score | **5.6/10** (#14 of 26 CRMs) |
 | Best For | High-volume teams |
 | Type | Built for real estate |
@@ -64,7 +64,7 @@ Its pitch is that one company takes responsibility for the entire path from attr
 - The privacy policy on agents' websites allows lead data to be shared with business partners such as lenders *(Privacy Policy)*
 - It allows that data to be used to promote partners' products and services *(Privacy Policy)*
 - Agents have no way to opt out of that sharing *(Privacy Policy)*
-- Poor value: about $637 a year per feature point *(Value)*
+- Poor value: about $637 USD/year per feature point *(Value)*
 - Salespeople overpromising and underdelivering *(Reviews)*
 
 ## Overall Score
@@ -73,7 +73,7 @@ Its pitch is that one company takes responsibility for the entire path from attr
 | --- | ---: | --- |
 | [Features](#features) | 6.3/10 | A strong lead-generation and follow-up toolkit with good team controls, offset by almost no transaction, income or reporting tools. |
 | [Reviews](#reviews) | 7/10 | Reviewers consistently praise friendly, fast support and ease of use, while complaints center on lead quality, sales promises and costly cancellations. |
-| [Value](#value) | 3/10 | At $3,990 a year for a mid-range feature set, each feature point costs about $637. |
+| [Value](#value) | 3/10 | At $3,990 USD/year for a mid-range feature set, each feature point costs about $637 USD. |
 | [Terms of Service](#terms-of-service) | 3.5/10 | There is no free trial, the shortest commitment is six months, and the company can end an account for any reason without refunding fees. |
 | [Support](#support) | 10/10 | US-based phone support, a personal onboarding advisor, one-on-one training and help moving data are all part of the plan. |
 | [Governance](#governance) | 4/10 | An established, accredited company whose parent sells title and mortgage services and a competing CRM, and whose website privacy policy lets it share agents' leads with business partners. |
@@ -91,7 +91,7 @@ Category scores: Features 6.3 · Reviews 7 · Value 3 · Terms of Service 3.5 ·
 > - Governance: 4
 > - Total: 33.8
 >
-> 33.8 ÷ 6 = 5.63, rounded to **5.6**.
+> 33.8 ÷ 6 = 5.63, rounded to **5.6**
 
 ## Fit
 
@@ -288,7 +288,7 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 
 | Feature | Points | Notes |
 | --- | ---: | --- |
-| Automatic MLS/IDX Listing ingestion | ✓ 1 | The IDX website pulls the full live MLS feed, synced about every 15 minutes; the $10 monthly fee per MLS board is a pass-through data charge. ([source](https://www.realgeeks.com/real-geeks-pricing)) |
+| Automatic MLS/IDX Listing ingestion | ✓ 1 | The IDX website pulls the full live MLS feed, synced about every 15 minutes; the $10 USD monthly fee per MLS board is a pass-through data charge. ([source](https://www.realgeeks.com/real-geeks-pricing)) |
 | Real-Time Listing Alerts | ✓ 1 | Agents set up saved searches that email leads about new listings, price changes and status changes on a daily, weekly, bi-weekly or monthly schedule, and leads can save and manage their own searches on the website and in the MoveTo app. ([source](https://support.realgeeks.com/saved-searches)) |
 | Properties/Homes database | ◐ 0.5 | The built-in EstateIQ home valuation tool pulls public tax records and property history for any address and saves the valuation report on the lead, but there is no standalone property database to browse. ([source](https://support.realgeeks.com/generate-custom-home-valuations-with-estate-iq)) |
 
@@ -352,7 +352,7 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 
 | Feature | Points | Notes |
 | --- | ---: | --- |
-| IDX agent website | ✓ 1 | Every plan includes a branded IDX real estate website; the $10 monthly fee per MLS board is a pass-through data charge. ([source](https://www.realgeeks.com/real-geeks-pricing)) |
+| IDX agent website | ✓ 1 | Every plan includes a branded IDX real estate website; the $10 USD monthly fee per MLS board is a pass-through data charge. ([source](https://www.realgeeks.com/real-geeks-pricing)) |
 | Hosted landing pages | ✓ 1 | Unlimited landing pages are included, including single-property landing pages, custom home-valuation pages, market report pages and sign-up-gated content pages. ([source](https://support.realgeeks.com/home-valuation-pages)) |
 | Lead Data Enrichment | ◐ 0.5 | Real Geeks verifies lead phone numbers by text code and flags bad emails and phones, and saves valuation addresses to the lead, but it does not append or fuse outside data. ([source](https://support.realgeeks.com/geek-verified-leads)) |
 | Predictive lead scoring | ◐ 0.5 | The Lead Feed automatically sorts leads into High Priority, Awaiting Response, New and Slipping Away from website behavior and contact history, but gives no predictive score. ([source](https://support.realgeeks.com/crm-dashboard-lead-feed)) |
@@ -378,34 +378,34 @@ Other gaps can be closed only with outside services or the agent's own setup, wh
 > - Niche group: 7 (up to 7)
 > - Total: 74.5 of 119 points
 >
-> 74.5 ÷ 119 × 10 = **6.3**.
+> 74.5 ÷ 119 × 10 = **6.3**
 
 ## Price
 
-Real Geeks sells a single plan, the Real Geeks Platform, for $399 a month with a 12-month commitment, $599 a month with a 6-month commitment, or $3,990 paid once a year, as shown on its [pricing page](https://www.realgeeks.com/real-geeks-pricing). There is no month-to-month option. The plan includes two users, the website, the CRM, the marketing tools, training, and support. A one-time $500 setup fee applies to every new account. Lead packages, an AI texting assistant, and MLS feeds are sold separately.
+Real Geeks sells a single plan, the Real Geeks Platform, for $399 USD/month with a 12-month commitment, $599 USD/month with a 6-month commitment, or $3,990 USD paid once a year, as shown on its [pricing page](https://www.realgeeks.com/real-geeks-pricing). There is no month-to-month option. The plan includes two users, the website, the CRM, the marketing tools, training, and support. A one-time $500 USD setup fee applies to every new account. Lead packages, an AI texting assistant, and MLS feeds are sold separately.
 
-**Typical price: $3,990 per year** (Real Geeks Platform, the only plan) · $399.00 per month (12-month term; $599 on a 6-month term) a month
+**Typical price: $3,990 USD/year** (Real Geeks Platform, the only plan) · $399.00 USD/month (12-month term; $599 USD on a 6-month term) a month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| Real Geeks Platform *(typical plan)* | $399.00 per month (12-month term; $599 on a 6-month term) | **$3,990 billed annually** | Two users, IDX website with branded search app, CRM and mobile app, marketing studio, training and US-based support |
+| Real Geeks Platform *(typical plan)* | $399.00 USD/month (12-month term; $599 USD on a 6-month term) | **$3,990 USD billed annually** | Two users, IDX website with branded search app, CRM and mobile app, marketing studio, training and US-based support |
 
 | Add-on | Monthly | One-time |
 | --- | --- | --- |
-| Platform setup fee | — | $500.00 |
-| Additional user (3rd to 10th; $10 for 11th to 40th, less beyond) | $25.00 per user | — |
-| IDX feed (per MLS board, 1 to 3 boards) | $10.00 per board | — |
-| Social Lead Package (12-month term) | $299.00 | — |
-| Search Lead Package (12-month term) | $599.00 | — |
-| Seller Lead Package (12-month term) | $599.00 | — |
-| Geek AI Text (included with any lead package) | $49.00 | — |
-| Domain transfer | — | $50.00 |
+| Platform setup fee | — | $500.00 USD |
+| Additional user (3rd to 10th; $10 USD for 11th to 40th, less beyond) | $25.00 USD per user | — |
+| IDX feed (per MLS board, 1 to 3 boards) | $10.00 USD per board | — |
+| Social Lead Package (12-month term) | $299.00 USD | — |
+| Search Lead Package (12-month term) | $599.00 USD | — |
+| Seller Lead Package (12-month term) | $599.00 USD | — |
+| Geek AI Text (included with any lead package) | $49.00 USD | — |
+| Domain transfer | — | $50.00 USD |
 
-The typical first-year cost is $4,490: the $3,990 annual plan plus the $500 setup fee, which covers onboarding and training for every account. An agent who pays monthly on the 12-month term instead spends $4,788 a year before the setup fee, and almost every agent will also pay a pass-through data fee of at least $10 a month for an MLS feed.
+The typical first-year cost is $4,490 USD: the $3,990 USD annual plan plus the $500 USD setup fee, which covers onboarding and training for every account. An agent who pays monthly on the 12-month term instead spends $4,788 USD/year before the setup fee, and almost every agent will also pay a pass-through data fee of at least $10 USD/month for an MLS feed.
 
-This review uses single-user pricing for most calculations and comparisons. Because the plan already includes two users, adding an assistant costs nothing extra. A team of 10 pays for eight additional users at $25 per month each, bringing the plan to $599 per month on a 12-month term, or $6,390 per year when billed annually.
+This review uses single-user pricing for most calculations and comparisons. Because the plan already includes two users, adding an assistant costs nothing extra. A team of 10 pays for eight additional users at $25 USD/month each, bringing the plan to $599 USD/month on a 12-month term, or $6,390 USD/year when billed annually.
 
-> **How we calculated the price:** Real Geeks offers only one plan, so it is the standard plan. The annual price is the $3,990 billing option listed on the vendor's pricing page; the monthly prices are also listed and require no conversion. The required $500 setup fee is added to the first year. Monthly pricing requires a 6- or 12-month initial term, and under the [Terms and Conditions,](https://www.realgeeks.com/terms-and-conditions) leaving early incurs a buyout equal to two monthly payments.
+> **How we calculated the price:** Real Geeks offers only one plan, so it is the standard plan. The annual price is the $3,990 USD billing option listed on the vendor's pricing page; the monthly prices are also listed and require no conversion. The required $500 USD setup fee is added to the first year. Monthly pricing requires a 6- or 12-month initial term, and under the [Terms and Conditions,](https://www.realgeeks.com/terms-and-conditions) leaving early incurs a buyout equal to two monthly payments.
 
 ## Reviews
 
@@ -443,7 +443,7 @@ Star ratings have stayed high for years, but the tone of critical reviews has sh
 > - −1: Salespeople overpromising and underdelivering
 > - −1: Persistent billing problems and difficulty canceling
 >
-> 7 + 2 − 2 = **7**.
+> 7 + 2 − 2 = **7**
 
 ### Positive
 
@@ -461,16 +461,16 @@ Cost is a recurring complaint, raised by G2 reviewers and long-time clients on R
 
 **Score: 3/10**
 
-Real Geeks' typical plan, the Real Geeks Platform, costs $3,990 per year, and its normalized feature score is 6.3, so each feature point costs about $637. The feature set is solid, in the middle of the field, but the price sits well toward the expensive end of the real estate CRM market, and much of what agents pay for is the lead-generating website rather than CRM features. Teams get better value as they grow because extra seats are inexpensive, but a solo agent pays a premium.
+Real Geeks' typical plan, the Real Geeks Platform, costs $3,990 USD/year, and its normalized feature score is 6.3, so each feature point costs about $637 USD. The feature set is solid, in the middle of the field, but the price sits well toward the expensive end of the real estate CRM market, and much of what agents pay for is the lead-generating website rather than CRM features. Teams get better value as they grow because extra seats are inexpensive, but a solo agent pays a premium.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $3,990 a year
+> - Typical plan: $3,990 USD/year
 > - Feature score: 6.261
-> - Cost per point: $3,990 ÷ 6.261 = $637.33
+> - Cost per point: $3,990 USD ÷ 6.261 = $637.33 USD
 > - Value formula: 17 − 5 × log₁₀(637.33) = 2.98
 >
-> 2.98 rounds to **3**.
+> 2.98 rounds to **3**
 
 Value 3 against reviews 7: well reviewed, poor value.
 
@@ -484,7 +484,7 @@ Leaving early is costly. The [Terms and Conditions](https://www.realgeeks.com/te
 
 The agreement is also lopsided. The customer is bound for the entire first term and pays a buyout of two monthly payments to leave early, while the Terms allow Real Geeks to end or suspend an account at any time, without notice, "for no reason or any reason." Even when Real Geeks ends the account, the customer still owes all fees through the end of the term. Every fee is non-refundable, and the agent may lose access to the account's data at the same moment. The company can also drop features and adjust fees at its discretion, and it exercised that freedom in 2025, when its [pricing update](https://support.realgeeks.com/pricing-update) raised existing clients' monthly fees effective June 1, 2025.
 
-The agent's website address is better protected. When Real Geeks buys a domain for a client, it remains the registered owner. The [domains article](https://support.realgeeks.com/real-geeks-domains) allows the client to take the domain within 30 days of canceling, provided the account has no unpaid invoices and the client pays the $50 transfer fee shown on the pricing page. Disputes are governed by Texas law and go to arbitration, with a 30-day window to opt out.
+The agent's website address is better protected. When Real Geeks buys a domain for a client, it remains the registered owner. The [domains article](https://support.realgeeks.com/real-geeks-domains) allows the client to take the domain within 30 days of canceling, provided the account has no unpaid invoices and the client pays the $50 USD transfer fee shown on the pricing page. Disputes are governed by Texas law and go to arbitration, with a 30-day window to opt out.
 
 > **How the score was calculated:** Starts at 7, then:
 >
@@ -494,7 +494,7 @@ The agent's website address is better protected. When Real Geeks buys a domain f
 > - −0.5: The shortest plan is six months (longer than one month)
 > - −0.5: A price increase in the past two years (June 2025)
 >
-> 7 + 0.5 − 4 = **3.5**.
+> 7 + 0.5 − 4 = **3.5**
 
 ## Support
 
@@ -502,7 +502,7 @@ The agent's website address is better protected. When Real Geeks buys a domain f
 
 Real Geeks' pricing page lists unlimited US-based phone, email, and chat support as part of the plan. The phone line, open weekdays from 8 a.m. to 8 p.m. Central time, appears in the website footer and the help center.
 
-Every new account is assigned a one-on-one onboarding advisor who builds the website and sets up the CRM with the agent. The [getting-started checklist](https://support.realgeeks.com/crm-getting-started-checklist) includes importing the agent's existing contacts. Onboarding is not entirely free because every account pays the $500 setup fee, which the terms describe as covering setup and training. After onboarding, support staff continues to provide hands-on help by phone and video call.
+Every new account is assigned a one-on-one onboarding advisor who builds the website and sets up the CRM with the agent. The [getting-started checklist](https://support.realgeeks.com/crm-getting-started-checklist) includes importing the agent's existing contacts. Onboarding is not entirely free because every account pays the $500 USD setup fee, which the terms describe as covering setup and training. After onboarding, support staff continues to provide hands-on help by phone and video call.
 
 Agents who prefer to learn on their own have access to a [help center](https://support.realgeeks.com/) with about 270 articles, on-demand courses in Real Geeks University, and a [YouTube channel](https://www.youtube.com/c/Realgeeks/videos) with nearly 700 videos. What Real Geeks does not offer is help with building custom importers for other lead sources' files or a service that monitors email deliverability.
 
@@ -515,7 +515,7 @@ The reviews back up the written promises. Support is the most praised aspect of 
 > - +1: One-on-one training at no extra cost
 > - +1: Free help importing data
 >
-> 7 + 3.5 = 10.5, above the top of the scale, so **10**.
+> 7 + 3.5 = 10.5, above the top of the scale, so **10**
 
 ## Governance
 
@@ -543,7 +543,7 @@ Real Geeks holds an A+ rating from the [BBB](https://www.bbb.org/us/tx/dallas/pr
 > - −1: The parent sells title insurance and mortgage services and refers consumers to agents
 > - −0.5: The street address appears only in the legal documents
 >
-> 7 + 2.5 − 2.5 = **7**.
+> 7 + 2.5 − 2.5 = **7**
 
 ### Privacy Policy
 
@@ -570,7 +570,7 @@ The Terms and the help center conflict on exporting. The Terms' list of prohibit
 > - −2: Agents have no way to opt out of that sharing
 > - −1: The terms let Real Geeks keep agents' content for its own uses after the subscription ends
 >
-> 7 − 7 = 0, below the bottom of the scale, so **1**.
+> 7 − 7 = 0, below the bottom of the scale, so **1**
 
 ## Conclusion
 
@@ -586,15 +586,15 @@ As a CRM alone, RealGeeks is poor value, priced near the top of the market for a
 
 ## Alternatives
 
-- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A real estate-specific CRM sold as a single $179-per-year plan for new and individual agents, agents with an assistant, and real estate offices, with onboarding, training, and phone support included. It scores far higher than Real Geeks on value, reviews, terms, and privacy, and suits an agent who wants a CRM rather than a bundled website and lead-generation service.
-- **[WiseAgent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM at a single, flat price of $499 per year, with free round-the-clock phone support, onboarding, and personal training, built for solo agents, agents with an assistant, and teams alike. It costs a fraction of Real Geeks' price and rates far higher on value, reviews, and privacy, though its terms also allow the company to close an account for any reason.
-- **[iXactContact](ixact-contact.md)** *(our score: 6.7/10)*: A real estate CRM for individual agents and agents with an assistant who grow through past clients and referrals, priced at $561 per year. Its contract keeps client data private and deletes it on request or when the account ends, a sharp contrast with Real Geeks, though its owner, Elm Street Technology, also sells competing CRMs.
+- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A real estate-specific CRM sold as a single $179 USD/year plan for new and individual agents, agents with an assistant, and real estate offices, with onboarding, training, and phone support included. It scores far higher than Real Geeks on value, reviews, terms, and privacy, and suits an agent who wants a CRM rather than a bundled website and lead-generation service.
+- **[WiseAgent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM at a single, flat price of $499 USD/year, with free round-the-clock phone support, onboarding, and personal training, built for solo agents, agents with an assistant, and teams alike. It costs a fraction of Real Geeks' price and rates far higher on value, reviews, and privacy, though its terms also allow the company to close an account for any reason.
+- **[iXactContact](ixact-contact.md)** *(our score: 6.7/10)*: A real estate CRM for individual agents and agents with an assistant who grow through past clients and referrals, priced at $561 USD/year. Its contract keeps client data private and deletes it on request or when the account ends, a sharp contrast with Real Geeks, though its owner, Elm Street Technology, also sells competing CRMs.
 - **[FollowUpBoss](follow-up-boss.md)** *(our score: 6.5/10)*: A real estate CRM owned by Zillow, built around fast follow-up on leads from many sources, with a free trial and month-to-month plans at a fraction of Real Geeks' price. Teams that already have websites or buy leads elsewhere get a comparable lead-handling workflow without the long commitment, but its owner's own lead business raises privacy questions.
-- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A real estate CRM for meticulous agents who want to design every relationship and deal process. Best for an agent with an assistant or a team with staff to run it, it costs $790 a year and offers a free trial. It costs far less than Real Geeks and makes much stronger privacy promises, but its support is written-only, with no phone line, and its reviews are weaker.
+- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A real estate CRM for meticulous agents who want to design every relationship and deal process. Best for an agent with an assistant or a team with staff to run it, it costs $790 USD/year and offers a free trial. It costs far less than Real Geeks and makes much stronger privacy promises, but its support is written-only, with no phone line, and its reviews are weaker.
 - **[Brivity](brivity.md)** *(our score: 6.2/10)*: A real estate platform that, like Real Geeks, combines a CRM with agent websites and serves high-volume teams best, at a somewhat lower annual price. Its privacy terms are stronger, but its reviews are weaker. It also offers no free trial, and its parent company owns a mortgage lender.
 - **[Lofty](lofty.md)** *(our score: 5.1/10)*: An all-in-one real estate platform, formerly known as Chime, that pairs IDX websites with a CRM and scores higher than Real Geeks on features at a similar price. Its privacy terms are stronger, but its reviews are weaker, and its contract terms are, if anything, harder on the customer.
-- **[TopProducer](top-producer.md)** *(our score: 4.8/10)*: A long-established real estate CRM for experienced solo agents, agents with an assistant, and high-volume teams who work their sphere, priced at $2,148 a year. It costs less than Real Geeks and has stronger privacy terms, but it also has no free trial, binds buyers to a year with no early cancellation, offers no phone support, and has drawn sharply negative reviews since 2025.
-- **[MarketLeader](market-leader.md)** *(our score: 4.4/10)*: A lead-generation service with a CRM attached, best for agents with an assistant and high-volume teams, at $2,268 a year on its typical plan. Like Real Geeks, it is bought mainly for its leads, but its privacy terms are far stronger, while its reviews are among the weakest of any CRM reviewed, with about half complaining about the leads.
+- **[TopProducer](top-producer.md)** *(our score: 4.8/10)*: A long-established real estate CRM for experienced solo agents, agents with an assistant, and high-volume teams who work their sphere, priced at $2,148 USD/year. It costs less than Real Geeks and has stronger privacy terms, but it also has no free trial, binds buyers to a year with no early cancellation, offers no phone support, and has drawn sharply negative reviews since 2025.
+- **[MarketLeader](market-leader.md)** *(our score: 4.4/10)*: A lead-generation service with a CRM attached, best for agents with an assistant and high-volume teams, at $2,268 USD/year on its typical plan. Like Real Geeks, it is bought mainly for its leads, but its privacy terms are far stronger, while its reviews are among the weakest of any CRM reviewed, with about half complaining about the leads.
 - **[CINC](cinc.md)** *(our score: 4.3/10)*: A lead-generation platform for larger teams, owned by the same parent as Real Geeks, Fidelity National Financial. It offers more comprehensive team and advertising services at roughly three times Real Geeks' price and shares the same ownership conflict and similar privacy concerns.
 
 ## Timeline
@@ -611,12 +611,19 @@ As a CRM alone, RealGeeks is poor value, priced near the top of the market for a
 - [Real Geeks vs RealtyJuggler](../comparisons/real-geeks-vs-realtyjuggler.md)
 - [Real Geeks vs Wise Agent](../comparisons/real-geeks-vs-wise-agent.md)
 - [Real Geeks vs IXACT Contact](../comparisons/ixact-contact-vs-real-geeks.md)
+- [Real Geeks vs Follow Up Boss](../comparisons/follow-up-boss-vs-real-geeks.md)
+- [Real Geeks vs Realvolve](../comparisons/real-geeks-vs-realvolve.md)
+- [Real Geeks vs Brivity](../comparisons/brivity-vs-real-geeks.md)
+- [Real Geeks vs Lofty](../comparisons/lofty-vs-real-geeks.md)
+- [Real Geeks vs Top Producer](../comparisons/real-geeks-vs-top-producer.md)
+- [Real Geeks vs Market Leader](../comparisons/market-leader-vs-real-geeks.md)
+- [Real Geeks vs CINC](../comparisons/cinc-vs-real-geeks.md)
 
 ## Frequently asked questions
 
 ### How much does Real Geeks cost?
 
-Real Geeks's typical plan, Real Geeks Platform, costs $3,990 a year, more than the median of $1,044 a year across the 26 CRMs we scored. Add-ons such as Platform setup fee, Additional user (3rd to 10th; $10 for 11th to 40th, less beyond) and IDX feed (per MLS board, 1 to 3 boards) cost extra.
+Real Geeks's typical plan, Real Geeks Platform, costs $3,990 USD/year, more than the median of $1,044 USD/year across the 26 CRMs we scored. Add-ons such as Platform setup fee, Additional user (3rd to 10th; $10 USD for 11th to 40th, less beyond) and IDX feed (per MLS board, 1 to 3 boards) cost extra.
 
 ### Does Real Geeks have a free trial?
 
@@ -640,7 +647,7 @@ Yes. Agents get a native Real Geeks CRM app for iPhone and Android, and leads ge
 
 ### Does Real Geeks connect to the MLS?
 
-Yes. The IDX website pulls the full live MLS feed, synced about every 15 minutes; the $10 monthly fee per MLS board is a pass-through data charge.
+Yes. The IDX website pulls the full live MLS feed, synced about every 15 minutes; the $10 USD monthly fee per MLS board is a pass-through data charge.
 
 ### Can you text clients from Real Geeks?
 
@@ -664,7 +671,7 @@ The alternatives our report compares it with: [RealtyJuggler](../reports/realtyj
 - Help center and developer docs: [Help center](https://support.realgeeks.com/) · [Getting-started checklist](https://support.realgeeks.com/crm-getting-started-checklist) · [Pricing update](https://support.realgeeks.com/pricing-update) · [Cancel an account](https://support.realgeeks.com/how-to-cancel-my-account-or-subscription) · [Real Geeks domains](https://support.realgeeks.com/real-geeks-domains) · [Websites changelog](https://support.realgeeks.com/websites-changelog) · [Exporting leads](https://support.realgeeks.com/exporting-leads) · [Importing leads](https://support.realgeeks.com/import-leads-in-bulk) · [Developer documentation](https://developers.realgeeks.com/)
 - Legal: [Terms and Conditions](https://www.realgeeks.com/terms-and-conditions) · [Privacy Policy](https://www.realgeeks.com/privacy) · [CCPA notice](https://www.realgeeks.com/california-consumer-privacy-act-ccpa-notice-at-collection) · Agent website privacy policies: [kay-grant.com](https://www.kay-grant.com/rg-privacy/), [30a-listings.com](https://www.30a-listings.com/rg-privacy/), [lakeoftheozarkshomesforsale.com](https://www.lakeoftheozarkshomesforsale.com/rg-privacy/), [dallashomerealty.com](https://www.dallashomerealty.com/rg-privacy/) · [API license terms](https://developers.realgeeks.com/real-geeks-api-license-terms-of-use/)
 - Review sites: [G2 reviews](https://www.g2.com/products/real-geeks/reviews) · [Capterra reviews](https://www.capterra.com/p/222439/Real-Geeks/reviews/) (same review base as Software Advice and GetApp) · [Google Business Profile](https://www.google.com/maps/place/?q=place_id:ChIJd4QwhQOfToYRI4zujPY-_dE) · [Google Play](https://play.google.com/store/apps/details?id=com.realgeeks.crm) · [Apple App Store](https://apps.apple.com/us/app/real-geeks/id1549138304?see-all=reviews) · [Software Finder](https://softwarefinder.com/crm/real-geeks/reviews) (copies of G2 and BBB reviews) · [PissedConsumer](https://www.pissedconsumer.com/real-geeks/RT-F.html)
-- Reddit: [Real Geeks platform. Anyone try it? (r/realtors)](https://www.reddit.com/r/realtors/comments/v80wbf/real_geeks_platform_anyone_try_it/) · [Real Geeks CRM/Website help (r/RealEstateTechnology)](https://www.reddit.com/r/RealEstateTechnology/comments/1n6579c/real_geeks_crmwebsite_help/) · [Currently with Real Geeks looking at Ylopo (r/RealEstateTechnology)](https://www.reddit.com/r/RealEstateTechnology/comments/1gby3l3/currently_with_real_geeks_looking_at_ylopo/) · [Real Geeks CRM/Website is great for $299 (r/RealEstateTechnology)](https://www.reddit.com/r/RealEstateTechnology/comments/1hwnkdm/real_geeks_crmwebsite_is_great_for_299_are_the/) · [Looking to revamp my online funnel (r/realtors)](https://www.reddit.com/r/realtors/comments/1djt02f/looking_to_revamp_my_online_funnel_real_geeks_is/)
+- Reddit: [Real Geeks platform. Anyone try it? (r/realtors)](https://www.reddit.com/r/realtors/comments/v80wbf/real_geeks_platform_anyone_try_it/) · [Real Geeks CRM/Website help (r/RealEstateTechnology)](https://www.reddit.com/r/RealEstateTechnology/comments/1n6579c/real_geeks_crmwebsite_help/) · [Currently with Real Geeks looking at Ylopo (r/RealEstateTechnology)](https://www.reddit.com/r/RealEstateTechnology/comments/1gby3l3/currently_with_real_geeks_looking_at_ylopo/) · [Real Geeks CRM/Website is great for $299 USD (r/RealEstateTechnology)](https://www.reddit.com/r/RealEstateTechnology/comments/1hwnkdm/real_geeks_crmwebsite_is_great_for_299_are_the/) · [Looking to revamp my online funnel (r/realtors)](https://www.reddit.com/r/realtors/comments/1djt02f/looking_to_revamp_my_online_funnel_real_geeks_is/)
 - BBB: [Profile](https://www.bbb.org/us/tx/dallas/profile/marketing-software/real-geeks-0875-91225493) · [Reviews](https://www.bbb.org/us/tx/dallas/profile/marketing-software/real-geeks-0875-91225493/customer-reviews) · [Complaints](https://www.bbb.org/us/tx/dallas/profile/marketing-software/real-geeks-0875-91225493/complaints)
 - Company: [FNF acquisition release](https://www.investor.fnf.com/news-releases/news-release-details/fnf-group-announces-acquisition-real-geeks/) · [FNF real estate technology](https://fnf.com/companies/real-estate-technology) · [Glassdoor](https://www.glassdoor.com/Reviews/Real-Geeks-Reviews-E788616.htm) · [LinkedIn](https://www.linkedin.com/company/realgeeks) · [Facebook](https://www.facebook.com/realgeeks) · [YouTube](https://www.youtube.com/c/Realgeeks/videos) · [PitchBook](https://pitchbook.com/profiles/company/96620-14) · [HousingWire Tech100](https://www.housingwire.com/company-profile/2025-tech100-winner-real-geeks/) · [who.is](https://who.is/whois/realgeeks.com) · [Inman: FNF acquires Real Geeks (2017)](https://www.inman.com/2017/07/25/real-geeks-fidelity-national-financial/) · [National Mortgage News: FNF acquires CINC (2016)](https://www.nationalmortgagenews.com/news/technology/fnf-group-acquires-commissions-inc-1083190-1.html)
 - Industry reviews: [The Close](https://theclose.com/real-geeks-review/) · [FitSmallBusiness](https://fitsmallbusiness.com/real-geeks-review) · [Forbes Advisor](https://www.forbes.com/advisor/business/software/best-real-estate-crm/) · [AgentAdvice](https://www.agentadvice.com/real-geeks-review/) · [HousingWire best CRMs](https://www.housingwire.com/articles/best-real-estate-crm/) · [Zapier](https://zapier.com/apps/real-geeks/integrations) · [RealtyJuggler](https://www.realtyjuggler.com/RealGeeks)

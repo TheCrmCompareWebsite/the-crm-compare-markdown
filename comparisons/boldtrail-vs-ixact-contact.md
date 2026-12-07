@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # IXACT Contact vs BoldTrail
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/boldtrail-vs-ixact-contact)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/boldtrail-vs-ixact-contact)*
 
 **IXACT Contact** scores 6.7 to 4.5 and wins 5 of the 6 categories; BoldTrail wins governance.
 
@@ -59,10 +59,10 @@ For an individual agent, an agent with an assistant, or a small team, BoldTrail 
 
 |  | IXACT Contact | BoldTrail |
 | --- | --- | --- |
-| Typical plan | **IXACT Contact $561/yr** ✓ | Base $5,988/yr |
-| Cost per feature point | **$79.95** ✓ | $896.32 |
-| All plans | IXACT Contact: $561/yr *(typical)*<br>Broker Program: | Base: $5,988/yr *(typical)*<br>Plus: <br>Pro: |
-| Add-ons | IDX Broker Core (listings on the agent website) ($50)<br>IDX setup ($69)<br>Website domain registration ($2)<br>Social Stream (automated social media posts) ($20)<br>Custom texting number (includes 100 credits a month) ($5)<br>Extra texting credits ($15 for 500)<br>Extra mass emails ($10 for 1,000) | Implementation (setup) fee ($500)<br>1-on-1 Breakthrough coaching session ()<br>Streams (AI mobile app and assistant) ()<br>BoldTrail BackOffice ()<br>BoldTrail Recruit ()<br>Leads360 managed lead generation ()<br>PropertyBoost listing ads () |
+| Typical plan | **IXACT Contact $561 USD/year** ✓ | Base $5,988 USD/year |
+| Cost per feature point | **$79.95 USD** ✓ | $896.32 USD |
+| All plans | IXACT Contact: $561 USD/year *(typical)*<br>Broker Program: | Base: $5,988 USD/year *(typical)*<br>Plus: <br>Pro: |
+| Add-ons | IDX Broker Core (listings on the agent website) ($50 USD)<br>IDX setup ($69 USD)<br>Website domain registration ($2 USD)<br>Social Stream (automated social media posts) ($20 USD)<br>Custom texting number (includes 100 credits a month) ($5 USD)<br>Extra texting credits ($15 USD for 500)<br>Extra mass emails ($10 USD for 1,000) | Implementation (setup) fee ($500 USD)<br>1-on-1 Breakthrough coaching session ()<br>Streams (AI mobile app and assistant) ()<br>BoldTrail BackOffice ()<br>BoldTrail Recruit ()<br>Leads360 managed lead generation ()<br>PropertyBoost listing ads () |
 
 ## Free trial
 
@@ -338,7 +338,7 @@ IXACT Contact scores higher overall: 6.7 to 4.5 out of 10. It wins on features, 
 
 ### Which is cheaper, IXACT Contact or BoldTrail?
 
-IXACT Contact: its typical plan costs $561 a year, against $5,988 for BoldTrail (Base).
+IXACT Contact: its typical plan costs $561 USD/year, against $5,988 USD for BoldTrail (Base).
 
 ### Which has more features, IXACT Contact or BoldTrail?
 

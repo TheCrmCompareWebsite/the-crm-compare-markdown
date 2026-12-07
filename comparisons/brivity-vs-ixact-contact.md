@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # IXACT Contact vs Brivity
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/brivity-vs-ixact-contact)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/brivity-vs-ixact-contact)*
 
 **IXACT Contact** scores 6.7 to 6.2 and wins 3 of the 6 categories; Brivity wins support and governance.
 
@@ -59,10 +59,10 @@ For the customer it targets, Brivity is a reasonable purchase: a team that will 
 
 |  | IXACT Contact | Brivity |
 | --- | --- | --- |
-| Typical plan | **IXACT Contact $561/yr** ✓ | Growth (Solo Agent) $3,588/yr |
-| Cost per feature point | **$79.95** ✓ | $588.93 |
-| All plans | IXACT Contact: $561/yr *(typical)*<br>Broker Program: | Growth (Solo Agent): $3,588/yr *(typical)*<br>Accelerate (Small Team): <br>Expand (Mid-Size Team): <br>Mega (Large Team): <br>Custom: |
-| Add-ons | IDX Broker Core (listings on the agent website) ($50)<br>IDX setup ($69)<br>Website domain registration ($2)<br>Social Stream (automated social media posts) ($20)<br>Custom texting number (includes 100 credits a month) ($5)<br>Extra texting credits ($15 for 500)<br>Extra mass emails ($10 for 1,000) | Setup fee ()<br>Phone System ()<br>Opportunities (expired and FSBO leads) ()<br>Lead Generation ()<br>Virtual Assistant ()<br>Recruiter.ai ()<br>AI Write ()<br>Text lead capture (Solo plan) () |
+| Typical plan | **IXACT Contact $561 USD/year** ✓ | Growth (Solo Agent) $3,588 USD/year |
+| Cost per feature point | **$79.95 USD** ✓ | $588.93 USD |
+| All plans | IXACT Contact: $561 USD/year *(typical)*<br>Broker Program: | Growth (Solo Agent): $3,588 USD/year *(typical)*<br>Accelerate (Small Team): <br>Expand (Mid-Size Team): <br>Mega (Large Team): <br>Custom: |
+| Add-ons | IDX Broker Core (listings on the agent website) ($50 USD)<br>IDX setup ($69 USD)<br>Website domain registration ($2 USD)<br>Social Stream (automated social media posts) ($20 USD)<br>Custom texting number (includes 100 credits a month) ($5 USD)<br>Extra texting credits ($15 USD for 500)<br>Extra mass emails ($10 USD for 1,000) | Setup fee ()<br>Phone System ()<br>Opportunities (expired and FSBO leads) ()<br>Lead Generation ()<br>Virtual Assistant ()<br>Recruiter.ai ()<br>AI Write ()<br>Text lead capture (Solo plan) () |
 
 ## Free trial
 
@@ -344,7 +344,7 @@ IXACT Contact scores higher overall: 6.7 to 6.2 out of 10. It wins on features, 
 
 ### Which is cheaper, IXACT Contact or Brivity?
 
-IXACT Contact: its typical plan costs $561 a year, against $3,588 for Brivity (Growth (Solo Agent)).
+IXACT Contact: its typical plan costs $561 USD/year, against $3,588 USD for Brivity (Growth (Solo Agent)).
 
 ### Which has more features, IXACT Contact or Brivity?
 

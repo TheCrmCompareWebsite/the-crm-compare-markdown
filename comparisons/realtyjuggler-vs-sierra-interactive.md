@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # RealtyJuggler vs Sierra Interactive
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/realtyjuggler-vs-sierra-interactive)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/realtyjuggler-vs-sierra-interactive)*
 
 **RealtyJuggler** scores 9.8 to 4.5 and wins 5 of the 6 categories.
 
@@ -57,10 +57,10 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 
 |  | RealtyJuggler | Sierra Interactive |
 | --- | --- | --- |
-| Typical plan | **RealtyJuggler $179/yr** ✓ | Starter $3,599/yr |
-| Cost per feature point | **$20.58** ✓ | $771.76 |
-| All plans | RealtyJuggler: $179/yr *(typical)* | Starter: $3,599/yr *(typical)*<br>Essential: $4,799/yr<br>Growth: $7,199/yr |
-| Add-ons | None listed | Setup fee (monthly billing only) ($500)<br>Sierra Dialer (Starter) ($100)<br>Additional user (Starter) ($75 per user)<br>Additional user (Essential, users 4-10) ($60 per user)<br>Additional user (Growth, users 6-10) ($20 per user)<br>Additional MLS feed ($25)<br>Website design upgrade (Starter, Essential) ($100)<br>Seller lead site (Starter) ($25 per site)<br>Single property site (Starter) ($25 per site)<br>100 extra website pages (Starter) ($25)<br>Agent Site Manager ($50)<br>Lead Engage AI nurture (Essential and Growth only) ($199)<br>Facebook ad management, Lite ($75)<br>Facebook ad management, Full ($200)<br>Google PPC management (10% of ad spend) () |
+| Typical plan | **RealtyJuggler $179 USD/year** ✓ | Starter $3,599 USD/year |
+| Cost per feature point | **$20.58 USD** ✓ | $771.76 USD |
+| All plans | RealtyJuggler: $179 USD/year *(typical)* | Starter: $3,599 USD/year *(typical)*<br>Essential: $4,799 USD/year<br>Growth: $7,199 USD/year |
+| Add-ons | None listed | Setup fee (monthly billing only) ($500 USD)<br>Sierra Dialer (Starter) ($100 USD)<br>Additional user (Starter) ($75 USD per user)<br>Additional user (Essential, users 4-10) ($60 USD per user)<br>Additional user (Growth, users 6-10) ($20 USD per user)<br>Additional MLS feed ($25 USD)<br>Website design upgrade (Starter, Essential) ($100 USD)<br>Seller lead site (Starter) ($25 USD per site)<br>Single property site (Starter) ($25 USD per site)<br>100 extra website pages (Starter) ($25 USD)<br>Agent Site Manager ($50 USD)<br>Lead Engage AI nurture (Essential and Growth only) ($199 USD)<br>Facebook ad management, Lite ($75 USD)<br>Facebook ad management, Full ($200 USD)<br>Google PPC management (10% of ad spend) () |
 
 ## Free trial
 
@@ -386,7 +386,7 @@ RealtyJuggler scores higher overall: 9.8 to 4.5 out of 10. It wins on features, 
 
 ### Which is cheaper, RealtyJuggler or Sierra Interactive?
 
-RealtyJuggler: its typical plan costs $179 a year, against $3,599 for Sierra Interactive (Starter).
+RealtyJuggler: its typical plan costs $179 USD/year, against $3,599 USD for Sierra Interactive (Starter).
 
 ### Which has more features, RealtyJuggler or Sierra Interactive?
 

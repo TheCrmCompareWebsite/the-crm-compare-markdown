@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # Wise Agent Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/wise-agent)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/wise-agent)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | Wise Agent, LLC |
 | Location | Fountain Hills, Arizona, United States |
 | Website | [wiseagent.com](https://wiseagent.com) |
-| Price | $499 per year (CRM) |
+| Price | $499 USD/year (CRM) |
 | Final Score | **8.4/10** (#2 of 26 CRMs) |
 | Best For | Average solo agents; agents with an assistant; high-volume teams; new agents |
 | Type | Built for real estate |
@@ -52,7 +52,7 @@ Its appeal is a low price paired with personal service. One plan includes the wh
 **Pros**
 
 - Broad feature set: 95.5 of 119 checklist points *(Features)*
-- Strong value: about $62 a year per feature point *(Value)*
+- Strong value: about $62 USD/year per feature point *(Value)*
 - Persistent reports of fast, knowledgeable support (30 supporting reviews against 5 opposing) *(Reviews)*
 - More than 80% of the reviews in the ratings table (102 of 120) are four- or five-star reviews *(Reviews)*
 - The free trial *(Terms of Service)*
@@ -70,7 +70,7 @@ Its appeal is a low price paired with personal service. One plan includes the wh
 | --- | ---: | --- |
 | [Features](#features) | 8/10 | A broad real estate feature set in the base plan, with gaps mainly in data-recovery and import tools and a few items that cost extra. |
 | [Reviews](#reviews) | 9/10 | Reviewers consistently praise fast, friendly support and 85% of the ratings are four or five stars, while opinion on ease of use is mixed. |
-| [Value](#value) | 8/10 | A low $499 annual price for a feature score of 8.0 keeps the cost per feature point near $62. |
+| [Value](#value) | 8/10 | A low $499 USD annual price for a feature score of 8.0 keeps the cost per feature point near $62 USD. |
 | [Terms of Service](#terms-of-service) | 7/10 | A 14-day trial and month-to-month terms, offset by a trial that requires a credit card, non-refundable fees and Wise Agent's right to close an account for any reason. |
 | [Support](#support) | 10/10 | Free 24/7 phone, chat and email support, onboarding, 1-on-1 training and import help on every plan. |
 | [Governance](#governance) | 8.5/10 | A long-established, founder-run company whose terms keep agents' client data out of resale and outside marketing but promise nothing once an account ends. |
@@ -88,7 +88,7 @@ Category scores: Features 8 · Reviews 9 · Value 8 · Terms of Service 7 · Sup
 > - Governance: 8.5
 > - Total: 50.5
 >
-> 50.5 ÷ 6 = 8.42, rounded to **8.4**.
+> 50.5 ÷ 6 = 8.42, rounded to **8.4**
 
 ## Fit
 
@@ -359,20 +359,20 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 | --- | ---: | --- |
 | Unlimited Contacts | ✓ 1 | No contact limit (vendor contact-management FAQ) ([source](https://wiseagent.com/features/contact-management.asp)) |
 | Public API and outbound event webhooks | ◐ 0.5 | Documented developer API (OAuth) with outbound webhooks for contact, task, property and note events ([source](https://wiseagent.com/docs/api.asp)) |
-| Lead Data Enrichment (validation, data fusion, and identity resolution to populate or refresh phone, email, address, household, and property data) | ✓ 1 | Lead Enhancement fills in contact details for new leads; 100 credits included, unlimited $5/mo ([source](https://wise-agent-crm.instantdocsbase.com/help/enhance-your-leads-with-wise-agent)) |
+| Lead Data Enrichment (validation, data fusion, and identity resolution to populate or refresh phone, email, address, household, and property data) | ✓ 1 | Lead Enhancement fills in contact details for new leads; 100 credits included, unlimited $5 USD/month ([source](https://wise-agent-crm.instantdocsbase.com/help/enhance-your-leads-with-wise-agent)) |
 | Continuing-education tracking | ✓ 1 | Education Tracking records classes and required hours ([source](https://wise-agent-crm.instantdocsbase.com/help/utilizing-the-education-tracking-feature)) |
 | AI assistant for the agent | ✓ 1 | AI Writing Assistant (GPT-4) drafts emails, texts and landing-page copy ([source](https://wise-agent-crm.instantdocsbase.com/help/ai-writing-assistant-powered-by-chatgpt)) |
-| Hosted landing pages | ✓ 1 | One active landing page included, from templates for open house sign-ins, home valuation, buyer and seller guides and listing announcements; extra active pages $5/mo ([source](https://wiseagent.com/blog/real-estate-landing-pages-lead-capture)) |
+| Hosted landing pages | ✓ 1 | One active landing page included, from templates for open house sign-ins, home valuation, buyer and seller guides and listing announcements; extra active pages $5 USD/month ([source](https://wiseagent.com/blog/real-estate-landing-pages-lead-capture)) |
 
 Several less common extras are included in the base plan: unlimited contacts, a lead-enhancement service with monthly credits, continuing-education tracking, an AI writing assistant, lead-capture landing pages built from home valuation, guide and open house templates, and a documented developer API with webhooks. Importing is generous in service but plain in software: support will format a member's contact file and set up email parsing for a new lead source at no charge, but the import tool matches each file to a fixed list of column headers and retains no saved layouts for a particular lead source.
 
 Several features earn half credit because Wise Agent covers only part of what each feature calls for. Contacts and vendors live in separate lists, but prospects are not kept in a separate database. Email merge fields combine names and salutations, but custom fields are not documented as merge fields. Tasks include due dates, assignments, and reminders, but only calendar events can repeat. Drip and checklist timings run a set number of days from a start or due date, with no documented recalculation when that date moves. Completing a call prompts for the next contact date, but there are no automatic touch-cycle reminders. Gmail conversations can be viewed and saved on a contact record, but this is not a full two-way mail sync. Listing import works only for the agent's own listings from about 20 partner MLSs. Reports cover any date range but never compare periods side by side. Each contact's activity tracker records changes to that contact, but there is no account-wide change log. Outside collaboration with notes works only with other Wise Agent subscribers.
 
-Other half credits relate to price or plan. Click-to-dial comes from the Built-in Power Dialer by WAVV, a separate monthly subscription billed through Wise Agent. Pricing is not published. The same add-on dials three lines at once, records calls, and drops prerecorded voicemails. Per-agent activity reports (covering calls, emails, texts, and logins) and white-label branding are exclusive to the Enterprise plan. Saved searches, listing alerts, and market reports come with Wise Agent's own IDX websites, which are priced per site. Texting itself requires a WiseText number at $11 a month with 1,000 credits, plus an $80 carrier registration. Because those are telephony and carrier fees, the texting features earn full credit.
+Other half credits relate to price or plan. Click-to-dial comes from the Built-in Power Dialer by WAVV, a separate monthly subscription billed through Wise Agent. Pricing is not published. The same add-on dials three lines at once, records calls, and drops prerecorded voicemails. Per-agent activity reports (covering calls, emails, texts, and logins) and white-label branding are exclusive to the Enterprise plan. Saved searches, listing alerts, and market reports come with Wise Agent's own IDX websites, which are priced per site. Texting itself requires a WiseText number at $11 USD/month with 1,000 credits, plus an $80 USD carrier registration. Because those are telephony and carrier fees, the texting features earn full credit.
 
 Some features could not be scored because Wise Agent's documentation neither confirms nor rules them out, so they are left unverified rather than scored zero: calendar export, template export, client self-booking, text read status, group texts, period-over-period and ranked agent reports, showing and offer tracking, earnest money and conveyance fields, electronic lockboxes, undeleting records, restoring earlier versions, the number of stock letters, a seller net sheet, and a rent-versus-own calculator.
 
-A few useful tools cost extra or are provided by partners. An AI texting bot that qualifies new leads costs about $1.50 per conversation, and WiseSocial ($20 a month, powered by Back At You Media) automatically posts new listings to social media. As of October 2026, Claude and ChatGPT can add contacts and notes to Wise Agent via Zapier's MCP connector, though Wise Agent does not run an MCP server of its own. E-signatures use a DocuSign integration, and contract forms use zipForm, both of which require separate accounts. A Do Not Contact setting blocks texting, email, and dialing for selected contacts.
+A few useful tools cost extra or are provided by partners. An AI texting bot that qualifies new leads costs about $1.50 USD per conversation, and WiseSocial ($20 USD/month, powered by Back At You Media) automatically posts new listings to social media. As of October 2026, Claude and ChatGPT can add contacts and notes to Wise Agent via Zapier's MCP connector, though Wise Agent does not run an MCP server of its own. E-signatures use a DocuSign integration, and contract forms use zipForm, both of which require separate accounts. A Do Not Contact setting blocks texting, email, and dialing for selected contacts.
 
 > **How the score was calculated:** Points on the feature checklist:
 >
@@ -381,36 +381,36 @@ A few useful tools cost extra or are provided by partners. An AI texting bot tha
 > - Niche group: 5.5 (up to 7)
 > - Total: 95.5 of 119 points
 >
-> 95.5 ÷ 119 × 10 = **8**.
+> 95.5 ÷ 119 × 10 = **8**
 
 ## Price
 
-Wise Agent's typical plan is CRM at $499 per year (or $49 billed monthly), which includes up to five team members on a shared login, onboarding, unlimited training, and 24/7 support. CRM + WiseSocial adds automated social media posting for $699 per year, and Enterprise is quoted for brokerages with 15 or more agents.
+Wise Agent's typical plan is CRM at $499 USD/year (or $49 USD billed monthly), which includes up to five team members on a shared login, onboarding, unlimited training, and 24/7 support. CRM + WiseSocial adds automated social media posting for $699 USD/year, and Enterprise is quoted for brokerages with 15 or more agents.
 
-**Typical price: $499 per year** (CRM, one of 3 plans) · $49 a month
+**Typical price: $499 USD/year** (CRM, one of 3 plans) · $49 USD/month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| CRM *(typical plan)* | $49 | **$499** | Full CRM, up to 5 team members on a shared login, onboarding, unlimited training, 24/7 support, 100 lead enhancement credits, one landing page |
-| CRM + WiseSocial | $69 | **$699** | Everything in CRM plus WiseSocial automated listing posts, branded listing videos and social scheduling |
+| CRM *(typical plan)* | $49 USD | **$499 USD** | Full CRM, up to 5 team members on a shared login, onboarding, unlimited training, 24/7 support, 100 lead enhancement credits, one landing page |
+| CRM + WiseSocial | $69 USD | **$699 USD** | Everything in CRM plus WiseSocial automated listing posts, branded listing videos and social scheduling |
 | Enterprise | — | **Custom quote** | Custom pricing for teams of 15+ agents; bulk licensing, brokerage reports and white-label options |
 
 | Add-on | Monthly | One-time |
 | --- | --- | --- |
-| Additional team members (batch of 5) | $20 | — |
-| Additional login with permissions | $20 per login | — |
-| Lead Enhancement (unlimited credits) | $5 | — |
-| WiseText SMS (1,000 credits) | $11 | $80 carrier registration |
-| Additional landing page | $5 per page | — |
-| WiseSocial account | $20 | — |
-| AI Bot texting assistant | $1.50 per conversation | — |
+| Additional team members (batch of 5) | $20 USD | — |
+| Additional login with permissions | $20 USD per login | — |
+| Lead Enhancement (unlimited credits) | $5 USD | — |
+| WiseText SMS (1,000 credits) | $11 USD | $80 USD carrier registration |
+| Additional landing page | $5 USD per page | — |
+| WiseSocial account | $20 USD | — |
+| AI Bot texting assistant | $1.50 USD per conversation | — |
 | Built-in Power Dialer by WAVV | — | — |
 
-Onboarding, one-on-one training, and phone support are free, and Wise Agent charges no setup fee, so the typical first-year cost equals the annual price: **$499**.
+Onboarding, one-on-one training, and phone support are free, and Wise Agent charges no setup fee, so the typical first-year cost equals the annual price: **$499 USD**.
 
-This review compares single-user prices, but Wise Agent prices its CRM for small teams. An assistant can either share the account owner's login at no extra cost, since the CRM plan includes up to five team members, or have a separate login with its own permissions for $20 a month ($240 a year). A team of 10 stays on the same plan and adds a second batch of five members for $20 a month, bringing the total to $739 a year with the base plan billed annually. Giving the other nine members their own logins adds $180 a month, or $2,160 a year. Enterprise pricing for 15 or more agents is quoted on request.
+This review compares single-user prices, but Wise Agent prices its CRM for small teams. An assistant can either share the account owner's login at no extra cost, since the CRM plan includes up to five team members, or have a separate login with its own permissions for $20 USD/month ($240 USD/year). A team of 10 stays on the same plan and adds a second batch of five members for $20 USD/month, bringing the total to $739 USD/year with the base plan billed annually. Giving the other nine members their own logins adds $180 USD/month, or $2,160 USD/year. Enterprise pricing for 15 or more agents is quoted on request.
 
-> **How we calculated the price:** Wise Agent does not designate a most popular plan. CRM + WiseSocial is the same CRM with the WiseSocial add-on bundled in, so the single-agent CRM plan was used as the typical plan. Prices come from Wise Agent's [pricing page](https://wiseagent.com/pricing.asp); annual figures are published, and monthly prices reflect the vendor's month-to-month rates. The AI Bot rate comes from Wise Agent's [help center](https://wise-agent-crm.instantdocsbase.com/help/wise-agent-texting-ai-bot) (a minimum of 10 conversations for $15), and the WAVV dialer is sold in three packages whose prices are not published. Plans are month-to-month with no contract, and annual billing is optional. There are no setup, onboarding, training, or support fees, so the typical first-year cost equals the annual price of **$499**.
+> **How we calculated the price:** Wise Agent does not designate a most popular plan. CRM + WiseSocial is the same CRM with the WiseSocial add-on bundled in, so the single-agent CRM plan was used as the typical plan. Prices come from Wise Agent's [pricing page](https://wiseagent.com/pricing.asp); annual figures are published, and monthly prices reflect the vendor's month-to-month rates. The AI Bot rate comes from Wise Agent's [help center](https://wise-agent-crm.instantdocsbase.com/help/wise-agent-texting-ai-bot) (a minimum of 10 conversations for $15 USD), and the WAVV dialer is sold in three packages whose prices are not published. Plans are month-to-month with no contract, and annual billing is optional. There are no setup, onboarding, training, or support fees, so the typical first-year cost equals the annual price of **$499 USD**.
 
 ## Reviews
 
@@ -443,7 +443,7 @@ The tone has shifted over time. The critical reviews on G2, Software Advice, and
 > - +1: Persistent reports of fast, knowledgeable support (30 supporting reviews against 5 opposing)
 > - +1: More than 80% of the reviews in the ratings table (102 of 120) are four- or five-star reviews
 >
-> 7 + 2 = **9**.
+> 7 + 2 = **9**
 
 ### Positive
 
@@ -455,22 +455,22 @@ Value and breadth are other recurring strengths. Agents say Wise Agent does more
 
 Opinions on ease of use are mixed. For every reviewer who finds the system simple, others describe a long learning curve, an interface that looks dated, templates that are hard to work with, tutorials that are hard to find, and a lack of a standalone mobile app. Some also note that landing pages, texting, and other extras cost more on top of the base price.
 
-Billing complaints do not form a pattern. The most pointed recent complaint came from a Google Business Profile reviewer who was charged $80 while setting up texting. Wise Agent replied in detail, explaining that the fee goes to the carriers' registration body and that the line was approved once the registration was resubmitted. The only other refund complaint in the reviews we studied dates back to 2017.
+Billing complaints do not form a pattern. The most pointed recent complaint came from a Google Business Profile reviewer who was charged $80 USD while setting up texting. Wise Agent replied in detail, explaining that the fee goes to the carriers' registration body and that the line was approved once the registration was resubmitted. The only other refund complaint in the reviews we studied dates back to 2017.
 
 ## Value
 
 **Score: 8/10**
 
-Wise Agent's typical plan, CRM, costs $499 per year, and its normalized feature score is 8.0, so each feature point costs about $62. Few real estate CRMs combine a feature score this high with a price this low, and one subscription covers up to five team members on a shared login. Agents who need the power dialer, AI texting bot, or separate logins will pay more, but the base plan alone delivers most of the value.
+Wise Agent's typical plan, CRM, costs $499 USD/year, and its normalized feature score is 8.0, so each feature point costs about $62 USD. Few real estate CRMs combine a feature score this high with a price this low, and one subscription covers up to five team members on a shared login. Agents who need the power dialer, AI texting bot, or separate logins will pay more, but the base plan alone delivers most of the value.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $499 a year
+> - Typical plan: $499 USD/year
 > - Feature score: 8.025
-> - Cost per point: $499 ÷ 8.025 = $62.18
+> - Cost per point: $499 USD ÷ 8.025 = $62.18 USD
 > - Value formula: 17 − 5 × log₁₀(62.18) = 8.03
 >
-> 8.03 rounds to **8**.
+> 8.03 rounds to **8**
 
 Value 8 against reviews 9: a best buy (good value and well reviewed).
 
@@ -480,7 +480,7 @@ Value 8 against reviews 9: a best buy (good value and well reviewed).
 
 Wise Agent offers a 14-day free trial, but its [sign-up form](https://wiseagent.com/secure/registration.asp) requires credit card details before the account opens. The [Terms of Service](https://wiseagent.com/termsofservice.asp) automatically start the paid subscription when the trial ends unless the agent cancels first. From then on, the service runs month to month with no contract, and paying annually is optional.
 
-Leaving requires some planning. Cancellation must be requested by email. The Terms require "30 days' notice before the subsequent billing cycle, without proration," and state that "All fees paid to Wise Agent are non-refundable." As a result, an agent who decides late in a billing month pays for one more cycle, and an annual subscriber who stops early gets nothing back. Wise Agent can also "adjust the fees at any time" with 30 days' notice, though prices have held at $49 a month or $499 a year since at least early 2024 ([Forbes Advisor](https://www.forbes.com/advisor/business/software/wise-agent-review/)). Disputes are handled under Arizona law.
+Leaving requires some planning. Cancellation must be requested by email. The Terms require "30 days' notice before the subsequent billing cycle, without proration," and state that "All fees paid to Wise Agent are non-refundable." As a result, an agent who decides late in a billing month pays for one more cycle, and an annual subscriber who stops early gets nothing back. Wise Agent can also "adjust the fees at any time" with 30 days' notice, though prices have held at $49 USD/month or $499 USD/year since at least early 2024 ([Forbes Advisor](https://www.forbes.com/advisor/business/software/wise-agent-review/)). Disputes are handled under Arizona law.
 
 The obligations run mostly one way. The agent must give a month's notice to leave and forfeits whatever has been paid, while the Terms allow Wise Agent to suspend or terminate an account in its sole discretion, "without prior notice, for any reason," to keep the fees already paid, and to immediately deactivate or delete the account and its files. An agent who pays for a year in advance therefore risks losing both the prepaid months and the database without warning, and Wise Agent's own documents describe these rules inconsistently, as explained in the privacy discussion below.
 
@@ -491,7 +491,7 @@ The obligations run mostly one way. The agent must give a month's notice to leav
 > - −0.5: The trial requires a credit card
 > - −1: Wise Agent can end an account for any reason and keep the fees already paid
 >
-> 7 + 1.5 − 1.5 = **7**.
+> 7 + 1.5 − 1.5 = **7**
 
 ## Support
 
@@ -513,7 +513,7 @@ Reviews back this up: fast, friendly support is the most common theme in the rev
 > - +0.5: Email deliverability help
 > - +1: Free data-import help
 >
-> 7 + 4.5 = 11.5, above the top of the scale, so **10**.
+> 7 + 4.5 = 11.5, above the top of the scale, so **10**
 
 ## Governance
 
@@ -538,7 +538,7 @@ The company is easy to verify. Its address and phone number are listed on the we
 > - +0.5: A BBB grade of A+
 > - +0.5: Its domain being more than 10 years old
 >
-> 7 + 2 = **9**.
+> 7 + 2 = **9**
 
 ### Privacy Policy
 
@@ -563,7 +563,7 @@ The two documents also disagree on when Wise Agent may terminate an account. The
 > - +0.5: Proactive statements that client data is not sold or used by third parties for their own marketing
 > - +0.5: The User Agreement limits Wise Agent's use of that data to delivering the service, even though it does not explicitly state that Wise Agent acts only as a service provider
 >
-> 7 + 1 = **8**.
+> 7 + 1 = **8**
 
 ## Conclusion
 
@@ -573,20 +573,20 @@ Its strengths are its broad feature set, affordable price, and top-notch, respon
 
 There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
 
-At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+At $499 USD/year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
 
 ## Alternatives
 
-- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: RealtyJuggler is a real estate-specific CRM for individual agents and small teams, sold as a single plan for $179 per year, with onboarding, training and phone support included. It costs about a third as much as Wise Agent and scores higher on features, value, and reviews, making it a closer match for agents who prioritize the lowest price.
-- **[IXACT Contact](ixact-contact.md)** *(our score: 6.7/10)*: IXACT Contact is a real estate CRM from Elm Street Technology, built around staying in touch with past clients and referral sources, priced at $561 per year. It targets the same solo agents and assistants as Wise Agent and is similarly priced, but it scores lower in reviews, terms, and company, partly because its owner now sells a competing CRM.
-- **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: Follow Up Boss, owned by Zillow, is a lead-conversion CRM popular with teams, priced at $696 per year on its Grow plan, with a 14-day trial that requires no credit card. It is a strong choice for agents with an assistant and for high-volume teams, and it offers friendlier trial terms than Wise Agent, but its privacy terms and ownership result in a far lower governance score.
-- **[Referral Maker CRM](referral-maker-crm.md)** *(our score: 6.4/10)*: Referral Maker CRM from Buffini & Company is built around Buffini's referral-coaching system and costs $468 per year, slightly less than Wise Agent. Its feature set is far narrower, so it suits agents already following the Buffini method more than those seeking a complete CRM.
-- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: Realvolve is a workflow-focused real estate CRM. Its Professional plan costs $790 per year plus a setup fee. It suits agents with an assistant and busy teams that want detailed automated workflows, but its reviews and support are much weaker than Wise Agent's.
-- **[Brivity](brivity.md)** *(our score: 6.2/10)*: Brivity is an all-in-one real estate platform from PLACE, with its Growth plan priced at $3,588 per year. It targets high-volume teams that want more in one system, but it costs about seven times as much as Wise Agent.
-- **[Real Geeks](real-geeks.md)** *(our score: 5.6/10)*: Real Geeks, owned by Fidelity National Financial, pairs an IDX agent website with a CRM for $3,990 per year, billed annually, with a minimum term and no free trial. It suits high-volume teams seeking a lead-generating website and strong support, but its contract, privacy terms, and parent company (title-and-mortgage) make it a much weaker overall choice than Wise Agent.
-- **[Top Producer](top-producer.md)** *(our score: 4.8/10)*: Top Producer is one of the oldest real estate CRMs, now part of Constellation1. Its Pro plan costs $2,148 per user per year. It targets the same experienced solo agents, assistants, and teams as Wise Agent but costs more than four times as much and requires a 12-month initial term.
-- **[Market Leader](market-leader.md)** *(our score: 4.4/10)*: Market Leader, owned by Constellation Software alongside Top Producer, sells online leads with a CRM attached. Its Professional plan costs $2,268 a year. Its CRM serves established agents and agents with an assistant adequately, but it costs more than four times as much as Wise Agent, and its reviews sit at the bottom of the scale, with many complaints about the leads it sells.
-- **[CINC](cinc.md)** *(our score: 4.3/10)*: CINC, also owned by Fidelity National Financial, combines paid online advertising, agent websites, and a CRM for high-volume teams, priced at $11,988 per year for one agent before any advertising budget. It suits teams that want a steady flow of purchased leads and strong support, but it costs about 24 times as much as Wise Agent, and its contract and privacy terms are far more one-sided.
+- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: RealtyJuggler is a real estate-specific CRM for individual agents and small teams, sold as a single plan for $179 USD/year, with onboarding, training and phone support included. It costs about a third as much as Wise Agent and scores higher on features, value, and reviews, making it a closer match for agents who prioritize the lowest price.
+- **[IXACT Contact](ixact-contact.md)** *(our score: 6.7/10)*: IXACT Contact is a real estate CRM from Elm Street Technology, built around staying in touch with past clients and referral sources, priced at $561 USD/year. It targets the same solo agents and assistants as Wise Agent and is similarly priced, but it scores lower in reviews, terms, and company, partly because its owner now sells a competing CRM.
+- **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: Follow Up Boss, owned by Zillow, is a lead-conversion CRM popular with teams, priced at $696 USD/year on its Grow plan, with a 14-day trial that requires no credit card. It is a strong choice for agents with an assistant and for high-volume teams, and it offers friendlier trial terms than Wise Agent, but its privacy terms and ownership result in a far lower governance score.
+- **[Referral Maker CRM](referral-maker-crm.md)** *(our score: 6.4/10)*: Referral Maker CRM from Buffini & Company is built around Buffini's referral-coaching system and costs $468 USD/year, slightly less than Wise Agent. Its feature set is far narrower, so it suits agents already following the Buffini method more than those seeking a complete CRM.
+- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: Realvolve is a workflow-focused real estate CRM. Its Professional plan costs $790 USD/year plus a setup fee. It suits agents with an assistant and busy teams that want detailed automated workflows, but its reviews and support are much weaker than Wise Agent's.
+- **[Brivity](brivity.md)** *(our score: 6.2/10)*: Brivity is an all-in-one real estate platform from PLACE, with its Growth plan priced at $3,588 USD/year. It targets high-volume teams that want more in one system, but it costs about seven times as much as Wise Agent.
+- **[Real Geeks](real-geeks.md)** *(our score: 5.6/10)*: Real Geeks, owned by Fidelity National Financial, pairs an IDX agent website with a CRM for $3,990 USD/year, billed annually, with a minimum term and no free trial. It suits high-volume teams seeking a lead-generating website and strong support, but its contract, privacy terms, and parent company (title-and-mortgage) make it a much weaker overall choice than Wise Agent.
+- **[Top Producer](top-producer.md)** *(our score: 4.8/10)*: Top Producer is one of the oldest real estate CRMs, now part of Constellation1. Its Pro plan costs $2,148 USD per user per year. It targets the same experienced solo agents, assistants, and teams as Wise Agent but costs more than four times as much and requires a 12-month initial term.
+- **[Market Leader](market-leader.md)** *(our score: 4.4/10)*: Market Leader, owned by Constellation Software alongside Top Producer, sells online leads with a CRM attached. Its Professional plan costs $2,268 USD/year. Its CRM serves established agents and agents with an assistant adequately, but it costs more than four times as much as Wise Agent, and its reviews sit at the bottom of the scale, with many complaints about the leads it sells.
+- **[CINC](cinc.md)** *(our score: 4.3/10)*: CINC, also owned by Fidelity National Financial, combines paid online advertising, agent websites, and a CRM for high-volume teams, priced at $11,988 USD/year for one agent before any advertising budget. It suits teams that want a steady flow of purchased leads and strong support, but it costs about 24 times as much as Wise Agent, and its contract and privacy terms are far more one-sided.
 
 ## Timeline
 
@@ -614,7 +614,7 @@ At $499 a year, Wise Agent is one of the best values in real estate software. Fo
 
 ### How much does Wise Agent cost?
 
-Wise Agent's typical plan, CRM, costs $499 a year, less than the median of $1,044 a year across the 26 CRMs we scored. Its plans run from $499 a year (CRM) to $699 a year (CRM + WiseSocial). Add-ons such as Additional team members (batch of 5), Additional login with permissions and Lead Enhancement (unlimited credits) cost extra.
+Wise Agent's typical plan, CRM, costs $499 USD/year, less than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $499 USD/year (CRM) to $699 USD/year (CRM + WiseSocial). Add-ons such as Additional team members (batch of 5), Additional login with permissions and Lead Enhancement (unlimited credits) cost extra.
 
 ### Does Wise Agent have a free trial?
 

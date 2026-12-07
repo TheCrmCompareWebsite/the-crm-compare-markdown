@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # Apptivo Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/apptivo)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/apptivo)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | Apptivo Inc. (privately held) |
 | Location | Plano, Texas, United States |
 | Website | [apptivo.com](https://www.apptivo.com) |
-| Price | $480 per year (Ultimate) |
+| Price | $480 USD/year (Ultimate) |
 | Final Score | **7.7/10** (#3 of 26 CRMs) |
 | Best For | None ideal: a general business CRM, not built for real estate |
 | Type | General business CRM |
@@ -91,7 +91,7 @@ Category scores: Features 5.3 · Reviews 7 · Value 7.2 · Terms of Service 10 �
 > - Governance: 9
 > - Total: 46
 >
-> 46 ÷ 6 = 7.67, rounded to **7.7**.
+> 46 ÷ 6 = 7.67, rounded to **7.7**
 
 ## Fit
 
@@ -358,7 +358,7 @@ Some agent essentials are only partially available or must be built. Contacts ha
 
 Beyond the table, the suite includes invoices, estimates, expenses, and a ledger; project management; a help desk with a customer portal; a partner portal where outside referral partners can submit leads; recruiting apps; management of several businesses from one login; and automatic recording of calls placed through the Contact Center. A published REST API and webhooks let a technical user connect other systems.
 
-A few capabilities cost extra or require external accounts. Electronic signatures use prepaid credits (a $10 minimum at $0.25 per document). White labeling is reserved for the Enterprise plan. Texting and calling require the agent's own Vonage account and phone number, which the agent pays for separately.
+A few capabilities cost extra or require external accounts. Electronic signatures use prepaid credits (a $10 USD minimum at $0.25 USD per document). White labeling is reserved for the Enterprise plan. Texting and calling require the agent's own Vonage account and phone number, which the agent pays for separately.
 
 > **How the score was calculated:** Points on the feature checklist:
 >
@@ -367,32 +367,32 @@ A few capabilities cost extra or require external accounts. Electronic signature
 > - Niche group: 4 (up to 7)
 > - Total: 63.5 of 119 points
 >
-> 63.5 ÷ 119 × 10 = **5.3**.
+> 63.5 ÷ 119 × 10 = **5.3**
 
 ## Price
 
-Apptivo publishes per-user prices for three of its four plans and discounts each by $5 to $10 per month for annual billing; Enterprise is priced on request. The typical plan is Ultimate at **$480 per year**.
+Apptivo publishes per-user prices for three of its four plans and discounts each by $5 to $10 USD/month for annual billing; Enterprise is priced on request. The typical plan is Ultimate at **$480 USD/year**.
 
-**Typical price: $480 per year** (Ultimate, one of 4 plans) · $50 per user a month
+**Typical price: $480 USD/year** (Ultimate, one of 4 plans) · $50 USD per user a month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| Lite | $20 per user | **$180 per user ($15 a month billed annually)** | 18 apps, 25 automation rules, two-way email and calendar sync, web forms, webhooks and API |
-| Premium | $30 per user | **$300 per user ($25 a month billed annually)** | 46 apps, 75 automation rules, email campaigns, lead routing, Google contact sync |
-| Ultimate *(typical plan)* | $50 per user | **$480 per user ($40 a month billed annually)** | 57 apps, 150 automation rules, email sequences, texting and calling, Properties app, data sets |
+| Lite | $20 USD per user | **$180 USD per user ($15 USD/month billed annually)** | 18 apps, 25 automation rules, two-way email and calendar sync, web forms, webhooks and API |
+| Premium | $30 USD per user | **$300 USD per user ($25 USD/month billed annually)** | 46 apps, 75 automation rules, email campaigns, lead routing, Google contact sync |
+| Ultimate *(typical plan)* | $50 USD per user | **$480 USD per user ($40 USD/month billed annually)** | 57 apps, 150 automation rules, email sequences, texting and calling, Properties app, data sets |
 | Enterprise | — | **Custom quote** | Price on request; 65 apps, service-level agreement, account manager, white labeling |
 
 | Add-on | Monthly | One-time |
 | --- | --- | --- |
-| Quick Start Setup (60-minute session) | — | $125 per session |
-| Remote training or configuration | — | $125 per hour |
-| On-site training and configuration | — | $850 per day |
+| Quick Start Setup (60-minute session) | — | $125 USD per session |
+| Remote training or configuration | — | $125 USD per hour |
+| On-site training and configuration | — | $850 USD per day |
 | Professional implementation | — | — |
 | Data migration | — | — |
 
-The typical first-year cost is **$605**: $480 for a year of Ultimate and $125 for a 60-minute Quick Start session in which Apptivo's staff configure the account and train the agent.
+The typical first-year cost is **$605 USD**: $480 USD for a year of Ultimate and $125 USD for a 60-minute Quick Start session in which Apptivo's staff configure the account and train the agent.
 
-This review covers a single user. Adding an assistant costs an additional $40 per month on an annual plan ($480 per year) or $50 per month month-to-month. A team of 10 on Ultimate pays $4,800 per year at the published per-user price. Apptivo publishes no team or volume discounts.
+This review covers a single user. Adding an assistant costs an additional $40 USD/month on an annual plan ($480 USD/year) or $50 USD/month month-to-month. A team of 10 on Ultimate pays $4,800 USD/year at the published per-user price. Apptivo publishes no team or volume discounts.
 
 > **How we calculated the price:** Apptivo does not label any plan as recommended or most popular, so Ultimate was chosen as the plan whose tools best match what real estate CRMs offer. Premium costs 37.5% less, but it has nine fewer fully credited features, making it too limited to be typical. Annual prices are the vendor's annual-billing rates, multiplied by 12, from the [pricing page](https://www.apptivo.com/app-pricing/); training prices come from the [Services page](https://www.apptivo.com/about-us/services/), using the lowest listed price for the Quick Start session. Plans can be paid monthly and canceled without a fee, but annual payments are made in advance and are not refunded; the Terms describe a one-year agreement that renews automatically, which a customer can still end at any time.
 
@@ -436,7 +436,7 @@ The flow of independent reviews has slowed and become more critical. The Capterr
 > - −1: Persistent billing and cancellation problems
 > - −1: Bug reports that go unanswered or remain unfixed, each supported by reviewers on at least two sites
 >
-> 7 + 3 − 3 = **7**.
+> 7 + 3 − 3 = **7**
 
 ### Positive
 
@@ -454,16 +454,16 @@ Billing is the most serious complaint. Reviewers on Trustpilot and the Capterra 
 
 **Score: 7.2/10**
 
-Apptivo's typical plan, Ultimate, costs $480 per year, and its normalized feature score is 5.3, so each feature point costs about $90. The price sits toward the low end of the real estate CRM market, keeping the cost per point reasonable even though much of what an agent pays for is general business software rather than job-specific tools.
+Apptivo's typical plan, Ultimate, costs $480 USD/year, and its normalized feature score is 5.3, so each feature point costs about $90 USD. The price sits toward the low end of the real estate CRM market, keeping the cost per point reasonable even though much of what an agent pays for is general business software rather than job-specific tools.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $480 a year
+> - Typical plan: $480 USD/year
 > - Feature score: 5.336
-> - Cost per point: $480 ÷ 5.336 = $89.95
+> - Cost per point: $480 USD ÷ 5.336 = $89.95 USD
 > - Value formula: 17 − 5 × log₁₀(89.95) = 7.23
 >
-> 7.23 rounds to **7.2**.
+> 7.23 rounds to **7.2**
 
 Value 7.2 against reviews 7: a best buy (good value and well reviewed).
 
@@ -489,7 +489,7 @@ A few clauses deserve attention. If a card payment is declined, Apptivo may make
 > - +0.5: Plans are billed month to month
 > - −0.5: Complex pricing (four paid plans)
 >
-> 7 + 3.5 − 0.5 = **10**.
+> 7 + 3.5 − 0.5 = **10**
 
 ## Support
 
@@ -499,7 +499,7 @@ At Apptivo, every paid plan includes live help by phone, chat, and email, but on
 
 The [pricing page](https://www.apptivo.com/app-pricing/) lists phone support 24 hours a day, five days a week, and chat and email support around the clock for the Lite, Premium, and Ultimate plans. The support line is listed on the [Contact page](https://www.apptivo.com/contact-us/). Self-help is extensive: the [Answers knowledge base](https://answers.apptivo.com/) contains several thousand articles, along with a [user manual](https://www.apptivo.com/user-manual/), webinars, and [video tutorials](https://www.youtube.com/user/apptivo).
 
-Getting started is a paid service. Apptivo offers onboarding training at hourly rates: a 60-minute Quick Start session starts at $125, additional remote training sessions are $125 each, and on-site days cost $850. Full implementation and data migration are quoted individually ([Services](https://www.apptivo.com/about-us/services/)).
+Getting started is a paid service. Apptivo offers onboarding training at hourly rates: a 60-minute Quick Start session starts at $125 USD, additional remote training sessions are $125 USD each, and on-site days cost $850 USD. Full implementation and data migration are quoted individually ([Services](https://www.apptivo.com/about-us/services/)).
 
 Support is largely delivered from outside North America. Apptivo's [Privacy Policy](https://www.apptivo.com/privacy-policy/) explains that phone and chat support may come "from one of our global locations outside your country of origin," and reviewers often name India-based representatives, with a few noting language barriers.
 
@@ -509,7 +509,7 @@ Support is largely delivered from outside North America. Apptivo's [Privacy Poli
 > - +1.5: Onboarding, 1-on-1 training, and help importing data, which are available for an extra charge (0.5 each)
 > - −2: Support is based outside the USA and Canada
 >
-> 7 + 2.5 − 2 = **7.5**.
+> 7 + 2.5 − 2 = **7.5**
 
 ## Governance
 
@@ -535,7 +535,7 @@ Product news has slowed. Apptivo's product-update section has not posted since D
 > - +0.5: A domain older than 10 years
 > - −1: Apptivo sells a generic CRM
 >
-> 7 + 2 − 1 = **8**.
+> 7 + 2 − 1 = **8**
 
 ### Privacy Policy
 
@@ -562,7 +562,7 @@ The documents also disagree on how quickly data is deleted. The Data Security pa
 > - +1: A former customer can have a complete copy of its data returned after the service ends
 > - +0.5: The policy states that client data is private, not shared, and not sold (three of the four protections)
 >
-> 7 + 3.5 = 10.5, above the top of the scale, so **10**.
+> 7 + 3.5 = 10.5, above the top of the scale, so **10**
 
 ## Conclusion
 
@@ -576,12 +576,12 @@ Judged on price, Apptivo is good value, but for most agents, much of that value 
 
 ## Alternatives
 
-- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: RealtyJuggler is a real estate CRM sold as a single $179 annual plan and aimed at new agents, individual agents, agents with an assistant, and real estate offices. Where Apptivo leaves an agent to build a real estate workflow from general business tools, RealtyJuggler is built around agents from the start and costs well under half as much.
-- **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: Wise Agent is a real estate CRM priced at $499 per year and aimed at solo agents, agents with an assistant, and busy teams. It costs about the same as Apptivo's typical plan but comes ready for real estate work, rather than needing configuration.
-- **[IXACT Contact](ixact-contact.md)** *(our score: 6.7/10)*: IXACT Contact is a real estate CRM focused on staying in touch with past clients and referral sources, priced at $561 per year. It is priced similarly to Apptivo and offers ready-made real estate marketing that Apptivo lacks, though its owner, Elm Street Technology, now also sells a competing CRM.
-- **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: Follow Up Boss, owned by Zillow, is a real estate CRM for agents with an assistant and teams who work a steady flow of new leads, at $696 a year for its typical plan. It handles real estate lead sources out of the box where Apptivo would need custom setup, but its privacy terms give agents far less protection than Apptivo's.
-- **[Zoho CRM](zoho-crm.md)** *(our score: 6.3/10)*: Zoho CRM is another general business CRM from the privately held Zoho Corporation, with a typical plan priced at $276 per year. It costs less than Apptivo and requires the same real estate setup, but customer reviews are far more critical.
-- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: Realvolve is a real estate CRM built around detailed workflows for agents with an assistant and busy teams, priced at $790 per year for its Professional plan. It brings transaction workflows that Apptivo lacks, but it offers no phone support, whereas Apptivo includes live phone support on every plan.
+- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: RealtyJuggler is a real estate CRM sold as a single $179 USD annual plan and aimed at new agents, individual agents, agents with an assistant, and real estate offices. Where Apptivo leaves an agent to build a real estate workflow from general business tools, RealtyJuggler is built around agents from the start and costs well under half as much.
+- **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: Wise Agent is a real estate CRM priced at $499 USD/year and aimed at solo agents, agents with an assistant, and busy teams. It costs about the same as Apptivo's typical plan but comes ready for real estate work, rather than needing configuration.
+- **[IXACT Contact](ixact-contact.md)** *(our score: 6.7/10)*: IXACT Contact is a real estate CRM focused on staying in touch with past clients and referral sources, priced at $561 USD/year. It is priced similarly to Apptivo and offers ready-made real estate marketing that Apptivo lacks, though its owner, Elm Street Technology, now also sells a competing CRM.
+- **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: Follow Up Boss, owned by Zillow, is a real estate CRM for agents with an assistant and teams who work a steady flow of new leads, at $696 USD/year for its typical plan. It handles real estate lead sources out of the box where Apptivo would need custom setup, but its privacy terms give agents far less protection than Apptivo's.
+- **[Zoho CRM](zoho-crm.md)** *(our score: 6.3/10)*: Zoho CRM is another general business CRM from the privately held Zoho Corporation, with a typical plan priced at $276 USD/year. It costs less than Apptivo and requires the same real estate setup, but customer reviews are far more critical.
+- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: Realvolve is a real estate CRM built around detailed workflows for agents with an assistant and busy teams, priced at $790 USD/year for its Professional plan. It brings transaction workflows that Apptivo lacks, but it offers no phone support, whereas Apptivo includes live phone support on every plan.
 
 ## Timeline
 
@@ -596,12 +596,15 @@ Judged on price, Apptivo is good value, but for most agents, much of that value 
 - [Apptivo vs RealtyJuggler](../comparisons/apptivo-vs-realtyjuggler.md)
 - [Apptivo vs Wise Agent](../comparisons/apptivo-vs-wise-agent.md)
 - [Apptivo vs IXACT Contact](../comparisons/apptivo-vs-ixact-contact.md)
+- [Apptivo vs Follow Up Boss](../comparisons/apptivo-vs-follow-up-boss.md)
+- [Apptivo vs Zoho CRM](../comparisons/apptivo-vs-zoho-crm.md)
+- [Apptivo vs Realvolve](../comparisons/apptivo-vs-realvolve.md)
 
 ## Frequently asked questions
 
 ### How much does Apptivo cost?
 
-Apptivo's typical plan, Ultimate, costs $480 a year per user, less than the median of $1,044 a year across the 26 CRMs we scored. Its plans run from $180 a year per user (Lite) to $480 a year per user (Ultimate). Add-ons such as Quick Start Setup (60-minute session), Remote training or configuration and On-site training and configuration cost extra.
+Apptivo's typical plan, Ultimate, costs $480 USD/year per user, less than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $180 USD/year per user (Lite) to $480 USD/year per user (Ultimate). Add-ons such as Quick Start Setup (60-minute session), Remote training or configuration and On-site training and configuration cost extra.
 
 ### Does Apptivo have a free trial?
 

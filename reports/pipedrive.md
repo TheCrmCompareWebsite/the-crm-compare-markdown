@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # Pipedrive Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/pipedrive)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/pipedrive)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | Pipedrive Inc. (majority owned by Vista Equity Partners) |
 | Location | New York, New York, United States |
 | Website | [pipedrive.com](https://www.pipedrive.com) |
-| Price | $468 per year (Growth) |
+| Price | $468 USD/year (Growth) |
 | Final Score | **6.6/10** (#6 of 26 CRMs) |
 | Best For | None ideal: a generic sales CRM, not built for real estate |
 | Type | General business CRM |
@@ -73,7 +73,7 @@ Its appeal is focus. Pipedrive is organized around the deals a salesperson is wo
 | --- | ---: | --- |
 | [Features](#features) | 5.2/10 | Strong pipeline, follow-up, sync and team tools, but no real estate features, no built-in texting, and forms and documents cost extra on the typical plan. |
 | [Reviews](#reviews) | 5/10 | Most ratings are high and ease of use is widely praised, but critical reviewers report slow, bot-only support, billing and cancellation problems, and features oversold by sales. |
-| [Value](#value) | 7.2/10 | A mid-range feature set at a modest $468 a year keeps the cost per feature point low. |
+| [Value](#value) | 7.2/10 | A mid-range feature set at a modest $468 USD/year keeps the cost per feature point low. |
 | [Terms of Service](#terms-of-service) | 8/10 | A free 14-day trial without a credit card and month-to-month billing, offset by four plans, a 2025 price increase and new in-app upsell pop-ups. |
 | [Support](#support) | 6/10 | Free migration and a large help library, but phone support only on higher plans, Europe-based staff and a recent shift toward chatbot support. |
 | [Governance](#governance) | 8/10 | Processor-only terms for client data from an established, actively developed company, offset by frequent leadership changes, no published phone number and a generic CRM. |
@@ -91,7 +91,7 @@ Category scores: Features 5.2 · Reviews 5 · Value 7.2 · Terms of Service 8 ·
 > - Governance: 8
 > - Total: 39.4
 >
-> 39.4 ÷ 6 = 6.57, rounded to **6.6**.
+> 39.4 ÷ 6 = 6.57, rounded to **6.6**
 
 ## Fit
 
@@ -365,34 +365,34 @@ Nothing was found for texting, mass letters, labels and envelopes, MLS listings,
 > - Niche group: 3.5 (up to 7)
 > - Total: 62 of 119 points
 >
-> 62 ÷ 119 × 10 = **5.2**.
+> 62 ÷ 119 × 10 = **5.2**
 
 ## Price
 
-Pipedrive publishes per-seat prices for four plans, billed monthly or, at a discount of up to 42%, annually. The typical plan for this review is Growth, priced at $468 per year billed annually ($39 a month) or $49 a month billed monthly.
+Pipedrive publishes per-seat prices for four plans, billed monthly or, at a discount of up to 42%, annually. The typical plan for this review is Growth, priced at $468 USD/year billed annually ($39 USD/month) or $49 USD/month billed monthly.
 
-**Typical price: $468 per year** (Growth, one of 4 plans) · $49 a month
+**Typical price: $468 USD/year** (Growth, one of 4 plans) · $49 USD/month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| Lite | $24 | **$168** | Pipeline, lead and calendar management, AI reports, meeting intelligence, 500+ integrations; leads and deals capped at 2,500 per seat |
-| Growth *(typical plan)* | $49 | **$468** | Lite plus full email sync and tracking, automations, sequences, forecasts, meeting scheduler and contacts timeline |
-| Premium | $79 | **$708** | Growth plus LeadBooster, Smart Docs with e-signatures, Projects, automatic lead assignment, team inbox and phone support |
-| Ultimate | $99 | **$948** | Premium plus contact data enrichment, security rules, a sandbox account and extended phone support |
+| Lite | $24 USD | **$168 USD** | Pipeline, lead and calendar management, AI reports, meeting intelligence, 500+ integrations; leads and deals capped at 2,500 per seat |
+| Growth *(typical plan)* | $49 USD | **$468 USD** | Lite plus full email sync and tracking, automations, sequences, forecasts, meeting scheduler and contacts timeline |
+| Premium | $79 USD | **$708 USD** | Growth plus LeadBooster, Smart Docs with e-signatures, Projects, automatic lead assignment, team inbox and phone support |
+| Ultimate | $99 USD | **$948 USD** | Premium plus contact data enrichment, security rules, a sandbox account and extended phone support |
 
 | Add-on | Monthly | One-time |
 | --- | --- | --- |
-| LeadBooster (web forms, chatbot, Prospector) | $32.50 | — |
-| Smart Docs (documents and e-signatures) | $32.50 | — |
-| Projects | $16 | — |
-| Campaigns (email marketing) | $13.33 | — |
-| Web Visitors | $41 | — |
+| LeadBooster (web forms, chatbot, Prospector) | $32.50 USD | — |
+| Smart Docs (documents and e-signatures) | $32.50 USD | — |
+| Projects | $16 USD | — |
+| Campaigns (email marketing) | $13.33 USD | — |
+| Web Visitors | $41 USD | — |
 
-The typical first-year cost is $468, the same as the annual price. Pipedrive charges no setup fee. Its pricing page states that implementation is free on plans over $400 a year, and onboarding carries no charge. Phone support is not sold as an add-on; it requires the Premium plan.
+The typical first-year cost is $468 USD, the same as the annual price. Pipedrive charges no setup fee. Its pricing page states that implementation is free on plans over $400 USD/year, and onboarding carries no charge. Phone support is not sold as an add-on; it requires the Premium plan.
 
-This review uses single-user pricing for most calculations and comparisons. Adding an assistant requires purchasing another Growth seat, priced at $468 per year billed annually or $49 per month billed monthly. A team of 10 on Growth costs $390 per month billed annually ($4,680 per year) or $490 per month billed monthly; Pipedrive publishes no volume discount.
+This review uses single-user pricing for most calculations and comparisons. Adding an assistant requires purchasing another Growth seat, priced at $468 USD/year billed annually or $49 USD/month billed monthly. A team of 10 on Growth costs $390 USD/month billed annually ($4,680 USD/year) or $490 USD/month billed monthly; Pipedrive publishes no volume discount.
 
-> **How we calculated the price:** Pipedrive tags Premium "Most Popular," but Premium scores within 5 feature points of Growth (60.5 vs. 58.5, before Niche points) and costs 51% more ($708 vs. $468 per year), so the cheaper Growth plan was selected as typical. Prices come from the vendor's [pricing page](https://www.pipedrive.com/en/pricing); the annual price is the vendor's one-payment annual figure ($39 × 12), and the monthly price is the billed-monthly rate. Both billing terms renew automatically, and fees are non-refundable, so canceling an annual plan stops the next renewal but does not refund the rest of the year. Typical annual and first-year cost: **$468**.
+> **How we calculated the price:** Pipedrive tags Premium "Most Popular," but Premium scores within 5 feature points of Growth (60.5 vs. 58.5, before Niche points) and costs 51% more ($708 USD vs. $468 USD/year), so the cheaper Growth plan was selected as typical. Prices come from the vendor's [pricing page](https://www.pipedrive.com/en/pricing); the annual price is the vendor's one-payment annual figure ($39 USD × 12), and the monthly price is the billed-monthly rate. Both billing terms renew automatically, and fees are non-refundable, so canceling an annual plan stops the next renewal but does not refund the rest of the year. Typical annual and first-year cost: **$468 USD**.
 
 ## Reviews
 
@@ -435,7 +435,7 @@ Criticism rose through 2025 and into the first half of 2026. Among the reviews s
 > - −1: Persistent billing and cancellation problems
 > - −1: Salespeople overpromising and underdelivering
 >
-> 7 + 2 − 4 = **5**.
+> 7 + 2 − 4 = **5**
 
 ### Positive
 
@@ -453,16 +453,16 @@ Other complaints are mixed rather than one-sided. Reviewers are split on the mob
 
 **Score: 7.2/10**
 
-Pipedrive's typical plan, Growth, costs $468 per year, and its normalized feature score is 5.2, so each feature point costs about $90. The feature set is middling for real estate, but the price sits near the low end of the market, so agents get a solid amount of general CRM for the money. Upgrading to Premium adds forms, documents, and phone support for another $240 a year, which buys relatively few extra points.
+Pipedrive's typical plan, Growth, costs $468 USD/year, and its normalized feature score is 5.2, so each feature point costs about $90 USD. The feature set is middling for real estate, but the price sits near the low end of the market, so agents get a solid amount of general CRM for the money. Upgrading to Premium adds forms, documents, and phone support for another $240 USD/year, which buys relatively few extra points.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $468 a year
+> - Typical plan: $468 USD/year
 > - Feature score: 5.210
-> - Cost per point: $468 ÷ 5.210 = $89.83
+> - Cost per point: $468 USD ÷ 5.210 = $89.83 USD
 > - Value formula: 17 − 5 × log₁₀(89.83) = 7.23
 >
-> 7.23 rounds to **7.2**.
+> 7.23 rounds to **7.2**
 
 Value 7.2 against reviews 5: good value, poor reviews.
 
@@ -474,7 +474,7 @@ Pipedrive's trial is easy to start: 14 days with full access and "No credit card
 
 In practice, canceling is where the terms and the reviews diverge. Nine reviewers on five sites, including a [BBB](https://www.bbb.org/us/ny/new-york/profile/computer-software-developers/pipedrive-inc-0121-163545/complaints) complaint, report charges after they believed they had canceled, renewals triggered by a brief login, or a multi-step cancellation that left seats billed. Agents should cancel well before the renewal date and keep the confirmation.
 
-Pricing has become more complicated and more expensive. There are four plans plus five paid add-ons, and the 2025 plan rebrand raised the price of the plan most agents would choose: the old Advanced plan cost $24 a month, billed annually, in 2024 ([Relay](https://www.relay.app/blog/pipedrive-pricing), [RealEstateBees](https://realestatebees.com/software/pipedrive/)), while its replacement, Growth, costs $39 ([Hackceleration](https://www.hackceleration.com/labs/pipedrive-pricing), [Forbes Advisor](https://www.forbes.com/advisor/business/software/pipedrive-review/)). Pipedrive's [help center](https://support.pipedrive.com/en/article/new-pipedrive-plans) confirms that moving to the new plans updates a subscription to the latest list pricing. Reviewers also report new full-screen upsell pop-ups within the product since mid-2026 ([Capterra](https://www.capterra.com/p/132666/Pipedrive/reviews/), [Trustpilot](https://www.trustpilot.com/reviews/6a9071e1c75e28fc68a5c6ce)).
+Pricing has become more complicated and more expensive. There are four plans plus five paid add-ons, and the 2025 plan rebrand raised the price of the plan most agents would choose: the old Advanced plan cost $24 USD/month, billed annually, in 2024 ([Relay](https://www.relay.app/blog/pipedrive-pricing), [RealEstateBees](https://realestatebees.com/software/pipedrive/)), while its replacement, Growth, costs $39 USD ([Hackceleration](https://www.hackceleration.com/labs/pipedrive-pricing), [Forbes Advisor](https://www.forbes.com/advisor/business/software/pipedrive-review/)). Pipedrive's [help center](https://support.pipedrive.com/en/article/new-pipedrive-plans) confirms that moving to the new plans updates a subscription to the latest list pricing. Reviewers also report new full-screen upsell pop-ups within the product since mid-2026 ([Capterra](https://www.capterra.com/p/132666/Pipedrive/reviews/), [Trustpilot](https://www.trustpilot.com/reviews/6a9071e1c75e28fc68a5c6ce)).
 
 The terms lean toward Pipedrive in one important way. "All Fees are non-refundable," so an agent who leaves partway through an annual plan gets nothing back. Pipedrive may end an account immediately if it suspects illegal activity, a judgment left to its "sole discretion," and still keep the prepaid fees. Pipedrive's right to end the agreement for no reason is fairer because it must then refund the unused portion of a prepaid term. US customers contract with Pipedrive Inc. and resolve disputes through individual arbitration in New York under Delaware law, with no class actions.
 
@@ -484,10 +484,10 @@ The terms lean toward Pipedrive in one important way. "All Fees are non-refundab
 > - +1: The trial does not require a credit card
 > - +0.5: The shortest plan term is monthly
 > - −0.5: Complex pricing (four plans)
-> - −0.5: A price increase over the last two years (the 2025 rebrand raised the typical plan from $24 to $39 a month billed annually)
+> - −0.5: A price increase over the last two years (the 2025 rebrand raised the typical plan from $24 to $39 USD/month billed annually)
 > - −0.5: A recent change that makes the product less usable (blocking in-app upsell pop-ups since mid-2026)
 >
-> 7 + 2.5 − 1.5 = **8**.
+> 7 + 2.5 − 1.5 = **8**
 
 ## Support
 
@@ -495,7 +495,7 @@ The terms lean toward Pipedrive in one important way. "All Fees are non-refundab
 
 On paper, support is broad. The [Contact Support](https://support.pipedrive.com/en/contact-us) page offers email support around the clock, a chatbot, and 24/7 live chat for all users, including those on a free trial. Phone support is limited to Premium and Ultimate customers, and even then there is no direct number to dial: a customer requests a callback within the app, available Monday to Friday from 7:00 am to 11:00 pm Central European Time. Those hours reflect where support is based: Pipedrive's technical support roles are based in its European offices, such as [Tallinn](https://jobs.insightpartners.com/companies/pipedrive/jobs/44796966-junior-customer-solutions-expert) and [Lisbon](https://jobs.lever.co/pipedrive/439f5911-8b94-4b64-88a0-007062745c50), while its St. Petersburg, Florida, office handles [customer success](https://builtin.com/job/customer-success-specialist/3256268) for mid-sized accounts.
 
-Getting started is well supported. Implementation is free on plans over $400 a year, including Growth. The Import2 service migrates up to 1,000,000 records from more than 35 CRMs at no charge ([help center](https://support.pipedrive.com/en/article/importing-data-from-a-previous-crm-using-import2)). More personal help is reserved for larger accounts: a dedicated customer success manager, one-on-one guidance, and live team training are "For qualifying customers only, based on monthly recurring spend," with the [onboarding page](https://www.pipedrive.com/en/products/sales/onboarding) setting the threshold at over $1,000 a month.
+Getting started is well supported. Implementation is free on plans over $400 USD/year, including Growth. The Import2 service migrates up to 1,000,000 records from more than 35 CRMs at no charge ([help center](https://support.pipedrive.com/en/article/importing-data-from-a-previous-crm-using-import2)). More personal help is reserved for larger accounts: a dedicated customer success manager, one-on-one guidance, and live team training are "For qualifying customers only, based on monthly recurring spend," with the [onboarding page](https://www.pipedrive.com/en/products/sales/onboarding) setting the threshold at over $1,000 USD/month.
 
 Self-help resources are extensive: a knowledge base of more than 500 articles, Academy courses, a video library in five languages, live and on-demand webinars ([Pipedrive Learn](https://support.pipedrive.com/en/article/what-is-pipedrive-learn)), and 444 videos on its [YouTube channel](https://www.youtube.com/@pipedrive). Reviewers on Trustpilot also praise one-on-one sessions with named Pipedrive specialists, suggesting that personal help reaches more customers than the onboarding page's spending threshold implies.
 
@@ -511,7 +511,7 @@ The reviews tell a different story than the support page. Pipedrive promises 24/
 > - −2: Support is based outside the USA and Canada
 > - −1: Support was reduced in the past two years (reviewers report live agents replaced by a chatbot and email)
 >
-> 7 + 2.5 − 3.5 = **6**.
+> 7 + 2.5 − 3.5 = **6**
 
 ## Governance
 
@@ -525,7 +525,7 @@ Pipedrive's governance score is the average of its company score and its privacy
 
 Pipedrive is an established, venture-backed software company that offers a single product, a general sales CRM.
 
-Founded in 2010 in Tallinn, Estonia, by a group of salespeople, it is now headquartered in New York, with an office in Florida and others across Europe. Its [About page](https://www.pipedrive.com/en/about) lists street addresses and reports more than 850 employees in eight countries. In November 2020, Vista Equity Partners bought a majority stake, valuing the company at about $1.5 billion ([TechCrunch](https://techcrunch.com/2020/11/12/european-unicorns-are-no-longer-a-pipe-dream/)). Leadership has turned over quickly: Paulo Cunha, a former Hotels.com and SeatGeek executive, became CEO in May 2025 ([Business Wire](https://www.businesswire.com/news/home/20250505354183/en/Pipedrive-Appoints-Paulo-Cunha-Former-Hotels.com-and-SeatGeek-Leader-as-New-CEO)), and five months later the company named a new chief product and technology officer, chief marketing officer, and chief data and analytics officer ([Business Wire](https://www.businesswire.com/news/home/20251027073467/en/Pipedrive-Accelerates-Its-Next-Chapter-with-Three-New-C-Level-Leaders)). No competing CRM or real estate business was found among its owners' holdings, so there is no obvious conflict of interest.
+Founded in 2010 in Tallinn, Estonia, by a group of salespeople, it is now headquartered in New York, with an office in Florida and others across Europe. Its [About page](https://www.pipedrive.com/en/about) lists street addresses and reports more than 850 employees in eight countries. In November 2020, Vista Equity Partners bought a majority stake, valuing the company at about $1.5 billion USD ([TechCrunch](https://techcrunch.com/2020/11/12/european-unicorns-are-no-longer-a-pipe-dream/)). Leadership has turned over quickly: Paulo Cunha, a former Hotels.com and SeatGeek executive, became CEO in May 2025 ([Business Wire](https://www.businesswire.com/news/home/20250505354183/en/Pipedrive-Appoints-Paulo-Cunha-Former-Hotels.com-and-SeatGeek-Leader-as-New-CEO)), and five months later the company named a new chief product and technology officer, chief marketing officer, and chief data and analytics officer ([Business Wire](https://www.businesswire.com/news/home/20251027073467/en/Pipedrive-Accelerates-Its-Next-Chapter-with-Three-New-C-Level-Leaders)). No competing CRM or real estate business was found among its owners' holdings, so there is no obvious conflict of interest.
 
 The product is actively developed. In 2026 alone, Pipedrive acquired the marketing-sync tool Outfunnel, launched its Nova AI assistant, released new messaging integrations, and updated its [newsroom](https://www.pipedrive.com/en/newsroom) in September 2026. Its [BBB profile](https://www.bbb.org/us/ny/new-york/profile/computer-software-developers/pipedrive-inc-0121-163545) carries a B- rating with seven complaints over three years, and it has a Google Business Profile for its Tallinn office. Employees rate it 4.1 out of 5 on [Glassdoor](https://www.glassdoor.com/Reviews/Pipedrive-Reviews-E963206.htm), with 75% approving of the CEO, though a September 2026 review describes unease about the company's direction and job security.
 
@@ -541,7 +541,7 @@ Two more things count against it. Pipedrive does not publish a phone number for 
 > - −1: Leadership changing four times in two years (a new CEO and three new C-level leaders)
 > - −1: Pipedrive selling a generic CRM
 >
-> 7 + 2 − 3 = **6**.
+> 7 + 2 − 3 = **6**
 
 ### Privacy Policy
 
@@ -566,7 +566,7 @@ The addendum's promise to return data at the end of the service is also unclear.
 > - +0.5: It commits to returning data at termination without stating how long an export remains possible
 > - +1: It deletes client data when the account ends or on request
 >
-> 7 + 3 = **10**.
+> 7 + 3 = **10**
 
 ## Conclusion
 
@@ -604,14 +604,19 @@ At its modest price, Pipedrive is a good value as a general sales tool. It suits
 - [Pipedrive vs RealtyJuggler](../comparisons/pipedrive-vs-realtyjuggler.md)
 - [Pipedrive vs Wise Agent](../comparisons/pipedrive-vs-wise-agent.md)
 - [Pipedrive vs CloseCRM](../comparisons/closecrm-vs-pipedrive.md)
+- [Pipedrive vs Follow Up Boss](../comparisons/follow-up-boss-vs-pipedrive.md)
+- [Pipedrive vs Insightly](../comparisons/insightly-vs-pipedrive.md)
 - [Pipedrive vs Zoho CRM](../comparisons/pipedrive-vs-zoho-crm.md)
+- [Pipedrive vs Realvolve](../comparisons/pipedrive-vs-realvolve.md)
 - [Pipedrive vs HubSpot Sales Hub](../comparisons/hubspot-sales-hub-vs-pipedrive.md)
+- [Pipedrive vs Lofty](../comparisons/lofty-vs-pipedrive.md)
+- [Pipedrive vs Top Producer](../comparisons/pipedrive-vs-top-producer.md)
 
 ## Frequently asked questions
 
 ### How much does Pipedrive cost?
 
-Pipedrive's typical plan, Growth, costs $468 a year, less than the median of $1,044 a year across the 26 CRMs we scored. Its plans run from $168 a year (Lite) to $948 a year (Ultimate). Add-ons such as LeadBooster (web forms, chatbot, Prospector), Smart Docs (documents and e-signatures) and Projects cost extra.
+Pipedrive's typical plan, Growth, costs $468 USD/year, less than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $168 USD/year (Lite) to $948 USD/year (Ultimate). Add-ons such as LeadBooster (web forms, chatbot, Prospector), Smart Docs (documents and e-signatures) and Projects cost extra.
 
 ### Does Pipedrive have a free trial?
 

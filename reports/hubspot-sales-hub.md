@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # HubSpot Sales Hub Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/hubspot-sales-hub)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/hubspot-sales-hub)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | HubSpot, Inc. (NYSE: HUBS) |
 | Location | Cambridge, Massachusetts, United States |
 | Website | [hubspot.com](https://www.hubspot.com/products/sales) |
-| Price | $1,080 per year (Sales Hub Professional) |
+| Price | $1,080 USD/year (Sales Hub Professional) |
 | Final Score | **5.4/10** (#15 of 26 CRMs) |
 | Best For | None; a generic business CRM that needs extensive setup before it can serve real estate agents. |
 | Type | General business CRM |
@@ -73,7 +73,7 @@ HubSpot's pitch is a single connected system that grows with the business. A com
 | --- | ---: | --- |
 | [Features](#features) | 5.9/10 | Strong sales automation, reporting and AI, but almost none of the real estate tools agents expect. |
 | [Reviews](#reviews) | 2/10 | Invited reviews praise ease of use, while open review sites report slow support, billing traps and oversold features; four in ten reviews studied are one or two stars, and HubSpot almost never replies. |
-| [Value](#value) | 5.7/10 | About $182 per feature point, a mid-range cost for a mid-range real estate feature set. |
+| [Value](#value) | 5.7/10 | About $182 USD per feature point, a mid-range cost for a mid-range real estate feature set. |
 | [Terms of Service](#terms-of-service) | 5.5/10 | A free trial with no card required, offset by a one-year term that also renews for a year, complex pricing, a recent price increase and features moved to another product. |
 | [Support](#support) | 6/10 | Phone support on the typical plan, but support runs largely from offices outside North America and reviewers say the required paid onboarding often falls short. |
 | [Governance](#governance) | 7.3/10 | A long-established public company with a D- BBB grade and a difficult year, whose privacy terms limit it to handling an agent's data on the agent's behalf and deleting it when the account ends, as long as the agent leaves an optional data add-on off. |
@@ -91,7 +91,7 @@ Category scores: Features 5.9 · Reviews 2 · Value 5.7 · Terms of Service 5.5 
 > - Governance: 7.3
 > - Total: 32.4
 >
-> 32.4 ÷ 6 = **5.4**.
+> 32.4 ÷ 6 = **5.4**
 
 ## Fit
 
@@ -370,36 +370,36 @@ Where Sales Hub stands out is its AI and data tools, which few real estate CRMs 
 > - Niche group: 7 (up to 7)
 > - Total: 70.5 of 119 points
 >
-> 70.5 ÷ 119 × 10 = **5.9**.
+> 70.5 ÷ 119 × 10 = **5.9**
 
 ## Price
 
-Sales Hub Professional, the standard plan, costs $1,080 per user per year when billed annually ($90 per month), or $100 per month on monthly billing, which still requires a one-year commitment. A one-time onboarding fee is required in addition to the subscription, so the first year costs more.
+Sales Hub Professional, the standard plan, costs $1,080 USD per user per year when billed annually ($90 USD/month), or $100 USD/month on monthly billing, which still requires a one-year commitment. A one-time onboarding fee is required in addition to the subscription, so the first year costs more.
 
-**Typical price: $1,080 per year** (Sales Hub Professional, one of 4 plans) · $100 per seat a month
+**Typical price: $1,080 USD/year** (Sales Hub Professional, one of 4 plans) · $100 USD per seat a month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| Sales Hub Free | $0 | **$0** | Up to 2 users; basic contacts, deals, email tracking and meeting links. |
-| Sales Hub Starter | $20 per seat | **$84 per seat** | $7 per seat a month when billed annually, a price for new customers; simple automation and calling, without sequences or workflows. |
-| Sales Hub Professional *(typical plan)* | $100 per seat | **$1,080 per seat** | Annual commitment even when billed monthly; sequences, workflows, forecasting and phone support; $1,500 onboarding required. |
-| Sales Hub Enterprise | — | **$1,800 per seat** | Billed annually only; field-level permissions, record sharing and automatic sequence enrollment; $3,500 onboarding required. |
+| Sales Hub Free | $0 USD | **$0 USD** | Up to 2 users; basic contacts, deals, email tracking and meeting links. |
+| Sales Hub Starter | $20 USD per seat | **$84 USD per seat** | $7 USD per seat a month when billed annually, a price for new customers; simple automation and calling, without sequences or workflows. |
+| Sales Hub Professional *(typical plan)* | $100 USD per seat | **$1,080 USD per seat** | Annual commitment even when billed monthly; sequences, workflows, forecasting and phone support; $1,500 USD onboarding required. |
+| Sales Hub Enterprise | — | **$1,800 USD per seat** | Billed annually only; field-level permissions, record sharing and automatic sequence enrollment; $3,500 USD onboarding required. |
 
 | Add-on | Monthly | One-time |
 | --- | --- | --- |
-| Professional Onboarding (required with Professional) | — | $1,500 |
-| Enterprise Onboarding (required with Enterprise) | — | $3,500 |
-| Additional Sales Seat (Professional) | $100 ($90 billed annually) | — |
-| Core Seat (Professional, without full sales tools) | $50 | — |
-| HubSpot Credits pack (1,000 credits) | $10 | — |
-| Revenue Hub Professional seat (quotes) | $95 | — |
-| Marketing Hub Professional (3 seats; needed for text messaging) | $890 ($800 billed annually) | $3,000 |
+| Professional Onboarding (required with Professional) | — | $1,500 USD |
+| Enterprise Onboarding (required with Enterprise) | — | $3,500 USD |
+| Additional Sales Seat (Professional) | $100 USD ($90 USD billed annually) | — |
+| Core Seat (Professional, without full sales tools) | $50 USD | — |
+| HubSpot Credits pack (1,000 credits) | $10 USD | — |
+| Revenue Hub Professional seat (quotes) | $95 USD | — |
+| Marketing Hub Professional (3 seats; needed for text messaging) | $890 USD ($800 USD billed annually) | $3,000 USD |
 
-The typical first-year cost is $2,580: $1,080 for a year of Sales Hub Professional plus the required $1,500 onboarding fee. In subsequent years, the cost reverts to $1,080 unless the price increases at renewal.
+The typical first-year cost is $2,580 USD: $1,080 USD for a year of Sales Hub Professional plus the required $1,500 USD onboarding fee. In subsequent years, the cost reverts to $1,080 USD unless the price increases at renewal.
 
-This review uses single-user pricing for most comparisons. An agent adding an assistant has two options: a second Sales Seat at $90 per month, billed annually ($1,080 per year), or a Core Seat at $50 per month ($600 per year) for an assistant who manages records and tasks but does not need the full sales tools. A team of 10 on Professional pays $10,800 per year for ten Sales Seats, plus the same one-time $1,500 onboarding fee.
+This review uses single-user pricing for most comparisons. An agent adding an assistant has two options: a second Sales Seat at $90 USD/month, billed annually ($1,080 USD/year), or a Core Seat at $50 USD/month ($600 USD/year) for an assistant who manages records and tasks but does not need the full sales tools. A team of 10 on Professional pays $10,800 USD/year for ten Sales Seats, plus the same one-time $1,500 USD onboarding fee.
 
-> **How we calculated the price:** HubSpot does not label any Sales Hub plan as most popular or recommended, so Professional was chosen because it best matches what real estate CRMs offer (email sequences and full workflow automation). Starter lacks well over five of those features, so the cheaper-plan test does not apply. Every paid plan allows far more than a typical agent's contact list. Prices come from HubSpot's [Sales Hub pricing page](https://www.hubspot.com/pricing/sales) and its [Product and Services Catalog](https://legal.hubspot.com/hubspot-product-and-services-catalog). The annual figure is the $90 monthly rate for annual billing, multiplied by 12. The $100 monthly rate is labeled as an annual commitment, and the [Terms of Service](https://legal.hubspot.com/terms-of-service) state that a customer "may not cancel your subscription prior to the end of your Current Term" and that no refund is provided for prepaid or unused fees, so leaving early still means paying for the rest of the year.
+> **How we calculated the price:** HubSpot does not label any Sales Hub plan as most popular or recommended, so Professional was chosen because it best matches what real estate CRMs offer (email sequences and full workflow automation). Starter lacks well over five of those features, so the cheaper-plan test does not apply. Every paid plan allows far more than a typical agent's contact list. Prices come from HubSpot's [Sales Hub pricing page](https://www.hubspot.com/pricing/sales) and its [Product and Services Catalog](https://legal.hubspot.com/hubspot-product-and-services-catalog). The annual figure is the $90 USD monthly rate for annual billing, multiplied by 12. The $100 USD monthly rate is labeled as an annual commitment, and the [Terms of Service](https://legal.hubspot.com/terms-of-service) state that a customer "may not cancel your subscription prior to the end of your Current Term" and that no refund is provided for prepaid or unused fees, so leaving early still means paying for the rest of the year.
 
 ## Reviews
 
@@ -443,7 +443,7 @@ The open review sites are getting worse, not better. Trustpilot's 50 most recent
 > - −1: Bug reports that go unanswered or remain unfixed, each supported by reviewers on several sites
 > - −1: We also, because 20% or more of the reviews in the ratings table are one or two stars (198 of 471, or 42%)
 >
-> 7 + 1 − 6 = **2**.
+> 7 + 1 − 6 = **2**
 
 ### Positive
 
@@ -463,16 +463,16 @@ Price and upgrade pressure round out the criticism. Reviewers on both invited an
 
 **Score: 5.7/10**
 
-HubSpot Sales Hub's typical plan, Sales Hub Professional, costs $1,080 per year, and its normalized feature score is 5.9, so each feature point costs about $182. That places it in the middle of the real estate CRM market: the price is moderate for professional sales software, but much of what an agent pays for is general sales automation and AI rather than real estate tools.
+HubSpot Sales Hub's typical plan, Sales Hub Professional, costs $1,080 USD/year, and its normalized feature score is 5.9, so each feature point costs about $182 USD. That places it in the middle of the real estate CRM market: the price is moderate for professional sales software, but much of what an agent pays for is general sales automation and AI rather than real estate tools.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $1,080 a year
+> - Typical plan: $1,080 USD/year
 > - Feature score: 5.924
-> - Cost per point: $1,080 ÷ 5.924 = $182.30
+> - Cost per point: $1,080 USD ÷ 5.924 = $182.30 USD
 > - Value formula: 17 − 5 × log₁₀(182.30) = 5.70
 >
-> 5.70 rounds to **5.7**.
+> 5.70 rounds to **5.7**
 
 Value 5.7 against reviews 2: good value, poor reviews.
 
@@ -498,7 +498,7 @@ The contract also leans toward HubSpot. A customer is bound to the full term wit
 > - −1: It renews for 12 months
 > - −0.5: A recent change that made the product less usable (quotes moved out of Sales Hub for new accounts)
 >
-> 7 + 2 − 3.5 = **5.5**.
+> 7 + 2 − 3.5 = **5.5**
 
 ## Support
 
@@ -521,7 +521,7 @@ The written policies are better than what reviewers describe. On paper, a Profes
 > - −2: Support is staffed from offices outside the USA and Canada
 > - *Paid onboarding earned nothing because a pattern of reviews indicates it did not deliver.*
 >
-> 7 + 1.5 − 2.5 = **6**.
+> 7 + 1.5 − 2.5 = **6**
 
 ## Governance
 
@@ -550,7 +550,7 @@ Outside ratings are mixed. The [BBB](https://www.bbb.org/us/ma/e-cambridge/profi
 > - −1: A BBB grade of D-
 > - −1: Sales Hub is a generic CRM
 >
-> 7 + 1.5 − 3 = **5.5**.
+> 7 + 1.5 − 3 = **5.5**
 
 ### Privacy Policy
 
@@ -580,7 +580,7 @@ The off switch for website tracking data exists only in the help center. Section
 > - *An agent who uses it loses both points because enriched contacts are copied into a database HubSpot keeps.*
 > - *We would also deduct 2 because enriched contacts are shared with other HubSpot customers, 2 because those customers can use them for their own sales and marketing, and 1 because HubSpot keeps the copied data after the subscription ends: 7 − 5 = 2.*
 >
-> 7 + 2 = **9**.
+> 7 + 2 = **9**
 
 ## Conclusion
 
@@ -596,14 +596,14 @@ On value, it sits in the middle: the price is fair for the software, but an agen
 
 - **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A low-cost CRM built for real estate agents, from newcomers to those with an assistant, and for small offices, with included support and customer-friendly terms. Where HubSpot leaves an agent to build real estate routines and pay for setup, RealtyJuggler comes ready to go at a small fraction of the price, though it offers far less sales automation.
 - **[Close](closecrm.md)** *(our score: 6.9/10)*: Like HubSpot, it is a generic sales CRM built for phone-heavy sales teams and well-liked by its reviewers. It costs about the same as HubSpot's typical plan and offers friendlier contract terms, but it lacks real estate tools and provides email-only support.
-- **[Pipedrive](pipedrive.md)** *(our score: 6.6/10)*: Another generic sales CRM that an agent must shape into a real estate system. It is quicker to start and far cheaper, at $468 a year for its typical plan, with strong data terms, though reviewers also report difficulty reaching support and billing issues.
+- **[Pipedrive](pipedrive.md)** *(our score: 6.6/10)*: Another generic sales CRM that an agent must shape into a real estate system. It is quicker to start and far cheaper, at $468 USD/year for its typical plan, with strong data terms, though reviewers also report difficulty reaching support and billing issues.
 - **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: A real estate lead-conversion system owned by Zillow, built for agents with an assistant and for high-volume teams working fresh leads. It costs less than HubSpot's typical plan and is designed around real estate lead sources, but its owner's broad rights to share and use client data result in much weaker privacy protections than HubSpot's.
-- **[Insightly](insightly.md)** *(our score: 6.4/10)*: A general-purpose business CRM, now part of Unbounce, is fairly priced at $588 per year for its typical plan and offers strong written support and privacy policies. Like HubSpot, it lacks real estate tools, and paid onboarding increases the first-year cost. Open review sites also report slow support and billing issues since its 2024 merger.
-- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A real estate CRM for agents who want to design every relationship and deal process in detail, best suited for an agent with an assistant or a team with staff to run it. It provides the real estate workflows HubSpot lacks for $790 a year, though reviewers question how reliable its automation is and how it handles cancellations.
-- **[Zoho CRM](zoho-crm.md)** *(our score: 6.3/10)*: A broad, adaptable business CRM without real estate tools, priced at $276 per year for its standard plan. It suits a do-it-yourself agent who wants HubSpot's flexibility for much less money, but the setup burden is just as heavy, and reviewers report slow support and charges after canceling.
-- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A real estate platform built by a team leader to manage a sales team, with strong US-based support and a vendor-led setup. It suits high-volume teams far better than HubSpot, but at $3,588 a year for a single agent, it costs more than three times HubSpot's typical plan. Its owners also run brokerage, title, and mortgage businesses.
+- **[Insightly](insightly.md)** *(our score: 6.4/10)*: A general-purpose business CRM, now part of Unbounce, is fairly priced at $588 USD/year for its typical plan and offers strong written support and privacy policies. Like HubSpot, it lacks real estate tools, and paid onboarding increases the first-year cost. Open review sites also report slow support and billing issues since its 2024 merger.
+- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A real estate CRM for agents who want to design every relationship and deal process in detail, best suited for an agent with an assistant or a team with staff to run it. It provides the real estate workflows HubSpot lacks for $790 USD/year, though reviewers question how reliable its automation is and how it handles cancellations.
+- **[Zoho CRM](zoho-crm.md)** *(our score: 6.3/10)*: A broad, adaptable business CRM without real estate tools, priced at $276 USD/year for its standard plan. It suits a do-it-yourself agent who wants HubSpot's flexibility for much less money, but the setup burden is just as heavy, and reviewers report slow support and charges after canceling.
+- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A real estate platform built by a team leader to manage a sales team, with strong US-based support and a vendor-led setup. It suits high-volume teams far better than HubSpot, but at $3,588 USD/year for a single agent, it costs more than three times HubSpot's typical plan. Its owners also run brokerage, title, and mortgage businesses.
 - **[Real Geeks](real-geeks.md)** *(our score: 5.6/10)*: A real estate website and CRM platform for high-volume teams working fresh internet leads, with excellent support and onboarding. Unlike HubSpot, it provides a lead-capture website and ready-to-use real estate tools, but its website privacy policy allows leads to be shared with partners under a title and mortgage parent company.
-- **[Lofty](lofty.md)** *(our score: 5.1/10)*: A broad, real estate-specific platform for high-volume teams working a steady flow of fresh leads. It offers far more real estate functionality than HubSpot, but at about $3,600 a year with a one-sided, year-long contract it is a poor fit for individual agents.
+- **[Lofty](lofty.md)** *(our score: 5.1/10)*: A broad, real estate-specific platform for high-volume teams working a steady flow of fresh leads. It offers far more real estate functionality than HubSpot, but at about $3,600 USD/year with a one-sided, year-long contract it is a poor fit for individual agents.
 
 ## Timeline
 
@@ -620,12 +620,19 @@ On value, it sits in the middle: the price is fair for the software, but an agen
 - [HubSpot Sales Hub vs RealtyJuggler](../comparisons/hubspot-sales-hub-vs-realtyjuggler.md)
 - [HubSpot Sales Hub vs CloseCRM](../comparisons/closecrm-vs-hubspot-sales-hub.md)
 - [HubSpot Sales Hub vs Pipedrive](../comparisons/hubspot-sales-hub-vs-pipedrive.md)
+- [HubSpot Sales Hub vs Follow Up Boss](../comparisons/follow-up-boss-vs-hubspot-sales-hub.md)
+- [HubSpot Sales Hub vs Insightly](../comparisons/hubspot-sales-hub-vs-insightly.md)
+- [HubSpot Sales Hub vs Realvolve](../comparisons/hubspot-sales-hub-vs-realvolve.md)
+- [HubSpot Sales Hub vs Zoho CRM](../comparisons/hubspot-sales-hub-vs-zoho-crm.md)
+- [HubSpot Sales Hub vs Brivity](../comparisons/brivity-vs-hubspot-sales-hub.md)
+- [HubSpot Sales Hub vs Real Geeks](../comparisons/hubspot-sales-hub-vs-real-geeks.md)
+- [HubSpot Sales Hub vs Lofty](../comparisons/hubspot-sales-hub-vs-lofty.md)
 
 ## Frequently asked questions
 
 ### How much does HubSpot Sales Hub cost?
 
-HubSpot Sales Hub's typical plan, Sales Hub Professional, costs $1,080 a year per seat, more than the median of $1,044 a year across the 26 CRMs we scored. Its plans run from free (Sales Hub Free) to $1,800 a year per seat (Sales Hub Enterprise). Add-ons such as Professional Onboarding (required with Professional), Enterprise Onboarding (required with Enterprise) and Additional Sales Seat (Professional) cost extra.
+HubSpot Sales Hub's typical plan, Sales Hub Professional, costs $1,080 USD/year per seat, more than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from free (Sales Hub Free) to $1,800 USD/year per seat (Sales Hub Enterprise). Add-ons such as Professional Onboarding (required with Professional), Enterprise Onboarding (required with Enterprise) and Additional Sales Seat (Professional) cost extra.
 
 ### Does HubSpot Sales Hub have a free trial?
 

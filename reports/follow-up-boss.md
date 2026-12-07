@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # Follow Up Boss Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/follow-up-boss)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/follow-up-boss)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | Zillow, Inc., part of Zillow Group (Nasdaq: Z) |
 | Location | Seattle, Washington, United States |
 | Website | [followupboss.com](https://www.followupboss.com) |
-| Price | $696 per year (Grow) |
+| Price | $696 USD/year (Grow) |
 | Final Score | **6.5/10** (#7 of 26 CRMs) |
 | Best For | High-volume teams; agents with an assistant |
 | Type | Built for real estate |
@@ -91,7 +91,7 @@ Category scores: Features 6.7 · Reviews 6 · Value 6.9 · Terms of Service 9 ·
 > - Governance: 1.5
 > - Total: 39.1
 >
-> 39.1 ÷ 6 = 6.52, rounded to **6.5**.
+> 39.1 ÷ 6 = 6.52, rounded to **6.5**
 
 ## Fit
 
@@ -376,29 +376,29 @@ Several valuable tools cost extra or are available only on higher-tier plans. Th
 > - Niche group: 4 (up to 7)
 > - Total: 79.5 of 119 points
 >
-> 79.5 ÷ 119 × 10 = **6.7**.
+> 79.5 ÷ 119 × 10 = **6.7**
 
 ## Price
 
-Follow Up Boss publishes all of its prices. The typical plan, Grow, costs $696 per year for one user when billed annually, or $69 per month when billed month to month. Pro and Platform are team packages that include ten and thirty users, respectively.
+Follow Up Boss publishes all of its prices. The typical plan, Grow, costs $696 USD/year for one user when billed annually, or $69 USD/month when billed month to month. Pro and Platform are team packages that include ten and thirty users, respectively.
 
-**Typical price: $696 per year** (Grow, one of 3 plans) · $69 per user a month
+**Typical price: $696 USD/year** (Grow, one of 3 plans) · $69 USD per user a month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| Grow *(typical plan)* | $69 per user | **$696 per user ($58 per month billed annually)** | One user; built-in calling is a paid add-on |
-| Pro | $499 (includes 10 users) | **$4,992 ($416 per month billed annually)** | Ten users included; adds calling for every user, shared team tools, personalized onboarding and enhanced support; additional users $49 per month ($41 billed annually) |
-| Platform | $1,000 (includes 30 users) | **$9,996 ($833 per month billed annually)** | Thirty users included; adds support for multiple offices, enhanced onboarding and priority support; additional users $20 per month ($17 billed annually) |
+| Grow *(typical plan)* | $69 USD per user | **$696 USD per user ($58 USD/month billed annually)** | One user; built-in calling is a paid add-on |
+| Pro | $499 USD (includes 10 users) | **$4,992 USD ($416 USD/month billed annually)** | Ten users included; adds calling for every user, shared team tools, personalized onboarding and enhanced support; additional users $49 USD/month ($41 USD billed annually) |
+| Platform | $1,000 USD (includes 30 users) | **$9,996 USD ($833 USD/month billed annually)** | Thirty users included; adds support for multiple offices, enhanced onboarding and priority support; additional users $20 USD/month ($17 USD billed annually) |
 
 | Add-on | Monthly | One-time |
 | --- | --- | --- |
-| FUB Calling (Grow plan) | $39 per user ($33 billed annually) | — |
+| FUB Calling (Grow plan) | $39 USD per user ($33 USD billed annually) | — |
 
-There are no setup, onboarding, or support fees on Grow, so the typical first-year cost is the same as the annual price, $696. A Grow user who adds built-in calling on an annual plan pays $1,092 for the first year.
+There are no setup, onboarding, or support fees on Grow, so the typical first-year cost is the same as the annual price, $696 USD. A Grow user who adds built-in calling on an annual plan pays $1,092 USD for the first year.
 
-This review uses single-user pricing for most calculations and comparisons. Because Grow is priced per user, adding an assistant means a second Grow seat at the same rate, another $696 a year on annual billing or $828 paid monthly. A team of 10 would normally buy Pro, which includes ten users for $4,992 a year on annual billing ($499 a month paid monthly), with additional users at $41 a month on annual billing.
+This review uses single-user pricing for most calculations and comparisons. Because Grow is priced per user, adding an assistant means a second Grow seat at the same rate, another $696 USD/year on annual billing or $828 USD paid monthly. A team of 10 would normally buy Pro, which includes ten users for $4,992 USD/year on annual billing ($499 USD/month paid monthly), with additional users at $41 USD/month on annual billing.
 
-> **How we calculated the price:** The vendor tags Pro as "Most Popular," but Pro is a package for ten users, so the single-user Grow plan was selected. For one agent, it has nearly the same features as Pro at a much lower price. Prices come from the vendor's [pricing page](https://www.followupboss.com/pricing). The annual price uses the vendor's annual billing ($58 × 12 = $696); paying month to month would cost $828 a year. There is no contract: billing renews monthly or yearly until the customer cancels.
+> **How we calculated the price:** The vendor tags Pro as "Most Popular," but Pro is a package for ten users, so the single-user Grow plan was selected. For one agent, it has nearly the same features as Pro at a much lower price. Prices come from the vendor's [pricing page](https://www.followupboss.com/pricing). The annual price uses the vendor's annual billing ($58 USD × 12 = $696 USD); paying month to month would cost $828 USD/year. There is no contract: billing renews monthly or yearly until the customer cancels.
 
 ## Reviews
 
@@ -436,7 +436,7 @@ The reviews have cooled since the Zillow acquisition. The business-software site
 > - −1: Bug reports, mostly about the phone apps, go unfixed, and another
 > - −1: 64 of the 241 ratings studied (26.6%) are one or two stars
 >
-> 7 + 1 − 2 = **6**.
+> 7 + 1 − 2 = **6**
 
 ### Positive
 
@@ -454,16 +454,16 @@ Price is also a persistent complaint, even among satisfied customers on business
 
 **Score: 6.9/10**
 
-Follow Up Boss's typical plan, Grow, costs $696 per year, and its normalized feature score is 6.7, so each feature point costs about $104. The price sits in the lower-middle range of the real estate CRM market, while the feature set is above average, so agents get a good return on each dollar.
+Follow Up Boss's typical plan, Grow, costs $696 USD/year, and its normalized feature score is 6.7, so each feature point costs about $104 USD. The price sits in the lower-middle range of the real estate CRM market, while the feature set is above average, so agents get a good return on each dollar.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $696 a year
+> - Typical plan: $696 USD/year
 > - Feature score: 6.681
-> - Cost per point: $696 ÷ 6.681 = $104.18
+> - Cost per point: $696 USD ÷ 6.681 = $104.18 USD
 > - Value formula: 17 − 5 × log₁₀(104.18) = 6.91
 >
-> 6.91 rounds to **6.9**.
+> 6.91 rounds to **6.9**
 
 Value 6.9 against reviews 6: a best buy (good value and well reviewed).
 
@@ -488,7 +488,7 @@ The same one-sided right covers the product itself, which Zillow may change or c
 > - −1: Zillow can end an account for any reason without refunding prepaid fees
 > - −0.5: The disruptive September 2026 sign-in change
 >
-> 7 + 3.5 − 1.5 = **9**.
+> 7 + 3.5 − 1.5 = **9**
 
 ## Support
 
@@ -509,7 +509,7 @@ Reviews show where the phone support promise fell short. During the September 20
 > - +0.5: Email deliverability assistance
 > - +0.5: Help importing data, which the pricing page limits to the higher plans
 >
-> 7 + 2 = **9**.
+> 7 + 2 = **9**
 
 ## Governance
 
@@ -523,11 +523,11 @@ Follow Up Boss's governance score is the average of its company score and its pr
 
 Follow Up Boss is a long-established, actively developed product, but its parent, Zillow, competes with the agents who use it and faces several lawsuits.
 
-Co-founders Dan Corkill and Tom Markov sold Follow Up Boss to Zillow Group in a deal announced on November 1, 2023, and [completed](https://www.followupboss.com/blog/follow-up-boss-acquired-by-zillow-group) on December 8, 2023, for an initial $400 million ([Nasdaq](https://www.nasdaq.com/articles/zillow-group-to-buy-follow-up-boss-for-initial-$400-mln)). The business operates fully remotely, lists only a street address in the notice section of its [Terms of Service](https://www.followupboss.com/legal-pages/terms-of-service), and names no one in management on its [About page](https://www.followupboss.com/about). Zillow does not disclose who leads the product today; Zillow Group, based in Seattle, is run by chief executive Jeremy Wacksman ([Zillow Group, Aug 2026](https://investors.zillowgroup.com/news-and-events/news/news-details/2026/Zillow-Group-Strengthens-Executive-Leadership-Team-with-Promotions-and-Key-Appointments/default.aspx)).
+Co-founders Dan Corkill and Tom Markov sold Follow Up Boss to Zillow Group in a deal announced on November 1, 2023, and [completed](https://www.followupboss.com/blog/follow-up-boss-acquired-by-zillow-group) on December 8, 2023, for an initial $400 million USD ([Nasdaq](https://www.nasdaq.com/articles/zillow-group-to-buy-follow-up-boss-for-initial-$400 USD-mln)). The business operates fully remotely, lists only a street address in the notice section of its [Terms of Service](https://www.followupboss.com/legal-pages/terms-of-service), and names no one in management on its [About page](https://www.followupboss.com/about). Zillow does not disclose who leads the product today; Zillow Group, based in Seattle, is run by chief executive Jeremy Wacksman ([Zillow Group, Aug 2026](https://investors.zillowgroup.com/news-and-events/news/news-details/2026/Zillow-Group-Strengthens-Executive-Leadership-Team-with-Promotions-and-Key-Appointments/default.aspx)).
 
 Zillow is more than a parent company for the agents who use its product. It sells leads to agents, operates a licensed brokerage, and owns Zillow Home Loans, a mortgage lender ([RISMedia](https://www.rismedia.com/2020/09/23/from-portal-to-brokerage-zillow-takes-massive-next-step-into-all-in-one-real-estate-services/)). Both of Zillow Group's [BBB](https://www.bbb.org/us/wa/seattle/profile/rental-listings/zillow-group-inc-1296-22038545) [profiles](https://www.bbb.org/us/ca/san-francisco/profile/rental-listings/zillow-group-1116-882756) carry an F, and Follow Up Boss has no BBB profile.
 
-The parent has spent much of 2026 in court. On August 24, 2026, the day a trial was set to begin, Zillow and Redfin settled the antitrust case the Federal Trade Commission and five states had brought over their rental-listing deal ([Real Estate News](https://www.realestatenews.com/2026/08/24/zillow-redfin-strike-deal-with-ftc-to-avoid-trial)). In October 2026, Zillow agreed to pay $212.5 million, without admitting wrongdoing, to settle a shareholder class action over Zillow Offers, the home-flipping business it closed in 2021; separate shareholder suits against its leaders remain pending ([GeekWire](https://geekwire.com/2026/zillow-agrees-to-pay-212-5m-to-settle-investor-lawsuit-over-failed-home-flipping-business/)), as does a [securities class action](https://dicellolevitt.com/securities/zillow/) filed in June 2026. The case closest to this product is an agents' antitrust class action filed in January 2026, which claims that Zillow required agents in its Preferred lead program to buy and use Follow Up Boss and to track their clients' Zillow Home Loans pre-approvals through it. On September 28, 2026, a federal judge in Seattle denied Zillow's motion to dismiss; Zillow calls the claims "fundamentally flawed" ([Real Estate News](https://www.realestatenews.com/2026/09/29/zillow-poised-for-legal-fight-as-agent-antitrust-case-advances)). Zillow is nonetheless moving more of its business into that program: its third-quarter 2026 results, released on November 4, showed two-thirds of its buyer connections going to Preferred agents, with all of them expected there by the first half of 2027, alongside revenue that missed analysts' forecasts and a net loss of $158 million ([Real Estate News](https://www.realestatenews.com/2026/11/04/zillow-misses-on-revenue-in-q3-bets-on-preferred-program)).
+The parent has spent much of 2026 in court. On August 24, 2026, the day a trial was set to begin, Zillow and Redfin settled the antitrust case the Federal Trade Commission and five states had brought over their rental-listing deal ([Real Estate News](https://www.realestatenews.com/2026/08/24/zillow-redfin-strike-deal-with-ftc-to-avoid-trial)). In October 2026, Zillow agreed to pay $212.5 million USD, without admitting wrongdoing, to settle a shareholder class action over Zillow Offers, the home-flipping business it closed in 2021; separate shareholder suits against its leaders remain pending ([GeekWire](https://geekwire.com/2026/zillow-agrees-to-pay-212-5m-to-settle-investor-lawsuit-over-failed-home-flipping-business/)), as does a [securities class action](https://dicellolevitt.com/securities/zillow/) filed in June 2026. The case closest to this product is an agents' antitrust class action filed in January 2026, which claims that Zillow required agents in its Preferred lead program to buy and use Follow Up Boss and to track their clients' Zillow Home Loans pre-approvals through it. On September 28, 2026, a federal judge in Seattle denied Zillow's motion to dismiss; Zillow calls the claims "fundamentally flawed" ([Real Estate News](https://www.realestatenews.com/2026/09/29/zillow-poised-for-legal-fight-as-agent-antitrust-case-advances)). Zillow is nonetheless moving more of its business into that program: its third-quarter 2026 results, released on November 4, showed two-thirds of its buyer connections going to Preferred agents, with all of them expected there by the first half of 2027, alongside revenue that missed analysts' forecasts and a net loss of $158 million USD ([Real Estate News](https://www.realestatenews.com/2026/11/04/zillow-misses-on-revenue-in-q3-bets-on-preferred-program)).
 
 Development has not slowed. The company says it shipped 1,877 product updates in 2025 ([2025 recap](https://www.followupboss.com/blog/2025-wrapped)), the help center is updated continually, and Follow Up Boss is now the core of Zillow's [Zillow Pro](https://www.followupboss.com/zillow-pro) membership.
 
@@ -544,7 +544,7 @@ Development has not slowed. The company says it shipped 1,877 product updates in
 > - −1: The parent's BBB grade (both of its profiles are rated F, which averages to F)
 > - −1: The website names no one in management
 >
-> 7 + 1.5 − 6.5 = **2**.
+> 7 + 1.5 − 6.5 = **2**
 
 ### Privacy Policy
 
@@ -574,7 +574,7 @@ The Terms are also unclear about what happens to client data after an account en
 > - −2: Agents have no way to opt out
 > - +1: The commitment to help retrieve the contact list for 30 days after an account ends (Terms section 6.2)
 >
-> 7 + 1 − 7 = **1**.
+> 7 + 1 − 7 = **1**
 
 ## Conclusion
 
@@ -588,16 +588,16 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 
 ## Alternatives
 
-- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A low-cost real estate CRM priced at $179 per year, with strong terms, support, and privacy, built for new agents, individual agents, agents with an assistant, and offices rather than for high-volume teams. It costs a fraction of Follow Up Boss but offers far less lead automation and fewer external connections, so a lead-driven team would give up much of what Follow Up Boss does best.
-- **[WiseAgent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM with a flat annual price of $499, including getting-started help, personal coaching, and round-the-clock phone support in every membership. Unlike Follow Up Boss, it also suits new and solo agents and scores far better on ownership and privacy, though its trial requires a card and its terms allow no refunds.
-- **[iXactContact](ixact-contact.md)** *(our score: 6.7/10)*: A real estate CRM priced at $561 per year whose contract keeps clients' data private, uses it only to provide the service, and deletes it on request or after the account ends, a sharp contrast with Follow Up Boss. It also suits experienced solo agents, though its owner now sells a competing CRM, Grove.
-- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A founder-led real estate CRM for agents who want to design every relationship and deal process themselves, priced at $790 per year on its Professional plan. Unlike Follow Up Boss, it promises that an agent's contact lists are never sold or shared, but it helps only with writing, and reviewers report unreliable automation and unwanted renewal charges.
-- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A platform built by a team leader to run a team, offering real control over a sales operation, excellent US-based support, and vendor-led setup. However, at $3,588 a year, it costs far more than Follow Up Boss for a single user. Its owners also run brokerage, title, and mortgage businesses, but unlike Follow Up Boss, its privacy terms prohibit using clients' data.
-- **[RealGeeks](real-geeks.md)** *(our score: 5.6/10)*: A website-plus-CRM platform for working fresh internet leads, with excellent support and onboarding. Unlike Follow Up Boss, it supplies the lead-capture website itself. At $3,990 a year, it is poor value as a CRM alone, and its website privacy policy allows leads to be shared with partners such as lenders.
-- **[Lofty](lofty.md)** *(our score: 5.1/10)*: A broad all-in-one platform with a deeper feature set than Follow Up Boss and privacy terms that keep leads in the agent's hands. It costs about $3,600 a year under an unpublished, one-sided contract with no trial and a yearlong auto-renewal. Its reviews are far more negative.
+- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A low-cost real estate CRM priced at $179 USD/year, with strong terms, support, and privacy, built for new agents, individual agents, agents with an assistant, and offices rather than for high-volume teams. It costs a fraction of Follow Up Boss but offers far less lead automation and fewer external connections, so a lead-driven team would give up much of what Follow Up Boss does best.
+- **[WiseAgent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM with a flat annual price of $499 USD, including getting-started help, personal coaching, and round-the-clock phone support in every membership. Unlike Follow Up Boss, it also suits new and solo agents and scores far better on ownership and privacy, though its trial requires a card and its terms allow no refunds.
+- **[iXactContact](ixact-contact.md)** *(our score: 6.7/10)*: A real estate CRM priced at $561 USD/year whose contract keeps clients' data private, uses it only to provide the service, and deletes it on request or after the account ends, a sharp contrast with Follow Up Boss. It also suits experienced solo agents, though its owner now sells a competing CRM, Grove.
+- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A founder-led real estate CRM for agents who want to design every relationship and deal process themselves, priced at $790 USD/year on its Professional plan. Unlike Follow Up Boss, it promises that an agent's contact lists are never sold or shared, but it helps only with writing, and reviewers report unreliable automation and unwanted renewal charges.
+- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A platform built by a team leader to run a team, offering real control over a sales operation, excellent US-based support, and vendor-led setup. However, at $3,588 USD/year, it costs far more than Follow Up Boss for a single user. Its owners also run brokerage, title, and mortgage businesses, but unlike Follow Up Boss, its privacy terms prohibit using clients' data.
+- **[RealGeeks](real-geeks.md)** *(our score: 5.6/10)*: A website-plus-CRM platform for working fresh internet leads, with excellent support and onboarding. Unlike Follow Up Boss, it supplies the lead-capture website itself. At $3,990 USD/year, it is poor value as a CRM alone, and its website privacy policy allows leads to be shared with partners such as lenders.
+- **[Lofty](lofty.md)** *(our score: 5.1/10)*: A broad all-in-one platform with a deeper feature set than Follow Up Boss and privacy terms that keep leads in the agent's hands. It costs about $3,600 USD/year under an unpublished, one-sided contract with no trial and a yearlong auto-renewal. Its reviews are far more negative.
 - **[TopProducer](top-producer.md)** *(our score: 4.8/10)*: A long-running real estate CRM that, unlike Follow Up Boss, also suits experienced solo agents who work a sphere of past clients. It has no trial and a non-refundable one-year term, unlike Follow Up Boss's monthly billing. Its reviews have turned sharply negative since 2025.
-- **[MarketLeader](market-leader.md)** *(our score: 4.4/10)*: A lead-buying service with an integrated CRM for buyers who want leads supplied with the software. About half of its reviews criticize the leads, and at $2,268 a year, it costs more than Follow Up Boss for fewer features.
-- **[CINC](cinc.md)** *(our score: 4.3/10)*: An advertising service with a capable CRM attached, for teams that want the vendor to generate their online leads. At about $12,000 a year for one agent before ad spend, and with one-sided contract and privacy terms under a title, mortgage, and insurance parent, it costs far more than Follow Up Boss and raises similar ownership concerns.
+- **[MarketLeader](market-leader.md)** *(our score: 4.4/10)*: A lead-buying service with an integrated CRM for buyers who want leads supplied with the software. About half of its reviews criticize the leads, and at $2,268 USD/year, it costs more than Follow Up Boss for fewer features.
+- **[CINC](cinc.md)** *(our score: 4.3/10)*: An advertising service with a capable CRM attached, for teams that want the vendor to generate their online leads. At about $12,000 USD/year for one agent before ad spend, and with one-sided contract and privacy terms under a title, mortgage, and insurance parent, it costs far more than Follow Up Boss and raises similar ownership concerns.
 
 ## Timeline
 
@@ -613,12 +613,19 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 - [Follow Up Boss vs RealtyJuggler](../comparisons/follow-up-boss-vs-realtyjuggler.md)
 - [Follow Up Boss vs Wise Agent](../comparisons/follow-up-boss-vs-wise-agent.md)
 - [Follow Up Boss vs IXACT Contact](../comparisons/follow-up-boss-vs-ixact-contact.md)
+- [Follow Up Boss vs Realvolve](../comparisons/follow-up-boss-vs-realvolve.md)
+- [Follow Up Boss vs Brivity](../comparisons/brivity-vs-follow-up-boss.md)
+- [Follow Up Boss vs Real Geeks](../comparisons/follow-up-boss-vs-real-geeks.md)
+- [Follow Up Boss vs Lofty](../comparisons/follow-up-boss-vs-lofty.md)
+- [Follow Up Boss vs Top Producer](../comparisons/follow-up-boss-vs-top-producer.md)
+- [Follow Up Boss vs Market Leader](../comparisons/follow-up-boss-vs-market-leader.md)
+- [Follow Up Boss vs CINC](../comparisons/cinc-vs-follow-up-boss.md)
 
 ## Frequently asked questions
 
 ### How much does Follow Up Boss cost?
 
-Follow Up Boss's typical plan, Grow, costs $696 a year per user, less than the median of $1,044 a year across the 26 CRMs we scored. Its plans run from $696 a year per user (Grow) to $9,996 a year (Platform). Add-ons such as FUB Calling (Grow plan) cost extra.
+Follow Up Boss's typical plan, Grow, costs $696 USD/year per user, less than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $696 USD/year per user (Grow) to $9,996 USD/year (Platform). Add-ons such as FUB Calling (Grow plan) cost extra.
 
 ### Does Follow Up Boss have a free trial?
 
@@ -668,7 +675,7 @@ The alternatives our report compares it with: [RealtyJuggler](../reports/realtyj
 - Review sites: [G2](https://www.g2.com/products/follow-up-boss/reviews) · [Capterra](https://www.capterra.com/p/130020/Follow-Up-Boss/reviews/) · [Software Advice](https://www.softwareadvice.com/crm/follow-up-boss-profile/reviews/) (same review base as Capterra) · [GetApp](https://www.getapp.com/customer-management-software/a/follow-up-boss/reviews/) (same review base as Capterra) · [TrustRadius](https://www.trustradius.com/products/follow-up-boss/reviews) · [Trustpilot](https://www.trustpilot.com/review/www.followupboss.com) · [Apple App Store](https://apps.apple.com/us/app/follow-up-boss/id966131499) · [Google Play](https://play.google.com/store/apps/details?id=com.followupboss.fubandroidclient) · [Google Business Profile](https://www.google.com/maps/place/?q=place_id:ChIJL5BVvHyAhYARp-U_B9Uyijw) · [PissedConsumer](https://followupboss.pissedconsumer.com/review.html) · [Software Finder](https://softwarefinder.com/crm/follow-up-boss) (reworded copies of G2 reviews)
 - BBB: [Zillow Group (Seattle)](https://www.bbb.org/us/wa/seattle/profile/rental-listings/zillow-group-inc-1296-22038545) · [Zillow Group (San Francisco)](https://www.bbb.org/us/ca/san-francisco/profile/rental-listings/zillow-group-1116-882756) · [Complaints](https://www.bbb.org/us/wa/seattle/profile/rental-listings/zillow-group-inc-1296-22038545/complaints)
 - Community: [Reddit: new privacy policy](https://www.reddit.com/r/realtors/comments/1oahy0i/follow_up_boss_users_new_privacy_policy/) · [Reddit: any Follow Up Boss users](https://www.reddit.com/r/realtors/comments/1oe9eor/any_follow_up_boss_users_here/) · [Reddit: Follow Up Boss](https://www.reddit.com/r/RealEstateTechnology/comments/1h4aizb/follow_up_boss/) · [Reddit: Follow Up Boss reviews](https://www.reddit.com/r/RealEstateTechnology/comments/1ke98bt/follow_up_boss_reviews/) · [Reddit: Zillow and our data](https://www.reddit.com/r/realtors/comments/1ocruvl/follow_up_boss_and_zillow_stealing_our/)
-- Company: [LinkedIn](https://www.linkedin.com/company/follow-up-boss) · [who.is](https://who.is/whois/followupboss.com) · [Zillow Group leadership](https://investors.zillowgroup.com/news-and-events/news/news-details/2026/Zillow-Group-Strengthens-Executive-Leadership-Team-with-Promotions-and-Key-Appointments/default.aspx) · [Nasdaq: Z](https://www.nasdaq.com/market-activity/stocks/z) · [Nasdaq: acquisition](https://www.nasdaq.com/articles/zillow-group-to-buy-follow-up-boss-for-initial-$400-mln) · [DiCello Levitt](https://dicellolevitt.com/securities/zillow/) · [RISMedia: Zillow brokerage](https://www.rismedia.com/2020/09/23/from-portal-to-brokerage-zillow-takes-massive-next-step-into-all-in-one-real-estate-services/) · [Real Estate News: FTC settlement](https://www.realestatenews.com/2026/08/24/zillow-redfin-strike-deal-with-ftc-to-avoid-trial) · [GeekWire: shareholder settlement](https://geekwire.com/2026/zillow-agrees-to-pay-212-5m-to-settle-investor-lawsuit-over-failed-home-flipping-business/) · [Real Estate News: agents' antitrust case](https://www.realestatenews.com/2026/09/29/zillow-poised-for-legal-fight-as-agent-antitrust-case-advances) · [Real Estate News: third-quarter 2026 results](https://www.realestatenews.com/2026/11/04/zillow-misses-on-revenue-in-q3-bets-on-preferred-program)
+- Company: [LinkedIn](https://www.linkedin.com/company/follow-up-boss) · [who.is](https://who.is/whois/followupboss.com) · [Zillow Group leadership](https://investors.zillowgroup.com/news-and-events/news/news-details/2026/Zillow-Group-Strengthens-Executive-Leadership-Team-with-Promotions-and-Key-Appointments/default.aspx) · [Nasdaq: Z](https://www.nasdaq.com/market-activity/stocks/z) · [Nasdaq: acquisition](https://www.nasdaq.com/articles/zillow-group-to-buy-follow-up-boss-for-initial-$400 USD-mln) · [DiCello Levitt](https://dicellolevitt.com/securities/zillow/) · [RISMedia: Zillow brokerage](https://www.rismedia.com/2020/09/23/from-portal-to-brokerage-zillow-takes-massive-next-step-into-all-in-one-real-estate-services/) · [Real Estate News: FTC settlement](https://www.realestatenews.com/2026/08/24/zillow-redfin-strike-deal-with-ftc-to-avoid-trial) · [GeekWire: shareholder settlement](https://geekwire.com/2026/zillow-agrees-to-pay-212-5m-to-settle-investor-lawsuit-over-failed-home-flipping-business/) · [Real Estate News: agents' antitrust case](https://www.realestatenews.com/2026/09/29/zillow-poised-for-legal-fight-as-agent-antitrust-case-advances) · [Real Estate News: third-quarter 2026 results](https://www.realestatenews.com/2026/11/04/zillow-misses-on-revenue-in-q3-bets-on-preferred-program)
 - Review articles: [The Close](https://theclose.com/follow-up-boss-review/) · [Real Estate Skills](https://www.realestateskills.com/blog/follow-up-boss-review) · [Kee Technology](https://keetechnology.com/blog/follow-up-boss-reviews-2026) · [RealScout](https://learn.realscout.com/academy/follow-up-boss-crm-review/) · [US Tech Automations](https://ustechautomations.com/resources/blog/follow-up-boss-review-2026-2026) · [Prospeo](https://prospeo.io/s/follow-up-boss-vs-wise-agent) · [ActiveRain](https://activerain.com/blogsview/5612864/follow-up-boss---in-depth-review)
 - Searched, nothing found: [Yelp](https://www.yelp.com/search?find_desc=Follow+Up+Boss&find_loc=Seattle%2C+WA) · [Gartner Peer Insights](https://www.gartner.com/peer-insights/home) · [SourceForge](https://sourceforge.net/software/product/Follow-Up-Boss/) (listed, no reviews) · [FitSmallBusiness](https://fitsmallbusiness.com/?s=follow+up+boss) (former review page removed)
 - Not cited: [Glassdoor](https://www.glassdoor.com/Reviews/Follow-Up-Boss-Reviews-E1668314.htm) · [HousingWire: privacy changes](https://www.housingwire.com/articles/zillow-follow-up-boss-privacy-changes/) · [HousingWire: API changes](https://www.housingwire.com/articles/zillows-follow-up-boss-changing-api-call-recording-text-access/) · [RISMedia: agents' antitrust case](https://www.rismedia.com/2026/09/29/zillow-must-face-antitrust-claims-from-agent-as-judge-allows-lawsuit-to-move-forward/) · [Zillow Group investor relations](https://investors.zillowgroup.com/) · [Zillow Group: Zillow in the Age of AI](https://s21.q4cdn.com/327405662/files/doc_downloads/Downloads/Zillow-in-the-Age-of-AI-Jeremy-Wacksman.pdf) · [RISMedia: FTC case proceeds](https://www.rismedia.com/2026/05/07/ftc-zillow-redfin-may-ruling-case-proceeds/) · [Forbes Advisor](https://www.forbes.com/advisor/business/software/follow-up-boss-review/) · [Zapier: best real estate CRMs](https://zapier.com/blog/crm-for-real-estate/) · [Zapier integrations](https://zapier.com/apps/follow-up-boss/integrations) · [TechRadar](https://www.techradar.com/best/the-best-crm-for-real-estate) · [RealEstateBees](https://realestatebees.com/software/follow-up-boss) · [AlternativeTo](https://alternativeto.net/software/follow-up-boss/about/) · [Inman](https://www.inman.com/2026/02/20/zillow-moves-to-quash-flex-class-action-lawsuit/) · [Crunchbase](https://www.crunchbase.com/organization/follow-up-boss) · [PitchBook](https://pitchbook.com/profiles/company/343567-09) · [Facebook](https://www.facebook.com/followupboss) · [YouTube](https://www.youtube.com/@FollowUpBoss) · [RealtyJuggler comparison](https://www.realtyjuggler.com/FollowUpBoss) · [RealtyJuggler Reviews](https://www.realtyjuggler.com/Reviews) · [InboundREM](https://inboundrem.com/) · [Software Finder reviews](https://softwarefinder.com/crm/follow-up-boss/reviews) · [Sifta: vs BoldTrail](https://joinsifta.com/follow-up-boss-vs-boldtrail) · [Sifta: vs Wise Agent](https://joinsifta.com/follow-up-boss-vs-wise-agent) · [Sifta: CRM comparison](https://joinsifta.com/real-estate-crm-comparison) · [Contempo Themes](https://contempothemes.com/follow-up-boss-integration-a-quick-review/) · [Bulletproof](https://joinbulletproof.com/follow-up-boss-vs-boldtrail) · [Sequenzy](https://www.sequenzy.com/email-marketing-for/real-estate-agents) · [AgentBluebook](https://agentbluebook.com/follow-up-boss-review/) · [AgentAdvice](https://www.agentadvice.com/follow-up-boss-review/) · [CloudTalk](https://www.cloudtalk.io/blog/follow-up-boss-pricing/) · [Emergent](https://emergent.sh/learn/best-crm-for-real-estate-agents) · [FollowUpAce](https://followupace.com/learn/follow-up-boss-reviews/) · [RealtyTechHub](https://realtytechhub.com/follow-up-boss-review/) · [The Close: CRM for referrals](https://theclose.com/crms/how-to-use-a-crm-for-real-estate/) · [Dupple](https://dupple.com/learn/best-crm-for-real-estate) · [iHomefinder](https://www.ihomefinder.com/blog/agent-and-broker-resources/followup-boss-alternatives/) · [HousingWire: best CRMs](https://www.housingwire.com/articles/best-real-estate-crm/) · [ReallyO](https://www.reallyo.com/blog/best-real-estate-crm)

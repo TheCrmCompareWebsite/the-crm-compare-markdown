@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # Wise Agent vs Real Geeks
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/real-geeks-vs-wise-agent)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/real-geeks-vs-wise-agent)*
 
 **Wise Agent** scores 8.4 to 5.6 and wins 5 of the 6 categories.
 
@@ -27,7 +27,7 @@ Its strengths are its broad feature set, affordable price, and top-notch, respon
 
 There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
 
-At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+At $499 USD/year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
 
 [Read the full Wise Agent report](../reports/wise-agent.md)
 
@@ -61,10 +61,10 @@ As a CRM alone, RealGeeks is poor value, priced near the top of the market for a
 
 |  | Wise Agent | Real Geeks |
 | --- | --- | --- |
-| Typical plan | **CRM $499/yr** ✓ | Real Geeks Platform $3,990/yr |
-| Cost per feature point | **$62.18** ✓ | $637.33 |
-| All plans | CRM: $499/yr *(typical)*<br>CRM + WiseSocial: $699/yr<br>Enterprise: | Real Geeks Platform: $3,990/yr *(typical)* |
-| Add-ons | Additional team members (batch of 5) ($20)<br>Additional login with permissions ($20 per login)<br>Lead Enhancement (unlimited credits) ($5)<br>WiseText SMS (1,000 credits) ($11)<br>Additional landing page ($5 per page)<br>WiseSocial account ($20)<br>AI Bot texting assistant ($1.50 per conversation)<br>Built-in Power Dialer by WAVV () | Platform setup fee ($500.00)<br>Additional user (3rd to 10th; $10 for 11th to 40th, less beyond) ($25.00 per user)<br>IDX feed (per MLS board, 1 to 3 boards) ($10.00 per board)<br>Social Lead Package (12-month term) ($299.00)<br>Search Lead Package (12-month term) ($599.00)<br>Seller Lead Package (12-month term) ($599.00)<br>Geek AI Text (included with any lead package) ($49.00)<br>Domain transfer ($50.00) |
+| Typical plan | **CRM $499 USD/year** ✓ | Real Geeks Platform $3,990 USD/year |
+| Cost per feature point | **$62.18 USD** ✓ | $637.33 USD |
+| All plans | CRM: $499 USD/year *(typical)*<br>CRM + WiseSocial: $699 USD/year<br>Enterprise: | Real Geeks Platform: $3,990 USD/year *(typical)* |
+| Add-ons | Additional team members (batch of 5) ($20 USD)<br>Additional login with permissions ($20 USD per login)<br>Lead Enhancement (unlimited credits) ($5 USD)<br>WiseText SMS (1,000 credits) ($11 USD)<br>Additional landing page ($5 USD per page)<br>WiseSocial account ($20 USD)<br>AI Bot texting assistant ($1.50 USD per conversation)<br>Built-in Power Dialer by WAVV () | Platform setup fee ($500.00 USD)<br>Additional user (3rd to 10th; $10 USD for 11th to 40th, less beyond) ($25.00 USD per user)<br>IDX feed (per MLS board, 1 to 3 boards) ($10.00 USD per board)<br>Social Lead Package (12-month term) ($299.00 USD)<br>Search Lead Package (12-month term) ($599.00 USD)<br>Seller Lead Package (12-month term) ($599.00 USD)<br>Geek AI Text (included with any lead package) ($49.00 USD)<br>Domain transfer ($50.00 USD) |
 
 ## Free trial
 
@@ -362,7 +362,7 @@ Wise Agent scores higher overall: 8.4 to 5.6 out of 10. It wins on features, rev
 
 ### Which is cheaper, Wise Agent or Real Geeks?
 
-Wise Agent: its typical plan (CRM) costs $499 a year, against $3,990 for Real Geeks (Real Geeks Platform).
+Wise Agent: its typical plan (CRM) costs $499 USD/year, against $3,990 USD for Real Geeks (Real Geeks Platform).
 
 ### Which has more features, Wise Agent or Real Geeks?
 

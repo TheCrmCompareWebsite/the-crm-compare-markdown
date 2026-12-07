@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # Apptivo vs IXACT Contact
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/apptivo-vs-ixact-contact)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/apptivo-vs-ixact-contact)*
 
 **Apptivo** scores 7.7 to 6.7 and wins 3 of the 6 categories; IXACT Contact wins features, value and support.
 
@@ -59,10 +59,10 @@ Taken as a whole, IXACT is good value for the agents it was built for: a referra
 
 |  | Apptivo | IXACT Contact |
 | --- | --- | --- |
-| Typical plan | **Ultimate $480/yr** ✓ | IXACT Contact $561/yr |
-| Cost per feature point | $89.95 | **$79.95** ✓ |
-| All plans | Lite: $180/yr<br>Premium: $300/yr<br>Ultimate: $480/yr *(typical)*<br>Enterprise: | IXACT Contact: $561/yr *(typical)*<br>Broker Program: |
-| Add-ons | Quick Start Setup (60-minute session) ($125 per session)<br>Remote training or configuration ($125 per hour)<br>On-site training and configuration ($850 per day)<br>Professional implementation ()<br>Data migration () | IDX Broker Core (listings on the agent website) ($50)<br>IDX setup ($69)<br>Website domain registration ($2)<br>Social Stream (automated social media posts) ($20)<br>Custom texting number (includes 100 credits a month) ($5)<br>Extra texting credits ($15 for 500)<br>Extra mass emails ($10 for 1,000) |
+| Typical plan | **Ultimate $480 USD/year** ✓ | IXACT Contact $561 USD/year |
+| Cost per feature point | $89.95 USD | **$79.95 USD** ✓ |
+| All plans | Lite: $180 USD/year<br>Premium: $300 USD/year<br>Ultimate: $480 USD/year *(typical)*<br>Enterprise: | IXACT Contact: $561 USD/year *(typical)*<br>Broker Program: |
+| Add-ons | Quick Start Setup (60-minute session) ($125 USD per session)<br>Remote training or configuration ($125 USD per hour)<br>On-site training and configuration ($850 USD per day)<br>Professional implementation ()<br>Data migration () | IDX Broker Core (listings on the agent website) ($50 USD)<br>IDX setup ($69 USD)<br>Website domain registration ($2 USD)<br>Social Stream (automated social media posts) ($20 USD)<br>Custom texting number (includes 100 credits a month) ($5 USD)<br>Extra texting credits ($15 USD for 500)<br>Extra mass emails ($10 USD for 1,000) |
 
 ## Free trial
 
@@ -336,7 +336,7 @@ Apptivo scores higher overall: 7.7 to 6.7 out of 10. It wins on reviews, terms o
 
 ### Which is cheaper, Apptivo or IXACT Contact?
 
-Apptivo: its typical plan (Ultimate) costs $480 a year, against $561 for IXACT Contact.
+Apptivo: its typical plan (Ultimate) costs $480 USD/year, against $561 USD for IXACT Contact.
 
 ### Which has more features, Apptivo or IXACT Contact?
 
@@ -354,9 +354,9 @@ IXACT Contact is the better fit for new agents, average agents, agents with an a
 
 - [Apptivo vs RealtyJuggler](apptivo-vs-realtyjuggler.md)
 - [Apptivo vs Wise Agent](apptivo-vs-wise-agent.md)
+- [Apptivo vs Follow Up Boss](apptivo-vs-follow-up-boss.md)
+- [Apptivo vs Zoho CRM](apptivo-vs-zoho-crm.md)
+- [Apptivo vs Realvolve](apptivo-vs-realvolve.md)
 - [IXACT Contact vs RealtyJuggler](ixact-contact-vs-realtyjuggler.md)
 - [IXACT Contact vs Wise Agent](ixact-contact-vs-wise-agent.md)
 - [IXACT Contact vs Follow Up Boss](follow-up-boss-vs-ixact-contact.md)
-- [IXACT Contact vs Referral Maker CRM](ixact-contact-vs-referral-maker-crm.md)
-- [IXACT Contact vs Realvolve](ixact-contact-vs-realvolve.md)
-- [IXACT Contact vs Brivity](brivity-vs-ixact-contact.md)

@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # RealtyJuggler vs Zoho CRM
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/realtyjuggler-vs-zoho-crm)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/realtyjuggler-vs-zoho-crm)*
 
 **RealtyJuggler** scores 9.8 to 6.3 and wins 6 of the 6 categories.
 
@@ -59,10 +59,10 @@ Few CRMs offer as much for the money, but the savings apply only to a do-it-your
 
 |  | RealtyJuggler | Zoho CRM |
 | --- | --- | --- |
-| Typical plan | **RealtyJuggler $179/yr** ✓ | Professional $276/yr |
-| Cost per feature point | **$20.58** ✓ | $46.92 |
-| All plans | RealtyJuggler: $179/yr *(typical)* | Free: $0/yr<br>Standard: $168/yr<br>Professional: $276/yr *(typical)*<br>Enterprise: $480/yr<br>Ultimate: $624/yr |
-| Add-ons | None listed | Premium Support (20% of the subscription (about $4.60 for one Professional user))<br>Jumpstart setup by a Zoho expert ($2,000 (10-hour minimum at $200 an hour))<br>Additional data storage ($4 per 100 MB)<br>Additional file storage ($4.60 per 5 GB)<br>Extra data backup ($12 per backup request) |
+| Typical plan | **RealtyJuggler $179 USD/year** ✓ | Professional $276 USD/year |
+| Cost per feature point | **$20.58 USD** ✓ | $46.92 USD |
+| All plans | RealtyJuggler: $179 USD/year *(typical)* | Free: $0 USD/year<br>Standard: $168 USD/year<br>Professional: $276 USD/year *(typical)*<br>Enterprise: $480 USD/year<br>Ultimate: $624 USD/year |
+| Add-ons | None listed | Premium Support (20% of the subscription (about $4.60 USD for one Professional user))<br>Jumpstart setup by a Zoho expert ($2,000 USD (10-hour minimum at $200 USD an hour))<br>Additional data storage ($4 USD per 100 MB)<br>Additional file storage ($4.60 USD per 5 GB)<br>Extra data backup ($12 USD per backup request) |
 
 ## Free trial
 
@@ -367,7 +367,7 @@ RealtyJuggler scores higher overall: 9.8 to 6.3 out of 10. It wins on features, 
 
 ### Which is cheaper, RealtyJuggler or Zoho CRM?
 
-RealtyJuggler: its typical plan costs $179 a year, against $276 for Zoho CRM (Professional).
+RealtyJuggler: its typical plan costs $179 USD/year, against $276 USD for Zoho CRM (Professional).
 
 ### Which has more features, RealtyJuggler or Zoho CRM?
 

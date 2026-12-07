@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # RealtyJuggler vs Insightly
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/insightly-vs-realtyjuggler)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/insightly-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 6.4 and wins 6 of the 6 categories.
 
@@ -59,10 +59,10 @@ As a purchase, the subscription is reasonable for what it does, but the paid set
 
 |  | RealtyJuggler | Insightly |
 | --- | --- | --- |
-| Typical plan | **RealtyJuggler $179/yr** ✓ | Professional $588/yr |
-| Cost per feature point | **$20.58** ✓ | $119.61 |
-| All plans | RealtyJuggler: $179/yr *(typical)* | Plus: $348/yr<br>Professional: $588/yr *(typical)*<br>Enterprise: $1,188/yr |
-| Add-ons | None listed | Guided Onboarding ($1,500)<br>Premier Support & Success Plan (20% of license, $3,000 minimum per year) ($250)<br>Insightly Marketing (Plus) ($99)<br>Professional Services (migrations, integrations) () |
+| Typical plan | **RealtyJuggler $179 USD/year** ✓ | Professional $588 USD/year |
+| Cost per feature point | **$20.58 USD** ✓ | $119.61 USD |
+| All plans | RealtyJuggler: $179 USD/year *(typical)* | Plus: $348 USD/year<br>Professional: $588 USD/year *(typical)*<br>Enterprise: $1,188 USD/year |
+| Add-ons | None listed | Guided Onboarding ($1,500 USD)<br>Premier Support & Success Plan (20% of license, $3,000 USD minimum per year) ($250 USD)<br>Insightly Marketing (Plus) ($99 USD)<br>Professional Services (migrations, integrations) () |
 
 ## Free trial
 
@@ -375,7 +375,7 @@ RealtyJuggler scores higher overall: 9.8 to 6.4 out of 10. It wins on features, 
 
 ### Which is cheaper, RealtyJuggler or Insightly?
 
-RealtyJuggler: its typical plan costs $179 a year, against $588 for Insightly (Professional).
+RealtyJuggler: its typical plan costs $179 USD/year, against $588 USD for Insightly (Professional).
 
 ### Which has more features, RealtyJuggler or Insightly?
 

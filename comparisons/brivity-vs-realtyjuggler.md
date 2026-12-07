@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # RealtyJuggler vs Brivity
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/brivity-vs-realtyjuggler)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/brivity-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 6.2 and wins 5 of the 6 categories.
 
@@ -59,9 +59,9 @@ For the customer it targets, Brivity is a reasonable purchase: a team that will 
 
 |  | RealtyJuggler | Brivity |
 | --- | --- | --- |
-| Typical plan | **RealtyJuggler $179/yr** ✓ | Growth (Solo Agent) $3,588/yr |
-| Cost per feature point | **$20.58** ✓ | $588.93 |
-| All plans | RealtyJuggler: $179/yr *(typical)* | Growth (Solo Agent): $3,588/yr *(typical)*<br>Accelerate (Small Team): <br>Expand (Mid-Size Team): <br>Mega (Large Team): <br>Custom: |
+| Typical plan | **RealtyJuggler $179 USD/year** ✓ | Growth (Solo Agent) $3,588 USD/year |
+| Cost per feature point | **$20.58 USD** ✓ | $588.93 USD |
+| All plans | RealtyJuggler: $179 USD/year *(typical)* | Growth (Solo Agent): $3,588 USD/year *(typical)*<br>Accelerate (Small Team): <br>Expand (Mid-Size Team): <br>Mega (Large Team): <br>Custom: |
 | Add-ons | None listed | Setup fee ()<br>Phone System ()<br>Opportunities (expired and FSBO leads) ()<br>Lead Generation ()<br>Virtual Assistant ()<br>Recruiter.ai ()<br>AI Write ()<br>Text lead capture (Solo plan) () |
 
 ## Free trial
@@ -356,7 +356,7 @@ RealtyJuggler scores higher overall: 9.8 to 6.2 out of 10. It wins on features, 
 
 ### Which is cheaper, RealtyJuggler or Brivity?
 
-RealtyJuggler: its typical plan costs $179 a year, against $3,588 for Brivity (Growth (Solo Agent)).
+RealtyJuggler: its typical plan costs $179 USD/year, against $3,588 USD for Brivity (Growth (Solo Agent)).
 
 ### Which has more features, RealtyJuggler or Brivity?
 

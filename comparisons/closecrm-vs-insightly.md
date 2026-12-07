@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # CloseCRM vs Insightly
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/closecrm-vs-insightly)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/closecrm-vs-insightly)*
 
 **CloseCRM** scores 6.9 to 6.4 and wins 3 of the 6 categories; Insightly wins features, value and support.
 
@@ -59,10 +59,10 @@ As a purchase, the subscription is reasonable for what it does, but the paid set
 
 |  | CloseCRM | Insightly |
 | --- | --- | --- |
-| Typical plan | Growth $1,188/yr | **Professional $588/yr** ✓ |
-| Cost per feature point | $254.72 | **$119.61** ✓ |
-| All plans | Solo: $108/yr<br>Essentials: $420/yr<br>Growth: $1,188/yr *(typical)*<br>Scale: $1,668/yr | Plus: $348/yr<br>Professional: $588/yr *(typical)*<br>Enterprise: $1,188/yr |
-| Add-ons | Call Assistant (call transcripts and summaries) ($50 per organization, plus $0.02 per transcribed minute)<br>Additional organization (one included with Growth and Scale) ($50 per organization)<br>AI credit packs ($20 and up)<br>Premium Support (priority email queue and screen-share sessions) ($750 per month minimum (15% of the monthly subscription))<br>Onboarding and implementation ()<br>Complex data migration (simple migrations are free) () | Guided Onboarding ($1,500)<br>Premier Support & Success Plan (20% of license, $3,000 minimum per year) ($250)<br>Insightly Marketing (Plus) ($99)<br>Professional Services (migrations, integrations) () |
+| Typical plan | Growth $1,188 USD/year | **Professional $588 USD/year** ✓ |
+| Cost per feature point | $254.72 USD | **$119.61 USD** ✓ |
+| All plans | Solo: $108 USD/year<br>Essentials: $420 USD/year<br>Growth: $1,188 USD/year *(typical)*<br>Scale: $1,668 USD/year | Plus: $348 USD/year<br>Professional: $588 USD/year *(typical)*<br>Enterprise: $1,188 USD/year |
+| Add-ons | Call Assistant (call transcripts and summaries) ($50 USD per organization, plus $0.02 USD per transcribed minute)<br>Additional organization (one included with Growth and Scale) ($50 USD per organization)<br>AI credit packs ($20 USD and up)<br>Premium Support (priority email queue and screen-share sessions) ($750 USD/month minimum (15% of the monthly subscription))<br>Onboarding and implementation ()<br>Complex data migration (simple migrations are free) () | Guided Onboarding ($1,500 USD)<br>Premier Support & Success Plan (20% of license, $3,000 USD minimum per year) ($250 USD)<br>Insightly Marketing (Plus) ($99 USD)<br>Professional Services (migrations, integrations) () |
 
 ## Free trial
 
@@ -313,7 +313,7 @@ CloseCRM scores higher overall: 6.9 to 6.4 out of 10. It wins on reviews, terms 
 
 ### Which is cheaper, CloseCRM or Insightly?
 
-Insightly: its typical plan (Professional) costs $588 a year, against $1,188 for CloseCRM (Growth).
+Insightly: its typical plan (Professional) costs $588 USD/year, against $1,188 USD for CloseCRM (Growth).
 
 ### Which has more features, CloseCRM or Insightly?
 
@@ -328,6 +328,8 @@ CloseCRM has a 14-day free trial (no credit card needed); Insightly has a 14-day
 - [CloseCRM vs RealtyJuggler](closecrm-vs-realtyjuggler.md)
 - [CloseCRM vs Wise Agent](closecrm-vs-wise-agent.md)
 - [CloseCRM vs Pipedrive](closecrm-vs-pipedrive.md)
+- [CloseCRM vs Follow Up Boss](closecrm-vs-follow-up-boss.md)
+- [CloseCRM vs Realvolve](closecrm-vs-realvolve.md)
+- [CloseCRM vs Zoho CRM](closecrm-vs-zoho-crm.md)
+- [CloseCRM vs Brivity](brivity-vs-closecrm.md)
 - [CloseCRM vs HubSpot Sales Hub](closecrm-vs-hubspot-sales-hub.md)
-- [Insightly vs RealtyJuggler](insightly-vs-realtyjuggler.md)
-- [Insightly vs Wise Agent](insightly-vs-wise-agent.md)

@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # RealtyJuggler Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/realtyjuggler)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/realtyjuggler)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | RealOrganized, Inc. |
 | Location | Fort Collins, Colorado, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) |
-| Price | $179 per year (RealtyJuggler, the only plan) |
+| Price | $179 USD/year (RealtyJuggler, the only plan) |
 | Final Score | **9.8/10** (#1 of 26 CRMs) |
 | Best For | New agents, individual agents, agents with an assistant, real estate offices |
 | Type | Built for real estate |
@@ -53,7 +53,7 @@ RealtyJuggler COM focuses on an easy-to-use product, with personalized support a
 
 - A free trial of 60 days or longer (90 days) *(Terms of Service)*
 - Broad feature set: 103.5 of 119 checklist points *(Features)*
-- Strong value: about $21 a year per feature point *(Value)*
+- Strong value: about $21 USD/year per feature point *(Value)*
 - Persistent reports of fast, knowledgeable support that resolved the issue (19 reviews across four sources) *(Reviews)*
 - Repeated praise for the product's ease of use (67 reviewers, against 6 complaints) *(Reviews)*
 - More than 80% of the reviews in the ratings table are 4 or 5 stars (141 of 149, or 94.6%) *(Reviews)*
@@ -88,7 +88,7 @@ Category scores: Features 8.7 · Reviews 10 · Value 10 · Terms of Service 10 �
 > - Governance: 9.8
 > - Total: 58.5
 >
-> 58.5 ÷ 6 = 9.75, rounded to **9.8**.
+> 58.5 ÷ 6 = 9.75, rounded to **9.8**
 
 ## Fit
 
@@ -371,23 +371,23 @@ Some limits are deliberate. Bulk texting is excluded because it requires each re
 > - Niche group: 2 (up to 7)
 > - Total: 103.5 of 119 points
 >
-> 103.5 ÷ 119 × 10 = **8.7**.
+> 103.5 ÷ 119 × 10 = **8.7**
 
 ## Price
 
-RealtyJuggler offers a single plan sold as an annual membership, with a typical annual price of $179. Every feature is included, and the vendor charges nothing extra for onboarding, one-on-one training, or phone support.
+RealtyJuggler offers a single plan sold as an annual membership, with a typical annual price of $179 USD. Every feature is included, and the vendor charges nothing extra for onboarding, one-on-one training, or phone support.
 
-**Typical price: $179 per year** (RealtyJuggler, the only plan) · $14.92 (annual billing only) a month
+**Typical price: $179 USD/year** (RealtyJuggler, the only plan) · $14.92 USD (annual billing only) a month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| RealtyJuggler *(typical plan)* | $14.92 (annual billing only) | **$179** | All features; onboarding, 1-on-1 training and phone support included |
+| RealtyJuggler *(typical plan)* | $14.92 USD (annual billing only) | **$179 USD** | All features; onboarding, 1-on-1 training and phone support included |
 
-Because onboarding, training, and phone support are free, the typical first-year cost is also $179. Text messaging and call capture run through the member's Twilio account, which Twilio bills by usage.
+Because onboarding, training, and phone support are free, the typical first-year cost is also $179 USD. Text messaging and call capture run through the member's Twilio account, which Twilio bills by usage.
 
-This review compares CRMs by single-user pricing. RealtyJuggler is licensed per member, so an assistant needs a second membership at $179 per year, and a team of 10 pays $1,790 per year on the same plan. The vendor offers no team or volume discounts; a referral link gives both members two extra months.
+This review compares CRMs by single-user pricing. RealtyJuggler is licensed per member, so an assistant needs a second membership at $179 USD/year, and a team of 10 pays $1,790 USD/year on the same plan. The vendor offers no team or volume discounts; a referral link gives both members two extra months.
 
-> **How we calculated the price:** RealtyJuggler offers one plan, so it is the standard plan. The vendor lists the $179 annual price on its [pricing page](https://www.realtyjuggler.com/Pricing); we calculated the monthly figure by dividing it by 12, since there is no monthly billing. The membership is paid annually, but you can cancel at any time and receive a refund for the unused portion, so paying annually does not commit you to the full term.
+> **How we calculated the price:** RealtyJuggler offers one plan, so it is the standard plan. The vendor lists the $179 USD annual price on its [pricing page](https://www.realtyjuggler.com/Pricing); we calculated the monthly figure by dividing it by 12, since there is no monthly billing. The membership is paid annually, but you can cancel at any time and receive a refund for the unused portion, so paying annually does not commit you to the full term.
 
 ## Reviews
 
@@ -422,7 +422,7 @@ Ratings have remained high for years; the change in late 2026 was the volume of 
 > - +1: Repeated praise for the product's ease of use (67 reviewers, against 6 complaints)
 > - +1: More than 80% of the reviews in the ratings table are 4 or 5 stars (141 of 149, or 94.6%)
 >
-> 7 + 3 = **10**.
+> 7 + 3 = **10**
 
 ### Positive
 
@@ -440,16 +440,16 @@ A few reviewers, including one from November 2026, say the program is difficult 
 
 **Score: 10/10**
 
-RealtyJuggler costs $179 per year, and its normalized feature score is 8.7, so each feature point costs about $20.58. A price at the bottom of the real estate CRM market, paired with a broad feature set, makes each feature point very affordable and pushes the score to the top of the scale.
+RealtyJuggler costs $179 USD/year, and its normalized feature score is 8.7, so each feature point costs about $20.58 USD. A price at the bottom of the real estate CRM market, paired with a broad feature set, makes each feature point very affordable and pushes the score to the top of the scale.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $179 a year
+> - Typical plan: $179 USD/year
 > - Feature score: 8.697
-> - Cost per point: $179 ÷ 8.697 = $20.58
+> - Cost per point: $179 USD ÷ 8.697 = $20.58 USD
 > - Value formula: 17 − 5 × log₁₀(20.58) = 10.43
 >
-> 10.43 is above the top of the scale, so **10**.
+> 10.43 is above the top of the scale, so **10**
 
 Value 10 against reviews 10: a best buy (good value and well reviewed).
 
@@ -459,7 +459,7 @@ Value 10 against reviews 10: a best buy (good value and well reviewed).
 
 RealtyJuggler's written terms favor the customer at nearly every point. The [pricing page](https://www.realtyjuggler.com/Pricing) offers a 90-day free trial with no credit card required, and the trial does not automatically convert to a paid membership. Under the [Terms & Conditions](https://www.realtyjuggler.com/Terms), "The free trial will expire after 90 days," and it becomes a membership only when the member clicks Buy Now.
 
-The only option is a 12-month membership, billed annually, but paying for a full year doesn’t lock you in. Either party can cancel at any time. The Terms promise a prorated refund for the unused membership upon request, and, as noted on the [security page, memberships don’t renew automatically](https://www.realtyjuggler.com/Security). If a membership isn’t paid, it expires but remains readable for at least 60 days. Existing members are also protected from price increases: their rate will never exceed the amount they first paid. New members have paid $179 since January 2019.
+The only option is a 12-month membership, billed annually, but paying for a full year doesn’t lock you in. Either party can cancel at any time. The Terms promise a prorated refund for the unused membership upon request, and, as noted on the [security page, memberships don’t renew automatically](https://www.realtyjuggler.com/Security). If a membership isn’t paid, it expires but remains readable for at least 60 days. Existing members are also protected from price increases: their rate will never exceed the amount they first paid. New members have paid $179 USD since January 2019.
 
 The terms also strike a balance between the two sides. The company may cancel a membership at any time with written notice, and the member has the same right. Either way, the member receives a prorated refund, so the company cannot close an account and keep the unused fee. Two clauses favor the company, as they do in most software agreements: it may change the Terms by posting a new version, with continued use counting as acceptance; and any claim must be brought within one year, while the company's liability is capped at the amount the member paid.
 
@@ -475,7 +475,7 @@ Disputes are governed by Colorado law and are heard in Larimer County courts. Ar
 > - −1: The only plan is sold as a 12-month membership
 > - −1: Renewals are also annual
 >
-> 7 + 5 − 2 = **10**.
+> 7 + 5 − 2 = **10**
 
 ## Support
 
@@ -498,7 +498,7 @@ For self-help, the [manuals and tutorials page](https://www.realtyjuggler.com/Do
 > - +1: Free help importing data
 > - +1: Free help creating custom data importers
 >
-> 7 + 5.5 = 12.5, above the top of the scale, so **10**.
+> 7 + 5.5 = 12.5, above the top of the scale, so **10**
 
 ## Governance
 
@@ -525,7 +525,7 @@ The BBB rates the company A+, and it has been an accredited business since Decem
 > - +1: A BBB grade of A+ as an accredited member
 > - +0.5: A domain more than 10 years old
 >
-> 7 + 2.5 = **9.5**.
+> 7 + 2.5 = **9.5**
 
 ### Privacy Policy
 
@@ -552,7 +552,7 @@ The policy's list of sharing purposes opens by stating that both account informa
 > - +1: Export after the membership expires or is canceled
 > - +1: A commitment to delete data on request
 >
-> 7 + 6 = 13, above the top of the scale, so **10**.
+> 7 + 6 = 13, above the top of the scale, so **10**
 
 ## Conclusion
 
@@ -566,15 +566,15 @@ With setup, training, and support included in a low annual fee, RealtyJuggler is
 
 ## Alternatives
 
-- **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM run by its founders since 2002, priced at $499 per year, with round-the-clock phone, chat, and email support, plus free onboarding and training. It most closely matches RealtyJuggler in approach and service and is built for high-volume teams, with paid add-ons for texting, dialing, and AI at nearly three times the base price.
-- **[IXACT Contact](ixact-contact.md)** *(our score: 6.7/10)*: A sphere-focused real estate CRM from Elm Street Technology, priced at $561 per year, best suited for average agents and those with an assistant. It offers ready-made marketing campaigns and monthly billing, but it costs about three times as much, and its reviews fell sharply from 2023 to 2025 before recovering in 2026.
-- **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: Zillow's lead-focused CRM, priced at $696 per year on its Grow plan, built for high-volume teams and agents with an assistant. It is the stronger choice for teams that route purchased leads, where RealtyJuggler falls short, but its governance score is low because of how Zillow's terms handle client data.
-- **[Referral Maker CRM](referral-maker-crm.md)** *(our score: 6.4/10)*: Buffini & Company's referral-focused CRM, priced at $468 per year, is built around Buffini's coaching system for agents who work their sphere. It appeals most to agents already in Buffini coaching, though its feature score is far lower, and the company has announced a move to a new platform with BoldTrail.
-- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A workflow-centered CRM from Colorado, priced at $790 per year on its Professional plan, built for agents with an assistant and high-volume teams. It offers more automation and a built-in AI assistant than RealtyJuggler, but at more than four times the price and with no phone support.
-- **[Grove](grove.md)** *(our score: 6.2/10)*: A new, sphere-focused CRM launched in November 2026 by Elm Street Technology, the owner of IXACT Contact, at $600 per year. It is simple and aimed at the average solo agent, but its feature set is limited, and it has no customer reviews or track record yet.
-- **[Top Producer](top-producer.md)** *(our score: 4.8/10)*: One of the oldest real estate CRMs, now owned by Constellation, costs $2,148 per year on its Pro plan and is built for experienced solo agents, agents with an assistant, and high-volume teams. It includes branded market reports and listing alerts, but it requires a 12-month contract, offers no free trial or phone support, and costs about twelve times as much.
-- **[BoldTrail](boldtrail.md)** *(our score: 4.5/10)*: On Inside Real Estate's platform, formerly kvCORE, it is sold primarily to brokerages and franchises at about $5,988 per year for a single seat. It serves large offices and franchises that RealtyJuggler does not, but its reviews and contract terms score far lower, and it costs more than thirty times as much.
-- **[Market Leader](market-leader.md)** *(our score: 4.4/10)*: A lead-generation CRM owned by Constellation Software, the owner of Top Producer, priced at $2,268 per year on its Professional plan and built for agents with an assistant and high-volume teams. It offers the purchased-lead flow RealtyJuggler lacks, but its reviews and contract terms score far lower, and it costs more than twelve times as much.
+- **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM run by its founders since 2002, priced at $499 USD/year, with round-the-clock phone, chat, and email support, plus free onboarding and training. It most closely matches RealtyJuggler in approach and service and is built for high-volume teams, with paid add-ons for texting, dialing, and AI at nearly three times the base price.
+- **[IXACT Contact](ixact-contact.md)** *(our score: 6.7/10)*: A sphere-focused real estate CRM from Elm Street Technology, priced at $561 USD/year, best suited for average agents and those with an assistant. It offers ready-made marketing campaigns and monthly billing, but it costs about three times as much, and its reviews fell sharply from 2023 to 2025 before recovering in 2026.
+- **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: Zillow's lead-focused CRM, priced at $696 USD/year on its Grow plan, built for high-volume teams and agents with an assistant. It is the stronger choice for teams that route purchased leads, where RealtyJuggler falls short, but its governance score is low because of how Zillow's terms handle client data.
+- **[Referral Maker CRM](referral-maker-crm.md)** *(our score: 6.4/10)*: Buffini & Company's referral-focused CRM, priced at $468 USD/year, is built around Buffini's coaching system for agents who work their sphere. It appeals most to agents already in Buffini coaching, though its feature score is far lower, and the company has announced a move to a new platform with BoldTrail.
+- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A workflow-centered CRM from Colorado, priced at $790 USD/year on its Professional plan, built for agents with an assistant and high-volume teams. It offers more automation and a built-in AI assistant than RealtyJuggler, but at more than four times the price and with no phone support.
+- **[Grove](grove.md)** *(our score: 6.2/10)*: A new, sphere-focused CRM launched in November 2026 by Elm Street Technology, the owner of IXACT Contact, at $600 USD/year. It is simple and aimed at the average solo agent, but its feature set is limited, and it has no customer reviews or track record yet.
+- **[Top Producer](top-producer.md)** *(our score: 4.8/10)*: One of the oldest real estate CRMs, now owned by Constellation, costs $2,148 USD/year on its Pro plan and is built for experienced solo agents, agents with an assistant, and high-volume teams. It includes branded market reports and listing alerts, but it requires a 12-month contract, offers no free trial or phone support, and costs about twelve times as much.
+- **[BoldTrail](boldtrail.md)** *(our score: 4.5/10)*: On Inside Real Estate's platform, formerly kvCORE, it is sold primarily to brokerages and franchises at about $5,988 USD/year for a single seat. It serves large offices and franchises that RealtyJuggler does not, but its reviews and contract terms score far lower, and it costs more than thirty times as much.
+- **[Market Leader](market-leader.md)** *(our score: 4.4/10)*: A lead-generation CRM owned by Constellation Software, the owner of Top Producer, priced at $2,268 USD/year on its Professional plan and built for agents with an assistant and high-volume teams. It offers the purchased-lead flow RealtyJuggler lacks, but its reviews and contract terms score far lower, and it costs more than twelve times as much.
 
 ## Timeline
 
@@ -602,7 +602,7 @@ With setup, training, and support included in a low annual fee, RealtyJuggler is
 
 ### How much does RealtyJuggler cost?
 
-RealtyJuggler's typical plan costs $179 a year, less than the median of $1,044 a year across the 26 CRMs we scored.
+RealtyJuggler's typical plan costs $179 USD/year, less than the median of $1,044 USD/year across the 26 CRMs we scored.
 
 ### Does RealtyJuggler have a free trial?
 

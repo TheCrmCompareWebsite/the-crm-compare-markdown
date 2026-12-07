@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # IXACT Contact vs Top Producer
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-top-producer)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-top-producer)*
 
 **IXACT Contact** scores 6.7 to 4.8 and wins 6 of the 6 categories.
 
@@ -59,10 +59,10 @@ At its price, Top Producer is below average in value, and familiarity determines
 
 |  | IXACT Contact | Top Producer |
 | --- | --- | --- |
-| Typical plan | **IXACT Contact $561/yr** ✓ | Pro $2,148/yr |
-| Cost per feature point | **$79.95** ✓ | $373.16 |
-| All plans | IXACT Contact: $561/yr *(typical)*<br>Broker Program: | Pro: $2,148/yr *(typical)*<br>Pro + Leads: $5,748/yr<br>Pro + Farming: $7,188/yr<br>Pro Teams 5: $4,788/yr<br>Pro Teams 10: $8,388/yr<br>Pro Teams 25: $14,388/yr |
-| Add-ons | IDX Broker Core (listings on the agent website) ($50)<br>IDX setup ($69)<br>Website domain registration ($2)<br>Social Stream (automated social media posts) ($20)<br>Custom texting number (includes 100 credits a month) ($5)<br>Extra texting credits ($15 for 500)<br>Extra mass emails ($10 for 1,000) | Top Producer Website ($35 per user)<br>FiveStreet lead routing ($25 per user)<br>Onboarding: Standard ($99)<br>Onboarding: Concierge ($299)<br>Onboarding: Team Concierge ($499) |
+| Typical plan | **IXACT Contact $561 USD/year** ✓ | Pro $2,148 USD/year |
+| Cost per feature point | **$79.95 USD** ✓ | $373.16 USD |
+| All plans | IXACT Contact: $561 USD/year *(typical)*<br>Broker Program: | Pro: $2,148 USD/year *(typical)*<br>Pro + Leads: $5,748 USD/year<br>Pro + Farming: $7,188 USD/year<br>Pro Teams 5: $4,788 USD/year<br>Pro Teams 10: $8,388 USD/year<br>Pro Teams 25: $14,388 USD/year |
+| Add-ons | IDX Broker Core (listings on the agent website) ($50 USD)<br>IDX setup ($69 USD)<br>Website domain registration ($2 USD)<br>Social Stream (automated social media posts) ($20 USD)<br>Custom texting number (includes 100 credits a month) ($5 USD)<br>Extra texting credits ($15 USD for 500)<br>Extra mass emails ($10 USD for 1,000) | Top Producer Website ($35 USD per user)<br>FiveStreet lead routing ($25 USD per user)<br>Onboarding: Standard ($99 USD)<br>Onboarding: Concierge ($299 USD)<br>Onboarding: Team Concierge ($499 USD) |
 
 ## Free trial
 
@@ -343,7 +343,7 @@ IXACT Contact scores higher overall: 6.7 to 4.8 out of 10. It wins on features, 
 
 ### Which is cheaper, IXACT Contact or Top Producer?
 
-IXACT Contact: its typical plan costs $561 a year, against $2,148 for Top Producer (Pro).
+IXACT Contact: its typical plan costs $561 USD/year, against $2,148 USD for Top Producer (Pro).
 
 ### Which has more features, IXACT Contact or Top Producer?
 

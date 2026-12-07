@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # IXACT Contact vs Market Leader
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-market-leader)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-market-leader)*
 
 **IXACT Contact** scores 6.7 to 4.4 and wins 5 of the 6 categories; Market Leader wins governance.
 
@@ -59,10 +59,10 @@ As a value proposition, Market Leader falls short. It can make sense for a team 
 
 |  | IXACT Contact | Market Leader |
 | --- | --- | --- |
-| Typical plan | **IXACT Contact $561/yr** ✓ | Market Leader Professional $2,268/yr |
-| Cost per feature point | **$79.95** ✓ | $529.20 |
-| All plans | IXACT Contact: $561/yr *(typical)*<br>Broker Program: | Market Leader Professional: $2,268/yr *(typical)*<br>Market Leader Teams: $3,948/yr<br>Market Leader Business Suite: |
-| Add-ons | IDX Broker Core (listings on the agent website) ($50)<br>IDX setup ($69)<br>Website domain registration ($2)<br>Social Stream (automated social media posts) ($20)<br>Custom texting number (includes 100 credits a month) ($5)<br>Extra texting credits ($15 for 500)<br>Extra mass emails ($10 for 1,000) | Network Boost (social media leads) ($150 per 10 leads)<br>HouseValues and Leads Direct leads ($25 per lead)<br>Setup or activation fee () |
+| Typical plan | **IXACT Contact $561 USD/year** ✓ | Market Leader Professional $2,268 USD/year |
+| Cost per feature point | **$79.95 USD** ✓ | $529.20 USD |
+| All plans | IXACT Contact: $561 USD/year *(typical)*<br>Broker Program: | Market Leader Professional: $2,268 USD/year *(typical)*<br>Market Leader Teams: $3,948 USD/year<br>Market Leader Business Suite: |
+| Add-ons | IDX Broker Core (listings on the agent website) ($50 USD)<br>IDX setup ($69 USD)<br>Website domain registration ($2 USD)<br>Social Stream (automated social media posts) ($20 USD)<br>Custom texting number (includes 100 credits a month) ($5 USD)<br>Extra texting credits ($15 USD for 500)<br>Extra mass emails ($10 USD for 1,000) | Network Boost (social media leads) ($150 USD per 10 leads)<br>HouseValues and Leads Direct leads ($25 USD per lead)<br>Setup or activation fee () |
 
 ## Free trial
 
@@ -346,7 +346,7 @@ IXACT Contact scores higher overall: 6.7 to 4.4 out of 10. It wins on features, 
 
 ### Which is cheaper, IXACT Contact or Market Leader?
 
-IXACT Contact: its typical plan costs $561 a year, against $2,268 for Market Leader (Market Leader Professional).
+IXACT Contact: its typical plan costs $561 USD/year, against $2,268 USD for Market Leader (Market Leader Professional).
 
 ### Which has more features, IXACT Contact or Market Leader?
 

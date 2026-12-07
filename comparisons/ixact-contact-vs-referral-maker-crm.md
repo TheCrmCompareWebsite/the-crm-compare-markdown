@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # IXACT Contact vs Referral Maker CRM
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-referral-maker-crm)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-referral-maker-crm)*
 
 **IXACT Contact** scores 6.7 to 6.4 and wins 2 of the 6 categories; Referral Maker CRM wins reviews, terms of service and governance.
 
@@ -59,10 +59,10 @@ At its price, it is fair value rather than a bargain: the cost is moderate, and 
 
 |  | IXACT Contact | Referral Maker CRM |
 | --- | --- | --- |
-| Typical plan | IXACT Contact $561/yr | **Referral Maker CRM $468/yr** ✓ |
-| Cost per feature point | **$79.95** ✓ | $182.60 |
-| All plans | IXACT Contact: $561/yr *(typical)*<br>Broker Program: | Referral Maker CRM: $468/yr *(typical)*<br>Referral Maker CORE: $999/yr<br>Referral Maker PRO: $1,590/yr<br>Referral Maker PRO Personalized: $1,940/yr<br>One2One Coaching: $5,870/yr<br>Leadership Coaching: $15,740/yr |
-| Add-ons | IDX Broker Core (listings on the agent website) ($50)<br>IDX setup ($69)<br>Website domain registration ($2)<br>Social Stream (automated social media posts) ($20)<br>Custom texting number (includes 100 credits a month) ($5)<br>Extra texting credits ($15 for 500)<br>Extra mass emails ($10 for 1,000) | Referral Maker CRM \| Team seat (per user) ($39)<br>Video Messaging (BombBomb) ($29)<br>Activation fee (monthly billing only; amount not published) ()<br>Buffini Referral Network listing (CRM-only members; price not published) () |
+| Typical plan | IXACT Contact $561 USD/year | **Referral Maker CRM $468 USD/year** ✓ |
+| Cost per feature point | **$79.95 USD** ✓ | $182.60 USD |
+| All plans | IXACT Contact: $561 USD/year *(typical)*<br>Broker Program: | Referral Maker CRM: $468 USD/year *(typical)*<br>Referral Maker CORE: $999 USD/year<br>Referral Maker PRO: $1,590 USD/year<br>Referral Maker PRO Personalized: $1,940 USD/year<br>One2One Coaching: $5,870 USD/year<br>Leadership Coaching: $15,740 USD/year |
+| Add-ons | IDX Broker Core (listings on the agent website) ($50 USD)<br>IDX setup ($69 USD)<br>Website domain registration ($2 USD)<br>Social Stream (automated social media posts) ($20 USD)<br>Custom texting number (includes 100 credits a month) ($5 USD)<br>Extra texting credits ($15 USD for 500)<br>Extra mass emails ($10 USD for 1,000) | Referral Maker CRM \| Team seat (per user) ($39 USD)<br>Video Messaging (BombBomb) ($29 USD)<br>Activation fee (monthly billing only; amount not published) ()<br>Buffini Referral Network listing (CRM-only members; price not published) () |
 
 ## Free trial
 
@@ -348,7 +348,7 @@ IXACT Contact scores higher overall: 6.7 to 6.4 out of 10. It wins on features a
 
 ### Which is cheaper, IXACT Contact or Referral Maker CRM?
 
-Referral Maker CRM: its typical plan costs $468 a year, against $561 for IXACT Contact.
+Referral Maker CRM: its typical plan costs $468 USD/year, against $561 USD for IXACT Contact.
 
 ### Which has more features, IXACT Contact or Referral Maker CRM?
 

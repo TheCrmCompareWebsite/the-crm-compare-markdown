@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # RealtyJuggler vs Real Geeks
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/real-geeks-vs-realtyjuggler)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/real-geeks-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 5.6 and wins 5 of the 6 categories.
 
@@ -61,10 +61,10 @@ As a CRM alone, RealGeeks is poor value, priced near the top of the market for a
 
 |  | RealtyJuggler | Real Geeks |
 | --- | --- | --- |
-| Typical plan | **RealtyJuggler $179/yr** ✓ | Real Geeks Platform $3,990/yr |
-| Cost per feature point | **$20.58** ✓ | $637.33 |
-| All plans | RealtyJuggler: $179/yr *(typical)* | Real Geeks Platform: $3,990/yr *(typical)* |
-| Add-ons | None listed | Platform setup fee ($500.00)<br>Additional user (3rd to 10th; $10 for 11th to 40th, less beyond) ($25.00 per user)<br>IDX feed (per MLS board, 1 to 3 boards) ($10.00 per board)<br>Social Lead Package (12-month term) ($299.00)<br>Search Lead Package (12-month term) ($599.00)<br>Seller Lead Package (12-month term) ($599.00)<br>Geek AI Text (included with any lead package) ($49.00)<br>Domain transfer ($50.00) |
+| Typical plan | **RealtyJuggler $179 USD/year** ✓ | Real Geeks Platform $3,990 USD/year |
+| Cost per feature point | **$20.58 USD** ✓ | $637.33 USD |
+| All plans | RealtyJuggler: $179 USD/year *(typical)* | Real Geeks Platform: $3,990 USD/year *(typical)* |
+| Add-ons | None listed | Platform setup fee ($500.00 USD)<br>Additional user (3rd to 10th; $10 USD for 11th to 40th, less beyond) ($25.00 USD per user)<br>IDX feed (per MLS board, 1 to 3 boards) ($10.00 USD per board)<br>Social Lead Package (12-month term) ($299.00 USD)<br>Search Lead Package (12-month term) ($599.00 USD)<br>Seller Lead Package (12-month term) ($599.00 USD)<br>Geek AI Text (included with any lead package) ($49.00 USD)<br>Domain transfer ($50.00 USD) |
 
 ## Free trial
 
@@ -378,7 +378,7 @@ RealtyJuggler scores higher overall: 9.8 to 5.6 out of 10. It wins on features, 
 
 ### Which is cheaper, RealtyJuggler or Real Geeks?
 
-RealtyJuggler: its typical plan costs $179 a year, against $3,990 for Real Geeks (Real Geeks Platform).
+RealtyJuggler: its typical plan costs $179 USD/year, against $3,990 USD for Real Geeks (Real Geeks Platform).
 
 ### Which has more features, RealtyJuggler or Real Geeks?
 

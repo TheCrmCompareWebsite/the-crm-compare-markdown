@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # Wise Agent vs Realvolve
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/realvolve-vs-wise-agent)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/realvolve-vs-wise-agent)*
 
 **Wise Agent** scores 8.4 to 6.3 and wins 5 of the 6 categories; Realvolve wins terms of service.
 
@@ -27,7 +27,7 @@ Its strengths are its broad feature set, affordable price, and top-notch, respon
 
 There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
 
-At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+At $499 USD/year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
 
 [Read the full Wise Agent report](../reports/wise-agent.md)
 
@@ -59,10 +59,10 @@ At a modest price for an above-average feature set, Realvolve is a good value fo
 
 |  | Wise Agent | Realvolve |
 | --- | --- | --- |
-| Typical plan | **CRM $499/yr** ✓ | Professional $790/yr |
-| Cost per feature point | **$62.18** ✓ | $126.19 |
-| All plans | CRM: $499/yr *(typical)*<br>CRM + WiseSocial: $699/yr<br>Enterprise: | Essential: $490/yr<br>Professional: $790/yr *(typical)* |
-| Add-ons | Additional team members (batch of 5) ($20)<br>Additional login with permissions ($20 per login)<br>Lead Enhancement (unlimited credits) ($5)<br>WiseText SMS (1,000 credits) ($11)<br>Additional landing page ($5 per page)<br>WiseSocial account ($20)<br>AI Bot texting assistant ($1.50 per conversation)<br>Built-in Power Dialer by WAVV () | Smart Launch setup fee (Professional) ($199)<br>Smart Launch setup fee (Essential) ($99)<br>Hands-on coaching ()<br>Additional user seat ()<br>Additional workflow packages ()<br>Extra text messages ($15 per 1,000 texts) |
+| Typical plan | **CRM $499 USD/year** ✓ | Professional $790 USD/year |
+| Cost per feature point | **$62.18 USD** ✓ | $126.19 USD |
+| All plans | CRM: $499 USD/year *(typical)*<br>CRM + WiseSocial: $699 USD/year<br>Enterprise: | Essential: $490 USD/year<br>Professional: $790 USD/year *(typical)* |
+| Add-ons | Additional team members (batch of 5) ($20 USD)<br>Additional login with permissions ($20 USD per login)<br>Lead Enhancement (unlimited credits) ($5 USD)<br>WiseText SMS (1,000 credits) ($11 USD)<br>Additional landing page ($5 USD per page)<br>WiseSocial account ($20 USD)<br>AI Bot texting assistant ($1.50 USD per conversation)<br>Built-in Power Dialer by WAVV () | Smart Launch setup fee (Professional) ($199 USD)<br>Smart Launch setup fee (Essential) ($99 USD)<br>Hands-on coaching ()<br>Additional user seat ()<br>Additional workflow packages ()<br>Extra text messages ($15 USD per 1,000 texts) |
 
 ## Free trial
 
@@ -339,7 +339,7 @@ Wise Agent scores higher overall: 8.4 to 6.3 out of 10. It wins on features, rev
 
 ### Which is cheaper, Wise Agent or Realvolve?
 
-Wise Agent: its typical plan (CRM) costs $499 a year, against $790 for Realvolve (Professional).
+Wise Agent: its typical plan (CRM) costs $499 USD/year, against $790 USD for Realvolve (Professional).
 
 ### Which has more features, Wise Agent or Realvolve?
 

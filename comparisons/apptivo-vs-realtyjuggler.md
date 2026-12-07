@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # RealtyJuggler vs Apptivo
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/apptivo-vs-realtyjuggler)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/apptivo-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 7.7 and wins 5 of the 6 categories.
 
@@ -59,10 +59,10 @@ Judged on price, Apptivo is good value, but for most agents, much of that value 
 
 |  | RealtyJuggler | Apptivo |
 | --- | --- | --- |
-| Typical plan | **RealtyJuggler $179/yr** ✓ | Ultimate $480/yr |
-| Cost per feature point | **$20.58** ✓ | $89.95 |
-| All plans | RealtyJuggler: $179/yr *(typical)* | Lite: $180/yr<br>Premium: $300/yr<br>Ultimate: $480/yr *(typical)*<br>Enterprise: |
-| Add-ons | None listed | Quick Start Setup (60-minute session) ($125 per session)<br>Remote training or configuration ($125 per hour)<br>On-site training and configuration ($850 per day)<br>Professional implementation ()<br>Data migration () |
+| Typical plan | **RealtyJuggler $179 USD/year** ✓ | Ultimate $480 USD/year |
+| Cost per feature point | **$20.58 USD** ✓ | $89.95 USD |
+| All plans | RealtyJuggler: $179 USD/year *(typical)* | Lite: $180 USD/year<br>Premium: $300 USD/year<br>Ultimate: $480 USD/year *(typical)*<br>Enterprise: |
+| Add-ons | None listed | Quick Start Setup (60-minute session) ($125 USD per session)<br>Remote training or configuration ($125 USD per hour)<br>On-site training and configuration ($850 USD per day)<br>Professional implementation ()<br>Data migration () |
 
 ## Free trial
 
@@ -345,7 +345,7 @@ RealtyJuggler scores higher overall: 9.8 to 7.7 out of 10. It wins on features, 
 
 ### Which is cheaper, RealtyJuggler or Apptivo?
 
-RealtyJuggler: its typical plan costs $179 a year, against $480 for Apptivo (Ultimate).
+RealtyJuggler: its typical plan costs $179 USD/year, against $480 USD for Apptivo (Ultimate).
 
 ### Which has more features, RealtyJuggler or Apptivo?
 

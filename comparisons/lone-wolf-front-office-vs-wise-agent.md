@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # Wise Agent vs Lone Wolf Front Office
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/lone-wolf-front-office-vs-wise-agent)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/lone-wolf-front-office-vs-wise-agent)*
 
 **Wise Agent** scores 8.4 to 4.3 and wins 6 of the 6 categories.
 
@@ -27,7 +27,7 @@ Its strengths are its broad feature set, affordable price, and top-notch, respon
 
 There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
 
-At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+At $499 USD/year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
 
 [Read the full Wise Agent report](../reports/wise-agent.md)
 
@@ -39,7 +39,7 @@ For a brokerage, the product makes sense if you are loyal to Lone Wolf’s other
 
 Two red flags stand out. Lone Wolf sells two other CRMs, has retired one it previously acquired, and most of its senior leadership is new as of early 2026. Its data commitments are better than most, but because the brokerage’s websites feed leads into a system whose terms allow Lone Wolf to use that data to present its own and partners’ products, a broker should ask to narrow that license.
 
-At about $4,188 a year, Front Office is poor value as a CRM alone, though a brokerage that also needs its websites rebuilt may view the package differently. It suits a brokerage that wants a single vendor and can negotiate its contract and setup commitments up front; others will find better-supported options at lower cost.
+At about $4,188 USD/year, Front Office is poor value as a CRM alone, though a brokerage that also needs its websites rebuilt may view the package differently. It suits a brokerage that wants a single vendor and can negotiate its contract and setup commitments up front; others will find better-supported options at lower cost.
 
 [Read the full Lone Wolf Front Office report](../reports/lone-wolf-front-office.md)
 
@@ -59,10 +59,10 @@ At about $4,188 a year, Front Office is poor value as a CRM alone, though a brok
 
 |  | Wise Agent | Lone Wolf Front Office |
 | --- | --- | --- |
-| Typical plan | **CRM $499/yr** ✓ | Website + CRM $4,188/yr |
-| Cost per feature point | **$62.18** ✓ | $823.76 |
-| All plans | CRM: $499/yr *(typical)*<br>CRM + WiseSocial: $699/yr<br>Enterprise: | Website + CRM: $4,188/yr *(typical)*<br>Website + CRM + Leads + Text Concierge: $10,188/yr |
-| Add-ons | Additional team members (batch of 5) ($20)<br>Additional login with permissions ($20 per login)<br>Lead Enhancement (unlimited credits) ($5)<br>WiseText SMS (1,000 credits) ($11)<br>Additional landing page ($5 per page)<br>WiseSocial account ($20)<br>AI Bot texting assistant ($1.50 per conversation)<br>Built-in Power Dialer by WAVV () | None listed |
+| Typical plan | **CRM $499 USD/year** ✓ | Website + CRM $4,188 USD/year |
+| Cost per feature point | **$62.18 USD** ✓ | $823.76 USD |
+| All plans | CRM: $499 USD/year *(typical)*<br>CRM + WiseSocial: $699 USD/year<br>Enterprise: | Website + CRM: $4,188 USD/year *(typical)*<br>Website + CRM + Leads + Text Concierge: $10,188 USD/year |
+| Add-ons | Additional team members (batch of 5) ($20 USD)<br>Additional login with permissions ($20 USD per login)<br>Lead Enhancement (unlimited credits) ($5 USD)<br>WiseText SMS (1,000 credits) ($11 USD)<br>Additional landing page ($5 USD per page)<br>WiseSocial account ($20 USD)<br>AI Bot texting assistant ($1.50 USD per conversation)<br>Built-in Power Dialer by WAVV () | None listed |
 
 ## Free trial
 
@@ -340,7 +340,7 @@ Wise Agent scores higher overall: 8.4 to 4.3 out of 10. It wins on features, rev
 
 ### Which is cheaper, Wise Agent or Lone Wolf Front Office?
 
-Wise Agent: its typical plan (CRM) costs $499 a year, against $4,188 for Lone Wolf Front Office (Website + CRM).
+Wise Agent: its typical plan (CRM) costs $499 USD/year, against $4,188 USD for Lone Wolf Front Office (Website + CRM).
 
 ### Which has more features, Wise Agent or Lone Wolf Front Office?
 

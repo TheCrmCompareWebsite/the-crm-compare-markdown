@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # IXACT Contact vs CINC
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/cinc-vs-ixact-contact)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/cinc-vs-ixact-contact)*
 
 **IXACT Contact** scores 6.7 to 4.3 and wins 5 of the 6 categories; CINC wins support.
 
@@ -61,10 +61,10 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 |  | IXACT Contact | CINC |
 | --- | --- | --- |
-| Typical plan | **IXACT Contact $561/yr** ✓ | Solo $11,988/yr |
-| Cost per feature point | **$79.95** ✓ | $2,052.62 |
-| All plans | IXACT Contact: $561/yr *(typical)*<br>Broker Program: | Solo: $11,988/yr *(typical)*<br>Ramp: $15,588/yr<br>Pro: $18,000/yr<br>Select: |
-| Add-ons | IDX Broker Core (listings on the agent website) ($50)<br>IDX setup ($69)<br>Website domain registration ($2)<br>Social Stream (automated social media posts) ($20)<br>Custom texting number (includes 100 credits a month) ($5)<br>Extra texting credits ($15 for 500)<br>Extra mass emails ($10 for 1,000) | Advertising (minimum ad spend) ($500)<br>Ad management fee ()<br>CINC AI ($200)<br>Dialer (3 lines) ($75)<br>Set-up fee ($1,000) |
+| Typical plan | **IXACT Contact $561 USD/year** ✓ | Solo $11,988 USD/year |
+| Cost per feature point | **$79.95 USD** ✓ | $2,052.62 USD |
+| All plans | IXACT Contact: $561 USD/year *(typical)*<br>Broker Program: | Solo: $11,988 USD/year *(typical)*<br>Ramp: $15,588 USD/year<br>Pro: $18,000 USD/year<br>Select: |
+| Add-ons | IDX Broker Core (listings on the agent website) ($50 USD)<br>IDX setup ($69 USD)<br>Website domain registration ($2 USD)<br>Social Stream (automated social media posts) ($20 USD)<br>Custom texting number (includes 100 credits a month) ($5 USD)<br>Extra texting credits ($15 USD for 500)<br>Extra mass emails ($10 USD for 1,000) | Advertising (minimum ad spend) ($500 USD)<br>Ad management fee ()<br>CINC AI ($200 USD)<br>Dialer (3 lines) ($75 USD)<br>Set-up fee ($1,000 USD) |
 
 ## Free trial
 
@@ -349,7 +349,7 @@ IXACT Contact scores higher overall: 6.7 to 4.3 out of 10. It wins on features, 
 
 ### Which is cheaper, IXACT Contact or CINC?
 
-IXACT Contact: its typical plan costs $561 a year, against $11,988 for CINC (Solo).
+IXACT Contact: its typical plan costs $561 USD/year, against $11,988 USD for CINC (Solo).
 
 ### Which has more features, IXACT Contact or CINC?
 

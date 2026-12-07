@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # IXACT Contact vs Lone Wolf Front Office
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-lone-wolf-front-office)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-lone-wolf-front-office)*
 
 **IXACT Contact** scores 6.7 to 4.3 and wins 5 of the 6 categories; Lone Wolf Front Office wins governance.
 
@@ -39,7 +39,7 @@ For a brokerage, the product makes sense if you are loyal to Lone Wolf’s other
 
 Two red flags stand out. Lone Wolf sells two other CRMs, has retired one it previously acquired, and most of its senior leadership is new as of early 2026. Its data commitments are better than most, but because the brokerage’s websites feed leads into a system whose terms allow Lone Wolf to use that data to present its own and partners’ products, a broker should ask to narrow that license.
 
-At about $4,188 a year, Front Office is poor value as a CRM alone, though a brokerage that also needs its websites rebuilt may view the package differently. It suits a brokerage that wants a single vendor and can negotiate its contract and setup commitments up front; others will find better-supported options at lower cost.
+At about $4,188 USD/year, Front Office is poor value as a CRM alone, though a brokerage that also needs its websites rebuilt may view the package differently. It suits a brokerage that wants a single vendor and can negotiate its contract and setup commitments up front; others will find better-supported options at lower cost.
 
 [Read the full Lone Wolf Front Office report](../reports/lone-wolf-front-office.md)
 
@@ -59,10 +59,10 @@ At about $4,188 a year, Front Office is poor value as a CRM alone, though a brok
 
 |  | IXACT Contact | Lone Wolf Front Office |
 | --- | --- | --- |
-| Typical plan | **IXACT Contact $561/yr** ✓ | Website + CRM $4,188/yr |
-| Cost per feature point | **$79.95** ✓ | $823.76 |
-| All plans | IXACT Contact: $561/yr *(typical)*<br>Broker Program: | Website + CRM: $4,188/yr *(typical)*<br>Website + CRM + Leads + Text Concierge: $10,188/yr |
-| Add-ons | IDX Broker Core (listings on the agent website) ($50)<br>IDX setup ($69)<br>Website domain registration ($2)<br>Social Stream (automated social media posts) ($20)<br>Custom texting number (includes 100 credits a month) ($5)<br>Extra texting credits ($15 for 500)<br>Extra mass emails ($10 for 1,000) | None listed |
+| Typical plan | **IXACT Contact $561 USD/year** ✓ | Website + CRM $4,188 USD/year |
+| Cost per feature point | **$79.95 USD** ✓ | $823.76 USD |
+| All plans | IXACT Contact: $561 USD/year *(typical)*<br>Broker Program: | Website + CRM: $4,188 USD/year *(typical)*<br>Website + CRM + Leads + Text Concierge: $10,188 USD/year |
+| Add-ons | IDX Broker Core (listings on the agent website) ($50 USD)<br>IDX setup ($69 USD)<br>Website domain registration ($2 USD)<br>Social Stream (automated social media posts) ($20 USD)<br>Custom texting number (includes 100 credits a month) ($5 USD)<br>Extra texting credits ($15 USD for 500)<br>Extra mass emails ($10 USD for 1,000) | None listed |
 
 ## Free trial
 
@@ -337,7 +337,7 @@ IXACT Contact scores higher overall: 6.7 to 4.3 out of 10. It wins on features, 
 
 ### Which is cheaper, IXACT Contact or Lone Wolf Front Office?
 
-IXACT Contact: its typical plan costs $561 a year, against $4,188 for Lone Wolf Front Office (Website + CRM).
+IXACT Contact: its typical plan costs $561 USD/year, against $4,188 USD for Lone Wolf Front Office (Website + CRM).
 
 ### Which has more features, IXACT Contact or Lone Wolf Front Office?
 

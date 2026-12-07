@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # BoldTrail Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/boldtrail)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/boldtrail)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | Inside Real Estate (InsideRE, LLC) |
 | Location | Murray, Utah, United States |
 | Website | [boldtrail.com](https://boldtrail.com) |
-| Price | $5,988 per year (Base, one seat) |
+| Price | $5,988 USD/year (Base, one seat) |
 | Final Score | **4.5/10** (#22 of 26 CRMs) |
 | Best For | Franchise; Real estate office |
 | Type | Built for real estate |
@@ -64,7 +64,7 @@ BoldTrail's main appeal is consolidation at scale. A brokerage gives its agents 
 
 - A pattern of slow, unresponsive support, with each pattern supported by reviewers on several independent sites *(Reviews)*
 - No free trial *(Terms of Service)*
-- Poor value: about $896 a year per feature point *(Value)*
+- Poor value: about $896 USD/year per feature point *(Value)*
 - Reviewers repeatedly say salespeople overpromised and underdelivered *(Reviews)*
 - Persistent billing and cancellation problems *(Reviews)*
 - Reported bugs go unfixed *(Reviews)*
@@ -75,7 +75,7 @@ BoldTrail's main appeal is consolidation at scale. A brokerage gives its agents 
 | --- | ---: | --- |
 | [Features](#features) | 6.7/10 | Strong at capturing, routing and following up new leads and at broker oversight, but tools for managing a closing, tracking money and sending printed mail are missing or sold separately. |
 | [Reviews](#reviews) | 1/10 | Unprompted reviews describe slow support, contracts that are hard to leave and an unreliable mobile app, and two-thirds of the ratings studied are one or two stars. |
-| [Value](#value) | 2.2/10 | A single seat costs $5,988 a year, so each feature point costs about $896, a high price for what is delivered. |
+| [Value](#value) | 2.2/10 | A single seat costs $5,988 USD/year, so each feature point costs about $896 USD, a high price for what is delivered. |
 | [Terms of Service](#terms-of-service) | 1.5/10 | No free trial, no published price, and an initial term of a year or more that renews for 12 months with no early exit. |
 | [Support](#support) | 8.5/10 | Phone, email and chat support, free imports and paid coaching are offered, but reviewers say phone support and onboarding fall short. |
 | [Governance](#governance) | 7.3/10 | Service-provider privacy terms protect client data, offset by an F BBB rating, a recent ownership change and a second CRM sold alongside. |
@@ -93,7 +93,7 @@ Category scores: Features 6.7 · Reviews 1 · Value 2.2 · Terms of Service 1.5 
 > - Governance: 7.3
 > - Total: 27.2
 >
-> 27.2 ÷ 6 = 4.53, rounded to **4.5**.
+> 27.2 ÷ 6 = 4.53, rounded to **4.5**
 
 ## Fit
 
@@ -379,25 +379,25 @@ Two newer additions come with caveats. A connector that lets ChatGPT and Claude 
 > - Niche group: 7 (up to 7)
 > - Total: 79.5 of 119 points
 >
-> 79.5 ÷ 119 × 10 = **6.7**.
+> 79.5 ÷ 119 × 10 = **6.7**
 
 ## Price
 
-Inside Real Estate does not publish BoldTrail's prices; its own [pricing article](https://boldtrail.com/blog/blog-boldtrail-pricing/) states that prices are set by its sales team. Its [usage-limits page](https://insiderealestate.com/communication-limits/) lists three packages for accounts with up to 249 users, Base, Plus, and Pro. Independent reviews put the entry price for a solo agent at about $499 a month, or $5,988 a year.
+Inside Real Estate does not publish BoldTrail's prices; its own [pricing article](https://boldtrail.com/blog/blog-boldtrail-pricing/) states that prices are set by its sales team. Its [usage-limits page](https://insiderealestate.com/communication-limits/) lists three packages for accounts with up to 249 users, Base, Plus, and Pro. Independent reviews put the entry price for a solo agent at about $499 USD/month, or $5,988 USD/year.
 
 That entry price buys very little room. The same usage limits page caps each seat at 1,000 contact records on Base, 1,500 on Plus, and 2,000 on Pro, and an account's capacity grows only as it buys more seats. A thousand records is small for an agent with even a few years of past clients and leads, so a single Base seat is impractical for an individual agent, an agent with an assistant, or a small team. The package becomes workable only where an office or franchise pools many seats. Because Inside Real Estate publishes no other price a buyer could compare, this review still uses the single-seat Base price as its benchmark, while treating that configuration as unsuitable for anyone buying alone.
 
-**Typical price: $5,988 per year** (Base, one of 3 plans) · $499 a month
+**Typical price: $5,988 USD/year** (Base, one of 3 plans) · $499 USD/month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| Base *(typical plan)* | $499 | **$5,988** | IDX website, Smart CRM, marketing automation, analytics, transaction integrations, mobile apps; one of Listing Machine/DesignCenter or Present; 1,000 contacts per seat |
+| Base *(typical plan)* | $499 USD | **$5,988 USD** | IDX website, Smart CRM, marketing automation, analytics, transaction integrations, mobile apps; one of Listing Machine/DesignCenter or Present; 1,000 contacts per seat |
 | Plus | — | **Custom quote** | Adds AI search alerts and insights and the Concierge AI lead assistant; 1,500 contacts per seat |
 | Pro | — | **Custom quote** | Adds both Listing Machine/DesignCenter and Present, a Smart Number for every user and PRO Desk support; 2,000 contacts per seat |
 
 | Add-on | Monthly | One-time |
 | --- | --- | --- |
-| Implementation (setup) fee | — | $500 |
+| Implementation (setup) fee | — | $500 USD |
 | 1-on-1 Breakthrough coaching session | — | — |
 | Streams (AI mobile app and assistant) | — | — |
 | BoldTrail BackOffice | — | — |
@@ -405,11 +405,11 @@ That entry price buys very little room. The same usage limits page caps each sea
 | Leads360 managed lead generation | — | — |
 | PropertyBoost listing ads | — | — |
 
-The typical first-year cost is about **$6,488**: the Base package at $5,988 plus a one-time implementation fee, which independent sources report at $500 to $2,000. Phone support and contact imports carry no extra charge. Reviewers repeatedly describe the base subscription as only a starting point: private coaching, BoldTrail BackOffice, BoldTrail Recruit, listing ads, and the paid lead programs are all sold separately in the Marketplace at prices Inside Real Estate does not publish. Several reviewers say the add-ons they were told they needed cost as much as the package itself or more, with lead programs reported at $427 to $1,500 a month. The only public figure for BackOffice is a range of $5 to $60 per user per month ([RobinFlow](https://www.robinflow.com/blog/boldtrail-backoffice-pricing-5-or-60-a-seat)), and use beyond each package's monthly text, email, and calling allowances can also be billed.
+The typical first-year cost is about **$6,488 USD**: the Base package at $5,988 USD plus a one-time implementation fee, which independent sources report at $500 to $2,000 USD. Phone support and contact imports carry no extra charge. Reviewers repeatedly describe the base subscription as only a starting point: private coaching, BoldTrail BackOffice, BoldTrail Recruit, listing ads, and the paid lead programs are all sold separately in the Marketplace at prices Inside Real Estate does not publish. Several reviewers say the add-ons they were told they needed cost as much as the package itself or more, with lead programs reported at $427 to $1,500 USD/month. The only public figure for BackOffice is a range of $5 to $60 USD per user per month ([RobinFlow](https://www.robinflow.com/blog/boldtrail-backoffice-pricing-5-or-60-a-seat)), and use beyond each package's monthly text, email, and calling allowances can also be billed.
 
-These figures are for a single seat. BoldTrail is priced per seat, but no price for adding a user has been published by Inside Real Estate or any source we found, so the cost of giving an assistant a login, which includes another 1,000 contacts of room, is known only from a quote. There is no published team price either, and third-party estimates for a team of about ten conflict widely: $400 to $600 a month ([RobinFlow](https://www.robinflow.com/blog/boldtrail-overpriced-499-month-unless-8-agents)), $499 to $999 a month for teams of five to ten ([Jamil Academy](https://www.jamilacademy.com/blog/real-estate-crm-and-platform-pricing-what-12-systems-cost)), and $1,200 to $1,500 or more a month plus setup ([Sifta](https://joinsifta.com/boldtrail-pricing)).
+These figures are for a single seat. BoldTrail is priced per seat, but no price for adding a user has been published by Inside Real Estate or any source we found, so the cost of giving an assistant a login, which includes another 1,000 contacts of room, is known only from a quote. There is no published team price either, and third-party estimates for a team of about ten conflict widely: $400 to $600 USD/month ([RobinFlow](https://www.robinflow.com/blog/boldtrail-overpriced-499-month-unless-8-agents)), $499 to $999 USD/month for teams of five to ten ([Jamil Academy](https://www.jamilacademy.com/blog/real-estate-crm-and-platform-pricing-what-12-systems-cost)), and $1,200 to $1,500 USD or more a month plus setup ([Sifta](https://joinsifta.com/boldtrail-pricing)).
 
-> **How we calculated the price:** Inside Real Estate publishes no prices and does not mark any package as most popular, so Base, the entry package and the one closest to what other real estate CRMs offer, was selected as typical. No package includes 2,500 contacts on a single seat (Base allows 1,000, Plus 1,500, and Pro 2,000 per seat), so no plan meets this review's usual contact minimum; the single-seat Base price is used as the benchmark because it is the only price independent sources consistently report. Independent sources disagree on what a solo agent pays, so we compared them all. A monthly price of $499 is reported by [Placester](https://placester.com/real-estate-marketing-academy/boldtrail-review), [Real Estate Skills](https://www.realestateskills.com/blog/kvcore), RobinFlow, [The Pro Toolkit,](https://theprotoolkit.com/boldtrail-review-2026/) and [US Tech Automations](https://ustechautomations.com/resources/blog/real-estate-long-term-lead-nurturing-comparison-2026); Sifta reports $499 to $750; [Agent CRM Hub](https://agentcrmhub.com/reviews/boldtrail/) says quotes most often land at $495 to $499 within a wider $249 to $999 range; and [Runable](https://runable.com/blogs/best-ai-tools-for-real-estate-agents) reports about $249 per user, with quotes often near $499. Lower estimates of $300 to $499 ([RobinFlow guide](https://www.robinflow.com/guides/real-estate-crm-comparison)) are labeled as estimates, and [Forbes Advisor](https://www.forbes.com/advisor/business/software/best-real-estate-crm/) lists $1,099 to $2,099 a month without saying what that buys. Jamil Academy notes that several of the $499 citations may trace back to a single review, but $499 is the figure most sources tie to a solo agent and the floor of nearly every solo range, so it was used; the annual figure is the monthly price multiplied by 12. The Terms of Service confirm the [implementation fee](https://insiderealestate.com/terms-of-service/), but it is not published, so we used the minimum of the $500 to $2,000 range reported by Placester and [DMR Media](https://www.dmrmedia.org/blog/boldrail-idx-reviews-the-ultimate-guide-for-real-estate-agents-in-2025). Fees are billed monthly, but the order form sets an initial term, and leaving early still obligates the customer to pay for the rest of it.
+> **How we calculated the price:** Inside Real Estate publishes no prices and does not mark any package as most popular, so Base, the entry package and the one closest to what other real estate CRMs offer, was selected as typical. No package includes 2,500 contacts on a single seat (Base allows 1,000, Plus 1,500, and Pro 2,000 per seat), so no plan meets this review's usual contact minimum; the single-seat Base price is used as the benchmark because it is the only price independent sources consistently report. Independent sources disagree on what a solo agent pays, so we compared them all. A monthly price of $499 USD is reported by [Placester](https://placester.com/real-estate-marketing-academy/boldtrail-review), [Real Estate Skills](https://www.realestateskills.com/blog/kvcore), RobinFlow, [The Pro Toolkit,](https://theprotoolkit.com/boldtrail-review-2026/) and [US Tech Automations](https://ustechautomations.com/resources/blog/real-estate-long-term-lead-nurturing-comparison-2026); Sifta reports $499 to $750 USD; [Agent CRM Hub](https://agentcrmhub.com/reviews/boldtrail/) says quotes most often land at $495 to $499 USD within a wider $249 to $999 USD range; and [Runable](https://runable.com/blogs/best-ai-tools-for-real-estate-agents) reports about $249 USD per user, with quotes often near $499 USD. Lower estimates of $300 to $499 USD ([RobinFlow guide](https://www.robinflow.com/guides/real-estate-crm-comparison)) are labeled as estimates, and [Forbes Advisor](https://www.forbes.com/advisor/business/software/best-real-estate-crm/) lists $1,099 to $2,099 USD/month without saying what that buys. Jamil Academy notes that several of the $499 USD citations may trace back to a single review, but $499 USD is the figure most sources tie to a solo agent and the floor of nearly every solo range, so it was used; the annual figure is the monthly price multiplied by 12. The Terms of Service confirm the [implementation fee](https://insiderealestate.com/terms-of-service/), but it is not published, so we used the minimum of the $500 to $2,000 USD range reported by Placester and [DMR Media](https://www.dmrmedia.org/blog/boldrail-idx-reviews-the-ultimate-guide-for-real-estate-agents-in-2025). Fees are billed monthly, but the order form sets an initial term, and leaving early still obligates the customer to pay for the rest of it.
 
 ## Reviews
 
@@ -450,7 +450,7 @@ Ratings have declined as the reviewer mix has shifted. Across their full histori
 > - −1: 66% of the reviews in the ratings table are one or two stars
 > - −2: A pattern of slow, unresponsive support, with each pattern supported by reviewers on several independent sites
 >
-> 7 − 6 = **1**.
+> 7 − 6 = **1**
 
 ### Positive
 
@@ -470,16 +470,16 @@ The mobile app is the third problem area. The current BoldTrail app averages und
 
 **Score: 2.2/10**
 
-BoldTrail's typical plan, Base, costs $5,988 per year for one seat, and its normalized feature score is 6.7, so each feature point costs about $896. The feature set is solid, but the single-seat price sits near the top of the real estate CRM market, and many of the tools an agent might expect at that price cost extra. Brokerages and franchises buying hundreds of seats can negotiate much lower prices per agent and pool far more capacity, so the poor value applies mainly to individual buyers.
+BoldTrail's typical plan, Base, costs $5,988 USD/year for one seat, and its normalized feature score is 6.7, so each feature point costs about $896 USD. The feature set is solid, but the single-seat price sits near the top of the real estate CRM market, and many of the tools an agent might expect at that price cost extra. Brokerages and franchises buying hundreds of seats can negotiate much lower prices per agent and pool far more capacity, so the poor value applies mainly to individual buyers.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $5,988 a year
+> - Typical plan: $5,988 USD/year
 > - Feature score: 6.681
-> - Cost per point: $5,988 ÷ 6.681 = $896.32
+> - Cost per point: $5,988 USD ÷ 6.681 = $896.32 USD
 > - Value formula: 17 − 5 × log₁₀(896.32) = 2.24
 >
-> 2.24 rounds to **2.2**.
+> 2.24 rounds to **2.2**
 
 Value 2.2 against reviews 1: poor value and poor reviews.
 
@@ -505,7 +505,7 @@ The agreement favors Inside Real Estate. The customer is committed for the entir
 > - −1: Renewals running for 12 months
 > - −0.5: A recent change that made the product less usable (reviewers report features lost when the kvCORE app was replaced)
 >
-> 7 − 5.5 = **1.5**.
+> 7 − 5.5 = **1.5**
 
 ## Support
 
@@ -527,7 +527,7 @@ The reviews tell a very different story from these written policies, which is wh
 > - −0.5: The support phone number is not listed on the contact or home page
 > - *Phone support and paid onboarding are both offered, but reviews contradict their availability, so neither adds points.*
 >
-> 7 + 2 − 0.5 = **8.5**.
+> 7 + 2 − 0.5 = **8.5**
 
 ## Governance
 
@@ -556,7 +556,7 @@ BoldTrail is not standing still. Recent releases include HomeSearch AI in 2025, 
 > - −1: Selling a competing CRM (BoomTown)
 > - −1: A BBB grade of F
 >
-> 7 + 1.5 − 3 = **5.5**.
+> 7 + 1.5 − 3 = **5.5**
 
 ### Privacy Policy
 
@@ -580,7 +580,7 @@ That deletion statement appears in a privacy policy that says it does not apply 
 > - +0.5: It states that client data is kept confidential and not sold or shared
 > - +0.5: Users can request deletion of their data, a commitment stated only loosely
 >
-> 7 + 2 = **9**.
+> 7 + 2 = **9**
 
 ## Conclusion
 
@@ -619,12 +619,19 @@ For an individual agent, an agent with an assistant, or a small team, BoldTrail 
 - [BoldTrail vs RealtyJuggler](../comparisons/boldtrail-vs-realtyjuggler.md)
 - [BoldTrail vs Wise Agent](../comparisons/boldtrail-vs-wise-agent.md)
 - [BoldTrail vs IXACT Contact](../comparisons/boldtrail-vs-ixact-contact.md)
+- [BoldTrail vs Follow Up Boss](../comparisons/boldtrail-vs-follow-up-boss.md)
+- [BoldTrail vs Brivity](../comparisons/boldtrail-vs-brivity.md)
+- [BoldTrail vs Real Geeks](../comparisons/boldtrail-vs-real-geeks.md)
+- [BoldTrail vs Lofty](../comparisons/boldtrail-vs-lofty.md)
+- [BoldTrail vs Lone Wolf Relationships](../comparisons/boldtrail-vs-lone-wolf-relationships.md)
+- [BoldTrail vs Top Producer](../comparisons/boldtrail-vs-top-producer.md)
+- [BoldTrail vs CINC](../comparisons/boldtrail-vs-cinc.md)
 
 ## Frequently asked questions
 
 ### How much does BoldTrail cost?
 
-BoldTrail's typical plan, Base, costs $5,988 a year, more than the median of $1,044 a year across the 26 CRMs we scored. Add-ons such as Implementation (setup) fee, 1-on-1 Breakthrough coaching session and Streams (AI mobile app and assistant) cost extra.
+BoldTrail's typical plan, Base, costs $5,988 USD/year, more than the median of $1,044 USD/year across the 26 CRMs we scored. Add-ons such as Implementation (setup) fee, 1-on-1 Breakthrough coaching session and Streams (AI mobile app and assistant) cost extra.
 
 ### Does BoldTrail have a free trial?
 
@@ -675,6 +682,6 @@ The alternatives our report compares it with: [RealtyJuggler](../reports/realtyj
 - BBB: [Profile](https://www.bbb.org/us/ut/murray/profile/marketing-software/inside-real-estate-1126-22233272) · [Reviews](https://www.bbb.org/us/ut/murray/profile/marketing-software/inside-real-estate-1126-22233272/customer-reviews) · [Complaints](https://www.bbb.org/us/ut/murray/profile/marketing-software/inside-real-estate-1126-22233272/complaints)
 - Company and news: [LinkedIn](https://www.linkedin.com/company/inside-real-estate_2) · [Glassdoor](https://www.glassdoor.com/Reviews/Inside-Real-Estate-Reviews-E853387.htm) · [Facebook](https://www.facebook.com/InsideREtech/) · [YouTube](https://www.youtube.com/c/InsideRealEstate) · [Crunchbase](https://www.crunchbase.com/organization/inside-real-estate) · [PitchBook](https://pitchbook.com/profiles/company/61125-40) · [who.is](https://who.is/whois/insiderealestate.com) · [YesPress](https://yespress.io/inside-real-estate) · [Inside Real Estate press releases](https://insiderealestate.com/press/) · [RISMedia: Lovell Minnick investment](https://www.rismedia.com/2019/08/21/inside-real-estate-announces-new-financial-partner-doubles-down-on-long-term-vision/) · [Global Fintech Series: Genstar investment](https://globalfintechseries.com/finance/inside-real-estate-secures-additional-financial-partner-to-accelerate-growth/) · [RISMedia: new executives](https://www.rismedia.com/2024/11/13/inside-real-estate-appoints-new-chief-product-officer-and-chief-revenue-officer/) · [RISMedia: BoldTrail MCP](https://www.rismedia.com/2026/10/13/inside-real-estate-launches-boldtrail-mcp-connecting-boldtrail-to-llms-ai-assistants/) · [HousingWire: Joe Skousen](https://www.housingwire.com/winner-profile/2026-vanguard-joe-skousen/) · [Inman: Keller Williams lawsuit](https://www.inman.com/2025/01/21/kw-sues-insidere-for-trademark-infringement-over-boldtrail/) · [CourtListener docket](https://www.courtlistener.com/docket/69548836/keller-williams-realty-inc-v-insidere-llc/)
 - Reddit: [r/RealEstateTechnology: BoldTrail vs Lofty vs Cloze](https://www.reddit.com/r/RealEstateTechnology/comments/1mcige6/boldtrail_vs_lofty_vs_cloze/) · [r/RealEstateTechnology: Leads 360](https://www.reddit.com/r/RealEstateTechnology/comments/1nul279/leads_360_program_through_boldtrail_formerly/) · [r/realtors: RE/MAX BoldTrail](https://www.reddit.com/r/realtors/comments/1n6mh04/remax_bold_trails/) · [r/AskReddit: BoldTrail program](https://www.reddit.com/r/AskReddit/comments/1ng7oti/what_do_you_think_of_the_boldtrail_program_for/)
-- Reviews and pricing articles: [Placester](https://placester.com/real-estate-marketing-academy/boldtrail-review) · [Real Estate Skills](https://www.realestateskills.com/blog/kvcore) · [DMR Media](https://www.dmrmedia.org/blog/boldrail-idx-reviews-the-ultimate-guide-for-real-estate-agents-in-2025) · [Sifta](https://joinsifta.com/boldtrail-pricing) · [RobinFlow: $499 a month](https://www.robinflow.com/blog/boldtrail-overpriced-499-month-unless-8-agents) · [RobinFlow: BackOffice pricing](https://www.robinflow.com/blog/boldtrail-backoffice-pricing-5-or-60-a-seat) · [RobinFlow: CRM comparison guide](https://www.robinflow.com/guides/real-estate-crm-comparison) · [The Pro Toolkit](https://theprotoolkit.com/boldtrail-review-2026/) · [Agent CRM Hub: BoldTrail review](https://agentcrmhub.com/reviews/boldtrail/) · [Jamil Academy](https://www.jamilacademy.com/blog/real-estate-crm-and-platform-pricing-what-12-systems-cost) · [US Tech Automations](https://ustechautomations.com/resources/blog/real-estate-long-term-lead-nurturing-comparison-2026) · [Runable](https://runable.com/blogs/best-ai-tools-for-real-estate-agents) · [Forbes Advisor](https://www.forbes.com/advisor/business/software/best-real-estate-crm/)
+- Reviews and pricing articles: [Placester](https://placester.com/real-estate-marketing-academy/boldtrail-review) · [Real Estate Skills](https://www.realestateskills.com/blog/kvcore) · [DMR Media](https://www.dmrmedia.org/blog/boldrail-idx-reviews-the-ultimate-guide-for-real-estate-agents-in-2025) · [Sifta](https://joinsifta.com/boldtrail-pricing) · [RobinFlow: $499 USD/month](https://www.robinflow.com/blog/boldtrail-overpriced-499-month-unless-8-agents) · [RobinFlow: BackOffice pricing](https://www.robinflow.com/blog/boldtrail-backoffice-pricing-5-or-60-a-seat) · [RobinFlow: CRM comparison guide](https://www.robinflow.com/guides/real-estate-crm-comparison) · [The Pro Toolkit](https://theprotoolkit.com/boldtrail-review-2026/) · [Agent CRM Hub: BoldTrail review](https://agentcrmhub.com/reviews/boldtrail/) · [Jamil Academy](https://www.jamilacademy.com/blog/real-estate-crm-and-platform-pricing-what-12-systems-cost) · [US Tech Automations](https://ustechautomations.com/resources/blog/real-estate-long-term-lead-nurturing-comparison-2026) · [Runable](https://runable.com/blogs/best-ai-tools-for-real-estate-agents) · [Forbes Advisor](https://www.forbes.com/advisor/business/software/best-real-estate-crm/)
 - Searched, nothing found: Yelp · Gartner Peer Insights · [PissedConsumer](https://www.pissedconsumer.com/) (company page with no reviews) · AlternativeTo · FitSmallBusiness · [Zapier blog: real estate CRMs](https://zapier.com/blog/crm-for-real-estate/) (BoldTrail not included)
 - Not cited: [Real Estate Bees](https://realestatebees.com/software/kvcore/) · [TheClose](https://theclose.com/kvcore-review/) · [TechRadar](https://www.techradar.com/best/the-best-crm-for-real-estate) · [Agent CRM Hub: Lofty vs BoldTrail](https://agentcrmhub.com/compare/lofty-vs-boldtrail/) · [Agent CRM Hub: BoldTrail vs BoomTown](https://agentcrmhub.com/compare/boldtrail-vs-boomtown/) · [Adamation AI](https://adamationai.com/blog/boldtrail-reviews-small-brokerage-2026) · [OpenHouse](https://openhousekiosk.com/compare/boldtrail-open-house-review/) · [Sifta: Follow Up Boss vs BoldTrail](https://joinsifta.com/follow-up-boss-vs-boldtrail) · [SaaS CRM Review](https://saascrmreview.com/best-crm-for-real-estate/) · [Emergent](https://emergent.sh/learn/best-crm-for-real-estate-agents) · [Zapier: kvCORE app](https://zapier.com/apps/kvcore/integrations) · [RealtyJuggler comparison](https://www.realtyjuggler.com/kvCORE)

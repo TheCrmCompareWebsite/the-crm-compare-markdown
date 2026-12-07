@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # Wise Agent vs Apptivo
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/apptivo-vs-wise-agent)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/apptivo-vs-wise-agent)*
 
 **Wise Agent** scores 8.4 to 7.7 and wins 4 of the 6 categories; Apptivo wins terms of service and governance.
 
@@ -27,7 +27,7 @@ Its strengths are its broad feature set, affordable price, and top-notch, respon
 
 There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
 
-At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+At $499 USD/year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
 
 [Read the full Wise Agent report](../reports/wise-agent.md)
 
@@ -59,10 +59,10 @@ Judged on price, Apptivo is good value, but for most agents, much of that value 
 
 |  | Wise Agent | Apptivo |
 | --- | --- | --- |
-| Typical plan | CRM $499/yr | **Ultimate $480/yr** ✓ |
-| Cost per feature point | **$62.18** ✓ | $89.95 |
-| All plans | CRM: $499/yr *(typical)*<br>CRM + WiseSocial: $699/yr<br>Enterprise: | Lite: $180/yr<br>Premium: $300/yr<br>Ultimate: $480/yr *(typical)*<br>Enterprise: |
-| Add-ons | Additional team members (batch of 5) ($20)<br>Additional login with permissions ($20 per login)<br>Lead Enhancement (unlimited credits) ($5)<br>WiseText SMS (1,000 credits) ($11)<br>Additional landing page ($5 per page)<br>WiseSocial account ($20)<br>AI Bot texting assistant ($1.50 per conversation)<br>Built-in Power Dialer by WAVV () | Quick Start Setup (60-minute session) ($125 per session)<br>Remote training or configuration ($125 per hour)<br>On-site training and configuration ($850 per day)<br>Professional implementation ()<br>Data migration () |
+| Typical plan | CRM $499 USD/year | **Ultimate $480 USD/year** ✓ |
+| Cost per feature point | **$62.18 USD** ✓ | $89.95 USD |
+| All plans | CRM: $499 USD/year *(typical)*<br>CRM + WiseSocial: $699 USD/year<br>Enterprise: | Lite: $180 USD/year<br>Premium: $300 USD/year<br>Ultimate: $480 USD/year *(typical)*<br>Enterprise: |
+| Add-ons | Additional team members (batch of 5) ($20 USD)<br>Additional login with permissions ($20 USD per login)<br>Lead Enhancement (unlimited credits) ($5 USD)<br>WiseText SMS (1,000 credits) ($11 USD)<br>Additional landing page ($5 USD per page)<br>WiseSocial account ($20 USD)<br>AI Bot texting assistant ($1.50 USD per conversation)<br>Built-in Power Dialer by WAVV () | Quick Start Setup (60-minute session) ($125 USD per session)<br>Remote training or configuration ($125 USD per hour)<br>On-site training and configuration ($850 USD per day)<br>Professional implementation ()<br>Data migration () |
 
 ## Free trial
 
@@ -340,7 +340,7 @@ Wise Agent scores higher overall: 8.4 to 7.7 out of 10. It wins on features, rev
 
 ### Which is cheaper, Wise Agent or Apptivo?
 
-Apptivo: its typical plan (Ultimate) costs $480 a year, against $499 for Wise Agent (CRM).
+Apptivo: its typical plan (Ultimate) costs $480 USD/year, against $499 USD for Wise Agent (CRM).
 
 ### Which has more features, Wise Agent or Apptivo?
 

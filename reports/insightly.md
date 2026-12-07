@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # Insightly Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/insightly)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/insightly)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | Insightly, Inc., an Unbounce company |
 | Location | San Francisco, California, United States |
 | Website | [insightly.com](https://www.insightly.com) |
-| Price | $588 per year (Professional) |
+| Price | $588 USD/year (Professional) |
 | Final Score | **6.4/10** (#8 of 26 CRMs) |
 | Best For | None. A general business CRM that would need extensive setup for real estate work. |
 | Type | General business CRM |
@@ -73,7 +73,7 @@ It promises a single system that a growing company can use to manage prospects, 
 | --- | ---: | --- |
 | [Features](#features) | 4.9/10 | A capable general sales CRM with strong pipelines, reporting and team controls, but none of the texting, listing, transaction or real estate content tools agents rely on. |
 | [Reviews](#reviews) | 2/10 | Users find it easy to learn, but slow or missing support, billing trouble, unfixed bugs and a large share of low ratings dominate the open review sites. |
-| [Value](#value) | 6.6/10 | A mid-range price for a mid-range feature set puts the cost per feature point at about $120. |
+| [Value](#value) | 6.6/10 | A mid-range price for a mid-range feature set puts the cost per feature point at about $120 USD. |
 | [Terms of Service](#terms-of-service) | 9/10 | A free trial with no credit card and month-to-month terms, offset only by a mobile app rebuild that removed features. |
 | [Support](#support) | 9/10 | Phone support comes with every plan, while onboarding, training and help importing data are sold as extras. |
 | [Governance](#governance) | 7/10 | Contract terms that keep customer data private and promise its deletion are weighed down by a 2024 change of ownership and a website that names no one in management. |
@@ -91,7 +91,7 @@ Category scores: Features 4.9 · Reviews 2 · Value 6.6 · Terms of Service 9 ·
 > - Governance: 7
 > - Total: 38.5
 >
-> 38.5 ÷ 6 = 6.42, rounded to **6.4**.
+> 38.5 ÷ 6 = 6.42, rounded to **6.4**
 
 ## Fit
 
@@ -180,7 +180,7 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 | --- | ---: | --- |
 | Schedule one mail-merged email to a single contact | ✓ 1 | Emails from templates with merge fields can be scheduled up to 7 days ahead; on Plus, help articles and the pricing page disagree. ([source](https://documentation.insightly.com/hc/en-us/articles/51917531667092-Sending-saving-emails)) |
 | Schedule a bulk mail-merged email | ✓ 1 | Mass email to up to 50 selected contacts per send, merged individually and schedulable up to 7 days ahead. ([source](https://documentation.insightly.com/hc/en-us/articles/51917531667092-Sending-saving-emails)) |
-| Schedule drip mail-merged emails | ◐ 0.5 | Drip campaigns are Journeys in Insightly Marketing, a separately priced product (from $99/month); the CRM has no drip feature. ([source](https://documentation.insightly.com/hc/en-us/articles/51914440918036-Journeys)) |
+| Schedule drip mail-merged emails | ◐ 0.5 | Drip campaigns are Journeys in Insightly Marketing, a separately priced product (from $99 USD/month); the CRM has no drip feature. ([source](https://documentation.insightly.com/hc/en-us/articles/51914440918036-Journeys)) |
 | Open and Link-Click Tracking | ✓ 1 | Opens and link clicks are tracked on template emails sent from Insightly once an admin enables tracking (paid plans). ([source](https://documentation.insightly.com/hc/en-us/articles/51917531667092-Sending-saving-emails)) |
 | Embed video | ◐ 0.5 | Only the Insightly Marketing email designer (separately priced add-on) offers a Video content element; CRM emails support links only. ([source](https://documentation.insightly.com/hc/en-us/articles/51914458536340-Unsubscribe-Page)) |
 | Track spam complaints using feedback loop | ✕ 0 |  |
@@ -329,7 +329,7 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 | Spanish Versions | ✕ 0 | No Spanish content library; only the CRM interface is available in Spanish. ([source](https://documentation.insightly.com/hc/en-us/articles/51914823162260-Languages-Service-CRM)) |
 | eCards | ✕ 0 | No eCards found. ([source](https://documentation.insightly.com/hc/en-us/articles/51914440774804-Emails)) |
 | Flyers | ✕ 0 | No flyer templates or builder found. ([source](https://documentation.insightly.com/hc/en-us/articles/51914440774804-Emails)) |
-| Newsletter | ◐ 0.5 | Newsletters are possible with pre-built email templates in Insightly Marketing, a separate paid product (from $99 per month). ([source](https://documentation.insightly.com/hc/en-us/articles/51914424773268-What-is-Insightly-Marketing)) |
+| Newsletter | ◐ 0.5 | Newsletters are possible with pre-built email templates in Insightly Marketing, a separate paid product (from $99 USD/month). ([source](https://documentation.insightly.com/hc/en-us/articles/51914424773268-What-is-Insightly-Marketing)) |
 | Shared Library | ◐ 0.5 | Email templates and activity sets (task plans) are shared with every user on the account, but there are no shared letters, flyers or eCards. ([source](https://documentation.insightly.com/hc/en-us/articles/51917512497812-Email-Templates-CRM)) |
 
 ### Calculator (0 of 5 points)
@@ -351,7 +351,7 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 | Public API and outbound event webhooks | ◐ 0.5 | Documented REST API on all plans; workflow webhooks on Professional and above. ([source](https://api.na1.insightly.com/v3.1/swagger/docs/v3.1)) |
 | Unlimited Contacts | ◐ 0.5 | Professional allows 250,000 records: more than 20,000 but not unlimited. ([source](https://www.insightly.com/pricing/)) |
 
-Email marketing is a separate product. Drip campaigns, newsletters, bounce and opt-out handling, and deliverability reporting all belong to Insightly Marketing, sold separately for $99 a month. This is why several email rows receive only half credit. The CRM itself can send individual and bulk emails from templates, but not timed sequences.
+Email marketing is a separate product. Drip campaigns, newsletters, bounce and opt-out handling, and deliverability reporting all belong to Insightly Marketing, sold separately for $99 USD/month. This is why several email rows receive only half credit. The CRM itself can send individual and bulk emails from templates, but not timed sequences.
 
 Many real estate needs can be met with Insightly's customization tools, as described in the help center. A business can add custom objects for listings and offers, date fields for contract deadlines, and workflows or activity sets for follow-up. Deals already include close dates, linked parties with roles, and file storage, which is why transaction management and key dates earn partial credit. The same applies to bringing in leads from a particular source: every spreadsheet import must be mapped to Insightly's fields manually, and a reusable importer can be built only as a recipe in AppConnect, Insightly's separately sold integration builder. Anything an agent has to build this way earns no credit here, and Insightly provides no real estate templates to start from.
 
@@ -366,30 +366,30 @@ Insightly is rapidly adding AI and developer tools. The Copilot assistant answer
 > - Niche group: 2.5 (up to 7)
 > - Total: 58.5 of 119 points
 >
-> 58.5 ÷ 119 × 10 = **4.9**.
+> 58.5 ÷ 119 × 10 = **4.9**
 
 ## Price
 
-Insightly offers three CRM plans, all priced per user per month and quoted for annual billing. The Professional plan, which Insightly labels "Recommended," is the typical plan, at **$588 per year** for one user ($49 per month billed annually). A first year with the onboarding and training packages Insightly sells totals **$5,088**.
+Insightly offers three CRM plans, all priced per user per month and quoted for annual billing. The Professional plan, which Insightly labels "Recommended," is the typical plan, at **$588 USD/year** for one user ($49 USD/month billed annually). A first year with the onboarding and training packages Insightly sells totals **$5,088 USD**.
 
-**Typical price: $588 per year** (Professional, one of 3 plans) · $59 a month
+**Typical price: $588 USD/year** (Professional, one of 3 plans) · $59 USD/month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| Plus | $35 | **$348** | Contacts, leads, opportunities, projects, email templates, two-way email sync, 100,000 records; no workflow automation, lead routing or custom objects |
-| Professional *(typical plan)* | $59 | **$588** | Adds workflow automation, lead assignment rules and queues, custom objects, advanced permissions, webhooks and the Copilot AI assistant (75 queries per user a month); 250,000 records |
-| Enterprise | $129 | **$1,188** | Adds field history (audit log), validation rules, calculated fields, single sign-on and 100 Copilot queries; 500,000 records; sold through sales |
+| Plus | $35 USD | **$348 USD** | Contacts, leads, opportunities, projects, email templates, two-way email sync, 100,000 records; no workflow automation, lead routing or custom objects |
+| Professional *(typical plan)* | $59 USD | **$588 USD** | Adds workflow automation, lead assignment rules and queues, custom objects, advanced permissions, webhooks and the Copilot AI assistant (75 queries per user a month); 250,000 records |
+| Enterprise | $129 USD | **$1,188 USD** | Adds field history (audit log), validation rules, calculated fields, single sign-on and 100 Copilot queries; 500,000 records; sold through sales |
 
 | Add-on | Monthly | One-time |
 | --- | --- | --- |
-| Guided Onboarding | — | $1,500 |
-| Premier Support & Success Plan (20% of license, $3,000 minimum per year) | $250 | — |
-| Insightly Marketing (Plus) | $99 | — |
+| Guided Onboarding | — | $1,500 USD |
+| Premier Support & Success Plan (20% of license, $3,000 USD minimum per year) | $250 USD | — |
+| Insightly Marketing (Plus) | $99 USD | — |
 | Professional Services (migrations, integrations) | — | — |
 
-The first-year figure combines the Professional subscription ($588) with [Guided Onboarding](https://www.insightly.com/onboarding/) ($1,500 once) and the minimum [Premier Support and Success](https://www.insightly.com/premier-support-and-success/) plan ($3,000 a year), which includes individualized training. Insightly requires Guided Onboarding for anyone who buys Premier. A buyer who skips both pays only the $588 subscription, but this review counts both in the first-year cost and $3,588 a year thereafter if the Premier plan is kept.
+The first-year figure combines the Professional subscription ($588 USD) with [Guided Onboarding](https://www.insightly.com/onboarding/) ($1,500 USD once) and the minimum [Premier Support and Success](https://www.insightly.com/premier-support-and-success/) plan ($3,000 USD/year), which includes individualized training. Insightly requires Guided Onboarding for anyone who buys Premier. A buyer who skips both pays only the $588 USD subscription, but this review counts both in the first-year cost and $3,588 USD/year thereafter if the Premier plan is kept.
 
-This review uses single-user pricing for its calculations and comparisons. Adding an assistant on Professional costs an additional $49 per month with annual billing ($588 per year), and a team of 10 on Professional pays $490 per month, or $5,880 per year. The Premier plan, priced at 20% of license fees, would remain at its $3,000 minimum for a team of that size.
+This review uses single-user pricing for its calculations and comparisons. Adding an assistant on Professional costs an additional $49 USD/month with annual billing ($588 USD/year), and a team of 10 on Professional pays $490 USD/month, or $5,880 USD/year. The Premier plan, priced at 20% of license fees, would remain at its $3,000 USD minimum for a team of that size.
 
 > **How we calculated the price:** Professional is the plan Insightly's [pricing page](https://www.insightly.com/pricing-plans/?plan=crm) marks as "Recommended." Plus costs 41% less but lacks workflow automation, lead routing, claimable lead queues, and permission controls, which together account for more than five of the scored features, so Professional remains the typical plan. Annual prices are the vendor's published per-month prices for annual billing, multiplied by 12. Insightly also offers monthly billing but does not publish those rates on its pricing page; the monthly column uses the prices reported by [CRM.org](https://crm.org/news/insightly-crm-review). Under the [Terms of Service](https://www.insightly.com/terms-of-service/), a customer who cancels mid-term still owes the fees for the rest of the term, and fees are not refunded.
 
@@ -435,7 +435,7 @@ Sentiment on open review sites has darkened since Insightly merged into Unbounce
 > - −1: Bug reports that go unanswered or remain unfixed (16 reports against 2 fixes)
 > - −1: 20% or more of the reviews in the ratings table (69 of 314) are 1-2 stars
 >
-> 7 + 1 − 6 = **2**.
+> 7 + 1 − 6 = **2**
 
 ### Positive
 
@@ -455,16 +455,16 @@ Unfixed bugs are the third theme, and the mobile app divides opinion. Reviewers 
 
 **Score: 6.6/10**
 
-Insightly's typical plan, Professional, costs $588 per year, and its normalized feature score is 4.9, so each feature point costs about $120. Neither number stands out on its own: the price is moderate for a per-user CRM, and the feature set covers about half of what agents look for. Together, they make a fair buy on paper.
+Insightly's typical plan, Professional, costs $588 USD/year, and its normalized feature score is 4.9, so each feature point costs about $120 USD. Neither number stands out on its own: the price is moderate for a per-user CRM, and the feature set covers about half of what agents look for. Together, they make a fair buy on paper.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $588 a year
+> - Typical plan: $588 USD/year
 > - Feature score: 4.916
-> - Cost per point: $588 ÷ 4.916 = $119.61
+> - Cost per point: $588 USD ÷ 4.916 = $119.61 USD
 > - Value formula: 17 − 5 × log₁₀(119.61) = 6.61
 >
-> 6.61 rounds to **6.6**.
+> 6.61 rounds to **6.6**
 
 Value 6.6 against reviews 2: good value, poor reviews.
 
@@ -487,7 +487,7 @@ Recent changes have cost current users some functionality. Insightly's own [arti
 > - +0.5: The shortest plan term is monthly
 > - −0.5: The June 2026 mobile app rebuild removed features customers used
 >
-> 7 + 2.5 − 0.5 = **9**.
+> 7 + 2.5 − 0.5 = **9**
 
 ## Support
 
@@ -507,7 +507,7 @@ The support score sits far above the review score of 2, and the gap is the key t
 > - +1.5: Onboarding, 1-on-1 training, and help importing data, all available for an extra charge (0.5 each)
 > - −0.5: The phone number is not listed on the contact or home page
 >
-> 7 + 2.5 − 0.5 = **9**.
+> 7 + 2.5 − 0.5 = **9**
 
 ## Governance
 
@@ -536,7 +536,7 @@ The website lacks accountability details. The [About page](https://www.insightly
 > - −1: Insightly sells a generic CRM
 > - −1: The website names no one in management
 >
-> 7 + 2 − 4.5 = **4.5**.
+> 7 + 2 − 4.5 = **4.5**
 
 ### Privacy Policy
 
@@ -560,7 +560,7 @@ A help-center [notice about the Unbounce merger](https://documentation.insightly
 > - +1: Insightly handling that data only as a service provider
 > - +1: Committing to deleting the data after an account is canceled
 >
-> 7 + 2.5 = **9.5**.
+> 7 + 2.5 = **9.5**
 
 ## Conclusion
 
@@ -574,16 +574,16 @@ As a purchase, the subscription is reasonable for what it does, but the paid set
 
 ## Alternatives
 
-- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A real estate CRM for new and established individual agents, agents with an assistant, and real estate offices, sold as a single plan at $179 per year. It costs less than a third of Insightly's typical plan and ranks at or near the top in every category, with real estate tools that require no adaptation.
-- **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM priced at $499 per year that suits new agents, solo agents, agents with an assistant, and high-volume teams. It costs less than Insightly and scores far higher on features and reviews, giving agents ready-made real estate tools and better-rated support.
-- **[Close](closecrm.md)** *(our score: 6.9/10)*: A general-purpose sales CRM with a typical plan priced at $1,188 per year. Like Insightly, it was not designed for real estate, but it earns stronger review and contract scores at about twice the price.
-- **[Pipedrive](pipedrive.md)** *(our score: 6.6/10)*: A general-purpose sales pipeline CRM with a typical plan priced at $468 per year. It shares Insightly's lack of a real estate focus but costs less and receives better reviews, making it the cheaper of the two generic options.
-- **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: A real estate CRM priced at $696 per year, best suited for agents with an assistant and for high-volume teams. It brings the real estate focus Insightly lacks, with stronger features and better reviews, though its governance score is far lower.
-- **[Zoho CRM](zoho-crm.md)** *(our score: 6.3/10)*: A general business CRM priced at $276 per year for its standard plan. Like Insightly, it would need adapting for real estate, but it costs less than half as much and scores somewhat higher on features.
-- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A real estate platform for high-volume teams, also suitable for offices and franchises, priced at $3,588 per year for its typical plan. It provides the team-oriented real estate tools Insightly lacks and earns top marks for support, but at roughly six times the price.
-- **[HubSpot](hubspot-sales-hub.md)** *(our score: 5.4/10)*: A general business CRM whose typical Sales Hub Professional plan costs $1,080 per year. Like Insightly, it is not made for real estate, receives weak reviews, and costs nearly twice as much.
-- **[Monday](monday-crm.md)** *(our score: 5.2/10)*: A general sales CRM whose typical Pro plan costs $1,008 per year. It shares Insightly's generic design and weak reviews but costs more and scores lower in support and governance.
-- **[Top Producer](top-producer.md)** *(our score: 4.8/10)*: A real estate CRM priced at $2,148 per year, suited to experienced solo agents, agents with an assistant, and high-volume teams. It offers the real estate focus Insightly lacks, but it scores lower on value and contract terms and costs more than three times as much.
+- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A real estate CRM for new and established individual agents, agents with an assistant, and real estate offices, sold as a single plan at $179 USD/year. It costs less than a third of Insightly's typical plan and ranks at or near the top in every category, with real estate tools that require no adaptation.
+- **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM priced at $499 USD/year that suits new agents, solo agents, agents with an assistant, and high-volume teams. It costs less than Insightly and scores far higher on features and reviews, giving agents ready-made real estate tools and better-rated support.
+- **[Close](closecrm.md)** *(our score: 6.9/10)*: A general-purpose sales CRM with a typical plan priced at $1,188 USD/year. Like Insightly, it was not designed for real estate, but it earns stronger review and contract scores at about twice the price.
+- **[Pipedrive](pipedrive.md)** *(our score: 6.6/10)*: A general-purpose sales pipeline CRM with a typical plan priced at $468 USD/year. It shares Insightly's lack of a real estate focus but costs less and receives better reviews, making it the cheaper of the two generic options.
+- **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: A real estate CRM priced at $696 USD/year, best suited for agents with an assistant and for high-volume teams. It brings the real estate focus Insightly lacks, with stronger features and better reviews, though its governance score is far lower.
+- **[Zoho CRM](zoho-crm.md)** *(our score: 6.3/10)*: A general business CRM priced at $276 USD/year for its standard plan. Like Insightly, it would need adapting for real estate, but it costs less than half as much and scores somewhat higher on features.
+- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A real estate platform for high-volume teams, also suitable for offices and franchises, priced at $3,588 USD/year for its typical plan. It provides the team-oriented real estate tools Insightly lacks and earns top marks for support, but at roughly six times the price.
+- **[HubSpot](hubspot-sales-hub.md)** *(our score: 5.4/10)*: A general business CRM whose typical Sales Hub Professional plan costs $1,080 USD/year. Like Insightly, it is not made for real estate, receives weak reviews, and costs nearly twice as much.
+- **[Monday](monday-crm.md)** *(our score: 5.2/10)*: A general sales CRM whose typical Pro plan costs $1,008 USD/year. It shares Insightly's generic design and weak reviews but costs more and scores lower in support and governance.
+- **[Top Producer](top-producer.md)** *(our score: 4.8/10)*: A real estate CRM priced at $2,148 USD/year, suited to experienced solo agents, agents with an assistant, and high-volume teams. It offers the real estate focus Insightly lacks, but it scores lower on value and contract terms and costs more than three times as much.
 
 ## Timeline
 
@@ -598,12 +598,19 @@ As a purchase, the subscription is reasonable for what it does, but the paid set
 - [Insightly vs RealtyJuggler](../comparisons/insightly-vs-realtyjuggler.md)
 - [Insightly vs Wise Agent](../comparisons/insightly-vs-wise-agent.md)
 - [Insightly vs CloseCRM](../comparisons/closecrm-vs-insightly.md)
+- [Insightly vs Pipedrive](../comparisons/insightly-vs-pipedrive.md)
+- [Insightly vs Follow Up Boss](../comparisons/follow-up-boss-vs-insightly.md)
+- [Insightly vs Zoho CRM](../comparisons/insightly-vs-zoho-crm.md)
+- [Insightly vs Brivity](../comparisons/brivity-vs-insightly.md)
+- [Insightly vs HubSpot Sales Hub](../comparisons/hubspot-sales-hub-vs-insightly.md)
+- [Insightly vs monday CRM](../comparisons/insightly-vs-monday-crm.md)
+- [Insightly vs Top Producer](../comparisons/insightly-vs-top-producer.md)
 
 ## Frequently asked questions
 
 ### How much does Insightly cost?
 
-Insightly's typical plan, Professional, costs $588 a year, less than the median of $1,044 a year across the 26 CRMs we scored. Its plans run from $348 a year (Plus) to $1,188 a year (Enterprise). Add-ons such as Guided Onboarding, Premier Support & Success Plan (20% of license, $3,000 minimum per year) and Insightly Marketing (Plus) cost extra.
+Insightly's typical plan, Professional, costs $588 USD/year, less than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $348 USD/year (Plus) to $1,188 USD/year (Enterprise). Add-ons such as Guided Onboarding, Premier Support & Success Plan (20% of license, $3,000 USD minimum per year) and Insightly Marketing (Plus) cost extra.
 
 ### Does Insightly have a free trial?
 

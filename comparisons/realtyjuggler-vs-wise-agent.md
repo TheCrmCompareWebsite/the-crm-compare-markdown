@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # RealtyJuggler vs Wise Agent
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/realtyjuggler-vs-wise-agent)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/realtyjuggler-vs-wise-agent)*
 
 **RealtyJuggler** scores 9.8 to 8.4 and wins 5 of the 6 categories.
 
@@ -39,7 +39,7 @@ Its strengths are its broad feature set, affordable price, and top-notch, respon
 
 There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
 
-At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+At $499 USD/year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
 
 [Read the full Wise Agent report](../reports/wise-agent.md)
 
@@ -59,10 +59,10 @@ At $499 a year, Wise Agent is one of the best values in real estate software. Fo
 
 |  | RealtyJuggler | Wise Agent |
 | --- | --- | --- |
-| Typical plan | **RealtyJuggler $179/yr** ✓ | CRM $499/yr |
-| Cost per feature point | **$20.58** ✓ | $62.18 |
-| All plans | RealtyJuggler: $179/yr *(typical)* | CRM: $499/yr *(typical)*<br>CRM + WiseSocial: $699/yr<br>Enterprise: |
-| Add-ons | None listed | Additional team members (batch of 5) ($20)<br>Additional login with permissions ($20 per login)<br>Lead Enhancement (unlimited credits) ($5)<br>WiseText SMS (1,000 credits) ($11)<br>Additional landing page ($5 per page)<br>WiseSocial account ($20)<br>AI Bot texting assistant ($1.50 per conversation)<br>Built-in Power Dialer by WAVV () |
+| Typical plan | **RealtyJuggler $179 USD/year** ✓ | CRM $499 USD/year |
+| Cost per feature point | **$20.58 USD** ✓ | $62.18 USD |
+| All plans | RealtyJuggler: $179 USD/year *(typical)* | CRM: $499 USD/year *(typical)*<br>CRM + WiseSocial: $699 USD/year<br>Enterprise: |
+| Add-ons | None listed | Additional team members (batch of 5) ($20 USD)<br>Additional login with permissions ($20 USD per login)<br>Lead Enhancement (unlimited credits) ($5 USD)<br>WiseText SMS (1,000 credits) ($11 USD)<br>Additional landing page ($5 USD per page)<br>WiseSocial account ($20 USD)<br>AI Bot texting assistant ($1.50 USD per conversation)<br>Built-in Power Dialer by WAVV () |
 
 ## Free trial
 
@@ -326,7 +326,7 @@ RealtyJuggler scores higher overall: 9.8 to 8.4 out of 10. It wins on features, 
 
 ### Which is cheaper, RealtyJuggler or Wise Agent?
 
-RealtyJuggler: its typical plan costs $179 a year, against $499 for Wise Agent (CRM).
+RealtyJuggler: its typical plan costs $179 USD/year, against $499 USD for Wise Agent (CRM).
 
 ### Which has more features, RealtyJuggler or Wise Agent?
 

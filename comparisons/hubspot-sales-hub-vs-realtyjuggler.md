@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # RealtyJuggler vs HubSpot Sales Hub
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/hubspot-sales-hub-vs-realtyjuggler)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/hubspot-sales-hub-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 5.4 and wins 6 of the 6 categories.
 
@@ -59,10 +59,10 @@ On value, it sits in the middle: the price is fair for the software, but an agen
 
 |  | RealtyJuggler | HubSpot Sales Hub |
 | --- | --- | --- |
-| Typical plan | **RealtyJuggler $179/yr** ✓ | Sales Hub Professional $1,080/yr |
-| Cost per feature point | **$20.58** ✓ | $182.30 |
-| All plans | RealtyJuggler: $179/yr *(typical)* | Sales Hub Free: $0/yr<br>Sales Hub Starter: $84/yr<br>Sales Hub Professional: $1,080/yr *(typical)*<br>Sales Hub Enterprise: $1,800/yr |
-| Add-ons | None listed | Professional Onboarding (required with Professional) ($1,500)<br>Enterprise Onboarding (required with Enterprise) ($3,500)<br>Additional Sales Seat (Professional) ($100 ($90 billed annually))<br>Core Seat (Professional, without full sales tools) ($50)<br>HubSpot Credits pack (1,000 credits) ($10)<br>Revenue Hub Professional seat (quotes) ($95)<br>Marketing Hub Professional (3 seats; needed for text messaging) ($890 ($800 billed annually)) |
+| Typical plan | **RealtyJuggler $179 USD/year** ✓ | Sales Hub Professional $1,080 USD/year |
+| Cost per feature point | **$20.58 USD** ✓ | $182.30 USD |
+| All plans | RealtyJuggler: $179 USD/year *(typical)* | Sales Hub Free: $0 USD/year<br>Sales Hub Starter: $84 USD/year<br>Sales Hub Professional: $1,080 USD/year *(typical)*<br>Sales Hub Enterprise: $1,800 USD/year |
+| Add-ons | None listed | Professional Onboarding (required with Professional) ($1,500 USD)<br>Enterprise Onboarding (required with Enterprise) ($3,500 USD)<br>Additional Sales Seat (Professional) ($100 USD ($90 USD billed annually))<br>Core Seat (Professional, without full sales tools) ($50 USD)<br>HubSpot Credits pack (1,000 credits) ($10 USD)<br>Revenue Hub Professional seat (quotes) ($95 USD)<br>Marketing Hub Professional (3 seats; needed for text messaging) ($890 USD ($800 USD billed annually)) |
 
 ## Free trial
 
@@ -369,7 +369,7 @@ RealtyJuggler scores higher overall: 9.8 to 5.4 out of 10. It wins on features, 
 
 ### Which is cheaper, RealtyJuggler or HubSpot Sales Hub?
 
-RealtyJuggler: its typical plan costs $179 a year, against $1,080 for HubSpot Sales Hub (Sales Hub Professional).
+RealtyJuggler: its typical plan costs $179 USD/year, against $1,080 USD for HubSpot Sales Hub (Sales Hub Professional).
 
 ### Which has more features, RealtyJuggler or HubSpot Sales Hub?
 

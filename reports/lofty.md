@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # Lofty Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/lofty)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/lofty)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | Lofty Inc. (formerly Chime Technologies), a subsidiary of Moatable, Inc. |
 | Location | Phoenix, Arizona, United States |
 | Website | [lofty.com](https://lofty.com/real-estate/crm) |
-| Price | $3,588 per year (Lofty Agent) |
+| Price | $3,588 USD/year (Lofty Agent) |
 | Final Score | **5.1/10** (#18 of 26 CRMs) |
 | Best For | High-volume team |
 | Type | Built for real estate |
@@ -65,7 +65,7 @@ Lofty's promise is having everything in one place: rather than paying several ve
 - A pattern of slow and unresponsive support (81 reviewers across nine rated sites) *(Reviews)*
 - No free trial *(Terms of Service)*
 - The parent company places part of its customer service operations in the Philippines *(Support)*
-- Poor value: about $419 a year per feature point *(Value)*
+- Poor value: about $419 USD/year per feature point *(Value)*
 - Salespeople overpromising and underdelivering *(Reviews)*
 - Persistent billing and cancellation problems *(Reviews)*
 
@@ -75,7 +75,7 @@ Lofty's promise is having everything in one place: rather than paying several ve
 | --- | ---: | --- |
 | [Features](#features) | 8.6/10 | A very broad feature set, with nearly everything an agent or team needs built into the single-agent plan; the gaps are a few transaction, sync and printing details. |
 | [Reviews](#reviews) | 2/10 | Reviewers like the all-in-one design and many find it easy to use, but nearly half of all ratings are one or two stars, driven by slow support, renewal and cancellation disputes, unfixed app bugs and oversold promises. |
-| [Value](#value) | 3.9/10 | The strong feature set does not offset a typical price of about $3,600 a year, so each feature point costs over $400. |
+| [Value](#value) | 3.9/10 | The strong feature set does not offset a typical price of about $3,600 USD/year, so each feature point costs over $400 USD. |
 | [Terms of Service](#terms-of-service) | 1/10 | The contract is the biggest risk: no free trial, unpublished prices and contract lengths, year-long automatic renewals behind a 90-day notice window, and a right to end an account without cause while the rest of the term stays payable. |
 | [Support](#support) | 7.5/10 | Phone, email and chat on every plan and frequent live training, but part of customer service sits offshore and reviewers say onboarding often stalls. |
 | [Governance](#governance) | 7.8/10 | Lead data stays with the agent under the terms, though a broad content license and an F grade at the BBB pull the score down. |
@@ -93,7 +93,7 @@ Category scores: Features 8.6 · Reviews 2 · Value 3.9 · Terms of Service 1 ·
 > - Governance: 7.8
 > - Total: 30.8
 >
-> 30.8 ÷ 6 = 5.13, rounded to **5.1**.
+> 30.8 ÷ 6 = 5.13, rounded to **5.1**
 
 ## Fit
 
@@ -387,42 +387,42 @@ Three rows are left unscored because the vendor's documentation neither confirms
 > - Niche group: 7 (up to 7)
 > - Total: 102 of 119 points
 >
-> 102 ÷ 119 × 10 = **8.6**.
+> 102 ÷ 119 × 10 = **8.6**
 
 ## Price
 
-Lofty does not publish its prices; every plan on its [pricing page](https://lofty.com/pricing) says "Request Pricing." The figures below, from [AgentAdvice](https://www.agentadvice.com/lofty-review/) and updated in August 2026, list the single-agent Lofty Agent plan at $299 per month, or $3,588 per year, with two users included.
+Lofty does not publish its prices; every plan on its [pricing page](https://lofty.com/pricing) says "Request Pricing." The figures below, from [AgentAdvice](https://www.agentadvice.com/lofty-review/) and updated in August 2026, list the single-agent Lofty Agent plan at $299 USD/month, or $3,588 USD/year, with two users included.
 
-**Typical price: $3,588 per year** (Lofty Agent, one of 5 plans) · $299 a month
+**Typical price: $3,588 USD/year** (Lofty Agent, one of 5 plans) · $299 USD/month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| Lofty Agent *(typical plan)* | $299 | **$3,588** | 2 users included; website, CRM, automation and AI tools |
-| Lofty Team | $649 | **$7,788** | 5 users included; adds 1:1 onboarding and training |
-| Lofty Broker 15 | $999 | **$11,988** | 15 users included |
-| Lofty Broker 50 | $1,299 | **$15,588** | 50 users included |
-| Lofty Enterprise | $2,299 | **$27,588** | 100 users included; single sign-on, white label, custom org structure |
+| Lofty Agent *(typical plan)* | $299 USD | **$3,588 USD** | 2 users included; website, CRM, automation and AI tools |
+| Lofty Team | $649 USD | **$7,788 USD** | 5 users included; adds 1:1 onboarding and training |
+| Lofty Broker 15 | $999 USD | **$11,988 USD** | 15 users included |
+| Lofty Broker 50 | $1,299 USD | **$15,588 USD** | 50 users included |
+| Lofty Enterprise | $2,299 USD | **$27,588 USD** | 100 users included; single sign-on, white label, custom org structure |
 
 | Add-on | Monthly | One-time |
 | --- | --- | --- |
-| Account activation (setup) fee | — | $500 |
-| Additional user (beyond the 2 included) | $99 | — |
-| Growth call package (500 minutes) | $15 | — |
-| Elite call package (unlimited minutes, power dialer) | $79 | — |
-| Growth text package (5,000 texts) | $49 | — |
-| Elite text package (10,000 texts) | $89 | — |
-| AI Sales Agent (200 leads) | $60 | — |
-| Lofty Present listing presentations | $19.99 | — |
-| Branding Bundle Growth (per user) | $99 | — |
-| Branding Bundle Elite (per user) | $149 | — |
-| Additional lead pond | $50 | — |
-| Office or team add-on (each) | $299 | — |
+| Account activation (setup) fee | — | $500 USD |
+| Additional user (beyond the 2 included) | $99 USD | — |
+| Growth call package (500 minutes) | $15 USD | — |
+| Elite call package (unlimited minutes, power dialer) | $79 USD | — |
+| Growth text package (5,000 texts) | $49 USD | — |
+| Elite text package (10,000 texts) | $89 USD | — |
+| AI Sales Agent (200 leads) | $60 USD | — |
+| Lofty Present listing presentations | $19.99 USD | — |
+| Branding Bundle Growth (per user) | $99 USD | — |
+| Branding Bundle Elite (per user) | $149 USD | — |
+| Additional lead pond | $50 USD | — |
+| Office or team add-on (each) | $299 USD | — |
 
-The typical first-year cost is $4,088: $3,588 for a year of Lofty Agent plus the $500 account activation fee, which Lofty's terms state covers setup, onboarding, training, and support. Phone support and onboarding are not separately charged.
+The typical first-year cost is $4,088 USD: $3,588 USD for a year of Lofty Agent plus the $500 USD account activation fee, which Lofty's terms state covers setup, onboarding, training, and support. Phone support and onboarding are not separately charged.
 
-This review uses single-user pricing for its comparisons. An agent who hires an assistant pays nothing extra because Lofty Agent includes two users; a third user adds $99 a month. A team of 10 on the Lofty Team plan would pay $1,144 a month, or $13,728 a year (the five included users plus five more at $99 each). The Broker 15 plan covers up to 15 users for $999 a month, or $11,988 a year.
+This review uses single-user pricing for its comparisons. An agent who hires an assistant pays nothing extra because Lofty Agent includes two users; a third user adds $99 USD/month. A team of 10 on the Lofty Team plan would pay $1,144 USD/month, or $13,728 USD/year (the five included users plus five more at $99 USD each). The Broker 15 plan covers up to 15 users for $999 USD/month, or $11,988 USD/year.
 
-> **How we calculated the price:** Lofty Agent was chosen as the typical plan because it is the lowest-priced plan sold to an individual agent, and the vendor does not mark any plan as most popular. Plan prices come from AgentAdvice because Lofty publishes none, and annual figures are the monthly prices multiplied by 12. The activation fee is confirmed by Lofty's [Terms of Use](https://lofty.com/privacy-terms?from=terms), but its amount is not published, so the $500 reported by [Costbench](https://www.costbench.com/software/real-estate-crm/lofty-crm/) and [The Close](https://theclose.com/lofty-crm-review/) was used. Prices are quoted monthly, but customers may sign a committed term; under those terms, canceling early still obligates the customer to pay for the rest of that term.
+> **How we calculated the price:** Lofty Agent was chosen as the typical plan because it is the lowest-priced plan sold to an individual agent, and the vendor does not mark any plan as most popular. Plan prices come from AgentAdvice because Lofty publishes none, and annual figures are the monthly prices multiplied by 12. The activation fee is confirmed by Lofty's [Terms of Use](https://lofty.com/privacy-terms?from=terms), but its amount is not published, so the $500 USD reported by [Costbench](https://www.costbench.com/software/real-estate-crm/lofty-crm/) and [The Close](https://theclose.com/lofty-crm-review/) was used. Prices are quoted monthly, but customers may sign a committed term; under those terms, canceling early still obligates the customer to pay for the rest of that term.
 
 ## Reviews
 
@@ -465,7 +465,7 @@ Mobile-app ratings have fallen sharply over time. App Store reviews from 2017 an
 > - −1: Bug reports go unanswered or unfixed
 > - −1: 146 of the 296 reviews in the ratings table (49%) give one or two stars
 >
-> 7 + 1 − 6 = **2**.
+> 7 + 1 − 6 = **2**
 
 ### Positive
 
@@ -475,7 +475,7 @@ Satisfied users value having their entire business in one place and find the sys
 
 Support is the most common complaint, and it outweighs praise for quick help by more than three to one. Users describe tickets that sit for days or weeks, chat that goes unanswered, and cases closed without a fix: "They take forever to even respond" ([Trustpilot, Jul 2026](https://www.trustpilot.com/reviews/6a6939e737bad8873ab7f402)) and "all of my support tickets are closed with no resolution" ([Google Play, Apr 2026](https://play.google.com/store/apps/details?id=com.renren.estate.android)). Several reviewers say onboarding stalled for weeks before their account or website worked.
 
-Billing and cancellation disputes form the second pattern, concentrated on the BBB, where most of the 20 complaints we counted went unanswered, and on Trustpilot. Customers report being renewed for a year under a notice clause they did not know about, being charged after asking to cancel, and being refused refunds. One wrote that Lofty "automatically renewed my contract for another 12 months" ([Trustpilot, Feb 2025](https://www.trustpilot.com/reviews/67b3a9b9ec7214e4e576e5b9)); another that "they wanted me to commit to another year" ([BBB, Oct 2026](https://www.bbb.org/us/az/phoenix/profile/sales-lead-generation/lofty-1126-1000129313/customer-reviews)); and a broker who canceled on the 28th day of a new contract said the cancellation form "required me to check a box acknowledging I owed $2,189" ([G2, Oct 2026](https://www.g2.com/products/lofty-lofty/reviews/lofty-review-13867064)). These complaints are tied to a third pattern, salespeople overpromising: reviewers say setup help, month-to-month terms, features, or advertising results were promised and not delivered, summed up as "They overpromise and underdeliver" (Capterra, Sep 2026), and several were surprised by how many capabilities cost extra. Lofty answers most directory reviews with a stock thank-you or apology; in the few cases where it engaged with the problem, a BBB complaint ended with the account moved to month-to-month billing.
+Billing and cancellation disputes form the second pattern, concentrated on the BBB, where most of the 20 complaints we counted went unanswered, and on Trustpilot. Customers report being renewed for a year under a notice clause they did not know about, being charged after asking to cancel, and being refused refunds. One wrote that Lofty "automatically renewed my contract for another 12 months" ([Trustpilot, Feb 2025](https://www.trustpilot.com/reviews/67b3a9b9ec7214e4e576e5b9)); another that "they wanted me to commit to another year" ([BBB, Oct 2026](https://www.bbb.org/us/az/phoenix/profile/sales-lead-generation/lofty-1126-1000129313/customer-reviews)); and a broker who canceled on the 28th day of a new contract said the cancellation form "required me to check a box acknowledging I owed $2,189 USD" ([G2, Oct 2026](https://www.g2.com/products/lofty-lofty/reviews/lofty-review-13867064)). These complaints are tied to a third pattern, salespeople overpromising: reviewers say setup help, month-to-month terms, features, or advertising results were promised and not delivered, summed up as "They overpromise and underdeliver" (Capterra, Sep 2026), and several were surprised by how many capabilities cost extra. Lofty answers most directory reviews with a stock thank-you or apology; in the few cases where it engaged with the problem, a BBB complaint ended with the account moved to month-to-month billing.
 
 Unfixed bugs are the fourth pattern, with most occurring in the mobile apps: daily logouts, crashes, delayed or missing alerts, and calls that do not display the caller. Some have been reported for months. A reviewer on G2 observed that "much of the software is released before being fully tested" ([G2, Apr 2026](https://www.g2.com/products/lofty-lofty/reviews/lofty-review-12670341)), and only two reviewers describe a bug being fixed.
 
@@ -483,16 +483,16 @@ Unfixed bugs are the fourth pattern, with most occurring in the mobile apps: dai
 
 **Score: 3.9/10**
 
-Lofty's typical plan, Lofty Agent, costs **$3,588 per year**, and its normalized feature score is **8.6**, so each feature point costs about **$419**. The feature set is nearly complete, but the price for a single agent is so high that even this strong feature score cannot bring the cost per point down to a good value.
+Lofty's typical plan, Lofty Agent, costs **$3,588 USD/year**, and its normalized feature score is **8.6**, so each feature point costs about **$419 USD**. The feature set is nearly complete, but the price for a single agent is so high that even this strong feature score cannot bring the cost per point down to a good value.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $3,588 a year
+> - Typical plan: $3,588 USD/year
 > - Feature score: 8.571
-> - Cost per point: $3,588 ÷ 8.571 = $418.60
+> - Cost per point: $3,588 USD ÷ 8.571 = $418.60 USD
 > - Value formula: 17 − 5 × log₁₀(418.60) = 3.89
 >
-> 3.89 rounds to **3.9**.
+> 3.89 rounds to **3.9**
 
 Value 3.9 against reviews 2: poor value and poor reviews.
 
@@ -504,7 +504,7 @@ Lofty's contract is the product's most serious weakness: nearly every protection
 
 There is no free trial; the [Lofty home page](https://lofty.com/) offers "a personalized one-on-one demo" instead, and no plan has a published price or contract length. The [Terms of Use](https://lofty.com/privacy-terms?from=terms), updated November 5, 2026, leave the term to each customer's order form: a committed term is non-cancelable, and the subscription runs month to month only when the order form names no term. BBB complaints and reviews describe initial terms of six and twelve months, and several customers say they asked for month-to-month billing and were steered into a longer term.
 
-The renewal rules are what most often catch customers out. A committed term renews automatically for another twelve months unless the customer gives written notice at least 90 days before it ends. Even a month-to-month cancellation runs through the end of the following billing period, with both months payable. In practice, an agent whose term ends on December 31 must give notice by about October 2; one who decides to leave in mid-October has already missed the deadline and owes roughly 14½ more months, about $4,300 at $299 a month. Leaving partway through a term never ends the obligation to pay for the rest of it. Renewal prices may rise by up to 10% a year; an introductory discount can lapse at renewal; and the activation fee, partial months, and unused months are not refunded. Lofty's paid advertising service runs on its own monthly cycle: changes or cancellation require at least seven business days' notice before the next billing date, and a canceled campaign continues spending the remaining ad budget rather than refunding it. These terms conflict with what reviewers say they were told: cancellation and contract-length complaints form a clear pattern across the [BBB](https://www.bbb.org/us/az/phoenix/profile/sales-lead-generation/lofty-1126-1000129313/complaints) and Trustpilot.
+The renewal rules are what most often catch customers out. A committed term renews automatically for another twelve months unless the customer gives written notice at least 90 days before it ends. Even a month-to-month cancellation runs through the end of the following billing period, with both months payable. In practice, an agent whose term ends on December 31 must give notice by about October 2; one who decides to leave in mid-October has already missed the deadline and owes roughly 14½ more months, about $4,300 USD at $299 USD/month. Leaving partway through a term never ends the obligation to pay for the rest of it. Renewal prices may rise by up to 10% a year; an introductory discount can lapse at renewal; and the activation fee, partial months, and unused months are not refunded. Lofty's paid advertising service runs on its own monthly cycle: changes or cancellation require at least seven business days' notice before the next billing date, and a canceled campaign continues spending the remaining ad budget rather than refunding it. These terms conflict with what reviewers say they were told: cancellation and contract-length complaints form a clear pattern across the [BBB](https://www.bbb.org/us/az/phoenix/profile/sales-lead-generation/lofty-1126-1000129313/complaints) and Trustpilot.
 
 The obligations run one way. The customer is bound by a term that cannot be canceled and renews for another year unless notice arrives three months early. Yet Lofty may end the account at any time "with or without cause," with or without notice. If Lofty does so mid-term, every unpaid fee for the rest of the term still becomes due, with only prepaid fees credited against it. The activation fee and unused months are never refunded. A customer can therefore lose access to the service and still owe for months it will never receive.
 
@@ -522,7 +522,7 @@ One provision works in the agent's favor: a domain bought through Lofty can be t
 > - −0.5: Every account is being moved to Lofty AOS and Lofty Classic will be retired
 > - +0.5: A purchased domain can be transferred
 >
-> 7 + 0.5 − 7.5 = 0, below the bottom of the scale, so **1**.
+> 7 + 0.5 − 7.5 = 0, below the bottom of the scale, so **1**
 
 ## Support
 
@@ -545,7 +545,7 @@ The gap between this record and the review score is significant. The support sco
 > - −2: The parent company places part of its customer service operations in the Philippines
 > - *Onboarding, which would have added 0.5, scores 0 because a pattern of reviews contradicts it.*
 >
-> 7 + 2.5 − 2 = **7.5**.
+> 7 + 2.5 − 2 = **7.5**
 
 ## Governance
 
@@ -573,7 +573,7 @@ The weak spots are reputational. The [BBB](https://www.bbb.org/us/az/phoenix/pro
 > - −1: A BBB grade of F
 > - −0.5: The street address appears only in the privacy policy and terms of use
 >
-> 7 + 1.5 − 1.5 = **7**.
+> 7 + 1.5 − 1.5 = **7**
 
 ### Privacy Policy
 
@@ -598,7 +598,7 @@ The Terms contradict themselves about who may use an agent's records. Section 7.
 > - +0.5: A deletion-request process
 > - −0.5: The broad content license continues after termination and may cover customer data
 >
-> 7 + 2 − 0.5 = **8.5**.
+> 7 + 2 − 0.5 = **8.5**
 
 ## Conclusion
 
@@ -608,20 +608,20 @@ The software is the strong part. Nearly everything an agent or team needs, from 
 
 The contract is the critical red flag. There is no trial, prices and terms are set privately, committed terms renew for a year unless canceled months in advance, and Lofty can end an account while still collecting for the rest of the term. Many online complaints come from customers caught by exactly these clauses. The Better Business Bureau's F grade and the forced move to a new version add to the risk, while the privacy terms are a genuine strength that keeps the agent's leads under the agent's control.
 
-At about $3,600 per agent per year, Lofty is poor value for anyone who will not use most of its features, which is why new agents, solo agents, and agents with an assistant should look elsewhere. A high-volume team that spreads the cost across several people, designates someone to manage the system, and negotiates renewal and notice terms before signing can get its money's worth. Offices and franchises can too, if they plan carefully for the software's training and support needs.
+At about $3,600 USD per agent per year, Lofty is poor value for anyone who will not use most of its features, which is why new agents, solo agents, and agents with an assistant should look elsewhere. A high-volume team that spreads the cost across several people, designates someone to manage the system, and negotiates renewal and notice terms before signing can get its money's worth. Offices and franchises can too, if they plan carefully for the software's training and support needs.
 
 ## Alternatives
 
-- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A low-cost, real estate-specific CRM sold as a single plan at $179 per year, with onboarding, training, and phone support included. It suits new and solo agents, agents with an assistant, and offices that want simple relationship follow-up on customer-friendly terms. However, it offers far less lead automation than Lofty and caps database size.
-- **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM sold at a flat price of $499 per year, with free round-the-clock phone support, onboarding, and personal coaching. It costs a fraction of Lofty and suits solo agents, agents with an assistant, and teams alike, although its trial requires a card and its terms allow it to close an account for any reason.
-- **[IXACT Contact](ixact-contact.md)** *(our score: 6.7/10)*: A real estate CRM from Elm Street Technology, priced at $561 per year, designed for solo agents, agents with an assistant, and teams. It costs a fraction of Lofty. Its contract keeps client data private, uses it only to provide the service, and deletes it on request or when the account ends.
-- **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: An easy-to-learn lead-conversion system owned by Zillow, with a free trial and a typical plan of about $700 per year. It costs a fraction of Lofty and suits agents with an assistant and teams working fresh leads, but it does less for mailed sphere marketing, and its owner's data-sharing terms raise concerns.
-- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A highly configurable real estate CRM for agents who want to design every relationship and deal process, priced at $790 per year with a 14-day free trial. It suits an agent with an assistant or a team with staff and costs far less than Lofty, though reviewers report unreliable automation and disputes over renewal charges.
-- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A team-focused real estate platform built by a team leader, priced like Lofty at about $3,600 per year for a solo agent, and sold without a free trial. It pairs excellent U.S.-based support and vendor-led setup with strict client-data terms, though its owners also run brokerage, title, and mortgage businesses.
-- **[Real Geeks](real-geeks.md)** *(our score: 5.6/10)*: A website-plus-CRM platform for high-volume teams handling internet leads, priced at about $4,000 per year plus a $500 setup fee. Its support and onboarding outshine Lofty's, but it also has no trial, requires a six- or twelve-month term, and runs agent websites whose privacy policies allow leads to be shared under a title-and-mortgage parent.
-- **[Top Producer](top-producer.md)** *(our score: 4.8/10)*: A long-established real estate CRM from Constellation1, priced at $2,148 per year, aimed at experienced solo agents, agents with an assistant, and teams who work a sphere of past clients. It costs less than Lofty, but it also has no trial, a non-refundable one-year term, and runs in two versions side by side.
-- **[BoldTrail](boldtrail.md)** *(our score: 4.5/10)*: A broad brokerage platform from Inside Real Estate, built for franchises and large offices buying at scale. Like Lofty, it has no trial, hidden pricing, and auto-renewing contracts. At about $6,000 a year, it is an even costlier choice for a single agent.
-- **[CINC](cinc.md)** *(our score: 4.3/10)*: An advertising and lead-generation service with a capable CRM, built for high-volume teams and owned by Fidelity National Financial. It competes with Lofty for the same team buyers, costs about $12,000 per year for one agent before any ad spend, and has far weaker privacy terms.
+- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A low-cost, real estate-specific CRM sold as a single plan at $179 USD/year, with onboarding, training, and phone support included. It suits new and solo agents, agents with an assistant, and offices that want simple relationship follow-up on customer-friendly terms. However, it offers far less lead automation than Lofty and caps database size.
+- **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM sold at a flat price of $499 USD/year, with free round-the-clock phone support, onboarding, and personal coaching. It costs a fraction of Lofty and suits solo agents, agents with an assistant, and teams alike, although its trial requires a card and its terms allow it to close an account for any reason.
+- **[IXACT Contact](ixact-contact.md)** *(our score: 6.7/10)*: A real estate CRM from Elm Street Technology, priced at $561 USD/year, designed for solo agents, agents with an assistant, and teams. It costs a fraction of Lofty. Its contract keeps client data private, uses it only to provide the service, and deletes it on request or when the account ends.
+- **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: An easy-to-learn lead-conversion system owned by Zillow, with a free trial and a typical plan of about $700 USD/year. It costs a fraction of Lofty and suits agents with an assistant and teams working fresh leads, but it does less for mailed sphere marketing, and its owner's data-sharing terms raise concerns.
+- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A highly configurable real estate CRM for agents who want to design every relationship and deal process, priced at $790 USD/year with a 14-day free trial. It suits an agent with an assistant or a team with staff and costs far less than Lofty, though reviewers report unreliable automation and disputes over renewal charges.
+- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A team-focused real estate platform built by a team leader, priced like Lofty at about $3,600 USD/year for a solo agent, and sold without a free trial. It pairs excellent U.S.-based support and vendor-led setup with strict client-data terms, though its owners also run brokerage, title, and mortgage businesses.
+- **[Real Geeks](real-geeks.md)** *(our score: 5.6/10)*: A website-plus-CRM platform for high-volume teams handling internet leads, priced at about $4,000 USD/year plus a $500 USD setup fee. Its support and onboarding outshine Lofty's, but it also has no trial, requires a six- or twelve-month term, and runs agent websites whose privacy policies allow leads to be shared under a title-and-mortgage parent.
+- **[Top Producer](top-producer.md)** *(our score: 4.8/10)*: A long-established real estate CRM from Constellation1, priced at $2,148 USD/year, aimed at experienced solo agents, agents with an assistant, and teams who work a sphere of past clients. It costs less than Lofty, but it also has no trial, a non-refundable one-year term, and runs in two versions side by side.
+- **[BoldTrail](boldtrail.md)** *(our score: 4.5/10)*: A broad brokerage platform from Inside Real Estate, built for franchises and large offices buying at scale. Like Lofty, it has no trial, hidden pricing, and auto-renewing contracts. At about $6,000 USD/year, it is an even costlier choice for a single agent.
+- **[CINC](cinc.md)** *(our score: 4.3/10)*: An advertising and lead-generation service with a capable CRM, built for high-volume teams and owned by Fidelity National Financial. It competes with Lofty for the same team buyers, costs about $12,000 USD/year for one agent before any ad spend, and has far weaker privacy terms.
 
 ## Timeline
 
@@ -636,12 +636,19 @@ At about $3,600 per agent per year, Lofty is poor value for anyone who will not 
 - [Lofty vs RealtyJuggler](../comparisons/lofty-vs-realtyjuggler.md)
 - [Lofty vs Wise Agent](../comparisons/lofty-vs-wise-agent.md)
 - [Lofty vs IXACT Contact](../comparisons/ixact-contact-vs-lofty.md)
+- [Lofty vs Follow Up Boss](../comparisons/follow-up-boss-vs-lofty.md)
+- [Lofty vs Realvolve](../comparisons/lofty-vs-realvolve.md)
+- [Lofty vs Brivity](../comparisons/brivity-vs-lofty.md)
+- [Lofty vs Real Geeks](../comparisons/lofty-vs-real-geeks.md)
+- [Lofty vs Top Producer](../comparisons/lofty-vs-top-producer.md)
+- [Lofty vs BoldTrail](../comparisons/boldtrail-vs-lofty.md)
+- [Lofty vs CINC](../comparisons/cinc-vs-lofty.md)
 
 ## Frequently asked questions
 
 ### How much does Lofty cost?
 
-Lofty's typical plan, Lofty Agent, costs $3,588 a year, more than the median of $1,044 a year across the 26 CRMs we scored. Its plans run from $3,588 a year (Lofty Agent) to $27,588 a year (Lofty Enterprise). Add-ons such as Account activation (setup) fee, Additional user (beyond the 2 included) and Growth call package (500 minutes) cost extra.
+Lofty's typical plan, Lofty Agent, costs $3,588 USD/year, more than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $3,588 USD/year (Lofty Agent) to $27,588 USD/year (Lofty Enterprise). Add-ons such as Account activation (setup) fee, Additional user (beyond the 2 included) and Growth call package (500 minutes) cost extra.
 
 ### Does Lofty have a free trial?
 

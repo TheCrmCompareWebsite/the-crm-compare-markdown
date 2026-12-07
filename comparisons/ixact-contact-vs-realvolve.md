@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # IXACT Contact vs Realvolve
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-realvolve)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-realvolve)*
 
 **IXACT Contact** scores 6.7 to 6.3 and wins 4 of the 6 categories; Realvolve wins terms of service and governance.
 
@@ -59,10 +59,10 @@ At a modest price for an above-average feature set, Realvolve is a good value fo
 
 |  | IXACT Contact | Realvolve |
 | --- | --- | --- |
-| Typical plan | **IXACT Contact $561/yr** ✓ | Professional $790/yr |
-| Cost per feature point | **$79.95** ✓ | $126.19 |
-| All plans | IXACT Contact: $561/yr *(typical)*<br>Broker Program: | Essential: $490/yr<br>Professional: $790/yr *(typical)* |
-| Add-ons | IDX Broker Core (listings on the agent website) ($50)<br>IDX setup ($69)<br>Website domain registration ($2)<br>Social Stream (automated social media posts) ($20)<br>Custom texting number (includes 100 credits a month) ($5)<br>Extra texting credits ($15 for 500)<br>Extra mass emails ($10 for 1,000) | Smart Launch setup fee (Professional) ($199)<br>Smart Launch setup fee (Essential) ($99)<br>Hands-on coaching ()<br>Additional user seat ()<br>Additional workflow packages ()<br>Extra text messages ($15 per 1,000 texts) |
+| Typical plan | **IXACT Contact $561 USD/year** ✓ | Professional $790 USD/year |
+| Cost per feature point | **$79.95 USD** ✓ | $126.19 USD |
+| All plans | IXACT Contact: $561 USD/year *(typical)*<br>Broker Program: | Essential: $490 USD/year<br>Professional: $790 USD/year *(typical)* |
+| Add-ons | IDX Broker Core (listings on the agent website) ($50 USD)<br>IDX setup ($69 USD)<br>Website domain registration ($2 USD)<br>Social Stream (automated social media posts) ($20 USD)<br>Custom texting number (includes 100 credits a month) ($5 USD)<br>Extra texting credits ($15 USD for 500)<br>Extra mass emails ($10 USD for 1,000) | Smart Launch setup fee (Professional) ($199 USD)<br>Smart Launch setup fee (Essential) ($99 USD)<br>Hands-on coaching ()<br>Additional user seat ()<br>Additional workflow packages ()<br>Extra text messages ($15 USD per 1,000 texts) |
 
 ## Free trial
 
@@ -323,7 +323,7 @@ IXACT Contact scores higher overall: 6.7 to 6.3 out of 10. It wins on features, 
 
 ### Which is cheaper, IXACT Contact or Realvolve?
 
-IXACT Contact: its typical plan costs $561 a year, against $790 for Realvolve (Professional).
+IXACT Contact: its typical plan costs $561 USD/year, against $790 USD for Realvolve (Professional).
 
 ### Which has more features, IXACT Contact or Realvolve?
 

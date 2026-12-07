@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # RealtyJuggler vs Pipedrive
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/pipedrive-vs-realtyjuggler)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/pipedrive-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 6.6 and wins 6 of the 6 categories.
 
@@ -59,10 +59,10 @@ At its modest price, Pipedrive is a good value as a general sales tool. It suits
 
 |  | RealtyJuggler | Pipedrive |
 | --- | --- | --- |
-| Typical plan | **RealtyJuggler $179/yr** ✓ | Growth $468/yr |
-| Cost per feature point | **$20.58** ✓ | $89.83 |
-| All plans | RealtyJuggler: $179/yr *(typical)* | Lite: $168/yr<br>Growth: $468/yr *(typical)*<br>Premium: $708/yr<br>Ultimate: $948/yr |
-| Add-ons | None listed | LeadBooster (web forms, chatbot, Prospector) ($32.50)<br>Smart Docs (documents and e-signatures) ($32.50)<br>Projects ($16)<br>Campaigns (email marketing) ($13.33)<br>Web Visitors ($41) |
+| Typical plan | **RealtyJuggler $179 USD/year** ✓ | Growth $468 USD/year |
+| Cost per feature point | **$20.58 USD** ✓ | $89.83 USD |
+| All plans | RealtyJuggler: $179 USD/year *(typical)* | Lite: $168 USD/year<br>Growth: $468 USD/year *(typical)*<br>Premium: $708 USD/year<br>Ultimate: $948 USD/year |
+| Add-ons | None listed | LeadBooster (web forms, chatbot, Prospector) ($32.50 USD)<br>Smart Docs (documents and e-signatures) ($32.50 USD)<br>Projects ($16 USD)<br>Campaigns (email marketing) ($13.33 USD)<br>Web Visitors ($41 USD) |
 
 ## Free trial
 
@@ -377,7 +377,7 @@ RealtyJuggler scores higher overall: 9.8 to 6.6 out of 10. It wins on features, 
 
 ### Which is cheaper, RealtyJuggler or Pipedrive?
 
-RealtyJuggler: its typical plan costs $179 a year, against $468 for Pipedrive (Growth).
+RealtyJuggler: its typical plan costs $179 USD/year, against $468 USD for Pipedrive (Growth).
 
 ### Which has more features, RealtyJuggler or Pipedrive?
 

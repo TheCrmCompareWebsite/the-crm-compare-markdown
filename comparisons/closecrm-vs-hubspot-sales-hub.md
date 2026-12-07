@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # CloseCRM vs HubSpot Sales Hub
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/closecrm-vs-hubspot-sales-hub)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/closecrm-vs-hubspot-sales-hub)*
 
 **CloseCRM** scores 6.9 to 5.4 and wins 3 of the 6 categories; HubSpot Sales Hub wins features, value and support.
 
@@ -59,10 +59,10 @@ On value, it sits in the middle: the price is fair for the software, but an agen
 
 |  | CloseCRM | HubSpot Sales Hub |
 | --- | --- | --- |
-| Typical plan | Growth $1,188/yr | **Sales Hub Professional $1,080/yr** ✓ |
-| Cost per feature point | $254.72 | **$182.30** ✓ |
-| All plans | Solo: $108/yr<br>Essentials: $420/yr<br>Growth: $1,188/yr *(typical)*<br>Scale: $1,668/yr | Sales Hub Free: $0/yr<br>Sales Hub Starter: $84/yr<br>Sales Hub Professional: $1,080/yr *(typical)*<br>Sales Hub Enterprise: $1,800/yr |
-| Add-ons | Call Assistant (call transcripts and summaries) ($50 per organization, plus $0.02 per transcribed minute)<br>Additional organization (one included with Growth and Scale) ($50 per organization)<br>AI credit packs ($20 and up)<br>Premium Support (priority email queue and screen-share sessions) ($750 per month minimum (15% of the monthly subscription))<br>Onboarding and implementation ()<br>Complex data migration (simple migrations are free) () | Professional Onboarding (required with Professional) ($1,500)<br>Enterprise Onboarding (required with Enterprise) ($3,500)<br>Additional Sales Seat (Professional) ($100 ($90 billed annually))<br>Core Seat (Professional, without full sales tools) ($50)<br>HubSpot Credits pack (1,000 credits) ($10)<br>Revenue Hub Professional seat (quotes) ($95)<br>Marketing Hub Professional (3 seats; needed for text messaging) ($890 ($800 billed annually)) |
+| Typical plan | Growth $1,188 USD/year | **Sales Hub Professional $1,080 USD/year** ✓ |
+| Cost per feature point | $254.72 USD | **$182.30 USD** ✓ |
+| All plans | Solo: $108 USD/year<br>Essentials: $420 USD/year<br>Growth: $1,188 USD/year *(typical)*<br>Scale: $1,668 USD/year | Sales Hub Free: $0 USD/year<br>Sales Hub Starter: $84 USD/year<br>Sales Hub Professional: $1,080 USD/year *(typical)*<br>Sales Hub Enterprise: $1,800 USD/year |
+| Add-ons | Call Assistant (call transcripts and summaries) ($50 USD per organization, plus $0.02 USD per transcribed minute)<br>Additional organization (one included with Growth and Scale) ($50 USD per organization)<br>AI credit packs ($20 USD and up)<br>Premium Support (priority email queue and screen-share sessions) ($750 USD/month minimum (15% of the monthly subscription))<br>Onboarding and implementation ()<br>Complex data migration (simple migrations are free) () | Professional Onboarding (required with Professional) ($1,500 USD)<br>Enterprise Onboarding (required with Enterprise) ($3,500 USD)<br>Additional Sales Seat (Professional) ($100 USD ($90 USD billed annually))<br>Core Seat (Professional, without full sales tools) ($50 USD)<br>HubSpot Credits pack (1,000 credits) ($10 USD)<br>Revenue Hub Professional seat (quotes) ($95 USD)<br>Marketing Hub Professional (3 seats; needed for text messaging) ($890 USD ($800 USD billed annually)) |
 
 ## Free trial
 
@@ -333,7 +333,7 @@ CloseCRM scores higher overall: 6.9 to 5.4 out of 10. It wins on reviews, terms 
 
 ### Which is cheaper, CloseCRM or HubSpot Sales Hub?
 
-HubSpot Sales Hub: its typical plan (Sales Hub Professional) costs $1,080 a year, against $1,188 for CloseCRM (Growth).
+HubSpot Sales Hub: its typical plan (Sales Hub Professional) costs $1,080 USD/year, against $1,188 USD for CloseCRM (Growth).
 
 ### Which has more features, CloseCRM or HubSpot Sales Hub?
 
@@ -348,6 +348,8 @@ CloseCRM has a 14-day free trial (no credit card needed); HubSpot Sales Hub has 
 - [CloseCRM vs RealtyJuggler](closecrm-vs-realtyjuggler.md)
 - [CloseCRM vs Wise Agent](closecrm-vs-wise-agent.md)
 - [CloseCRM vs Pipedrive](closecrm-vs-pipedrive.md)
+- [CloseCRM vs Follow Up Boss](closecrm-vs-follow-up-boss.md)
 - [CloseCRM vs Insightly](closecrm-vs-insightly.md)
-- [HubSpot Sales Hub vs RealtyJuggler](hubspot-sales-hub-vs-realtyjuggler.md)
-- [HubSpot Sales Hub vs Pipedrive](hubspot-sales-hub-vs-pipedrive.md)
+- [CloseCRM vs Realvolve](closecrm-vs-realvolve.md)
+- [CloseCRM vs Zoho CRM](closecrm-vs-zoho-crm.md)
+- [CloseCRM vs Brivity](brivity-vs-closecrm.md)

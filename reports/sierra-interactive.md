@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # Sierra Interactive Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/sierra-interactive)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/sierra-interactive)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | Sierra Interactive LLC (part of Alpine Software Group) |
 | Location | Louisville, Kentucky, United States |
 | Website | [sierrainteractive.com](https://www.sierrainteractive.com/) |
-| Price | $3,599.40 per year (Starter, billed annually) |
+| Price | $3,599.40 USD/year (Starter, billed annually) |
 | Final Score | **4.5/10** (#23 of 26 CRMs) |
 | Best For | High-volume team, real estate office |
 | Type | Built for real estate |
@@ -62,7 +62,7 @@ The company traces its roots to 2003, when founder Ben Peskoe began building rea
 
 - A pattern of slow, unresponsive support *(Reviews)*
 - No free trial *(Terms of Service)*
-- Poor value: about $772 a year per feature point *(Value)*
+- Poor value: about $772 USD/year per feature point *(Value)*
 - Salespeople overpromising and underdelivering *(Reviews)*
 - Persistent billing and cancellation problems *(Reviews)*
 - Bug reports that go unanswered or remain unfixed *(Reviews)*
@@ -73,7 +73,7 @@ The company traces its roots to 2003, when founder Ben Peskoe began building rea
 | --- | ---: | --- |
 | [Features](#features) | 4.7/10 | Strong website, lead capture and team permissions, but texting, calling and the app cost extra on the typical plan and transaction and follow-up tools are thin. |
 | [Reviews](#reviews) | 1/10 | Praise for the search-optimized websites is outweighed by complaints about slow support, overselling, contract disputes and unfixed bugs. |
-| [Value](#value) | 2.6/10 | At $3,599 a year for one user, each feature point costs about $772. |
+| [Value](#value) | 2.6/10 | At $3,599 USD/year for one user, each feature point costs about $772 USD. |
 | [Terms of Service](#terms-of-service) | 2.5/10 | No free trial, a 12-month agreement with no published renewal term, and a termination clause that favors the vendor. |
 | [Support](#support) | 10/10 | Phone support, onboarding with training, data import and email deliverability help come with every plan. |
 | [Governance](#governance) | 6/10 | A long-established company now owned by a private equity-backed group, with a D+ BBB grade and a privacy policy that offers little protection for client data. |
@@ -91,7 +91,7 @@ Category scores: Features 4.7 · Reviews 1 · Value 2.6 · Terms of Service 2.5 
 > - Governance: 6
 > - Total: 26.8
 >
-> 26.8 ÷ 6 = 4.47, rounded to **4.5**.
+> 26.8 ÷ 6 = 4.47, rounded to **4.5**
 
 ## Fit
 
@@ -164,12 +164,12 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 | Feature | Points | Notes |
 | --- | ---: | --- |
 | Individual & Recurring | ◐ 0.5 | One-off tasks; recurring tasks not documented. ([source](https://help.sierrainteractive.com/helpcenter/using-the-task-manager-to-organize-and-prioritize-follow-up-tasks)) |
-| Activity Plans | ◐ 0.5 | Action Plans need the Sierra Dialer, a $100/month add-on on Starter. ([source](https://help.sierrainteractive.com/helpcenter/traditional-action-plans-for-manual-lead-follow-up-and-outreach)) |
+| Activity Plans | ◐ 0.5 | Action Plans need the Sierra Dialer, a $100 USD/month add-on on Starter. ([source](https://help.sierrainteractive.com/helpcenter/traditional-action-plans-for-manual-lead-follow-up-and-outreach)) |
 | Relative Date Scheduling | ◐ 0.5 | Plan steps are timed from the plan start or the previous step, not from a closing or other anchor date. ([source](https://help.sierrainteractive.com/helpcenter/fully-automated-action-plans-for-lead-follow-up-at-scale)) |
 | Conditional Workflows | ✓ 1 | Automations run actions from triggers; plans branch on lead responses. ([source](https://help.sierrainteractive.com/helpcenter/creating-your-first-sierra-automation-simple-step-by-step)) |
 | Sortable & Filterable List | ✓ 1 | Task Manager with filters and views. ([source](https://help.sierrainteractive.com/helpcenter/using-the-task-manager-to-organize-and-prioritize-follow-up-tasks)) |
 | Touch Cycle Reminders | ✕ 0 | No built-in touch cycle; agents build one from Action Plans or Automations. ([source](https://help.sierrainteractive.com/helpcenter/using-pre-built-text-touchpoint-templates-to-engage-leads-faster)) |
-| Daily Call List | ◐ 0.5 | Call lists need the Sierra Dialer, a $100/month add-on on Starter. ([source](https://help.sierrainteractive.com/helpcenter/using-call-lists-to-prioritize-leads-and-drive-consistent-follow-up)) |
+| Daily Call List | ◐ 0.5 | Call lists need the Sierra Dialer, a $100 USD/month add-on on Starter. ([source](https://help.sierrainteractive.com/helpcenter/using-call-lists-to-prioritize-leads-and-drive-consistent-follow-up)) |
 | B-Day/Anniversary Reminders | ✕ 0 | No ready-made birthday reminders; agents build them from drip dates or automations. ([source](https://help.sierrainteractive.com/helpcenter/drip-campaigns-creating-configuring-and-assigning-to-leads)) |
 | Assign to Team Members | ✓ 1 | Tasks assigned to users or roles. ([source](https://help.sierrainteractive.com/helpcenter/creating-your-first-sierra-automation-simple-step-by-step)) |
 
@@ -205,7 +205,7 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 
 | Feature | Points | Notes |
 | --- | ---: | --- |
-| Text Message Chat | ◐ 0.5 | Texting runs through the Sierra Dialer, a $100/month add-on on Starter. ([source](https://help.sierrainteractive.com/helpcenter/sierra-dialer-guide-calling-texting-group-texting-leads)) |
+| Text Message Chat | ◐ 0.5 | Texting runs through the Sierra Dialer, a $100 USD/month add-on on Starter. ([source](https://help.sierrainteractive.com/helpcenter/sierra-dialer-guide-calling-texting-group-texting-leads)) |
 | MMS texting | ◐ 0.5 | Photo and video texts need the Dialer add-on. ([source](https://help.sierrainteractive.com/helpcenter/adding-photos-and-videos-to-messages-to-improve-response-rates)) |
 | STOP compliance | ◐ 0.5 | Automatic opt-out messages and STOP handling, with the Dialer add-on. ([source](https://help.sierrainteractive.com/helpcenter/opt-in-consent-and-opt-out-messages-for-compliant-texting)) |
 | Tasks / Appointments Notifications | ✕ 0 |  |
@@ -298,7 +298,7 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 | Feature | Points | Notes |
 | --- | ---: | --- |
 | Open house registration form | ✓ 1 | Open house sign-in forms route leads automatically. ([source](https://help.sierrainteractive.com/helpcenter/setting-up-open-house-lead-capture-forms-for-automatic-routing)) |
-| Web App or Native App installable on the home screen | ◐ 0.5 | The mobile app unlocks only with the Dialer, a $100/month add-on on Starter. ([source](https://help.sierrainteractive.com/helpcenter/sierra-interactive-mobile-app-guide)) |
+| Web App or Native App installable on the home screen | ◐ 0.5 | The mobile app unlocks only with the Dialer, a $100 USD/month add-on on Starter. ([source](https://help.sierrainteractive.com/helpcenter/sierra-interactive-mobile-app-guide)) |
 
 ### Team (6 of 6 points)
 
@@ -346,7 +346,7 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 | Feature | Points | Notes |
 | --- | ---: | --- |
 | IDX agent website | ✓ 1 | IDX website with direct MLS feed included. ([source](https://help.sierrainteractive.com/helpcenter/understanding-how-mls-feed-and-idx-data-power-your-website)) |
-| Hosted landing pages | ✓ 1 | Content and community pages with a home-valuation tool; seller lead sites and single property sites cost $25 each on Starter. ([source](https://help.sierrainteractive.com/helpcenter/adding-and-using-page-components-on-your-sierra-site)) |
+| Hosted landing pages | ✓ 1 | Content and community pages with a home-valuation tool; seller lead sites and single property sites cost $25 USD each on Starter. ([source](https://help.sierrainteractive.com/helpcenter/adding-and-using-page-components-on-your-sierra-site)) |
 | Automated market or home-value reports | ✓ 1 | Market Updates send automated market reports to seller leads. ([source](https://help.sierrainteractive.com/helpcenter/setting-up-market-updates-for-seller-leads)) |
 | AI assistant for the agent | ✓ 1 | DraftAI writes blog and community page drafts at no extra cost. ([source](https://help.sierrainteractive.com/helpcenter/generating-blog-posts-and-content-page-drafts-with-draftai-tools)) |
 | Agent Recruiting Module | ✓ 1 | Recruiting pipeline for agent leads. ([source](https://help.sierrainteractive.com/helpcenter/-building-an-agent-recruiting-funnel-with-your-idx-site-and-crm)) |
@@ -354,7 +354,7 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 
 Lead handling is the clear strength. The typical plan includes the IDX website, real-time listing alerts, lead-capture forms, open house registration, lead source tracking, claimable lead pools, direct ingestion of Zillow leads, and email drip campaigns with open and click tracking. Team controls are equally comprehensive: a shared database, record-level permissions, limits on what an assistant can see, and a broker view of every agent's activity. Hosted landing pages for sellers and single properties, automated market reports, an AI assistant, a recruiting module, and a public API with webhooks add further value.
 
-Many rows receive only half credit because they rely on the Sierra Dialer, a $100-per-month upgrade for Starter: texting, group and picture messages, bulk texts, call lists, click-to-dial, automated action plans, and the mobile app itself. Advanced lead routing and the agent leaderboard are available only with the larger packages. Emails cannot be scheduled for later, recurring tasks are not documented, and calendar sync is one-way.
+Many rows receive only half credit because they rely on the Sierra Dialer, a $100 USD/month upgrade for Starter: texting, group and picture messages, bulk texts, call lists, click-to-dial, automated action plans, and the mobile app itself. Advanced lead routing and the agent leaderboard are available only with the larger packages. Emails cannot be scheduled for later, recurring tasks are not documented, and calendar sync is one-way.
 
 Several capabilities agents rely on after the first contact are missing. There is no transaction management beyond recording a closing, no expense tracking, no ready-made touch cycle or birthday reminders, and Google contact sync requires a paid third-party service. Email-to-lead parsing has been retired for new setups, and imports accept only CSV files, with no saved custom importers. The help center does not document any letter, eCard, flyer, or newsletter library, print features, or sales-pipeline reports, so those rows receive no credit.
 
@@ -365,43 +365,43 @@ Several capabilities agents rely on after the first contact are missing. There i
 > - Niche group: 5.5 (up to 7)
 > - Total: 55.5 of 119 points
 >
-> 55.5 ÷ 119 × 10 = **4.7**.
+> 55.5 ÷ 119 × 10 = **4.7**
 
 ## Price
 
-Sierra Interactive's typical Starter plan costs **$3,599.40 per year** when paid annually ($299.95 per month), and its typical first-year cost is the same. Monthly billing costs more, includes a setup fee, and requires a 12-month agreement.
+Sierra Interactive's typical Starter plan costs **$3,599.40 USD/year** when paid annually ($299.95 USD/month), and its typical first-year cost is the same. Monthly billing costs more, includes a setup fee, and requires a 12-month agreement.
 
-**Typical price: $3,599.40 per year** (Starter, one of 3 plans) · $359.95 (billed monthly) a month
+**Typical price: $3,599.40 USD/year** (Starter, one of 3 plans) · $359.95 USD (billed monthly) a month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| Starter *(typical plan)* | $359.95 (billed monthly) | **$3,599.40 ($299.95/month prepaid)** | 1 user; IDX website with one MLS feed; CRM, automations and reporting; 30-day onboarding |
-| Essential | $474.95 (billed monthly) | **$4,799.40 ($399.95/month prepaid)** | 3 users; advanced lead routing; messaging automations; website marketing tools; 60-day onboarding |
-| Growth | $724.95 (billed monthly) | **$7,199.40 ($599.95/month prepaid)** | 5 users; premium website designs; agent leaderboard; group text; 90-day onboarding plus two hours of extra training |
+| Starter *(typical plan)* | $359.95 USD (billed monthly) | **$3,599.40 USD ($299.95 USD/month prepaid)** | 1 user; IDX website with one MLS feed; CRM, automations and reporting; 30-day onboarding |
+| Essential | $474.95 USD (billed monthly) | **$4,799.40 USD ($399.95 USD/month prepaid)** | 3 users; advanced lead routing; messaging automations; website marketing tools; 60-day onboarding |
+| Growth | $724.95 USD (billed monthly) | **$7,199.40 USD ($599.95 USD/month prepaid)** | 5 users; premium website designs; agent leaderboard; group text; 90-day onboarding plus two hours of extra training |
 
 | Add-on | Monthly | One-time |
 | --- | --- | --- |
-| Setup fee (monthly billing only) | — | $500 |
-| Sierra Dialer (Starter) | $100 | — |
-| Additional user (Starter) | $75 per user | — |
-| Additional user (Essential, users 4-10) | $60 per user | — |
-| Additional user (Growth, users 6-10) | $20 per user | — |
-| Additional MLS feed | $25 | — |
-| Website design upgrade (Starter, Essential) | $100 | — |
-| Seller lead site (Starter) | $25 per site | — |
-| Single property site (Starter) | $25 per site | — |
-| 100 extra website pages (Starter) | $25 | — |
-| Agent Site Manager | $50 | — |
-| Lead Engage AI nurture (Essential and Growth only) | $199 | — |
-| Facebook ad management, Lite | $75 | $125 |
-| Facebook ad management, Full | $200 | — |
+| Setup fee (monthly billing only) | — | $500 USD |
+| Sierra Dialer (Starter) | $100 USD | — |
+| Additional user (Starter) | $75 USD per user | — |
+| Additional user (Essential, users 4-10) | $60 USD per user | — |
+| Additional user (Growth, users 6-10) | $20 USD per user | — |
+| Additional MLS feed | $25 USD | — |
+| Website design upgrade (Starter, Essential) | $100 USD | — |
+| Seller lead site (Starter) | $25 USD per site | — |
+| Single property site (Starter) | $25 USD per site | — |
+| 100 extra website pages (Starter) | $25 USD | — |
+| Agent Site Manager | $50 USD | — |
+| Lead Engage AI nurture (Essential and Growth only) | $199 USD | — |
+| Facebook ad management, Lite | $75 USD | $125 USD |
+| Facebook ad management, Full | $200 USD | — |
 | Google PPC management (10% of ad spend) | — | — |
 
-The typical first-year cost is $3,599.40, the same as the annual price, because paying for the year upfront includes onboarding, training, and phone support and carries no setup fee. An agent who chooses monthly billing pays $359.95 per month plus the $500 setup fee, or $4,819.40 for the first year, under the same 12-month agreement.
+The typical first-year cost is $3,599.40 USD, the same as the annual price, because paying for the year upfront includes onboarding, training, and phone support and carries no setup fee. An agent who chooses monthly billing pays $359.95 USD/month plus the $500 USD setup fee, or $4,819.40 USD for the first year, under the same 12-month agreement.
 
-This review uses single-user pricing for its calculations and comparisons. Adding an assistant to Starter costs $75 per month ($900 per year). A team of 10 on Growth, including five users, pays $599.95 per month, plus $20 per additional user, for a total of $699.95 per month ($8,399.40 per year) on annual billing.
+This review uses single-user pricing for its calculations and comparisons. Adding an assistant to Starter costs $75 USD/month ($900 USD/year). A team of 10 on Growth, including five users, pays $599.95 USD/month, plus $20 USD per additional user, for a total of $699.95 USD/month ($8,399.40 USD/year) on annual billing.
 
-> **How we calculated the price:** Starter is the only single-user package. Essential and Growth differ mainly in the number of users and team tools, and neither is labeled most popular, so Starter was selected as typical. Prices come from the vendor's [pricing page](https://www.sierrainteractive.com/pricing/), which lists both annual-prepay and monthly-billing rates; annual figures are the annual-prepay monthly rate multiplied by 12. Older third-party figures, such as a five-user Core package at $499.95 a month ([The Close](https://theclose.com/sierra-interactive-review/)), describe an earlier package lineup and were not used. Both billing options carry a 12-month agreement ([Realty Tech Hub](https://realtytechhub.com/sierra-interactive-review/)), so an agent who pays monthly still commits to a full year.
+> **How we calculated the price:** Starter is the only single-user package. Essential and Growth differ mainly in the number of users and team tools, and neither is labeled most popular, so Starter was selected as typical. Prices come from the vendor's [pricing page](https://www.sierrainteractive.com/pricing/), which lists both annual-prepay and monthly-billing rates; annual figures are the annual-prepay monthly rate multiplied by 12. Older third-party figures, such as a five-user Core package at $499.95 USD/month ([The Close](https://theclose.com/sierra-interactive-review/)), describe an earlier package lineup and were not used. Both billing options carry a 12-month agreement ([Realty Tech Hub](https://realtytechhub.com/sierra-interactive-review/)), so an agent who pays monthly still commits to a full year.
 
 ## Reviews
 
@@ -439,7 +439,7 @@ Ratings on Google have turned more negative recently: 11 of the 23 Google review
 > - −1: Bug reports that go unanswered or remain unfixed
 > - −1: 33% of the reviews in the ratings table are one or two stars
 >
-> 7 − 6 = **1**.
+> 7 − 6 = **1**
 
 ### Positive
 
@@ -457,16 +457,16 @@ Bug reports form the third pattern: unanswered calls, a call list that deleted i
 
 **Score: 2.6/10**
 
-Sierra Interactive's typical plan, Starter, costs $3,599.40 per year, and its normalized feature score is 4.7, so each feature point costs about $772. The price is high for a single agent, and a feature set that sells key communication tools as an upgrade does not offset the cost.
+Sierra Interactive's typical plan, Starter, costs $3,599.40 USD/year, and its normalized feature score is 4.7, so each feature point costs about $772 USD. The price is high for a single agent, and a feature set that sells key communication tools as an upgrade does not offset the cost.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $3,599.40 a year
+> - Typical plan: $3,599.40 USD/year
 > - Feature score: 4.664
-> - Cost per point: $3,599.40 ÷ 4.664 = $771.76
+> - Cost per point: $3,599.40 USD ÷ 4.664 = $771.76 USD
 > - Value formula: 17 − 5 × log₁₀(771.76) = 2.56
 >
-> 2.56 rounds to **2.6**.
+> 2.56 rounds to **2.6**
 
 Value 2.6 against reviews 1: poor value and poor reviews.
 
@@ -490,7 +490,7 @@ One point favors the customer: the agent retains ownership of the website's doma
 > - −1: The lack of a published renewal term, which is treated as 12 months
 > - +0.5: Customers retain their domain name when they leave
 >
-> 7 + 0.5 − 5 = **2.5**.
+> 7 + 0.5 − 5 = **2.5**
 
 ## Support
 
@@ -513,7 +513,7 @@ These written commitments are far stronger than what many customers report. Slow
 > - +0.5: Email deliverability assistance
 > - −0.5: The phone number is not on the contact or home page
 >
-> 7 + 4.5 − 0.5 = 11, above the top of the scale, so **10**.
+> 7 + 4.5 − 0.5 = 11, above the top of the scale, so **10**
 
 ## Governance
 
@@ -542,7 +542,7 @@ The company has a Google Business Profile, but its [BBB profile](https://www.bbb
 > - −1: A BBB grade of D+ (one profile)
 > - −0.5: The physical address appears only in the Privacy Policy
 >
-> 7 + 1.5 − 2.5 = **6**.
+> 7 + 1.5 − 2.5 = **6**
 
 ### Privacy Policy
 
@@ -566,7 +566,7 @@ The Context.IO paragraph names outside companies and an opt-out site but does no
 >
 > - −1: The wording does not explicitly name client data as allowing Context.IO's providers to use information from connected email accounts under their own privacy policy (half of the 2-point deduction)
 >
-> 7 − 1 = **6**.
+> 7 − 1 = **6**
 
 ## Conclusion
 
@@ -599,12 +599,19 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 - [Sierra Interactive vs RealtyJuggler](../comparisons/realtyjuggler-vs-sierra-interactive.md)
 - [Sierra Interactive vs Wise Agent](../comparisons/sierra-interactive-vs-wise-agent.md)
 - [Sierra Interactive vs IXACT Contact](../comparisons/ixact-contact-vs-sierra-interactive.md)
+- [Sierra Interactive vs Follow Up Boss](../comparisons/follow-up-boss-vs-sierra-interactive.md)
+- [Sierra Interactive vs Realvolve](../comparisons/realvolve-vs-sierra-interactive.md)
+- [Sierra Interactive vs Brivity](../comparisons/brivity-vs-sierra-interactive.md)
+- [Sierra Interactive vs Lofty](../comparisons/lofty-vs-sierra-interactive.md)
+- [Sierra Interactive vs Top Producer](../comparisons/sierra-interactive-vs-top-producer.md)
+- [Sierra Interactive vs Market Leader](../comparisons/market-leader-vs-sierra-interactive.md)
+- [Sierra Interactive vs CINC](../comparisons/cinc-vs-sierra-interactive.md)
 
 ## Frequently asked questions
 
 ### How much does Sierra Interactive cost?
 
-Sierra Interactive's typical plan, Starter, costs $3,599 a year, more than the median of $1,044 a year across the 26 CRMs we scored. Its plans run from $3,599 a year (Starter) to $7,199 a year (Growth). Add-ons such as Setup fee (monthly billing only), Sierra Dialer (Starter) and Additional user (Starter) cost extra.
+Sierra Interactive's typical plan, Starter, costs $3,599 USD/year, more than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $3,599 USD/year (Starter) to $7,199 USD/year (Growth). Add-ons such as Setup fee (monthly billing only), Sierra Dialer (Starter) and Additional user (Starter) cost extra.
 
 ### Does Sierra Interactive have a free trial?
 
@@ -624,7 +631,7 @@ Across 82 ratings on 6 review sites, Sierra Interactive averages 3.5 stars, and 
 
 ### Does Sierra Interactive have a mobile app?
 
-Partly. The mobile app unlocks only with the Dialer, a $100/month add-on on Starter.
+Partly. The mobile app unlocks only with the Dialer, a $100 USD/month add-on on Starter.
 
 ### Does Sierra Interactive connect to the MLS?
 
@@ -632,7 +639,7 @@ Yes. Direct MLS feed powers the website and lead activity.
 
 ### Can you text clients from Sierra Interactive?
 
-Partly. Texting runs through the Sierra Dialer, a $100/month add-on on Starter.
+Partly. Texting runs through the Sierra Dialer, a $100 USD/month add-on on Starter.
 
 ### Can I import my contacts into Sierra Interactive?
 

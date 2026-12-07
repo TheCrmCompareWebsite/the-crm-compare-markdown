@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # Wise Agent vs Lone Wolf Relationships
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/lone-wolf-relationships-vs-wise-agent)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/lone-wolf-relationships-vs-wise-agent)*
 
 **Wise Agent** scores 8.4 to 5.1 and wins 6 of the 6 categories.
 
@@ -27,7 +27,7 @@ Its strengths are its broad feature set, affordable price, and top-notch, respon
 
 There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
 
-At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+At $499 USD/year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
 
 [Read the full Wise Agent report](../reports/wise-agent.md)
 
@@ -59,10 +59,10 @@ For an office or franchise already committed to Lone Wolf, Relationships is a re
 
 |  | Wise Agent | Lone Wolf Relationships |
 | --- | --- | --- |
-| Typical plan | CRM $499/yr | **Relationships $399/yr** ✓ |
-| Cost per feature point | **$62.18** ✓ | $158.27 |
-| All plans | CRM: $499/yr *(typical)*<br>CRM + WiseSocial: $699/yr<br>Enterprise: | Relationships: $399/yr *(typical)* |
-| Add-ons | Additional team members (batch of 5) ($20)<br>Additional login with permissions ($20 per login)<br>Lead Enhancement (unlimited credits) ($5)<br>WiseText SMS (1,000 credits) ($11)<br>Additional landing page ($5 per page)<br>WiseSocial account ($20)<br>AI Bot texting assistant ($1.50 per conversation)<br>Built-in Power Dialer by WAVV () | EZ Texting (texting add-on) () |
+| Typical plan | CRM $499 USD/year | **Relationships $399 USD/year** ✓ |
+| Cost per feature point | **$62.18 USD** ✓ | $158.27 USD |
+| All plans | CRM: $499 USD/year *(typical)*<br>CRM + WiseSocial: $699 USD/year<br>Enterprise: | Relationships: $399 USD/year *(typical)* |
+| Add-ons | Additional team members (batch of 5) ($20 USD)<br>Additional login with permissions ($20 USD per login)<br>Lead Enhancement (unlimited credits) ($5 USD)<br>WiseText SMS (1,000 credits) ($11 USD)<br>Additional landing page ($5 USD per page)<br>WiseSocial account ($20 USD)<br>AI Bot texting assistant ($1.50 USD per conversation)<br>Built-in Power Dialer by WAVV () | EZ Texting (texting add-on) () |
 
 ## Free trial
 
@@ -377,7 +377,7 @@ Wise Agent scores higher overall: 8.4 to 5.1 out of 10. It wins on features, rev
 
 ### Which is cheaper, Wise Agent or Lone Wolf Relationships?
 
-Lone Wolf Relationships: its typical plan (Relationships) costs $399 a year, against $499 for Wise Agent (CRM).
+Lone Wolf Relationships: its typical plan (Relationships) costs $399 USD/year, against $499 USD for Wise Agent (CRM).
 
 ### Which has more features, Wise Agent or Lone Wolf Relationships?
 

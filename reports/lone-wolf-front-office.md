@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # Lone Wolf Front Office Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/lone-wolf-front-office)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/lone-wolf-front-office)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | Lone Wolf Real Estate Technologies Inc. (Lone Wolf Technologies) |
 | Location | Dallas, Texas, United States |
 | Website | [lwolf.com/engage/websites](https://www.lwolf.com/engage/websites) |
-| Price | $4,188 per year (Website + CRM) |
+| Price | $4,188 USD/year (Website + CRM) |
 | Final Score | **4.3/10** (#26 of 26 CRMs) |
 | Best For | Real estate office |
 | Type | Built for real estate |
@@ -62,7 +62,7 @@ Lone Wolf was founded in Canada in 1989 by Lorne Wallace, a chartered accountant
 
 - A pattern of slow and unresponsive support *(Reviews)*
 - No free trial *(Terms of Service)*
-- Poor value: about $824 a year per feature point *(Value)*
+- Poor value: about $824 USD/year per feature point *(Value)*
 - Salespeople overpromising and underdelivering *(Reviews)*
 - Persistent billing and cancellation problems *(Reviews)*
 - Bug reports that go unanswered or unfixed *(Reviews)*
@@ -73,7 +73,7 @@ Lone Wolf was founded in Canada in 1989 by Lorne Wallace, a chartered accountant
 | --- | ---: | --- |
 | [Features](#features) | 5.1/10 | Strong brokerage websites, lead routing and broker oversight, with little for print, relationship reminders or content libraries. |
 | [Reviews](#reviews) | 2/10 | Reviews across Lone Wolf’s products describe slow support, sales promises that were not kept and contracts that are hard to leave. |
-| [Value](#value) | 2.4/10 | An unpublished price of about $4,188 a year buys a mid-range feature set, so each feature point is expensive. |
+| [Value](#value) | 2.4/10 | An unpublished price of about $4,188 USD/year buys a mid-range feature set, so each feature point is expensive. |
 | [Terms of Service](#terms-of-service) | 2/10 | No trial, no published price and a 12-month contract that renews for another year unless canceled 60 days ahead. |
 | [Support](#support) | 7/10 | Phone, chat and onboarding are offered and the help center is large, but reviews say the phone and onboarding promises are not kept. |
 | [Governance](#governance) | 7.5/10 | An established company with sound data-processing commitments, offset by competing sister CRMs and a new leadership team. |
@@ -91,7 +91,7 @@ Category scores: Features 5.1 · Reviews 2 · Value 2.4 · Terms of Service 2 ·
 > - Governance: 7.5
 > - Total: 26
 >
-> 26 ÷ 6 = 4.33, rounded to **4.3**.
+> 26 ÷ 6 = 4.33, rounded to **4.3**
 
 ## Fit
 
@@ -359,24 +359,24 @@ Much of what an agent needs to work a sphere of influence is missing. It lacks b
 > - Niche group: 5 (up to 7)
 > - Total: 60.5 of 119 points
 >
-> 60.5 ÷ 119 × 10 = **5.1**.
+> 60.5 ÷ 119 × 10 = **5.1**
 
 ## Price
 
-Lone Wolf does not publish Front Office prices; buyers must request a demo. The most recent published figures come from a 2024 comparison by [Ascendix](https://ascendix.com/blog/ascendixre-vs-propertybase/), which lists two packages. The typical plan, Website + CRM, starts at $349 a month on an annual contract, or **$4,188 a year**, and covers up to five users.
+Lone Wolf does not publish Front Office prices; buyers must request a demo. The most recent published figures come from a 2024 comparison by [Ascendix](https://ascendix.com/blog/ascendixre-vs-propertybase/), which lists two packages. The typical plan, Website + CRM, starts at $349 USD/month on an annual contract, or **$4,188 USD/year**, and covers up to five users.
 
-**Typical price: $4,188 per year** (Website + CRM, one of 2 plans) · $349 a month
+**Typical price: $4,188 USD/year** (Website + CRM, one of 2 plans) · $349 USD/month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| Website + CRM *(typical plan)* | $349 | **$4,188** | Brokerage and agent IDX websites and the CRM for up to 5 users, with one MLS feed and one Cloud CMA account; annual contract |
-| Website + CRM + Leads + Text Concierge | $849 | **$10,188** | Adds purchased leads and a text-response service; six-month minimum contract; users included not stated |
+| Website + CRM *(typical plan)* | $349 USD | **$4,188 USD** | Brokerage and agent IDX websites and the CRM for up to 5 users, with one MLS feed and one Cloud CMA account; annual contract |
+| Website + CRM + Leads + Text Concierge | $849 USD | **$10,188 USD** | Adds purchased leads and a text-response service; six-month minimum contract; users included not stated |
 
-No setup, onboarding, or training fees are published, so the typical first-year cost matches the annual price: **$4,188**. Onboarding is part of setup, but Lone Wolf does not disclose whether it carries a separate charge.
+No setup, onboarding, or training fees are published, so the typical first-year cost matches the annual price: **$4,188 USD**. Onboarding is part of setup, but Lone Wolf does not disclose whether it carries a separate charge.
 
 This review uses single-user pricing for its comparisons. Because the typical package already includes five users, you can add an assistant at no extra cost within that limit. No price has been published for a team of 10.
 
-> **How we calculated the price:** Lone Wolf publishes no prices, so the figures come from [Ascendix](https://ascendix.com/blog/ascendixre-vs-propertybase/) (March 2024); [TheClose](https://theclose.com/propertybase-review/) estimates a higher $399 a month. Website + CRM was chosen as typical because the higher package adds purchased leads and a text service but costs 143% more. Prices are quoted monthly on an annual contract, so annual figures are the monthly prices times 12, and canceling early does not end the obligation to pay for the full year.
+> **How we calculated the price:** Lone Wolf publishes no prices, so the figures come from [Ascendix](https://ascendix.com/blog/ascendixre-vs-propertybase/) (March 2024); [TheClose](https://theclose.com/propertybase-review/) estimates a higher $399 USD/month. Website + CRM was chosen as typical because the higher package adds purchased leads and a text service but costs 143% more. Prices are quoted monthly on an annual contract, so annual figures are the monthly prices times 12, and canceling early does not end the obligation to pay for the full year.
 
 ## Reviews
 
@@ -412,7 +412,7 @@ Ratings have fallen sharply over time. Google Business Profile reviews from 2017
 > - −1: Bug reports that go unanswered or unfixed
 > - −1: 62% of the reviews in the ratings table are 1 or 2 stars
 >
-> 7 + 1 − 6 = **2**.
+> 7 + 1 − 6 = **2**
 
 ### Positive
 
@@ -430,16 +430,16 @@ Billing problems follow. Customers report annual subscriptions that renewed with
 
 **Score: 2.4/10**
 
-Lone Wolf Front Office’s typical Website + CRM package costs about $4,188 per year, and its normalized feature score is 5.1, so each feature point costs about $824. The package price includes brokerage and agent websites and five users, which a brokerage may value more than this single-user comparison suggests. Still, the CRM itself offers an average feature set at a price near the top of the market.
+Lone Wolf Front Office’s typical Website + CRM package costs about $4,188 USD/year, and its normalized feature score is 5.1, so each feature point costs about $824 USD. The package price includes brokerage and agent websites and five users, which a brokerage may value more than this single-user comparison suggests. Still, the CRM itself offers an average feature set at a price near the top of the market.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $4,188 a year
+> - Typical plan: $4,188 USD/year
 > - Feature score: 5.084
-> - Cost per point: $4,188 ÷ 5.084 = $823.76
+> - Cost per point: $4,188 USD ÷ 5.084 = $823.76 USD
 > - Value formula: 17 − 5 × log₁₀(823.76) = 2.42
 >
-> 2.42 rounds to **2.4**.
+> 2.42 rounds to **2.4**
 
 Value 2.4 against reviews 2: poor value and poor reviews.
 
@@ -464,7 +464,7 @@ The terms are balanced in one respect: Lone Wolf can end the agreement only for 
 > - −1: It renews for another 12 months
 > - −0.5: Canceling requires 60 days’ notice
 >
-> 7 + 0.5 − 5.5 = **2**.
+> 7 + 0.5 − 5.5 = **2**
 
 ## Support
 
@@ -482,7 +482,7 @@ Lone Wolf does not disclose where its support staff work. Former employees on Re
 >
 > - *Phone support and onboarding are offered but receive no credit because reviews indicate a pattern of unanswered calls and incomplete setup, and no other adjustments apply.*
 >
-> 7 = **7**.
+> 7 = **7**
 
 ## Governance
 
@@ -527,7 +527,7 @@ The privacy policy’s list of disclosures states that Lone Wolf may share infor
 > - +0.5: Stating that customer data is confidential and not disclosed
 > - +0.5: The processor commitment, which is limited by the same license
 >
-> 7 + 2 − 1 = **8**.
+> 7 + 2 − 1 = **8**
 
 ## Conclusion
 
@@ -537,18 +537,18 @@ For a brokerage, the product makes sense if you are loyal to Lone Wolf’s other
 
 Two red flags stand out. Lone Wolf sells two other CRMs, has retired one it previously acquired, and most of its senior leadership is new as of early 2026. Its data commitments are better than most, but because the brokerage’s websites feed leads into a system whose terms allow Lone Wolf to use that data to present its own and partners’ products, a broker should ask to narrow that license.
 
-At about $4,188 a year, Front Office is poor value as a CRM alone, though a brokerage that also needs its websites rebuilt may view the package differently. It suits a brokerage that wants a single vendor and can negotiate its contract and setup commitments up front; others will find better-supported options at lower cost.
+At about $4,188 USD/year, Front Office is poor value as a CRM alone, though a brokerage that also needs its websites rebuilt may view the package differently. It suits a brokerage that wants a single vendor and can negotiate its contract and setup commitments up front; others will find better-supported options at lower cost.
 
 ## Alternatives
 
 - **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A low-cost CRM for individual agents and small offices, with included onboarding, training, and phone support. It costs a small fraction of Front Office and is easy to leave, though it lacks a brokerage website platform, so it suits agents and smaller offices rather than a broker who wants websites and CRM in one system.
-- **[WiseAgent](wise-agent.md)** *(our score: 8.4/10)*: An agent-focused CRM with free phone support, onboarding, and one-on-one training, priced at about $499 per year on a month-to-month basis. It is a much cheaper, better-supported choice for agents and teams, while Front Office targets brokerages that want their websites included.
-- **[iXactContact](ixact-contact.md)** *(our score: 6.7/10)*: A real estate CRM from Elm Street Technology, priced at about $561 per year, with much stronger support and privacy marks than Front Office. It is built for individual agents, agents with an assistant, and teams rather than for a brokerage buying an office-wide platform.
-- **[FollowUpBoss](follow-up-boss.md)** *(our score: 6.5/10)*: Zillow’s lead-management CRM, with hundreds of integrations and strong follow-up for teams, at about $696 per year on a month-to-month basis. It fits high-volume teams and agents with assistants better than Front Office, but it has no brokerage website suite of its own.
-- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A real estate platform from PLACE, founded by agent Ben Kinney, priced at about $3,588 per year with an assistant included. It costs less than Front Office and earns far better support and privacy marks, though it is built for high-volume teams rather than whole brokerages.
-- **[Lofty](lofty.md)** *(our score: 5.1/10)*: An all-in-one CRM and IDX website platform with a broader feature set than Front Office, priced at about $3,588 per year plus an activation fee. It targets high-volume teams and shares Front Office’s weak reviews and strict contract terms.
-- **[TopProducer](top-producer.md)** *(our score: 4.8/10)*: A long-established CRM for experienced agents and teams, priced at about $2,148 per year on a 12-month contract. It costs less than Front Office but offers no phone support and is aimed at agents rather than brokerages.
-- **[BoldTrail](boldtrail.md)** *(our score: 4.5/10)*: On Inside Real Estate’s platform, formerly kvCORE, priced at about $5,988 per year plus an implementation fee. It competes directly with Front Office, offering more features at a higher price, with similarly poor reviews and contract terms, but stronger support marks.
+- **[WiseAgent](wise-agent.md)** *(our score: 8.4/10)*: An agent-focused CRM with free phone support, onboarding, and one-on-one training, priced at about $499 USD/year on a month-to-month basis. It is a much cheaper, better-supported choice for agents and teams, while Front Office targets brokerages that want their websites included.
+- **[iXactContact](ixact-contact.md)** *(our score: 6.7/10)*: A real estate CRM from Elm Street Technology, priced at about $561 USD/year, with much stronger support and privacy marks than Front Office. It is built for individual agents, agents with an assistant, and teams rather than for a brokerage buying an office-wide platform.
+- **[FollowUpBoss](follow-up-boss.md)** *(our score: 6.5/10)*: Zillow’s lead-management CRM, with hundreds of integrations and strong follow-up for teams, at about $696 USD/year on a month-to-month basis. It fits high-volume teams and agents with assistants better than Front Office, but it has no brokerage website suite of its own.
+- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A real estate platform from PLACE, founded by agent Ben Kinney, priced at about $3,588 USD/year with an assistant included. It costs less than Front Office and earns far better support and privacy marks, though it is built for high-volume teams rather than whole brokerages.
+- **[Lofty](lofty.md)** *(our score: 5.1/10)*: An all-in-one CRM and IDX website platform with a broader feature set than Front Office, priced at about $3,588 USD/year plus an activation fee. It targets high-volume teams and shares Front Office’s weak reviews and strict contract terms.
+- **[TopProducer](top-producer.md)** *(our score: 4.8/10)*: A long-established CRM for experienced agents and teams, priced at about $2,148 USD/year on a 12-month contract. It costs less than Front Office but offers no phone support and is aimed at agents rather than brokerages.
+- **[BoldTrail](boldtrail.md)** *(our score: 4.5/10)*: On Inside Real Estate’s platform, formerly kvCORE, priced at about $5,988 USD/year plus an implementation fee. It competes directly with Front Office, offering more features at a higher price, with similarly poor reviews and contract terms, but stronger support marks.
 
 ## Timeline
 
@@ -560,12 +560,17 @@ At about $4,188 a year, Front Office is poor value as a CRM alone, though a brok
 - [Lone Wolf Front Office vs RealtyJuggler](../comparisons/lone-wolf-front-office-vs-realtyjuggler.md)
 - [Lone Wolf Front Office vs Wise Agent](../comparisons/lone-wolf-front-office-vs-wise-agent.md)
 - [Lone Wolf Front Office vs IXACT Contact](../comparisons/ixact-contact-vs-lone-wolf-front-office.md)
+- [Lone Wolf Front Office vs Follow Up Boss](../comparisons/follow-up-boss-vs-lone-wolf-front-office.md)
+- [Lone Wolf Front Office vs Brivity](../comparisons/brivity-vs-lone-wolf-front-office.md)
+- [Lone Wolf Front Office vs Lofty](../comparisons/lofty-vs-lone-wolf-front-office.md)
+- [Lone Wolf Front Office vs Top Producer](../comparisons/lone-wolf-front-office-vs-top-producer.md)
+- [Lone Wolf Front Office vs BoldTrail](../comparisons/boldtrail-vs-lone-wolf-front-office.md)
 
 ## Frequently asked questions
 
 ### How much does Lone Wolf Front Office cost?
 
-Lone Wolf Front Office's typical plan, Website + CRM, costs $4,188 a year, more than the median of $1,044 a year across the 26 CRMs we scored. Its plans run from $4,188 a year (Website + CRM) to $10,188 a year (Website + CRM + Leads + Text Concierge).
+Lone Wolf Front Office's typical plan, Website + CRM, costs $4,188 USD/year, more than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $4,188 USD/year (Website + CRM) to $10,188 USD/year (Website + CRM + Leads + Text Concierge).
 
 ### Does Lone Wolf Front Office have a free trial?
 

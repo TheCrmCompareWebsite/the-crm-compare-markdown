@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # Wise Agent vs Market Leader
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/market-leader-vs-wise-agent)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/market-leader-vs-wise-agent)*
 
 **Wise Agent** scores 8.4 to 4.4 and wins 6 of the 6 categories.
 
@@ -27,7 +27,7 @@ Its strengths are its broad feature set, affordable price, and top-notch, respon
 
 There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
 
-At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+At $499 USD/year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
 
 [Read the full Wise Agent report](../reports/wise-agent.md)
 
@@ -59,10 +59,10 @@ As a value proposition, Market Leader falls short. It can make sense for a team 
 
 |  | Wise Agent | Market Leader |
 | --- | --- | --- |
-| Typical plan | **CRM $499/yr** ✓ | Market Leader Professional $2,268/yr |
-| Cost per feature point | **$62.18** ✓ | $529.20 |
-| All plans | CRM: $499/yr *(typical)*<br>CRM + WiseSocial: $699/yr<br>Enterprise: | Market Leader Professional: $2,268/yr *(typical)*<br>Market Leader Teams: $3,948/yr<br>Market Leader Business Suite: |
-| Add-ons | Additional team members (batch of 5) ($20)<br>Additional login with permissions ($20 per login)<br>Lead Enhancement (unlimited credits) ($5)<br>WiseText SMS (1,000 credits) ($11)<br>Additional landing page ($5 per page)<br>WiseSocial account ($20)<br>AI Bot texting assistant ($1.50 per conversation)<br>Built-in Power Dialer by WAVV () | Network Boost (social media leads) ($150 per 10 leads)<br>HouseValues and Leads Direct leads ($25 per lead)<br>Setup or activation fee () |
+| Typical plan | **CRM $499 USD/year** ✓ | Market Leader Professional $2,268 USD/year |
+| Cost per feature point | **$62.18 USD** ✓ | $529.20 USD |
+| All plans | CRM: $499 USD/year *(typical)*<br>CRM + WiseSocial: $699 USD/year<br>Enterprise: | Market Leader Professional: $2,268 USD/year *(typical)*<br>Market Leader Teams: $3,948 USD/year<br>Market Leader Business Suite: |
+| Add-ons | Additional team members (batch of 5) ($20 USD)<br>Additional login with permissions ($20 USD per login)<br>Lead Enhancement (unlimited credits) ($5 USD)<br>WiseText SMS (1,000 credits) ($11 USD)<br>Additional landing page ($5 USD per page)<br>WiseSocial account ($20 USD)<br>AI Bot texting assistant ($1.50 USD per conversation)<br>Built-in Power Dialer by WAVV () | Network Boost (social media leads) ($150 USD per 10 leads)<br>HouseValues and Leads Direct leads ($25 USD per lead)<br>Setup or activation fee () |
 
 ## Free trial
 
@@ -365,7 +365,7 @@ Wise Agent scores higher overall: 8.4 to 4.4 out of 10. It wins on features, rev
 
 ### Which is cheaper, Wise Agent or Market Leader?
 
-Wise Agent: its typical plan (CRM) costs $499 a year, against $2,268 for Market Leader (Market Leader Professional).
+Wise Agent: its typical plan (CRM) costs $499 USD/year, against $2,268 USD for Market Leader (Market Leader Professional).
 
 ### Which has more features, Wise Agent or Market Leader?
 

@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # RealtyJuggler vs Follow Up Boss
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/follow-up-boss-vs-realtyjuggler)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/follow-up-boss-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 6.5 and wins 6 of the 6 categories.
 
@@ -59,10 +59,10 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 
 |  | RealtyJuggler | Follow Up Boss |
 | --- | --- | --- |
-| Typical plan | **RealtyJuggler $179/yr** ✓ | Grow $696/yr |
-| Cost per feature point | **$20.58** ✓ | $104.18 |
-| All plans | RealtyJuggler: $179/yr *(typical)* | Grow: $696/yr *(typical)*<br>Pro: $4,992/yr<br>Platform: $9,996/yr |
-| Add-ons | None listed | FUB Calling (Grow plan) ($39 per user ($33 billed annually)) |
+| Typical plan | **RealtyJuggler $179 USD/year** ✓ | Grow $696 USD/year |
+| Cost per feature point | **$20.58 USD** ✓ | $104.18 USD |
+| All plans | RealtyJuggler: $179 USD/year *(typical)* | Grow: $696 USD/year *(typical)*<br>Pro: $4,992 USD/year<br>Platform: $9,996 USD/year |
+| Add-ons | None listed | FUB Calling (Grow plan) ($39 USD per user ($33 USD billed annually)) |
 
 ## Free trial
 
@@ -367,7 +367,7 @@ RealtyJuggler scores higher overall: 9.8 to 6.5 out of 10. It wins on features, 
 
 ### Which is cheaper, RealtyJuggler or Follow Up Boss?
 
-RealtyJuggler: its typical plan costs $179 a year, against $696 for Follow Up Boss (Grow).
+RealtyJuggler: its typical plan costs $179 USD/year, against $696 USD for Follow Up Boss (Grow).
 
 ### Which has more features, RealtyJuggler or Follow Up Boss?
 

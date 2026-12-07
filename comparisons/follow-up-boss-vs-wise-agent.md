@@ -13,7 +13,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/co
 
 # Wise Agent vs Follow Up Boss
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/follow-up-boss-vs-wise-agent)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/follow-up-boss-vs-wise-agent)*
 
 **Wise Agent** scores 8.4 to 6.5 and wins 5 of the 6 categories; Follow Up Boss wins terms of service.
 
@@ -27,7 +27,7 @@ Its strengths are its broad feature set, affordable price, and top-notch, respon
 
 There are no critical red flags. While fees are not refunded, it offers a free trial, and month-to-month pricing is available. There is no guarantee of access to data after closing an account, so make sure to export your data before canceling, not after. Its privacy terms keep agents' client data and yours private.
 
-At $499 a year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
+At $499 USD/year, Wise Agent is one of the best values in real estate software. For solo agents, small teams, and agents starting out, it is easy to recommend.
 
 [Read the full Wise Agent report](../reports/wise-agent.md)
 
@@ -59,10 +59,10 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 
 |  | Wise Agent | Follow Up Boss |
 | --- | --- | --- |
-| Typical plan | **CRM $499/yr** ✓ | Grow $696/yr |
-| Cost per feature point | **$62.18** ✓ | $104.18 |
-| All plans | CRM: $499/yr *(typical)*<br>CRM + WiseSocial: $699/yr<br>Enterprise: | Grow: $696/yr *(typical)*<br>Pro: $4,992/yr<br>Platform: $9,996/yr |
-| Add-ons | Additional team members (batch of 5) ($20)<br>Additional login with permissions ($20 per login)<br>Lead Enhancement (unlimited credits) ($5)<br>WiseText SMS (1,000 credits) ($11)<br>Additional landing page ($5 per page)<br>WiseSocial account ($20)<br>AI Bot texting assistant ($1.50 per conversation)<br>Built-in Power Dialer by WAVV () | FUB Calling (Grow plan) ($39 per user ($33 billed annually)) |
+| Typical plan | **CRM $499 USD/year** ✓ | Grow $696 USD/year |
+| Cost per feature point | **$62.18 USD** ✓ | $104.18 USD |
+| All plans | CRM: $499 USD/year *(typical)*<br>CRM + WiseSocial: $699 USD/year<br>Enterprise: | Grow: $696 USD/year *(typical)*<br>Pro: $4,992 USD/year<br>Platform: $9,996 USD/year |
+| Add-ons | Additional team members (batch of 5) ($20 USD)<br>Additional login with permissions ($20 USD per login)<br>Lead Enhancement (unlimited credits) ($5 USD)<br>WiseText SMS (1,000 credits) ($11 USD)<br>Additional landing page ($5 USD per page)<br>WiseSocial account ($20 USD)<br>AI Bot texting assistant ($1.50 USD per conversation)<br>Built-in Power Dialer by WAVV () | FUB Calling (Grow plan) ($39 USD per user ($33 USD billed annually)) |
 
 ## Free trial
 
@@ -340,7 +340,7 @@ Wise Agent scores higher overall: 8.4 to 6.5 out of 10. It wins on features, rev
 
 ### Which is cheaper, Wise Agent or Follow Up Boss?
 
-Wise Agent: its typical plan (CRM) costs $499 a year, against $696 for Follow Up Boss (Grow).
+Wise Agent: its typical plan (CRM) costs $499 USD/year, against $696 USD for Follow Up Boss (Grow).
 
 ### Which has more features, Wise Agent or Follow Up Boss?
 

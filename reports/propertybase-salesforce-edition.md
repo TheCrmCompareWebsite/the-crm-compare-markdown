@@ -21,7 +21,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 
 # PropertyBase Salesforce Edition Report
 
-*Updated November 15, 2026 · [Read this report on CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/propertybase-salesforce-edition)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/propertybase-salesforce-edition)*
 
 ## Summary
 
@@ -31,7 +31,7 @@ website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/re
 | Company | Lone Wolf Real Estate Technologies, Inc. |
 | Location | Dallas, Texas, United States |
 | Website | [propertybase.lwolf.com](https://propertybase.lwolf.com/) |
-| Price | $10,680 per year (Propertybase Salesforce Edition, 10-license minimum) |
+| Price | $10,680 USD/year (Propertybase Salesforce Edition, 10-license minimum) |
 | Final Score | **4.6/10** (#21 of 26 CRMs) |
 | Best For | Real estate offices, franchises |
 | Type | Built for real estate |
@@ -62,7 +62,7 @@ Its pitch is a single shared real estate system for an entire organization, buil
 
 - No free trial *(Terms of Service)*
 - Phone support is not available on any plan *(Support)*
-- Poor value: about $1,717 a year per feature point *(Value)*
+- Poor value: about $1,717 USD/year per feature point *(Value)*
 - Salespeople overpromising and underdelivering (seven reviewers across three sites) *(Reviews)*
 - Persistent billing and cancellation problems (four reviewers across three sites) *(Reviews)*
 - Bug reports that went unanswered or unfixed (eleven reviewers, none reporting a fix) *(Reviews)*
@@ -73,7 +73,7 @@ Its pitch is a single shared real estate system for an entire organization, buil
 | --- | ---: | --- |
 | [Features](#features) | 6.2/10 | Strong lead handling, deal records and team permissions, but no texting, dialer or calculators, and MLS tools need a separate website purchase. |
 | [Reviews](#reviews) | 3/10 | Reviewers report problems that stay unfixed, oversold capabilities and billing disputes, nearly a third of ratings are one or two stars, and no review is less than two years old. |
-| [Value](#value) | 1/10 | A ten-license minimum puts the entry price above $10,000 a year, far more than the features justify for one agent. |
+| [Value](#value) | 1/10 | A ten-license minimum puts the entry price above $10,000 USD/year, far more than the features justify for one agent. |
 | [Terms of Service](#terms-of-service) | 2.5/10 | No free trial, a one-year term that renews for another year, and a recent price rise. |
 | [Support](#support) | 6.5/10 | A large help center and help with email setup, but no phone support, and onboarding, training and data import all cost extra. |
 | [Governance](#governance) | 8.3/10 | Strong contractual protection for client data, offset by two other CRMs under the same parent and a leadership team replaced this year. |
@@ -91,7 +91,7 @@ Category scores: Features 6.2 · Reviews 3 · Value 1 · Terms of Service 2.5 ·
 > - Governance: 8.3
 > - Total: 27.5
 >
-> 27.5 ÷ 6 = 4.58, rounded to **4.6**.
+> 27.5 ÷ 6 = 4.58, rounded to **4.6**
 
 ## Fit
 
@@ -373,29 +373,29 @@ The product page lists features that the help center doesn’t describe. Lone Wo
 > - Niche group: 3.5 (up to 7)
 > - Total: 74 of 119 points
 >
-> 74 ÷ 119 × 10 = **6.2**.
+> 74 ÷ 119 × 10 = **6.2**
 
 ## Price
 
-Lone Wolf sells a single plan under the Propertybase name, the Salesforce Edition, priced at $89 per user per month with a Force.com license included. The listing on Salesforce's AppExchange requires at least ten licenses, so the smallest purchase is $890 per month, or $10,680 per year.
+Lone Wolf sells a single plan under the Propertybase name, the Salesforce Edition, priced at $89 USD per user per month with a Force.com license included. The listing on Salesforce's AppExchange requires at least ten licenses, so the smallest purchase is $890 USD/month, or $10,680 USD/year.
 
-**Typical price: $10,680 per year** (Propertybase Salesforce Edition, the only plan) · $890 per month (10 licenses at $89) a month
+**Typical price: $10,680 USD/year** (Propertybase Salesforce Edition, the only plan) · $890 USD/month (10 licenses at $89 USD) a month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
-| Propertybase Salesforce Edition *(typical plan)* | $890 per month (10 licenses at $89) | **$10,680** | CRM on a Salesforce license, 10-license minimum |
+| Propertybase Salesforce Edition *(typical plan)* | $890 USD/month (10 licenses at $89 USD) | **$10,680 USD** | CRM on a Salesforce license, 10-license minimum |
 
 | Add-on | Monthly | One-time |
 | --- | --- | --- |
-| Additional user | $89 per month | — |
+| Additional user | $89 USD/month | — |
 | Implementation (professional services) | — | — |
 | Premier onboarding | — | — |
 
-The typical first-year cost is $10,680. Implementation, onboarding, and training are sold as separate professional services on the order form, but no price is published, so buyers can’t add them; they should expect these services to increase the first-year cost.
+The typical first-year cost is $10,680 USD. Implementation, onboarding, and training are sold as separate professional services on the order form, but no price is published, so buyers can’t add them; they should expect these services to increase the first-year cost.
 
-This review uses single-user pricing for most calculations and comparisons, which, in this context, means the ten-license minimum. A single agent, an agent adding an assistant, and a team of ten all pay the same $10,680 per year; each license beyond ten adds $89 per month.
+This review uses single-user pricing for most calculations and comparisons, which, in this context, means the ten-license minimum. A single agent, an agent adding an assistant, and a team of ten all pay the same $10,680 USD/year; each license beyond ten adds $89 USD/month.
 
-> **How we calculated the price:** The Salesforce Edition is the only plan the vendor sells under the Propertybase name, so it is the standard plan. The $89 per user per month price comes from the [vendor's product page,](https://propertybase.lwolf.com/) and the ten-license minimum is from the [AppExchange listing](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N300000016ckJEAQ&tab=p); the annual figure is 10 × $89 × 12. [Agent CRM Hub](https://agentcrmhub.com/reviews/propertybase/) prices a single seat at $1,068 per year, but that excludes the minimum stated on the vendor's own listing. Implementation and onboarding are confirmed as separate paid services by the [Professional Services Addendum](https://get.lwolf.com/rs/803-SUI-561/images/Propertybase-Professional-Services-Addendum.pdf?version=0) and [FitSmallBusiness](https://fitsmallbusiness.com/propertybase-review), but no amounts are published. Prices are quoted monthly, but each subscription runs for a year, and fees are non-refundable, so leaving early does not reduce the bill.
+> **How we calculated the price:** The Salesforce Edition is the only plan the vendor sells under the Propertybase name, so it is the standard plan. The $89 USD per user per month price comes from the [vendor's product page,](https://propertybase.lwolf.com/) and the ten-license minimum is from the [AppExchange listing](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N300000016ckJEAQ&tab=p); the annual figure is 10 × $89 USD × 12. [Agent CRM Hub](https://agentcrmhub.com/reviews/propertybase/) prices a single seat at $1,068 USD/year, but that excludes the minimum stated on the vendor's own listing. Implementation and onboarding are confirmed as separate paid services by the [Professional Services Addendum](https://get.lwolf.com/rs/803-SUI-561/images/Propertybase-Professional-Services-Addendum.pdf?version=0) and [FitSmallBusiness](https://fitsmallbusiness.com/propertybase-review), but no amounts are published. Prices are quoted monthly, but each subscription runs for a year, and fees are non-refundable, so leaving early does not reduce the bill.
 
 ## Reviews
 
@@ -433,7 +433,7 @@ Ratings declined over time. Five-star reviews were concentrated in 2017 and 2018
 > - −1: 27 of the 86 reviews in the ratings table (31%) are one- or two-star reviews
 > - *Complaints and praise about support speed (17 against 15) and about ease of use (11 against 17) were too evenly split to count either way.*
 >
-> 7 − 4 = **3**.
+> 7 − 4 = **3**
 
 ### Positive
 
@@ -451,16 +451,16 @@ None of these complaints have received a reply from the company on any review si
 
 **Score: 1/10**
 
-Propertybase Salesforce Edition's typical plan, Propertybase Salesforce Edition, costs $10,680 per year at the ten-license minimum, and its normalized feature score is 6.2, so each feature point costs about $1,717. The feature set is respectable, but no buyer can pay less than the price of ten seats, which puts the entry price near the top of the market for an individual. An office that fills all ten licenses pays far less per agent, which is the only way the numbers make sense.
+Propertybase Salesforce Edition's typical plan, Propertybase Salesforce Edition, costs $10,680 USD/year at the ten-license minimum, and its normalized feature score is 6.2, so each feature point costs about $1,717 USD. The feature set is respectable, but no buyer can pay less than the price of ten seats, which puts the entry price near the top of the market for an individual. An office that fills all ten licenses pays far less per agent, which is the only way the numbers make sense.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
-> - Typical plan: $10,680 a year
+> - Typical plan: $10,680 USD/year
 > - Feature score: 6.218
-> - Cost per point: $10,680 ÷ 6.218 = $1,717.46
+> - Cost per point: $10,680 USD ÷ 6.218 = $1,717.46 USD
 > - Value formula: 17 − 5 × log₁₀(1,717.46) = 0.83
 >
-> 0.83 is below the bottom of the scale, so **1**.
+> 0.83 is below the bottom of the scale, so **1**
 
 Value 1 against reviews 3: poor value and poor reviews.
 
@@ -470,7 +470,7 @@ Value 1 against reviews 3: poor value and poor reviews.
 
 There is no free trial or monthly plan; prospective customers book a demonstration and sign a one-year agreement. The [Salesforce Edition Addendum](https://get.lwolf.com/rs/803-SUI-561/images/Propertybase-Salelsforce-Edition-Addendum.pdf?version=0) sets each subscription and renewal at one year. It provides that it "shall automatically renew unless terminated by either Party by providing thirty (30) days’ prior written notice." Under the [Master Subscription Agreement](https://get.lwolf.com/rs/803-SUI-561/images/Propertybase-Master-Subscription-Agreement.pdf?version=0), fees are paid in advance for the entire term, and "All fees are non-refundable and non-cancellable." A brokerage that misses the notice date is committed to another full year, and one that leaves early still owes the fees for the remainder of the term.
 
-Prices may rise at renewal with 30 days' notice, or at any time if a third-party provider, such as Salesforce, increases its fees. This has already happened: in June 2026, [Software Finder](https://softwarefinder.com/crm/propertybase-salesforce-edition) and [Luxury Presence](https://www.luxurypresence.com/?p=44432) both listed the product at $79 per user; the vendor's page now lists it at $89.
+Prices may rise at renewal with 30 days' notice, or at any time if a third-party provider, such as Salesforce, increases its fees. This has already happened: in June 2026, [Software Finder](https://softwarefinder.com/crm/propertybase-salesforce-edition) and [Luxury Presence](https://www.luxurypresence.com/?p=44432) both listed the product at $79 USD per user; the vendor's page now lists it at $89 USD.
 
 Reviewers describe billing practices that exceeded what their contracts allowed. Customers on [G2](https://www.g2.com/products/propertybase/reviews/propertybase-review-7482997) and [Capterra](https://www.capterra.com/p/122129/Propertybase/reviews/) report unexpected renewals, charges above their contract price, invoices that continued after they backed out, and an inability to remove their card from billing. These reviews span 2020 to 2023, but together suggest the company has not always honored its own terms.
 
@@ -481,9 +481,9 @@ The obligations run mostly one way. A customer who ends the contract early, for 
 > - −2: No free trial
 > - −1: The shortest plan is a year
 > - −1: Each renewal is also a year
-> - −0.5: A price increase within the past two years ($79 to $89 per user)
+> - −0.5: A price increase within the past two years ($79 to $89 USD per user)
 >
-> 7 − 4.5 = **2.5**.
+> 7 − 4.5 = **2.5**
 
 ## Support
 
@@ -504,7 +504,7 @@ Customers' experiences have been mixed at best. Some reviews describe tickets th
 > - +0.5: Onboarding is available for an extra charge
 > - +0.5: One-on-one training is available for an extra charge
 >
-> 7 + 1.5 − 2 = **6.5**.
+> 7 + 1.5 − 2 = **6.5**
 
 ## Governance
 
@@ -531,7 +531,7 @@ The bigger concern is competition within the company. Lone Wolf sells [three CRM
 > - −1: The parent company, Lone Wolf, also sells competing CRMs (Relationships and Front Office)
 > - −1: Lone Wolf's leadership changed three or more times in the past two years
 >
-> 7 + 2 − 2 = **7**.
+> 7 + 2 − 2 = **7**
 
 ### Privacy Policy
 
@@ -555,7 +555,7 @@ The documents disagree on what happens to client data afterward. Section 4.3 of 
 > - +1: Lone Wolf states that it handles client information only as a processor for its customers
 > - +1: Customers can obtain a copy of their data after the contract ends
 >
-> 7 + 2.5 = **9.5**.
+> 7 + 2.5 = **9.5**
 
 ## Conclusion
 
@@ -565,19 +565,19 @@ Its strengths are organizational: it follows a deal from first inquiry to closin
 
 Two red flags stand out. The product shows little public sign of development, while its owner is focusing its efforts on two other CRMs. That owner has also replaced most of its senior leadership this year, making the product's future harder to read. The customer evidence is also old, with no reviews on any site in the past two years, so buyers have no recent outside account of how the product performs today.
 
-At more than $10,000 per year for the smallest purchase, it is poor value for anyone who will not fill all ten seats. For a brokerage or franchise that will, the cost per agent is reasonable, and the platform earns a place on a shortlist, provided a product roadmap, support response times, and a plan for exporting the data are agreed in writing before signing.
+At more than $10,000 USD/year for the smallest purchase, it is poor value for anyone who will not fill all ten seats. For a brokerage or franchise that will, the cost per agent is reasonable, and the platform earns a place on a shortlist, provided a product roadmap, support response times, and a plan for exporting the data are agreed in writing before signing.
 
 ## Alternatives
 
-- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A low-cost real estate CRM priced at $179 per year, with top marks in reviews, value, and contract terms, the three areas where Propertybase scores lowest. It is built for individual agents, agents with an assistant, and smaller offices rather than franchises, so it serves the buyers that Propertybase's ten-license minimum excludes.
-- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A real estate CRM priced at $3,588 per year for a solo agent, with a perfect support score and better reviews than Propertybase. It is aimed first at high-volume teams, with offices and franchises as a secondary market, the reverse of Propertybase's priorities.
-- **[RealGeeks](real-geeks.md)** *(our score: 5.6/10)*: A platform that pairs agent websites and lead generation with a CRM, priced at $3,990 per year, with much stronger reviews and support policies than Propertybase. It is built for high-volume teams working with fresh leads rather than for franchises, and its privacy terms are far weaker, with a governance score of 4.0 against Propertybase's 8.3.
-- **[RethinkCRM](rethinkcrm.md)** *(our score: 5.4/10)*: Another Salesforce-based CRM priced at $1,548 per year, with better reviews than Propertybase. It is aimed at commercial brokers, their assistants, and commercial offices rather than residential franchises, so it suits brokerages that prefer a Salesforce foundation but work in commercial property or want to start smaller.
-- **[Lofty](lofty.md)** *(our score: 5.1/10)*: An all-in-one platform with agent websites, lead generation, and a CRM, scoring 8.6 on features at $3,588 per year. It is primarily built for high-volume teams, with offices and franchises a secondary fit. Its reviews and contract terms score even lower than Propertybase's.
-- **[LoneWolfRelationships](lone-wolf-relationships.md)** *(our score: 5.1/10)*: A much simpler contact manager from Lone Wolf, the same company that owns Propertybase, costs $399 per user per year. It has far fewer features but scores better on value and contract terms. Its main appeal is compatibility with Lone Wolf's other brokerage software.
-- **[BoldTrail](boldtrail.md)** *(our score: 4.5/10)*: A real estate platform priced at $5,988 per year for a single seat that scores higher than Propertybase on features and support policies. Its reviews and contract terms score lower, so a buyer choosing between the two trades a broader toolset for weaker customer evidence.
-- **[MarketLeader](market-leader.md)** *(our score: 4.4/10)*: A CRM with built-in lead generation priced at $2,268 per year, far cheaper to start with than Propertybase and backed by stronger support policies, though its reviews are weaker. It is built for agents with an assistant and high-volume teams rather than the offices and franchises Propertybase targets.
-- **[CINC](cinc.md)** *(our score: 4.3/10)*: A lead-generation platform priced at $11,988 per year for its solo plan, close to Propertybase's entry price, with a perfect support score. It is built for high-volume teams rather than franchises, and its privacy and contract terms score near the bottom of the scale.
+- **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A low-cost real estate CRM priced at $179 USD/year, with top marks in reviews, value, and contract terms, the three areas where Propertybase scores lowest. It is built for individual agents, agents with an assistant, and smaller offices rather than franchises, so it serves the buyers that Propertybase's ten-license minimum excludes.
+- **[Brivity](brivity.md)** *(our score: 6.2/10)*: A real estate CRM priced at $3,588 USD/year for a solo agent, with a perfect support score and better reviews than Propertybase. It is aimed first at high-volume teams, with offices and franchises as a secondary market, the reverse of Propertybase's priorities.
+- **[RealGeeks](real-geeks.md)** *(our score: 5.6/10)*: A platform that pairs agent websites and lead generation with a CRM, priced at $3,990 USD/year, with much stronger reviews and support policies than Propertybase. It is built for high-volume teams working with fresh leads rather than for franchises, and its privacy terms are far weaker, with a governance score of 4.0 against Propertybase's 8.3.
+- **[RethinkCRM](rethinkcrm.md)** *(our score: 5.4/10)*: Another Salesforce-based CRM priced at $1,548 USD/year, with better reviews than Propertybase. It is aimed at commercial brokers, their assistants, and commercial offices rather than residential franchises, so it suits brokerages that prefer a Salesforce foundation but work in commercial property or want to start smaller.
+- **[Lofty](lofty.md)** *(our score: 5.1/10)*: An all-in-one platform with agent websites, lead generation, and a CRM, scoring 8.6 on features at $3,588 USD/year. It is primarily built for high-volume teams, with offices and franchises a secondary fit. Its reviews and contract terms score even lower than Propertybase's.
+- **[LoneWolfRelationships](lone-wolf-relationships.md)** *(our score: 5.1/10)*: A much simpler contact manager from Lone Wolf, the same company that owns Propertybase, costs $399 USD per user per year. It has far fewer features but scores better on value and contract terms. Its main appeal is compatibility with Lone Wolf's other brokerage software.
+- **[BoldTrail](boldtrail.md)** *(our score: 4.5/10)*: A real estate platform priced at $5,988 USD/year for a single seat that scores higher than Propertybase on features and support policies. Its reviews and contract terms score lower, so a buyer choosing between the two trades a broader toolset for weaker customer evidence.
+- **[MarketLeader](market-leader.md)** *(our score: 4.4/10)*: A CRM with built-in lead generation priced at $2,268 USD/year, far cheaper to start with than Propertybase and backed by stronger support policies, though its reviews are weaker. It is built for agents with an assistant and high-volume teams rather than the offices and franchises Propertybase targets.
+- **[CINC](cinc.md)** *(our score: 4.3/10)*: A lead-generation platform priced at $11,988 USD/year for its solo plan, close to Propertybase's entry price, with a perfect support score. It is built for high-volume teams rather than franchises, and its privacy and contract terms score near the bottom of the scale.
 
 ## Timeline
 
@@ -592,12 +592,18 @@ At more than $10,000 per year for the smallest purchase, it is poor value for an
 - [PropertyBase Salesforce Edition vs RealtyJuggler](../comparisons/propertybase-salesforce-edition-vs-realtyjuggler.md)
 - [PropertyBase Salesforce Edition vs Brivity](../comparisons/brivity-vs-propertybase-salesforce-edition.md)
 - [PropertyBase Salesforce Edition vs Real Geeks](../comparisons/propertybase-salesforce-edition-vs-real-geeks.md)
+- [PropertyBase Salesforce Edition vs RethinkCRM](../comparisons/propertybase-salesforce-edition-vs-rethinkcrm.md)
+- [PropertyBase Salesforce Edition vs Lofty](../comparisons/lofty-vs-propertybase-salesforce-edition.md)
+- [PropertyBase Salesforce Edition vs Lone Wolf Relationships](../comparisons/lone-wolf-relationships-vs-propertybase-salesforce-edition.md)
+- [PropertyBase Salesforce Edition vs BoldTrail](../comparisons/boldtrail-vs-propertybase-salesforce-edition.md)
+- [PropertyBase Salesforce Edition vs Market Leader](../comparisons/market-leader-vs-propertybase-salesforce-edition.md)
+- [PropertyBase Salesforce Edition vs CINC](../comparisons/cinc-vs-propertybase-salesforce-edition.md)
 
 ## Frequently asked questions
 
 ### How much does PropertyBase Salesforce Edition cost?
 
-PropertyBase Salesforce Edition's typical plan, Propertybase Salesforce Edition, costs $10,680 a year, more than the median of $1,044 a year across the 26 CRMs we scored. Add-ons such as Additional user, Implementation (professional services) and Premier onboarding cost extra.
+PropertyBase Salesforce Edition's typical plan, Propertybase Salesforce Edition, costs $10,680 USD/year, more than the median of $1,044 USD/year across the 26 CRMs we scored. Add-ons such as Additional user, Implementation (professional services) and Premier onboarding cost extra.
 
 ### Does PropertyBase Salesforce Edition have a free trial?
 
