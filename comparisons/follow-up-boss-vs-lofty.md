@@ -8,12 +8,12 @@ scores:
   - 6.5
   - 5.1
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/follow-up-boss-vs-lofty"
+website_page: "https://realestatecrmcompare.com/compare/follow-up-boss-vs-lofty"
 ---
 
 # Follow Up Boss vs Lofty
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/follow-up-boss-vs-lofty)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/follow-up-boss-vs-lofty)*
 
 **Follow Up Boss** scores 6.5 to 5.1 and wins 4 of the 6 categories; Lofty wins features and governance.
 

@@ -8,12 +8,12 @@ scores:
   - 5.1
   - 4.6
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/lone-wolf-relationships-vs-propertybase-salesforce-edition"
+website_page: "https://realestatecrmcompare.com/compare/lone-wolf-relationships-vs-propertybase-salesforce-edition"
 ---
 
 # Lone Wolf Relationships vs PropertyBase Salesforce Edition
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/lone-wolf-relationships-vs-propertybase-salesforce-edition)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/lone-wolf-relationships-vs-propertybase-salesforce-edition)*
 
 **Lone Wolf Relationships** scores 5.1 to 4.6 and wins 3 of the 6 categories; PropertyBase Salesforce Edition wins features, reviews and governance.
 

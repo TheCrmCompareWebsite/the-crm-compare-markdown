@@ -8,12 +8,12 @@ scores:
   - 6.5
   - 6.2
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/brivity-vs-follow-up-boss"
+website_page: "https://realestatecrmcompare.com/compare/brivity-vs-follow-up-boss"
 ---
 
 # Follow Up Boss vs Brivity
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/brivity-vs-follow-up-boss)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/brivity-vs-follow-up-boss)*
 
 **Follow Up Boss** scores 6.5 to 6.2 and wins 4 of the 6 categories; Brivity wins support and governance.
 

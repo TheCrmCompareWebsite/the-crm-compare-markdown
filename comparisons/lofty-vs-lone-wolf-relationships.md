@@ -8,12 +8,12 @@ scores:
   - 5.1
   - 5.1
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/lofty-vs-lone-wolf-relationships"
+website_page: "https://realestatecrmcompare.com/compare/lofty-vs-lone-wolf-relationships"
 ---
 
 # Lofty vs Lone Wolf Relationships
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/lofty-vs-lone-wolf-relationships)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/lofty-vs-lone-wolf-relationships)*
 
 Lofty and Lone Wolf Relationships tie at 5.1; Lofty wins 3 categories and Lone Wolf Relationships wins 3.
 

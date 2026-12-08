@@ -16,12 +16,12 @@ typical_plan_annual: 4188
 free_trial_days: null
 date_published: "2026-11-10"
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/lone-wolf-front-office"
+website_page: "https://realestatecrmcompare.com/reviews/lone-wolf-front-office"
 ---
 
 # Lone Wolf Front Office Report
 
-*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/lone-wolf-front-office)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://realestatecrmcompare.com/reviews/lone-wolf-front-office)*
 
 ## Summary
 
@@ -101,7 +101,7 @@ The broker is the buyer, while agents are the users, so the key question is whet
 
 Individual agents, agents with an assistant, and teams are not the buyers Front Office is sold to: it is offered as a brokerage package on an annual contract, and Lone Wolf directs new agents to its separate Relationships CRM. Most agents who use Front Office get it through their broker. Franchises, on the other hand, use Lone Wolf’s wider platform rather than this product.
 
-![How well Lone Wolf Front Office fits each type of agent](https://thecrmcomparewebsite.github.io/the-crm-compare-website/img/lone-wolf-front-office/fit-chart.png)
+![How well Lone Wolf Front Office fits each type of agent](https://realestatecrmcompare.com/img/lone-wolf-front-office/fit-chart.png)
 
 ## Features
 

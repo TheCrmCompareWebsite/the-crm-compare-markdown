@@ -8,12 +8,12 @@ scores:
   - 5.4
   - 5.1
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/hubspot-sales-hub-vs-lofty"
+website_page: "https://realestatecrmcompare.com/compare/hubspot-sales-hub-vs-lofty"
 ---
 
 # HubSpot Sales Hub vs Lofty
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/hubspot-sales-hub-vs-lofty)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/hubspot-sales-hub-vs-lofty)*
 
 **HubSpot Sales Hub** scores 5.4 to 5.1 and wins 2 of the 6 categories; Lofty wins features, support and governance.
 

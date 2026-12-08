@@ -8,12 +8,12 @@ scores:
   - 6.4
   - 5.4
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/hubspot-sales-hub-vs-insightly"
+website_page: "https://realestatecrmcompare.com/compare/hubspot-sales-hub-vs-insightly"
 ---
 
 # Insightly vs HubSpot Sales Hub
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/hubspot-sales-hub-vs-insightly)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/hubspot-sales-hub-vs-insightly)*
 
 **Insightly** scores 6.4 to 5.4 and wins 3 of the 6 categories; HubSpot Sales Hub wins features and governance.
 

@@ -8,12 +8,12 @@ scores:
   - 6.5
   - 6.4
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/follow-up-boss-vs-insightly"
+website_page: "https://realestatecrmcompare.com/compare/follow-up-boss-vs-insightly"
 ---
 
 # Follow Up Boss vs Insightly
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/follow-up-boss-vs-insightly)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/follow-up-boss-vs-insightly)*
 
 **Follow Up Boss** scores 6.5 to 6.4 and wins 3 of the 6 categories; Insightly wins governance.
 

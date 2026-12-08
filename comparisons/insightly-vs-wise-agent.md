@@ -8,12 +8,12 @@ scores:
   - 8.4
   - 6.4
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/insightly-vs-wise-agent"
+website_page: "https://realestatecrmcompare.com/compare/insightly-vs-wise-agent"
 ---
 
 # Wise Agent vs Insightly
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/insightly-vs-wise-agent)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/insightly-vs-wise-agent)*
 
 **Wise Agent** scores 8.4 to 6.4 and wins 5 of the 6 categories; Insightly wins terms of service.
 

@@ -8,12 +8,12 @@ scores:
   - 6.3
   - 6.2
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/grove-vs-realvolve"
+website_page: "https://realestatecrmcompare.com/compare/grove-vs-realvolve"
 ---
 
 # Realvolve vs Grove
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/grove-vs-realvolve)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/grove-vs-realvolve)*
 
 **Realvolve** scores 6.3 to 6.2 and wins 3 of the 6 categories; Grove wins reviews, terms of service and support.
 

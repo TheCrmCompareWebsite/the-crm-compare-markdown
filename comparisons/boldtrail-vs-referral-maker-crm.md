@@ -8,12 +8,12 @@ scores:
   - 6.4
   - 4.5
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/boldtrail-vs-referral-maker-crm"
+website_page: "https://realestatecrmcompare.com/compare/boldtrail-vs-referral-maker-crm"
 ---
 
 # Referral Maker CRM vs BoldTrail
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/boldtrail-vs-referral-maker-crm)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/boldtrail-vs-referral-maker-crm)*
 
 **Referral Maker CRM** scores 6.4 to 4.5 and wins 5 of the 6 categories; BoldTrail wins features.
 

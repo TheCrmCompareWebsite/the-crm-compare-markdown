@@ -8,12 +8,12 @@ scores:
   - 4.5
   - 4.3
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/boldtrail-vs-lone-wolf-front-office"
+website_page: "https://realestatecrmcompare.com/compare/boldtrail-vs-lone-wolf-front-office"
 ---
 
 # BoldTrail vs Lone Wolf Front Office
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/boldtrail-vs-lone-wolf-front-office)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/boldtrail-vs-lone-wolf-front-office)*
 
 **BoldTrail** scores 4.5 to 4.3 and wins 2 of the 6 categories; Lone Wolf Front Office wins reviews, value, terms of service and governance.
 

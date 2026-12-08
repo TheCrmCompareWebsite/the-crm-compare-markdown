@@ -8,12 +8,12 @@ scores:
   - 6.7
   - 4.3
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-lone-wolf-front-office"
+website_page: "https://realestatecrmcompare.com/compare/ixact-contact-vs-lone-wolf-front-office"
 ---
 
 # IXACT Contact vs Lone Wolf Front Office
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/ixact-contact-vs-lone-wolf-front-office)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/ixact-contact-vs-lone-wolf-front-office)*
 
 **IXACT Contact** scores 6.7 to 4.3 and wins 5 of the 6 categories; Lone Wolf Front Office wins governance.
 

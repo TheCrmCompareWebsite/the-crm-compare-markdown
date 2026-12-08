@@ -8,12 +8,12 @@ scores:
   - 6.3
   - 5.2
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/monday-crm-vs-realvolve"
+website_page: "https://realestatecrmcompare.com/compare/monday-crm-vs-realvolve"
 ---
 
 # Realvolve vs monday CRM
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/monday-crm-vs-realvolve)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/monday-crm-vs-realvolve)*
 
 **Realvolve** scores 6.3 to 5.2 and wins 5 of the 6 categories; monday CRM wins support.
 

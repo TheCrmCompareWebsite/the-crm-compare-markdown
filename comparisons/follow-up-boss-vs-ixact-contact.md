@@ -8,12 +8,12 @@ scores:
   - 6.7
   - 6.5
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/follow-up-boss-vs-ixact-contact"
+website_page: "https://realestatecrmcompare.com/compare/follow-up-boss-vs-ixact-contact"
 ---
 
 # IXACT Contact vs Follow Up Boss
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/follow-up-boss-vs-ixact-contact)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/follow-up-boss-vs-ixact-contact)*
 
 **IXACT Contact** scores 6.7 to 6.5 and wins 3 of the 6 categories; Follow Up Boss wins reviews and terms of service.
 

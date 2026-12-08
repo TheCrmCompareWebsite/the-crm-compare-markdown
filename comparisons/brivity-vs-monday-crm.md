@@ -8,12 +8,12 @@ scores:
   - 6.2
   - 5.2
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/brivity-vs-monday-crm"
+website_page: "https://realestatecrmcompare.com/compare/brivity-vs-monday-crm"
 ---
 
 # Brivity vs monday CRM
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/brivity-vs-monday-crm)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/brivity-vs-monday-crm)*
 
 **Brivity** scores 6.2 to 5.2 and wins 4 of the 6 categories; monday CRM wins value and terms of service.
 

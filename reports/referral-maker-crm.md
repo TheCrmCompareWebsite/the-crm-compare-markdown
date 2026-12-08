@@ -16,12 +16,12 @@ typical_plan_annual: 468
 free_trial_days: 30
 date_published: "2026-10-24"
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/referral-maker-crm"
+website_page: "https://realestatecrmcompare.com/reviews/referral-maker-crm"
 ---
 
 # Referral Maker CRM Report
 
-*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/referral-maker-crm)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://realestatecrmcompare.com/reviews/referral-maker-crm)*
 
 ## Summary
 

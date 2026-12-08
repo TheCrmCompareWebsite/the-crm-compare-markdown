@@ -8,12 +8,12 @@ scores:
   - 6.9
   - 6.6
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/closecrm-vs-pipedrive"
+website_page: "https://realestatecrmcompare.com/compare/closecrm-vs-pipedrive"
 ---
 
 # CloseCRM vs Pipedrive
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/closecrm-vs-pipedrive)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/closecrm-vs-pipedrive)*
 
 **CloseCRM** scores 6.9 to 6.6 and wins 2 of the 6 categories; Pipedrive wins features, value and support.
 

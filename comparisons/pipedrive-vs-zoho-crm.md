@@ -8,12 +8,12 @@ scores:
   - 6.6
   - 6.3
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/pipedrive-vs-zoho-crm"
+website_page: "https://realestatecrmcompare.com/compare/pipedrive-vs-zoho-crm"
 ---
 
 # Pipedrive vs Zoho CRM
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/pipedrive-vs-zoho-crm)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/pipedrive-vs-zoho-crm)*
 
 **Pipedrive** scores 6.6 to 6.3 and wins 3 of the 6 categories; Zoho CRM wins features, value and terms of service.
 

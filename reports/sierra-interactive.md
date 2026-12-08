@@ -16,12 +16,12 @@ typical_plan_annual: 3599.4
 free_trial_days: null
 date_published: "2026-11-10"
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/sierra-interactive"
+website_page: "https://realestatecrmcompare.com/reviews/sierra-interactive"
 ---
 
 # Sierra Interactive Report
 
-*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/sierra-interactive)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://realestatecrmcompare.com/reviews/sierra-interactive)*
 
 ## Summary
 
@@ -105,7 +105,7 @@ An agent with an assistant can share one database, limit what the assistant sees
 
 Any buyer should weigh the yearlong agreement with no free trial, customer reports of slow support, and privacy terms that offer little protection for client data.
 
-![How well Sierra Interactive fits each type of agent](https://thecrmcomparewebsite.github.io/the-crm-compare-website/img/sierra-interactive/fit-chart.png)
+![How well Sierra Interactive fits each type of agent](https://realestatecrmcompare.com/img/sierra-interactive/fit-chart.png)
 
 ## Features
 

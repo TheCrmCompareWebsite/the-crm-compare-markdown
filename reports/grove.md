@@ -16,12 +16,12 @@ typical_plan_annual: 600
 free_trial_days: 15
 date_published: "2026-11-03"
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/grove"
+website_page: "https://realestatecrmcompare.com/reviews/grove"
 ---
 
 # Grove Report
 
-*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/reviews/grove)*
+*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://realestatecrmcompare.com/reviews/grove)*
 
 ## Summary
 

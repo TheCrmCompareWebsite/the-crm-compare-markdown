@@ -8,12 +8,12 @@ scores:
   - 5.4
   - 5.1
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/lofty-vs-rethinkcrm"
+website_page: "https://realestatecrmcompare.com/compare/lofty-vs-rethinkcrm"
 ---
 
 # RethinkCRM vs Lofty
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/lofty-vs-rethinkcrm)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/lofty-vs-rethinkcrm)*
 
 **RethinkCRM** scores 5.4 to 5.1 and wins 3 of the 6 categories; Lofty wins features and governance.
 

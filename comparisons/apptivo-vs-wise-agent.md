@@ -8,12 +8,12 @@ scores:
   - 8.4
   - 7.7
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/apptivo-vs-wise-agent"
+website_page: "https://realestatecrmcompare.com/compare/apptivo-vs-wise-agent"
 ---
 
 # Wise Agent vs Apptivo
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/apptivo-vs-wise-agent)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/apptivo-vs-wise-agent)*
 
 **Wise Agent** scores 8.4 to 7.7 and wins 4 of the 6 categories; Apptivo wins terms of service and governance.
 

@@ -8,12 +8,12 @@ scores:
   - 4.5
   - 4.3
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/cinc-vs-sierra-interactive"
+website_page: "https://realestatecrmcompare.com/compare/cinc-vs-sierra-interactive"
 ---
 
 # Sierra Interactive vs CINC
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/cinc-vs-sierra-interactive)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/cinc-vs-sierra-interactive)*
 
 **Sierra Interactive** scores 4.5 to 4.3 and wins 3 of the 6 categories; CINC wins features and reviews.
 

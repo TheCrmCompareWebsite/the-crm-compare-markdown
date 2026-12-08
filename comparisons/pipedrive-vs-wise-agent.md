@@ -8,12 +8,12 @@ scores:
   - 8.4
   - 6.6
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/pipedrive-vs-wise-agent"
+website_page: "https://realestatecrmcompare.com/compare/pipedrive-vs-wise-agent"
 ---
 
 # Wise Agent vs Pipedrive
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/pipedrive-vs-wise-agent)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/pipedrive-vs-wise-agent)*
 
 **Wise Agent** scores 8.4 to 6.6 and wins 5 of the 6 categories; Pipedrive wins terms of service.
 

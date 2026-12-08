@@ -8,12 +8,12 @@ scores:
   - 4.5
   - 4.4
 date_modified: "2026-11-15"
-website_page: "https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/market-leader-vs-sierra-interactive"
+website_page: "https://realestatecrmcompare.com/compare/market-leader-vs-sierra-interactive"
 ---
 
 # Sierra Interactive vs Market Leader
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://thecrmcomparewebsite.github.io/the-crm-compare-website/compare/market-leader-vs-sierra-interactive)*
+*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/market-leader-vs-sierra-interactive)*
 
 **Sierra Interactive** scores 4.5 to 4.4 and wins 3 of the 6 categories; Market Leader wins value and governance.
 
