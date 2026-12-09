@@ -548,7 +548,7 @@ Wise Agent's documents keep agents' client data out of resale and marketing and 
 
 The [Privacy Notice](https://wiseagent.com/privacy.asp) states that "We do not sell, rent, or lease customer CRM data entered into our system" and that Wise Agent does not allow third parties to use that data for their own marketing. The [User Agreement](https://wiseagent.com/useragreement.asp) licenses an agent's content to Wise Agent "Solely for purposes of delivering the Service and administering the System" and only for the life of the subscription; beyond that, what Wise Agent may keep and use is aggregated data that identifies no one.
 
-The notice's broader passages, which allow marketing to and sharing information about people who visit wiseagent.com, apply to Wise Agent's own subscribers and site visitors. They do not cover the leads an agent gathers through a website Wise Agent builds: those sites carry the agent's own privacy policy and terms, as on [lavieupstate.com](https://lavieupstate.com/privacy-policy).
+The notice's broader passages, which allow marketing to and sharing information about people who visit wiseagent.com, apply to Wise Agent's own subscribers and site visitors. They do not cover the leads an agent gathers through a website Wise Agent builds: those sites carry the agent's own privacy policy and terms, as on [lavieupstate.com](https://lavieupstate.com/privacy-policy)
 
 The weaker points concern the future. Wise Agent treats the information it collects as "a business asset" that could be transferred to a buyer, and "does not guarantee data availability following termination," stating only that it may delete customer data after a reasonable period. Agents are responsible for exporting their contacts before canceling.
 
