@@ -94,12 +94,12 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 |  | GoHighLevel | Lofty |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Poor fit |
-| Agent + Assistant | Not rated | Poor fit |
-| High-Volume Team | Not rated | Ideal |
-| Office | Not rated | Suitable |
-| Franchise | Not rated | Suitable |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | Poor fit | Poor fit |
+| High-Volume Team | Poor fit | **Ideal** ✓ |
+| Office | Poor fit | **Suitable** ✓ |
+| Franchise | Poor fit | **Suitable** ✓ |
 
 ## Features
 
@@ -382,6 +382,10 @@ Lofty, with 102 of 119 points on our feature checklist against 66 for GoHighLeve
 ### Do GoHighLevel and Lofty have free trials?
 
 GoHighLevel has a 14-day free trial (credit card required); Lofty has no free trial.
+
+### Who should choose GoHighLevel and who should choose Lofty?
+
+Lofty is the better fit for high-volume teams, offices and franchises. The full reports: [GoHighLevel](../reports/gohighlevel.md) and [Lofty](../reports/lofty.md).
 
 ## Related comparisons
 

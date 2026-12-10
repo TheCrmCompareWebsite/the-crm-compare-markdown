@@ -91,12 +91,12 @@ At about $4,188 USD/year, Front Office is poor value as a CRM alone, though a br
 
 |  | Top Producer | Lone Wolf Front Office |
 | --- | --- | --- |
-| New Agent | Poor fit | Not rated |
-| Average Agent | Ideal | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Ideal | Not rated |
-| Office | Poor fit | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | **Ideal** ✓ | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Poor fit |
+| High-Volume Team | **Ideal** ✓ | Poor fit |
+| Office | Poor fit | **Ideal** ✓ |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -359,6 +359,10 @@ Top Producer, with 68.5 of 119 points on our feature checklist against 60.5 for 
 ### Do Top Producer and Lone Wolf Front Office have free trials?
 
 Top Producer has no free trial; Lone Wolf Front Office has no free trial.
+
+### Who should choose Top Producer and who should choose Lone Wolf Front Office?
+
+Top Producer is the better fit for average agents, agents with an assistant and high-volume teams; Lone Wolf Front Office is the better fit for offices. The full reports: [Top Producer](../reports/top-producer.md) and [Lone Wolf Front Office](../reports/lone-wolf-front-office.md).
 
 ## Related comparisons
 

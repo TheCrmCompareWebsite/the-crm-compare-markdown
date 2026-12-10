@@ -91,12 +91,12 @@ REW is a poor value for a new or solo agent. For a team or office that will use 
 
 |  | Follow Up Boss | REW (Real Estate Webmasters) |
 | --- | --- | --- |
-| New Agent | Poor fit | Not rated |
-| Average Agent | Poor fit | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Ideal | Not rated |
-| Office | Suitable | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Suitable |
+| High-Volume Team | Ideal | Ideal |
+| Office | Suitable | **Ideal** ✓ |
+| Franchise | Poor fit | **Suitable** ✓ |
 
 ## Features
 
@@ -356,6 +356,10 @@ Follow Up Boss, with 79.5 of 119 points on our feature checklist against 46 for 
 ### Do Follow Up Boss and REW (Real Estate Webmasters) have free trials?
 
 Follow Up Boss has a 14-day free trial (no credit card needed); REW (Real Estate Webmasters) has no free trial.
+
+### Who should choose Follow Up Boss and who should choose REW (Real Estate Webmasters)?
+
+Follow Up Boss is the better fit for agents with an assistant; REW (Real Estate Webmasters) is the better fit for offices and franchises. The full reports: [Follow Up Boss](../reports/follow-up-boss.md) and [REW (Real Estate Webmasters)](../reports/rew-real-estate-webmasters.md).
 
 ## Related comparisons
 

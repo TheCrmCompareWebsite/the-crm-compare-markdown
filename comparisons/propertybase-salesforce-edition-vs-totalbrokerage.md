@@ -88,12 +88,12 @@ At more than $10,000 USD/year for the smallest purchase, it is poor value for an
 
 |  | TotalBrokerage | PropertyBase Salesforce Edition |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Poor fit |
-| Agent + Assistant | Not rated | Poor fit |
-| High-Volume Team | Not rated | Suitable |
-| Office | Not rated | Ideal |
-| Franchise | Not rated | Ideal |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | Poor fit | Poor fit |
+| High-Volume Team | Poor fit | **Suitable** ✓ |
+| Office | Ideal | Ideal |
+| Franchise | Suitable | **Ideal** ✓ |
 
 ## Features
 
@@ -344,6 +344,10 @@ PropertyBase Salesforce Edition, with 74 of 119 points on our feature checklist 
 ### Do TotalBrokerage and PropertyBase Salesforce Edition have free trials?
 
 TotalBrokerage has no free trial; PropertyBase Salesforce Edition has no free trial.
+
+### Who should choose TotalBrokerage and who should choose PropertyBase Salesforce Edition?
+
+PropertyBase Salesforce Edition is the better fit for high-volume teams and franchises. The full reports: [TotalBrokerage](../reports/totalbrokerage.md) and [PropertyBase Salesforce Edition](../reports/propertybase-salesforce-edition.md).
 
 ## Related comparisons
 

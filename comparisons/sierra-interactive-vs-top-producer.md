@@ -90,12 +90,12 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 
 |  | Top Producer | Sierra Interactive |
 | --- | --- | --- |
-| New Agent | Poor fit | Not rated |
-| Average Agent | Ideal | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Ideal | Not rated |
-| Office | Poor fit | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | **Ideal** ✓ | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Suitable |
+| High-Volume Team | Ideal | Ideal |
+| Office | Poor fit | **Ideal** ✓ |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -380,6 +380,10 @@ Top Producer, with 68.5 of 119 points on our feature checklist against 55.5 for 
 ### Do Top Producer and Sierra Interactive have free trials?
 
 Top Producer has no free trial; Sierra Interactive has no free trial.
+
+### Who should choose Top Producer and who should choose Sierra Interactive?
+
+Top Producer is the better fit for average agents and agents with an assistant; Sierra Interactive is the better fit for offices. The full reports: [Top Producer](../reports/top-producer.md) and [Sierra Interactive](../reports/sierra-interactive.md).
 
 ## Related comparisons
 

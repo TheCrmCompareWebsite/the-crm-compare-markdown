@@ -91,12 +91,12 @@ Measured as a CRM, Luxury Presence is poor value. For a team or an established a
 
 |  | iHomefinder | Luxury Presence |
 | --- | --- | --- |
-| New Agent | Not rated | Not rated |
-| Average Agent | Not rated | Not rated |
-| Agent + Assistant | Not rated | Not rated |
-| High-Volume Team | Not rated | Not rated |
-| Office | Not rated | Not rated |
-| Franchise | Not rated | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | **Ideal** ✓ | Poor fit |
+| Agent + Assistant | Ideal | Ideal |
+| High-Volume Team | Suitable | **Ideal** ✓ |
+| Office | Poor fit | **Suitable** ✓ |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -334,6 +334,10 @@ iHomefinder, with 48.5 of 119 points on our feature checklist against 41.5 for L
 ### Do iHomefinder and Luxury Presence have free trials?
 
 iHomefinder has a 30-day free trial; Luxury Presence has no free trial.
+
+### Who should choose iHomefinder and who should choose Luxury Presence?
+
+iHomefinder is the better fit for average agents; Luxury Presence is the better fit for high-volume teams and offices. The full reports: [iHomefinder](../reports/ihomefinder.md) and [Luxury Presence](../reports/luxury-presence.md).
 
 ## Related comparisons
 

@@ -91,12 +91,12 @@ For a solo agent on a tight budget who values ease of use over automation, RealO
 
 |  | RealtyJuggler | RealOffice360 |
 | --- | --- | --- |
-| New Agent | Ideal | Not rated |
-| Average Agent | Ideal | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Poor fit | Not rated |
-| Office | Ideal | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | Ideal | Ideal |
+| Average Agent | Ideal | Ideal |
+| Agent + Assistant | **Ideal** ✓ | Suitable |
+| High-Volume Team | Poor fit | Poor fit |
+| Office | **Ideal** ✓ | Poor fit |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -363,6 +363,10 @@ RealtyJuggler, with 103.5 of 119 points on our feature checklist against 46.5 fo
 ### Do RealtyJuggler and RealOffice360 have free trials?
 
 RealtyJuggler has a 90-day free trial (no credit card needed); RealOffice360 has a 14-day free trial (no credit card needed).
+
+### Who should choose RealtyJuggler and who should choose RealOffice360?
+
+RealtyJuggler is the better fit for agents with an assistant and offices. The full reports: [RealtyJuggler](../reports/realtyjuggler.md) and [RealOffice360](../reports/realoffice360.md).
 
 ## Related comparisons
 

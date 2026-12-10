@@ -92,12 +92,12 @@ At about $4,188 USD/year, Front Office is poor value as a CRM alone, though a br
 
 |  | Lofty | Lone Wolf Front Office |
 | --- | --- | --- |
-| New Agent | Poor fit | Not rated |
-| Average Agent | Poor fit | Not rated |
-| Agent + Assistant | Poor fit | Not rated |
-| High-Volume Team | Ideal | Not rated |
-| Office | Suitable | Not rated |
-| Franchise | Suitable | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | Poor fit | Poor fit |
+| High-Volume Team | **Ideal** ✓ | Poor fit |
+| Office | Suitable | **Ideal** ✓ |
+| Franchise | **Suitable** ✓ | Poor fit |
 
 ## Features
 
@@ -374,6 +374,10 @@ Lofty, with 102 of 119 points on our feature checklist against 60.5 for Lone Wol
 ### Do Lofty and Lone Wolf Front Office have free trials?
 
 Lofty has no free trial; Lone Wolf Front Office has no free trial.
+
+### Who should choose Lofty and who should choose Lone Wolf Front Office?
+
+Lofty is the better fit for high-volume teams and franchises; Lone Wolf Front Office is the better fit for offices. The full reports: [Lofty](../reports/lofty.md) and [Lone Wolf Front Office](../reports/lone-wolf-front-office.md).
 
 ## Related comparisons
 

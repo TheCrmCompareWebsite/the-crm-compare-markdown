@@ -93,12 +93,12 @@ Measured as a CRM, Luxury Presence is poor value. For a team or an established a
 
 |  | Real Geeks | Luxury Presence |
 | --- | --- | --- |
-| New Agent | Poor fit | Not rated |
-| Average Agent | Poor fit | Not rated |
-| Agent + Assistant | Suitable | Not rated |
-| High-Volume Team | Ideal | Not rated |
-| Office | Suitable | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | Suitable | **Ideal** ✓ |
+| High-Volume Team | Ideal | Ideal |
+| Office | Suitable | Suitable |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -360,6 +360,10 @@ Real Geeks, with 74.5 of 119 points on our feature checklist against 41.5 for Lu
 ### Do Real Geeks and Luxury Presence have free trials?
 
 Real Geeks has no free trial; Luxury Presence has no free trial.
+
+### Who should choose Real Geeks and who should choose Luxury Presence?
+
+Luxury Presence is the better fit for agents with an assistant. The full reports: [Real Geeks](../reports/real-geeks.md) and [Luxury Presence](../reports/luxury-presence.md).
 
 ## Related comparisons
 

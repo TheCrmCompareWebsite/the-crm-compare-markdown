@@ -91,12 +91,12 @@ At about $4,188 USD/year, Front Office is poor value as a CRM alone, though a br
 
 |  | BoldTrail | Lone Wolf Front Office |
 | --- | --- | --- |
-| New Agent | Poor fit | Not rated |
-| Average Agent | Poor fit | Not rated |
-| Agent + Assistant | Poor fit | Not rated |
-| High-Volume Team | Suitable | Not rated |
-| Office | Ideal | Not rated |
-| Franchise | Ideal | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | Poor fit | Poor fit |
+| High-Volume Team | **Suitable** ✓ | Poor fit |
+| Office | Ideal | Ideal |
+| Franchise | **Ideal** ✓ | Poor fit |
 
 ## Features
 
@@ -346,6 +346,10 @@ BoldTrail, with 79.5 of 119 points on our feature checklist against 60.5 for Lon
 ### Do BoldTrail and Lone Wolf Front Office have free trials?
 
 BoldTrail has no free trial; Lone Wolf Front Office has no free trial.
+
+### Who should choose BoldTrail and who should choose Lone Wolf Front Office?
+
+BoldTrail is the better fit for high-volume teams and franchises. The full reports: [BoldTrail](../reports/boldtrail.md) and [Lone Wolf Front Office](../reports/lone-wolf-front-office.md).
 
 ## Related comparisons
 

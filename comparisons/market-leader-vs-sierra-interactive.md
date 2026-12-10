@@ -91,12 +91,12 @@ As a value proposition, Market Leader falls short. It can make sense for a team 
 
 |  | Sierra Interactive | Market Leader |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Poor fit |
-| Agent + Assistant | Not rated | Ideal |
-| High-Volume Team | Not rated | Ideal |
-| Office | Not rated | Poor fit |
-| Franchise | Not rated | Poor fit |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | Suitable | **Ideal** ✓ |
+| High-Volume Team | Ideal | Ideal |
+| Office | **Ideal** ✓ | Poor fit |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -360,6 +360,10 @@ Sierra Interactive, with 55.5 of 119 points on our feature checklist against 51 
 ### Do Sierra Interactive and Market Leader have free trials?
 
 Sierra Interactive has no free trial; Market Leader has no free trial.
+
+### Who should choose Sierra Interactive and who should choose Market Leader?
+
+Sierra Interactive is the better fit for offices; Market Leader is the better fit for agents with an assistant. The full reports: [Sierra Interactive](../reports/sierra-interactive.md) and [Market Leader](../reports/market-leader.md).
 
 ## Related comparisons
 

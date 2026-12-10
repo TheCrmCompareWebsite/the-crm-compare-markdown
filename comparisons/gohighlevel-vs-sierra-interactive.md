@@ -91,12 +91,12 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 
 |  | GoHighLevel | Sierra Interactive |
 | --- | --- | --- |
-| New Agent | Not rated | Not rated |
-| Average Agent | Not rated | Not rated |
-| Agent + Assistant | Not rated | Not rated |
-| High-Volume Team | Not rated | Not rated |
-| Office | Not rated | Not rated |
-| Franchise | Not rated | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | Poor fit | **Suitable** ✓ |
+| High-Volume Team | Poor fit | **Ideal** ✓ |
+| Office | Poor fit | **Ideal** ✓ |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -345,6 +345,10 @@ GoHighLevel, with 66 of 119 points on our feature checklist against 55.5 for Sie
 ### Do GoHighLevel and Sierra Interactive have free trials?
 
 GoHighLevel has a 14-day free trial (credit card required); Sierra Interactive has no free trial.
+
+### Who should choose GoHighLevel and who should choose Sierra Interactive?
+
+Sierra Interactive is the better fit for agents with an assistant, high-volume teams and offices. The full reports: [GoHighLevel](../reports/gohighlevel.md) and [Sierra Interactive](../reports/sierra-interactive.md).
 
 ## Related comparisons
 

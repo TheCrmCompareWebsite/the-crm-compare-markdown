@@ -88,12 +88,12 @@ Measured as a CRM, Luxury Presence is poor value. For a team or an established a
 
 |  | REW (Real Estate Webmasters) | Luxury Presence |
 | --- | --- | --- |
-| New Agent | Not rated | Not rated |
-| Average Agent | Not rated | Not rated |
-| Agent + Assistant | Not rated | Not rated |
-| High-Volume Team | Not rated | Not rated |
-| Office | Not rated | Not rated |
-| Franchise | Not rated | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | Suitable | **Ideal** ✓ |
+| High-Volume Team | Ideal | Ideal |
+| Office | **Ideal** ✓ | Suitable |
+| Franchise | **Suitable** ✓ | Poor fit |
 
 ## Features
 
@@ -342,6 +342,10 @@ REW (Real Estate Webmasters), with 46 of 119 points on our feature checklist aga
 ### Do REW (Real Estate Webmasters) and Luxury Presence have free trials?
 
 REW (Real Estate Webmasters) has no free trial; Luxury Presence has no free trial.
+
+### Who should choose REW (Real Estate Webmasters) and who should choose Luxury Presence?
+
+REW (Real Estate Webmasters) is the better fit for offices and franchises; Luxury Presence is the better fit for agents with an assistant. The full reports: [REW (Real Estate Webmasters)](../reports/rew-real-estate-webmasters.md) and [Luxury Presence](../reports/luxury-presence.md).
 
 ## Related comparisons
 

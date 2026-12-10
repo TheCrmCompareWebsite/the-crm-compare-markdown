@@ -89,12 +89,12 @@ At more than $10,000 USD/year for the smallest purchase, it is poor value for an
 
 |  | REW (Real Estate Webmasters) | PropertyBase Salesforce Edition |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Poor fit |
-| Agent + Assistant | Not rated | Poor fit |
-| High-Volume Team | Not rated | Suitable |
-| Office | Not rated | Ideal |
-| Franchise | Not rated | Ideal |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | **Suitable** ✓ | Poor fit |
+| High-Volume Team | **Ideal** ✓ | Suitable |
+| Office | Ideal | Ideal |
+| Franchise | Suitable | **Ideal** ✓ |
 
 ## Features
 
@@ -342,6 +342,10 @@ PropertyBase Salesforce Edition, with 74 of 119 points on our feature checklist 
 ### Do REW (Real Estate Webmasters) and PropertyBase Salesforce Edition have free trials?
 
 REW (Real Estate Webmasters) has no free trial; PropertyBase Salesforce Edition has no free trial.
+
+### Who should choose REW (Real Estate Webmasters) and who should choose PropertyBase Salesforce Edition?
+
+REW (Real Estate Webmasters) is the better fit for agents with an assistant and high-volume teams; PropertyBase Salesforce Edition is the better fit for franchises. The full reports: [REW (Real Estate Webmasters)](../reports/rew-real-estate-webmasters.md) and [PropertyBase Salesforce Edition](../reports/propertybase-salesforce-edition.md).
 
 ## Related comparisons
 

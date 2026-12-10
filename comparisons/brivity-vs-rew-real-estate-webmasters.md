@@ -89,12 +89,12 @@ REW is a poor value for a new or solo agent. For a team or office that will use 
 
 |  | Brivity | REW (Real Estate Webmasters) |
 | --- | --- | --- |
-| New Agent | Poor fit | Not rated |
-| Average Agent | Poor fit | Not rated |
-| Agent + Assistant | Poor fit | Not rated |
-| High-Volume Team | Ideal | Not rated |
-| Office | Suitable | Not rated |
-| Franchise | Suitable | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | Poor fit | **Suitable** ✓ |
+| High-Volume Team | Ideal | Ideal |
+| Office | Suitable | **Ideal** ✓ |
+| Franchise | Suitable | Suitable |
 
 ## Features
 
@@ -369,6 +369,10 @@ Brivity, with 72.5 of 119 points on our feature checklist against 46 for REW (Re
 ### Do Brivity and REW (Real Estate Webmasters) have free trials?
 
 Brivity has no free trial; REW (Real Estate Webmasters) has no free trial.
+
+### Who should choose Brivity and who should choose REW (Real Estate Webmasters)?
+
+REW (Real Estate Webmasters) is the better fit for agents with an assistant and offices. The full reports: [Brivity](../reports/brivity.md) and [REW (Real Estate Webmasters)](../reports/rew-real-estate-webmasters.md).
 
 ## Related comparisons
 

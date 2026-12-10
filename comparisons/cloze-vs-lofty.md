@@ -94,12 +94,12 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 |  | Cloze | Lofty |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Poor fit |
-| Agent + Assistant | Not rated | Poor fit |
-| High-Volume Team | Not rated | Ideal |
-| Office | Not rated | Suitable |
-| Franchise | Not rated | Suitable |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | **Ideal** ✓ | Poor fit |
+| Agent + Assistant | **Suitable** ✓ | Poor fit |
+| High-Volume Team | Poor fit | **Ideal** ✓ |
+| Office | Suitable | Suitable |
+| Franchise | Suitable | Suitable |
 
 ## Features
 
@@ -368,6 +368,10 @@ Lofty, with 102 of 119 points on our feature checklist against 72.5 for Cloze.
 ### Do Cloze and Lofty have free trials?
 
 Cloze has a 14-day free trial (no credit card needed); Lofty has no free trial.
+
+### Who should choose Cloze and who should choose Lofty?
+
+Cloze is the better fit for average agents and agents with an assistant; Lofty is the better fit for high-volume teams. The full reports: [Cloze](../reports/cloze.md) and [Lofty](../reports/lofty.md).
 
 ## Related comparisons
 

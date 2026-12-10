@@ -88,12 +88,12 @@ At about $4,188 USD/year, Front Office is poor value as a CRM alone, though a br
 
 |  | RealtyJuggler | Lone Wolf Front Office |
 | --- | --- | --- |
-| New Agent | Ideal | Not rated |
-| Average Agent | Ideal | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Poor fit | Not rated |
-| Office | Ideal | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | **Ideal** ✓ | Poor fit |
+| Average Agent | **Ideal** ✓ | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Poor fit |
+| High-Volume Team | Poor fit | Poor fit |
+| Office | Ideal | Ideal |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -381,6 +381,10 @@ RealtyJuggler, with 103.5 of 119 points on our feature checklist against 60.5 fo
 ### Do RealtyJuggler and Lone Wolf Front Office have free trials?
 
 RealtyJuggler has a 90-day free trial (no credit card needed); Lone Wolf Front Office has no free trial.
+
+### Who should choose RealtyJuggler and who should choose Lone Wolf Front Office?
+
+RealtyJuggler is the better fit for new agents, average agents and agents with an assistant. The full reports: [RealtyJuggler](../reports/realtyjuggler.md) and [Lone Wolf Front Office](../reports/lone-wolf-front-office.md).
 
 ## Related comparisons
 

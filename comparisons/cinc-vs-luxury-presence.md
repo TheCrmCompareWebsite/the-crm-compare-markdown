@@ -92,12 +92,12 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 |  | Luxury Presence | CINC |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Poor fit |
-| Agent + Assistant | Not rated | Suitable |
-| High-Volume Team | Not rated | Ideal |
-| Office | Not rated | Suitable |
-| Franchise | Not rated | Poor fit |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Suitable |
+| High-Volume Team | Ideal | Ideal |
+| Office | Suitable | Suitable |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -366,6 +366,10 @@ CINC, with 69.5 of 119 points on our feature checklist against 41.5 for Luxury P
 ### Do Luxury Presence and CINC have free trials?
 
 Luxury Presence has no free trial; CINC has no free trial.
+
+### Who should choose Luxury Presence and who should choose CINC?
+
+Luxury Presence is the better fit for agents with an assistant. The full reports: [Luxury Presence](../reports/luxury-presence.md) and [CINC](../reports/cinc.md).
 
 ## Related comparisons
 

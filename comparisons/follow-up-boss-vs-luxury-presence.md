@@ -92,12 +92,12 @@ Measured as a CRM, Luxury Presence is poor value. For a team or an established a
 
 |  | Follow Up Boss | Luxury Presence |
 | --- | --- | --- |
-| New Agent | Poor fit | Not rated |
-| Average Agent | Poor fit | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Ideal | Not rated |
-| Office | Suitable | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | Ideal | Ideal |
+| High-Volume Team | Ideal | Ideal |
+| Office | Suitable | Suitable |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 

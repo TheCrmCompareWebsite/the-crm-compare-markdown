@@ -92,12 +92,12 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 |  | TotalBrokerage | Lofty |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Poor fit |
-| Agent + Assistant | Not rated | Poor fit |
-| High-Volume Team | Not rated | Ideal |
-| Office | Not rated | Suitable |
-| Franchise | Not rated | Suitable |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | Poor fit | Poor fit |
+| High-Volume Team | Poor fit | **Ideal** ✓ |
+| Office | **Ideal** ✓ | Suitable |
+| Franchise | Suitable | Suitable |
 
 ## Features
 
@@ -380,6 +380,10 @@ Lofty, with 102 of 119 points on our feature checklist against 63.5 for TotalBro
 ### Do TotalBrokerage and Lofty have free trials?
 
 TotalBrokerage has no free trial; Lofty has no free trial.
+
+### Who should choose TotalBrokerage and who should choose Lofty?
+
+TotalBrokerage is the better fit for offices; Lofty is the better fit for high-volume teams. The full reports: [TotalBrokerage](../reports/totalbrokerage.md) and [Lofty](../reports/lofty.md).
 
 ## Related comparisons
 

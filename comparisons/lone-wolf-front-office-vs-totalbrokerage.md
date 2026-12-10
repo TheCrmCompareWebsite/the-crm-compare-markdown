@@ -87,12 +87,12 @@ At about $4,188 USD/year, Front Office is poor value as a CRM alone, though a br
 
 |  | TotalBrokerage | Lone Wolf Front Office |
 | --- | --- | --- |
-| New Agent | Not rated | Not rated |
-| Average Agent | Not rated | Not rated |
-| Agent + Assistant | Not rated | Not rated |
-| High-Volume Team | Not rated | Not rated |
-| Office | Not rated | Not rated |
-| Franchise | Not rated | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | Poor fit | Poor fit |
+| High-Volume Team | Poor fit | Poor fit |
+| Office | Ideal | Ideal |
+| Franchise | **Suitable** ✓ | Poor fit |
 
 ## Features
 
@@ -341,6 +341,10 @@ TotalBrokerage, with 63.5 of 119 points on our feature checklist against 60.5 fo
 ### Do TotalBrokerage and Lone Wolf Front Office have free trials?
 
 TotalBrokerage has no free trial; Lone Wolf Front Office has no free trial.
+
+### Who should choose TotalBrokerage and who should choose Lone Wolf Front Office?
+
+TotalBrokerage is the better fit for franchises. The full reports: [TotalBrokerage](../reports/totalbrokerage.md) and [Lone Wolf Front Office](../reports/lone-wolf-front-office.md).
 
 ## Related comparisons
 

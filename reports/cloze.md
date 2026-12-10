@@ -111,7 +111,14 @@ New agents and high-volume teams should look elsewhere. A new agent depends on s
 
 Every buyer should weigh two shared concerns. Help is free and available via live chat on weekdays and email every day, but there is no phone support at any price, and personal onboarding and training cost extra. Reviewers have also reported for years that core functions misbehave, from contacts being merged in error to syncing stopping, and these faults remain unfixed, which matters more when a stubborn problem cannot be talked through on a call.
 
-![How well Cloze fits each type of agent](https://realestatecrmcompare.com/img/cloze/fit-chart.png)
+| Type of buyer | Fit |
+| --- | --- |
+| New Agent | Poor fit |
+| Average Agent | Ideal |
+| Agent + Assistant | Suitable |
+| High-Volume Team | Poor fit |
+| Office | Suitable |
+| Franchise | Suitable |
 
 ## Features
 
@@ -622,7 +629,7 @@ Yes: 14 days, with no credit card needed.
 
 ### Who is Cloze best for?
 
-Cloze is built for real estate. Its best fit: Average agents.
+Cloze is built for real estate. We rate it ideal for average agents.
 
 ### Is Cloze a good CRM for real estate agents?
 

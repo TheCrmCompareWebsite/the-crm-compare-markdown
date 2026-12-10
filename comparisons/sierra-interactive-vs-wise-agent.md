@@ -88,12 +88,12 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 
 |  | Wise Agent | Sierra Interactive |
 | --- | --- | --- |
-| New Agent | Ideal | Not rated |
-| Average Agent | Ideal | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Ideal | Not rated |
-| Office | Suitable | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | **Ideal** ✓ | Poor fit |
+| Average Agent | **Ideal** ✓ | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Suitable |
+| High-Volume Team | Ideal | Ideal |
+| Office | Suitable | **Ideal** ✓ |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -358,6 +358,10 @@ Wise Agent, with 95.5 of 119 points on our feature checklist against 55.5 for Si
 ### Do Wise Agent and Sierra Interactive have free trials?
 
 Wise Agent has a 14-day free trial (credit card required); Sierra Interactive has no free trial.
+
+### Who should choose Wise Agent and who should choose Sierra Interactive?
+
+Wise Agent is the better fit for new agents, average agents and agents with an assistant; Sierra Interactive is the better fit for offices. The full reports: [Wise Agent](../reports/wise-agent.md) and [Sierra Interactive](../reports/sierra-interactive.md).
 
 ## Related comparisons
 

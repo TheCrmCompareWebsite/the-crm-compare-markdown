@@ -95,12 +95,12 @@ At its mid-range price for the full business plan, Cloze is a good value for sph
 
 |  | Wise Agent | Cloze |
 | --- | --- | --- |
-| New Agent | Ideal | Not rated |
-| Average Agent | Ideal | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Ideal | Not rated |
-| Office | Suitable | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | **Ideal** ✓ | Poor fit |
+| Average Agent | Ideal | Ideal |
+| Agent + Assistant | **Ideal** ✓ | Suitable |
+| High-Volume Team | **Ideal** ✓ | Poor fit |
+| Office | Suitable | Suitable |
+| Franchise | Poor fit | **Suitable** ✓ |
 
 ## Features
 
@@ -338,6 +338,10 @@ Wise Agent, with 95.5 of 119 points on our feature checklist against 72.5 for Cl
 ### Do Wise Agent and Cloze have free trials?
 
 Wise Agent has a 14-day free trial (credit card required); Cloze has a 14-day free trial (no credit card needed).
+
+### Who should choose Wise Agent and who should choose Cloze?
+
+Wise Agent is the better fit for new agents, agents with an assistant and high-volume teams; Cloze is the better fit for franchises. The full reports: [Wise Agent](../reports/wise-agent.md) and [Cloze](../reports/cloze.md).
 
 ## Related comparisons
 

@@ -94,12 +94,12 @@ On price alone, GoHighLevel is a fair value, and an agent who wants a marketing 
 
 |  | Wise Agent | GoHighLevel |
 | --- | --- | --- |
-| New Agent | Ideal | Not rated |
-| Average Agent | Ideal | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Ideal | Not rated |
-| Office | Suitable | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | **Ideal** ✓ | Poor fit |
+| Average Agent | **Ideal** ✓ | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Poor fit |
+| High-Volume Team | **Ideal** ✓ | Poor fit |
+| Office | **Suitable** ✓ | Poor fit |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -367,6 +367,10 @@ Wise Agent, with 95.5 of 119 points on our feature checklist against 66 for GoHi
 ### Do Wise Agent and GoHighLevel have free trials?
 
 Wise Agent has a 14-day free trial (credit card required); GoHighLevel has a 14-day free trial (credit card required).
+
+### Who should choose Wise Agent and who should choose GoHighLevel?
+
+Wise Agent is the better fit for new agents, average agents, agents with an assistant, high-volume teams and offices. The full reports: [Wise Agent](../reports/wise-agent.md) and [GoHighLevel](../reports/gohighlevel.md).
 
 ## Related comparisons
 

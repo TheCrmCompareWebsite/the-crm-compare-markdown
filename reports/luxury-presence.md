@@ -105,7 +105,14 @@ A real estate office can buy a brokerage package that gives the firm a main webs
 
 Each of these buyers commits to a year-long term without a chance to try the service, which is most costly for an office because it pays for agents who leave soon after joining. Reviewers also report results that fell short of the sales pitch; as one agent put it, "It had 0 effects on our business" ([Facebook, Jun 2026](https://www.facebook.com/groups/therealestateagentreferralnetwork/posts/1939367096931365/)).
 
-![How well Luxury Presence fits each type of agent](https://realestatecrmcompare.com/img/luxury-presence/fit-chart.png)
+| Type of buyer | Fit |
+| --- | --- |
+| New Agent | Poor fit |
+| Average Agent | Poor fit |
+| Agent + Assistant | Ideal |
+| High-Volume Team | Ideal |
+| Office | Suitable |
+| Franchise | Poor fit |
 
 ## Features
 
@@ -620,7 +627,7 @@ No, we found no free trial.
 
 ### Who is Luxury Presence best for?
 
-Luxury Presence is built for real estate. Its best fit: Ideal for high-volume teams and agents with an assistant; suitable for real estate offices.
+Luxury Presence is built for real estate. We rate it ideal for agents with an assistant and high-volume teams.
 
 ### Is Luxury Presence a good CRM for real estate agents?
 

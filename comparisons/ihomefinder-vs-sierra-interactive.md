@@ -89,12 +89,12 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 
 |  | iHomefinder | Sierra Interactive |
 | --- | --- | --- |
-| New Agent | Not rated | Not rated |
-| Average Agent | Not rated | Not rated |
-| Agent + Assistant | Not rated | Not rated |
-| High-Volume Team | Not rated | Not rated |
-| Office | Not rated | Not rated |
-| Franchise | Not rated | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | **Ideal** ✓ | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Suitable |
+| High-Volume Team | Suitable | **Ideal** ✓ |
+| Office | Poor fit | **Ideal** ✓ |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -341,6 +341,10 @@ Sierra Interactive, with 55.5 of 119 points on our feature checklist against 48.
 ### Do iHomefinder and Sierra Interactive have free trials?
 
 iHomefinder has a 30-day free trial; Sierra Interactive has no free trial.
+
+### Who should choose iHomefinder and who should choose Sierra Interactive?
+
+iHomefinder is the better fit for average agents and agents with an assistant; Sierra Interactive is the better fit for high-volume teams and offices. The full reports: [iHomefinder](../reports/ihomefinder.md) and [Sierra Interactive](../reports/sierra-interactive.md).
 
 ## Related comparisons
 

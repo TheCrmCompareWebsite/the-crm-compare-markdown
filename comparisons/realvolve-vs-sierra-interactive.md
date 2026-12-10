@@ -87,12 +87,12 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 
 |  | Realvolve | Sierra Interactive |
 | --- | --- | --- |
-| New Agent | Poor fit | Not rated |
-| Average Agent | Poor fit | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Ideal | Not rated |
-| Office | Poor fit | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Suitable |
+| High-Volume Team | Ideal | Ideal |
+| Office | Poor fit | **Ideal** ✓ |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -380,6 +380,10 @@ Realvolve, with 74.5 of 119 points on our feature checklist against 55.5 for Sie
 ### Do Realvolve and Sierra Interactive have free trials?
 
 Realvolve has a 14-day free trial (no credit card needed); Sierra Interactive has no free trial.
+
+### Who should choose Realvolve and who should choose Sierra Interactive?
+
+Realvolve is the better fit for agents with an assistant; Sierra Interactive is the better fit for offices. The full reports: [Realvolve](../reports/realvolve.md) and [Sierra Interactive](../reports/sierra-interactive.md).
 
 ## Related comparisons
 

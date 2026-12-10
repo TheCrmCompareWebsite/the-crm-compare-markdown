@@ -92,12 +92,12 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 |  | AgentLocator | Lofty |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Poor fit |
-| Agent + Assistant | Not rated | Poor fit |
-| High-Volume Team | Not rated | Ideal |
-| Office | Not rated | Suitable |
-| Franchise | Not rated | Suitable |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Poor fit |
+| High-Volume Team | Ideal | Ideal |
+| Office | **Ideal** ✓ | Suitable |
+| Franchise | Poor fit | **Suitable** ✓ |
 
 ## Features
 
@@ -372,6 +372,10 @@ Lofty, with 102 of 119 points on our feature checklist against 67 for AgentLocat
 ### Do AgentLocator and Lofty have free trials?
 
 AgentLocator has no free trial; Lofty has no free trial.
+
+### Who should choose AgentLocator and who should choose Lofty?
+
+AgentLocator is the better fit for agents with an assistant and offices; Lofty is the better fit for franchises. The full reports: [AgentLocator](../reports/agentlocator.md) and [Lofty](../reports/lofty.md).
 
 ## Related comparisons
 

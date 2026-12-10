@@ -92,12 +92,12 @@ For an individual agent, an agent with an assistant, or a small team, BoldTrail 
 
 |  | REW (Real Estate Webmasters) | BoldTrail |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Poor fit |
-| Agent + Assistant | Not rated | Poor fit |
-| High-Volume Team | Not rated | Suitable |
-| Office | Not rated | Ideal |
-| Franchise | Not rated | Ideal |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | **Suitable** ✓ | Poor fit |
+| High-Volume Team | **Ideal** ✓ | Suitable |
+| Office | Ideal | Ideal |
+| Franchise | Suitable | **Ideal** ✓ |
 
 ## Features
 
@@ -348,6 +348,10 @@ BoldTrail, with 79.5 of 119 points on our feature checklist against 46 for REW (
 ### Do REW (Real Estate Webmasters) and BoldTrail have free trials?
 
 REW (Real Estate Webmasters) has no free trial; BoldTrail has no free trial.
+
+### Who should choose REW (Real Estate Webmasters) and who should choose BoldTrail?
+
+REW (Real Estate Webmasters) is the better fit for agents with an assistant and high-volume teams; BoldTrail is the better fit for franchises. The full reports: [REW (Real Estate Webmasters)](../reports/rew-real-estate-webmasters.md) and [BoldTrail](../reports/boldtrail.md).
 
 ## Related comparisons
 

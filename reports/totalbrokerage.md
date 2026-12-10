@@ -103,7 +103,14 @@ A franchise is a good fit. The enterprise plan supports multiple regions and off
 
 Every buyer should weigh the same concerns. There is no free trial, and the standard plan locks a brokerage into a one-year contract that automatically renews for another year. One of the founders also runs a large South Florida brokerage whose affiliated companies include title, mortgage, and insurance businesses, which matters to any broker who competes with it. Individual agents, agents with assistants, and teams do not buy TotalBrokerage themselves; they use it through their broker.
 
-![How well TotalBrokerage fits each type of agent](https://realestatecrmcompare.com/img/totalbrokerage/fit-chart.png)
+| Type of buyer | Fit |
+| --- | --- |
+| New Agent | Poor fit |
+| Average Agent | Poor fit |
+| Agent + Assistant | Poor fit |
+| High-Volume Team | Poor fit |
+| Office | Ideal |
+| Franchise | Suitable |
 
 ## Features
 
@@ -619,7 +626,7 @@ No, we found no free trial.
 
 ### Who is TotalBrokerage best for?
 
-TotalBrokerage is built for real estate. Its best fit: Real estate office.
+TotalBrokerage is built for real estate. We rate it ideal for offices.
 
 ### Is TotalBrokerage a good CRM for real estate agents?
 

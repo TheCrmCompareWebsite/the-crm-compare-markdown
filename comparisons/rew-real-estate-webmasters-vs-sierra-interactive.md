@@ -87,12 +87,12 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 
 |  | REW (Real Estate Webmasters) | Sierra Interactive |
 | --- | --- | --- |
-| New Agent | Not rated | Not rated |
-| Average Agent | Not rated | Not rated |
-| Agent + Assistant | Not rated | Not rated |
-| High-Volume Team | Not rated | Not rated |
-| Office | Not rated | Not rated |
-| Franchise | Not rated | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | Suitable | Suitable |
+| High-Volume Team | Ideal | Ideal |
+| Office | Ideal | Ideal |
+| Franchise | **Suitable** ✓ | Poor fit |
 
 ## Features
 
@@ -310,6 +310,10 @@ Sierra Interactive, with 55.5 of 119 points on our feature checklist against 46 
 ### Do REW (Real Estate Webmasters) and Sierra Interactive have free trials?
 
 REW (Real Estate Webmasters) has no free trial; Sierra Interactive has no free trial.
+
+### Who should choose REW (Real Estate Webmasters) and who should choose Sierra Interactive?
+
+REW (Real Estate Webmasters) is the better fit for franchises. The full reports: [REW (Real Estate Webmasters)](../reports/rew-real-estate-webmasters.md) and [Sierra Interactive](../reports/sierra-interactive.md).
 
 ## Related comparisons
 

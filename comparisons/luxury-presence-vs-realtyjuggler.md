@@ -89,12 +89,12 @@ Measured as a CRM, Luxury Presence is poor value. For a team or an established a
 
 |  | RealtyJuggler | Luxury Presence |
 | --- | --- | --- |
-| New Agent | Ideal | Not rated |
-| Average Agent | Ideal | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Poor fit | Not rated |
-| Office | Ideal | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | **Ideal** ✓ | Poor fit |
+| Average Agent | **Ideal** ✓ | Poor fit |
+| Agent + Assistant | Ideal | Ideal |
+| High-Volume Team | Poor fit | **Ideal** ✓ |
+| Office | **Ideal** ✓ | Suitable |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -388,6 +388,10 @@ RealtyJuggler, with 103.5 of 119 points on our feature checklist against 41.5 fo
 ### Do RealtyJuggler and Luxury Presence have free trials?
 
 RealtyJuggler has a 90-day free trial (no credit card needed); Luxury Presence has no free trial.
+
+### Who should choose RealtyJuggler and who should choose Luxury Presence?
+
+RealtyJuggler is the better fit for new agents, average agents and offices; Luxury Presence is the better fit for high-volume teams. The full reports: [RealtyJuggler](../reports/realtyjuggler.md) and [Luxury Presence](../reports/luxury-presence.md).
 
 ## Related comparisons
 

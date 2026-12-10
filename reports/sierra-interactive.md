@@ -105,7 +105,14 @@ An agent with an assistant can share one database, limit what the assistant sees
 
 Any buyer should weigh the yearlong agreement with no free trial, customer reports of slow support, and privacy terms that offer little protection for client data.
 
-![How well Sierra Interactive fits each type of agent](https://realestatecrmcompare.com/img/sierra-interactive/fit-chart.png)
+| Type of buyer | Fit |
+| --- | --- |
+| New Agent | Poor fit |
+| Average Agent | Poor fit |
+| Agent + Assistant | Suitable |
+| High-Volume Team | Ideal |
+| Office | Ideal |
+| Franchise | Poor fit |
 
 ## Features
 
@@ -619,7 +626,7 @@ No, we found no free trial.
 
 ### Who is Sierra Interactive best for?
 
-Sierra Interactive is built for real estate. Its best fit: High-volume team, real estate office.
+Sierra Interactive is built for real estate. We rate it ideal for high-volume teams and offices.
 
 ### Is Sierra Interactive a good CRM for real estate agents?
 

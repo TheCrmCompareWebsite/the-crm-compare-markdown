@@ -105,7 +105,14 @@ A high-volume team gets the tools to work a steady flow of internet leads: porta
 
 Every buyer should weigh the company's record on billing and cancellations, and the price increases that came with its recent plan changes, before signing; the Reviews and Terms of Service sections explain both.
 
-![How well iHomefinder fits each type of agent](https://realestatecrmcompare.com/img/ihomefinder/fit-chart.png)
+| Type of buyer | Fit |
+| --- | --- |
+| New Agent | Poor fit |
+| Average Agent | Ideal |
+| Agent + Assistant | Ideal |
+| High-Volume Team | Suitable |
+| Office | Poor fit |
+| Franchise | Poor fit |
 
 ## Features
 
@@ -615,7 +622,7 @@ Yes: 30 days.
 
 ### Who is iHomefinder best for?
 
-iHomefinder is built for real estate. Its best fit: Average agent or agent with an assistant.
+iHomefinder is built for real estate. We rate it ideal for average agents and agents with an assistant.
 
 ### Is iHomefinder a good CRM for real estate agents?
 

@@ -105,7 +105,14 @@ A brokerage or branch can request a custom package that includes a brokerage web
 
 Every buyer should review the terms before signing. There’s no free trial, refunds are available only through the company's money-back guarantees, and the written terms require more than a month's notice to cancel. Agents in the United States should also confirm before purchasing that their local listings can appear on AgentLocator's websites, since the service is built around Canadian listing services.
 
-![How well AgentLocator fits each type of agent](https://realestatecrmcompare.com/img/agentlocator/fit-chart.png)
+| Type of buyer | Fit |
+| --- | --- |
+| New Agent | Poor fit |
+| Average Agent | Poor fit |
+| Agent + Assistant | Ideal |
+| High-Volume Team | Ideal |
+| Office | Ideal |
+| Franchise | Poor fit |
 
 ## Features
 
@@ -595,7 +602,7 @@ No, we found no free trial.
 
 ### Who is AgentLocator best for?
 
-AgentLocator is built for real estate. Its best fit: Ideal for a Canadian agent with an assistant, a high-volume Canadian team, and a Canadian real estate office.
+AgentLocator is built for real estate. We rate it ideal for agents with an assistant, high-volume teams and offices.
 
 ### Is AgentLocator a good CRM for real estate agents?
 

@@ -94,12 +94,12 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 
 |  | Cloze | Follow Up Boss |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Poor fit |
-| Agent + Assistant | Not rated | Ideal |
-| High-Volume Team | Not rated | Ideal |
-| Office | Not rated | Suitable |
-| Franchise | Not rated | Poor fit |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | **Ideal** ✓ | Poor fit |
+| Agent + Assistant | Suitable | **Ideal** ✓ |
+| High-Volume Team | Poor fit | **Ideal** ✓ |
+| Office | Suitable | Suitable |
+| Franchise | **Suitable** ✓ | Poor fit |
 
 ## Features
 
@@ -345,6 +345,10 @@ Follow Up Boss, with 79.5 of 119 points on our feature checklist against 72.5 fo
 ### Do Cloze and Follow Up Boss have free trials?
 
 Cloze has a 14-day free trial (no credit card needed); Follow Up Boss has a 14-day free trial (no credit card needed).
+
+### Who should choose Cloze and who should choose Follow Up Boss?
+
+Cloze is the better fit for average agents and franchises; Follow Up Boss is the better fit for agents with an assistant and high-volume teams. The full reports: [Cloze](../reports/cloze.md) and [Follow Up Boss](../reports/follow-up-boss.md).
 
 ## Related comparisons
 

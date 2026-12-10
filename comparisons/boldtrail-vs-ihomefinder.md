@@ -92,12 +92,12 @@ For an individual agent, an agent with an assistant, or a small team, BoldTrail 
 
 |  | iHomefinder | BoldTrail |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Poor fit |
-| Agent + Assistant | Not rated | Poor fit |
-| High-Volume Team | Not rated | Suitable |
-| Office | Not rated | Ideal |
-| Franchise | Not rated | Ideal |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | **Ideal** ✓ | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Poor fit |
+| High-Volume Team | Suitable | Suitable |
+| Office | Poor fit | **Ideal** ✓ |
+| Franchise | Poor fit | **Ideal** ✓ |
 
 ## Features
 
@@ -364,6 +364,10 @@ BoldTrail, with 79.5 of 119 points on our feature checklist against 48.5 for iHo
 ### Do iHomefinder and BoldTrail have free trials?
 
 iHomefinder has a 30-day free trial; BoldTrail has no free trial.
+
+### Who should choose iHomefinder and who should choose BoldTrail?
+
+iHomefinder is the better fit for average agents and agents with an assistant; BoldTrail is the better fit for offices and franchises. The full reports: [iHomefinder](../reports/ihomefinder.md) and [BoldTrail](../reports/boldtrail.md).
 
 ## Related comparisons
 

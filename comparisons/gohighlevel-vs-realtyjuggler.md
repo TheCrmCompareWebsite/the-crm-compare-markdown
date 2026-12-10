@@ -93,12 +93,12 @@ On price alone, GoHighLevel is a fair value, and an agent who wants a marketing 
 
 |  | RealtyJuggler | GoHighLevel |
 | --- | --- | --- |
-| New Agent | Ideal | Not rated |
-| Average Agent | Ideal | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Poor fit | Not rated |
-| Office | Ideal | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | **Ideal** ✓ | Poor fit |
+| Average Agent | **Ideal** ✓ | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Poor fit |
+| High-Volume Team | Poor fit | Poor fit |
+| Office | **Ideal** ✓ | Poor fit |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -387,6 +387,10 @@ RealtyJuggler, with 103.5 of 119 points on our feature checklist against 66 for 
 ### Do RealtyJuggler and GoHighLevel have free trials?
 
 RealtyJuggler has a 90-day free trial (no credit card needed); GoHighLevel has a 14-day free trial (credit card required).
+
+### Who should choose RealtyJuggler and who should choose GoHighLevel?
+
+RealtyJuggler is the better fit for new agents, average agents, agents with an assistant and offices. The full reports: [RealtyJuggler](../reports/realtyjuggler.md) and [GoHighLevel](../reports/gohighlevel.md).
 
 ## Related comparisons
 

@@ -94,12 +94,12 @@ At its price, it is fair value rather than a bargain: the cost is moderate, and 
 
 |  | Cloze | Referral Maker CRM |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Ideal |
-| Agent + Assistant | Not rated | Ideal |
-| High-Volume Team | Not rated | Poor fit |
-| Office | Not rated | Poor fit |
-| Franchise | Not rated | Poor fit |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Ideal | Ideal |
+| Agent + Assistant | Suitable | **Ideal** ✓ |
+| High-Volume Team | Poor fit | Poor fit |
+| Office | **Suitable** ✓ | Poor fit |
+| Franchise | **Suitable** ✓ | Poor fit |
 
 ## Features
 
@@ -364,6 +364,10 @@ Cloze, with 72.5 of 119 points on our feature checklist against 30.5 for Referra
 ### Do Cloze and Referral Maker CRM have free trials?
 
 Cloze has a 14-day free trial (no credit card needed); Referral Maker CRM has a 30-day free trial.
+
+### Who should choose Cloze and who should choose Referral Maker CRM?
+
+Cloze is the better fit for offices and franchises; Referral Maker CRM is the better fit for agents with an assistant. The full reports: [Cloze](../reports/cloze.md) and [Referral Maker CRM](../reports/referral-maker-crm.md).
 
 ## Related comparisons
 

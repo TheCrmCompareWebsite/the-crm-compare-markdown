@@ -86,12 +86,12 @@ For an office that wants a single back-office system and is comfortable with the
 
 |  | Realvolve | TotalBrokerage |
 | --- | --- | --- |
-| New Agent | Poor fit | Not rated |
-| Average Agent | Poor fit | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Ideal | Not rated |
-| Office | Poor fit | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Poor fit |
+| High-Volume Team | **Ideal** ✓ | Poor fit |
+| Office | Poor fit | **Ideal** ✓ |
+| Franchise | Poor fit | **Suitable** ✓ |
 
 ## Features
 
@@ -329,6 +329,10 @@ Realvolve, with 74.5 of 119 points on our feature checklist against 63.5 for Tot
 ### Do Realvolve and TotalBrokerage have free trials?
 
 Realvolve has a 14-day free trial (no credit card needed); TotalBrokerage has no free trial.
+
+### Who should choose Realvolve and who should choose TotalBrokerage?
+
+Realvolve is the better fit for agents with an assistant and high-volume teams; TotalBrokerage is the better fit for offices and franchises. The full reports: [Realvolve](../reports/realvolve.md) and [TotalBrokerage](../reports/totalbrokerage.md).
 
 ## Related comparisons
 

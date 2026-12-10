@@ -97,7 +97,14 @@ Category scores: Features 5.5 · Reviews 3 · Value 5.8 · Terms of Service 5 ·
 
 GoHighLevel is a general-purpose platform built for marketing agencies and the small businesses they serve, so it is not an ideal fit for real estate agents, teams, or brokerages of any size. It offers no transaction management, no MLS connection, no ready-made lead intake from real estate portals, and no library of letters, flyers, or eCards written for agents. With customization, it can be made to work: an agent, or more often a hired specialist, can build the pipelines, custom fields, and automated follow-up that a real estate CRM provides on the first day, and the marketing and messaging tools are strong once that work is done. But the setup takes weeks, whoever built it must keep maintaining it, and some everyday real estate tasks still cannot be handled inside the product. Agents should also know who is recommending it. The guides that promote GoHighLevel for real estate, such as those from [GHL Experts](https://www.ghlexperts.com/industries/gohighlevel-for-real-estate), [LeadsFlex](https://leadsflex.com/gohighlevel-for-real-estate/), and [nurtureBEAST](https://nurturebeast.com/blog/gohighlevel-for-real-estate-agents/), are written by affiliates, resellers, and setup agencies that earn commissions or fees when an agent signs up, and even they describe these limits; one affiliate's guide for agents warns that the product "requires significant setup before it does anything useful — most agents stall here" ([PZMEER, Jun 2026](https://pzmeer.com/blog/gohighlevel-for-real-estate-agents/)).
 
-![How well GoHighLevel fits each type of agent](https://realestatecrmcompare.com/img/gohighlevel/fit-chart.png)
+| Type of buyer | Fit |
+| --- | --- |
+| New Agent | Poor fit |
+| Average Agent | Poor fit |
+| Agent + Assistant | Poor fit |
+| High-Volume Team | Poor fit |
+| Office | Poor fit |
+| Franchise | Poor fit |
 
 ## Features
 

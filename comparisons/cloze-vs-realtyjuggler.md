@@ -93,12 +93,12 @@ At its mid-range price for the full business plan, Cloze is a good value for sph
 
 |  | RealtyJuggler | Cloze |
 | --- | --- | --- |
-| New Agent | Ideal | Not rated |
-| Average Agent | Ideal | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Poor fit | Not rated |
-| Office | Ideal | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | **Ideal** ✓ | Poor fit |
+| Average Agent | Ideal | Ideal |
+| Agent + Assistant | **Ideal** ✓ | Suitable |
+| High-Volume Team | Poor fit | Poor fit |
+| Office | **Ideal** ✓ | Suitable |
+| Franchise | Poor fit | **Suitable** ✓ |
 
 ## Features
 
@@ -380,6 +380,10 @@ RealtyJuggler, with 103.5 of 119 points on our feature checklist against 72.5 fo
 ### Do RealtyJuggler and Cloze have free trials?
 
 RealtyJuggler has a 90-day free trial (no credit card needed); Cloze has a 14-day free trial (no credit card needed).
+
+### Who should choose RealtyJuggler and who should choose Cloze?
+
+RealtyJuggler is the better fit for new agents, agents with an assistant and offices; Cloze is the better fit for franchises. The full reports: [RealtyJuggler](../reports/realtyjuggler.md) and [Cloze](../reports/cloze.md).
 
 ## Related comparisons
 

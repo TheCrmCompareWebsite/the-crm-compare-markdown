@@ -89,12 +89,12 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 
 |  | Follow Up Boss | Sierra Interactive |
 | --- | --- | --- |
-| New Agent | Poor fit | Not rated |
-| Average Agent | Poor fit | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Ideal | Not rated |
-| Office | Suitable | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Suitable |
+| High-Volume Team | Ideal | Ideal |
+| Office | Suitable | **Ideal** ✓ |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -364,6 +364,10 @@ Follow Up Boss, with 79.5 of 119 points on our feature checklist against 55.5 fo
 ### Do Follow Up Boss and Sierra Interactive have free trials?
 
 Follow Up Boss has a 14-day free trial (no credit card needed); Sierra Interactive has no free trial.
+
+### Who should choose Follow Up Boss and who should choose Sierra Interactive?
+
+Follow Up Boss is the better fit for agents with an assistant; Sierra Interactive is the better fit for offices. The full reports: [Follow Up Boss](../reports/follow-up-boss.md) and [Sierra Interactive](../reports/sierra-interactive.md).
 
 ## Related comparisons
 

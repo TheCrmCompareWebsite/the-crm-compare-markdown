@@ -91,12 +91,12 @@ For an individual agent, an agent with an assistant, or a small team, BoldTrail 
 
 |  | TotalBrokerage | BoldTrail |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Poor fit |
-| Agent + Assistant | Not rated | Poor fit |
-| High-Volume Team | Not rated | Suitable |
-| Office | Not rated | Ideal |
-| Franchise | Not rated | Ideal |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | Poor fit | Poor fit |
+| High-Volume Team | Poor fit | **Suitable** ✓ |
+| Office | Ideal | Ideal |
+| Franchise | Suitable | **Ideal** ✓ |
 
 ## Features
 
@@ -367,6 +367,10 @@ BoldTrail, with 79.5 of 119 points on our feature checklist against 63.5 for Tot
 ### Do TotalBrokerage and BoldTrail have free trials?
 
 TotalBrokerage has no free trial; BoldTrail has no free trial.
+
+### Who should choose TotalBrokerage and who should choose BoldTrail?
+
+BoldTrail is the better fit for high-volume teams and franchises. The full reports: [TotalBrokerage](../reports/totalbrokerage.md) and [BoldTrail](../reports/boldtrail.md).
 
 ## Related comparisons
 

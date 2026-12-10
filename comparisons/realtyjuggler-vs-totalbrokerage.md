@@ -87,12 +87,12 @@ For an office that wants a single back-office system and is comfortable with the
 
 |  | RealtyJuggler | TotalBrokerage |
 | --- | --- | --- |
-| New Agent | Ideal | Not rated |
-| Average Agent | Ideal | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Poor fit | Not rated |
-| Office | Ideal | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | **Ideal** ✓ | Poor fit |
+| Average Agent | **Ideal** ✓ | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Poor fit |
+| High-Volume Team | Poor fit | Poor fit |
+| Office | Ideal | Ideal |
+| Franchise | Poor fit | **Suitable** ✓ |
 
 ## Features
 
@@ -357,6 +357,10 @@ RealtyJuggler, with 103.5 of 119 points on our feature checklist against 63.5 fo
 ### Do RealtyJuggler and TotalBrokerage have free trials?
 
 RealtyJuggler has a 90-day free trial (no credit card needed); TotalBrokerage has no free trial.
+
+### Who should choose RealtyJuggler and who should choose TotalBrokerage?
+
+RealtyJuggler is the better fit for new agents, average agents and agents with an assistant; TotalBrokerage is the better fit for franchises. The full reports: [RealtyJuggler](../reports/realtyjuggler.md) and [TotalBrokerage](../reports/totalbrokerage.md).
 
 ## Related comparisons
 

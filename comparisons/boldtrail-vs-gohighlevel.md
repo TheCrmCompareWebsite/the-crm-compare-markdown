@@ -93,12 +93,12 @@ For an individual agent, an agent with an assistant, or a small team, BoldTrail 
 
 |  | GoHighLevel | BoldTrail |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Poor fit |
-| Agent + Assistant | Not rated | Poor fit |
-| High-Volume Team | Not rated | Suitable |
-| Office | Not rated | Ideal |
-| Franchise | Not rated | Ideal |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | Poor fit | Poor fit |
+| High-Volume Team | Poor fit | **Suitable** ✓ |
+| Office | Poor fit | **Ideal** ✓ |
+| Franchise | Poor fit | **Ideal** ✓ |
 
 ## Features
 
@@ -391,6 +391,10 @@ BoldTrail, with 79.5 of 119 points on our feature checklist against 66 for GoHig
 ### Do GoHighLevel and BoldTrail have free trials?
 
 GoHighLevel has a 14-day free trial (credit card required); BoldTrail has no free trial.
+
+### Who should choose GoHighLevel and who should choose BoldTrail?
+
+BoldTrail is the better fit for high-volume teams, offices and franchises. The full reports: [GoHighLevel](../reports/gohighlevel.md) and [BoldTrail](../reports/boldtrail.md).
 
 ## Related comparisons
 

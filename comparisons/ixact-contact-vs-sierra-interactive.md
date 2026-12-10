@@ -88,12 +88,12 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 
 |  | IXACT Contact | Sierra Interactive |
 | --- | --- | --- |
-| New Agent | Suitable | Not rated |
-| Average Agent | Ideal | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Ideal | Not rated |
-| Office | Suitable | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | **Suitable** ✓ | Poor fit |
+| Average Agent | **Ideal** ✓ | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Suitable |
+| High-Volume Team | Ideal | Ideal |
+| Office | Suitable | **Ideal** ✓ |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -369,6 +369,10 @@ IXACT Contact, with 83.5 of 119 points on our feature checklist against 55.5 for
 ### Do IXACT Contact and Sierra Interactive have free trials?
 
 IXACT Contact has a 14-day free trial (credit card required); Sierra Interactive has no free trial.
+
+### Who should choose IXACT Contact and who should choose Sierra Interactive?
+
+IXACT Contact is the better fit for new agents, average agents and agents with an assistant; Sierra Interactive is the better fit for offices. The full reports: [IXACT Contact](../reports/ixact-contact.md) and [Sierra Interactive](../reports/sierra-interactive.md).
 
 ## Related comparisons
 

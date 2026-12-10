@@ -89,12 +89,12 @@ Grove is a fair value for a solo agent focused on past clients and referrals who
 
 |  | RealOffice360 | Grove |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Ideal |
-| Agent + Assistant | Not rated | Poor fit |
-| High-Volume Team | Not rated | Poor fit |
-| Office | Not rated | Poor fit |
-| Franchise | Not rated | Poor fit |
+| New Agent | **Ideal** ✓ | Poor fit |
+| Average Agent | Ideal | Ideal |
+| Agent + Assistant | **Suitable** ✓ | Poor fit |
+| High-Volume Team | Poor fit | Poor fit |
+| Office | Poor fit | Poor fit |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -341,6 +341,10 @@ RealOffice360, with 46.5 of 119 points on our feature checklist against 37 for G
 ### Do RealOffice360 and Grove have free trials?
 
 RealOffice360 has a 14-day free trial (no credit card needed); Grove has a 15-day free trial (credit card required).
+
+### Who should choose RealOffice360 and who should choose Grove?
+
+RealOffice360 is the better fit for new agents and agents with an assistant. The full reports: [RealOffice360](../reports/realoffice360.md) and [Grove](../reports/grove.md).
 
 ## Related comparisons
 

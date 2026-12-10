@@ -90,12 +90,12 @@ As a value, iHomefinder is a poor buy for a solo agent who mainly wants a CRM. I
 
 |  | REW (Real Estate Webmasters) | iHomefinder |
 | --- | --- | --- |
-| New Agent | Not rated | Not rated |
-| Average Agent | Not rated | Not rated |
-| Agent + Assistant | Not rated | Not rated |
-| High-Volume Team | Not rated | Not rated |
-| Office | Not rated | Not rated |
-| Franchise | Not rated | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | **Ideal** ✓ |
+| Agent + Assistant | Suitable | **Ideal** ✓ |
+| High-Volume Team | **Ideal** ✓ | Suitable |
+| Office | **Ideal** ✓ | Poor fit |
+| Franchise | **Suitable** ✓ | Poor fit |
 
 ## Features
 
@@ -315,6 +315,10 @@ iHomefinder, with 48.5 of 119 points on our feature checklist against 46 for REW
 ### Do REW (Real Estate Webmasters) and iHomefinder have free trials?
 
 REW (Real Estate Webmasters) has no free trial; iHomefinder has a 30-day free trial.
+
+### Who should choose REW (Real Estate Webmasters) and who should choose iHomefinder?
+
+REW (Real Estate Webmasters) is the better fit for high-volume teams, offices and franchises; iHomefinder is the better fit for average agents and agents with an assistant. The full reports: [REW (Real Estate Webmasters)](../reports/rew-real-estate-webmasters.md) and [iHomefinder](../reports/ihomefinder.md).
 
 ## Related comparisons
 

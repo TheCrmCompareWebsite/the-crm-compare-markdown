@@ -94,12 +94,12 @@ At its price, Top Producer is below average in value, and familiarity determines
 
 |  | GoHighLevel | Top Producer |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Ideal |
-| Agent + Assistant | Not rated | Ideal |
-| High-Volume Team | Not rated | Ideal |
-| Office | Not rated | Poor fit |
-| Franchise | Not rated | Poor fit |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | **Ideal** ✓ |
+| Agent + Assistant | Poor fit | **Ideal** ✓ |
+| High-Volume Team | Poor fit | **Ideal** ✓ |
+| Office | Poor fit | Poor fit |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -388,6 +388,10 @@ Top Producer, with 68.5 of 119 points on our feature checklist against 66 for Go
 ### Do GoHighLevel and Top Producer have free trials?
 
 GoHighLevel has a 14-day free trial (credit card required); Top Producer has no free trial.
+
+### Who should choose GoHighLevel and who should choose Top Producer?
+
+Top Producer is the better fit for average agents, agents with an assistant and high-volume teams. The full reports: [GoHighLevel](../reports/gohighlevel.md) and [Top Producer](../reports/top-producer.md).
 
 ## Related comparisons
 

@@ -92,12 +92,12 @@ REW is a poor value for a new or solo agent. For a team or office that will use 
 
 |  | Real Geeks | REW (Real Estate Webmasters) |
 | --- | --- | --- |
-| New Agent | Poor fit | Not rated |
-| Average Agent | Poor fit | Not rated |
-| Agent + Assistant | Suitable | Not rated |
-| High-Volume Team | Ideal | Not rated |
-| Office | Suitable | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | Suitable | Suitable |
+| High-Volume Team | Ideal | Ideal |
+| Office | Suitable | **Ideal** ✓ |
+| Franchise | Poor fit | **Suitable** ✓ |
 
 ## Features
 
@@ -367,6 +367,10 @@ Real Geeks, with 74.5 of 119 points on our feature checklist against 46 for REW 
 ### Do Real Geeks and REW (Real Estate Webmasters) have free trials?
 
 Real Geeks has no free trial; REW (Real Estate Webmasters) has no free trial.
+
+### Who should choose Real Geeks and who should choose REW (Real Estate Webmasters)?
+
+REW (Real Estate Webmasters) is the better fit for offices and franchises. The full reports: [Real Geeks](../reports/real-geeks.md) and [REW (Real Estate Webmasters)](../reports/rew-real-estate-webmasters.md).
 
 ## Related comparisons
 

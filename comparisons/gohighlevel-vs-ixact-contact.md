@@ -94,12 +94,12 @@ On price alone, GoHighLevel is a fair value, and an agent who wants a marketing 
 
 |  | IXACT Contact | GoHighLevel |
 | --- | --- | --- |
-| New Agent | Suitable | Not rated |
-| Average Agent | Ideal | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Ideal | Not rated |
-| Office | Suitable | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | **Suitable** ✓ | Poor fit |
+| Average Agent | **Ideal** ✓ | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Poor fit |
+| High-Volume Team | **Ideal** ✓ | Poor fit |
+| Office | **Suitable** ✓ | Poor fit |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -380,6 +380,10 @@ IXACT Contact, with 83.5 of 119 points on our feature checklist against 66 for G
 ### Do IXACT Contact and GoHighLevel have free trials?
 
 IXACT Contact has a 14-day free trial (credit card required); GoHighLevel has a 14-day free trial (credit card required).
+
+### Who should choose IXACT Contact and who should choose GoHighLevel?
+
+IXACT Contact is the better fit for new agents, average agents, agents with an assistant, high-volume teams and offices. The full reports: [IXACT Contact](../reports/ixact-contact.md) and [GoHighLevel](../reports/gohighlevel.md).
 
 ## Related comparisons
 

@@ -95,12 +95,12 @@ For a solo agent on a tight budget who values ease of use over automation, RealO
 
 |  | Cloze | RealOffice360 |
 | --- | --- | --- |
-| New Agent | Not rated | Not rated |
-| Average Agent | Not rated | Not rated |
-| Agent + Assistant | Not rated | Not rated |
-| High-Volume Team | Not rated | Not rated |
-| Office | Not rated | Not rated |
-| Franchise | Not rated | Not rated |
+| New Agent | Poor fit | **Ideal** ✓ |
+| Average Agent | Ideal | Ideal |
+| Agent + Assistant | Suitable | Suitable |
+| High-Volume Team | Poor fit | Poor fit |
+| Office | **Suitable** ✓ | Poor fit |
+| Franchise | **Suitable** ✓ | Poor fit |
 
 ## Features
 
@@ -362,6 +362,10 @@ Cloze, with 72.5 of 119 points on our feature checklist against 46.5 for RealOff
 ### Do Cloze and RealOffice360 have free trials?
 
 Cloze has a 14-day free trial (no credit card needed); RealOffice360 has a 14-day free trial (no credit card needed).
+
+### Who should choose Cloze and who should choose RealOffice360?
+
+Cloze is the better fit for offices and franchises; RealOffice360 is the better fit for new agents. The full reports: [Cloze](../reports/cloze.md) and [RealOffice360](../reports/realoffice360.md).
 
 ## Related comparisons
 

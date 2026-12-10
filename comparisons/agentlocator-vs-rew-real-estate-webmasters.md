@@ -88,12 +88,12 @@ REW is a poor value for a new or solo agent. For a team or office that will use 
 
 |  | AgentLocator | REW (Real Estate Webmasters) |
 | --- | --- | --- |
-| New Agent | Not rated | Not rated |
-| Average Agent | Not rated | Not rated |
-| Agent + Assistant | Not rated | Not rated |
-| High-Volume Team | Not rated | Not rated |
-| Office | Not rated | Not rated |
-| Franchise | Not rated | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Suitable |
+| High-Volume Team | Ideal | Ideal |
+| Office | Ideal | Ideal |
+| Franchise | Poor fit | **Suitable** ✓ |
 
 ## Features
 
@@ -344,6 +344,10 @@ AgentLocator, with 67 of 119 points on our feature checklist against 46 for REW 
 ### Do AgentLocator and REW (Real Estate Webmasters) have free trials?
 
 AgentLocator has no free trial; REW (Real Estate Webmasters) has no free trial.
+
+### Who should choose AgentLocator and who should choose REW (Real Estate Webmasters)?
+
+AgentLocator is the better fit for agents with an assistant; REW (Real Estate Webmasters) is the better fit for franchises. The full reports: [AgentLocator](../reports/agentlocator.md) and [REW (Real Estate Webmasters)](../reports/rew-real-estate-webmasters.md).
 
 ## Related comparisons
 

@@ -107,7 +107,14 @@ An agent with an assistant will find it suitable rather than ideal. The two-pers
 
 Every buyer should weigh the same few concerns: a product that has changed slowly for years, mobile apps that some users find unreliable, help that comes only in writing, disputes that must be settled in Alberta, and privacy terms that let client information be used beyond running the CRM.
 
-![How well RealOffice360 fits each type of agent](https://realestatecrmcompare.com/img/realoffice360/fit-chart.png)
+| Type of buyer | Fit |
+| --- | --- |
+| New Agent | Ideal |
+| Average Agent | Ideal |
+| Agent + Assistant | Suitable |
+| High-Volume Team | Poor fit |
+| Office | Poor fit |
+| Franchise | Poor fit |
 
 ## Features
 
@@ -611,7 +618,7 @@ Yes: 14 days, with no credit card needed.
 
 ### Who is RealOffice360 best for?
 
-RealOffice360 is built for real estate. Its best fit: Average agent, new agent.
+RealOffice360 is built for real estate. We rate it ideal for new agents and average agents.
 
 ### Is RealOffice360 a good CRM for real estate agents?
 

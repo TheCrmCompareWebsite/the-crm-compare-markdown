@@ -91,12 +91,12 @@ As a value, iHomefinder is a poor buy for a solo agent who mainly wants a CRM. I
 
 |  | RealtyJuggler | iHomefinder |
 | --- | --- | --- |
-| New Agent | Ideal | Not rated |
-| Average Agent | Ideal | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Poor fit | Not rated |
-| Office | Ideal | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | **Ideal** ✓ | Poor fit |
+| Average Agent | Ideal | Ideal |
+| Agent + Assistant | Ideal | Ideal |
+| High-Volume Team | Poor fit | **Suitable** ✓ |
+| Office | **Ideal** ✓ | Poor fit |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -384,6 +384,10 @@ RealtyJuggler, with 103.5 of 119 points on our feature checklist against 48.5 fo
 ### Do RealtyJuggler and iHomefinder have free trials?
 
 RealtyJuggler has a 90-day free trial (no credit card needed); iHomefinder has a 30-day free trial.
+
+### Who should choose RealtyJuggler and who should choose iHomefinder?
+
+RealtyJuggler is the better fit for new agents and offices; iHomefinder is the better fit for high-volume teams. The full reports: [RealtyJuggler](../reports/realtyjuggler.md) and [iHomefinder](../reports/ihomefinder.md).
 
 ## Related comparisons
 

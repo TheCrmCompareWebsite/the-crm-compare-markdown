@@ -89,12 +89,12 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 |  | Sierra Interactive | CINC |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Poor fit |
-| Agent + Assistant | Not rated | Suitable |
-| High-Volume Team | Not rated | Ideal |
-| Office | Not rated | Suitable |
-| Franchise | Not rated | Poor fit |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | Suitable | Suitable |
+| High-Volume Team | Ideal | Ideal |
+| Office | **Ideal** ✓ | Suitable |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -346,6 +346,10 @@ CINC, with 69.5 of 119 points on our feature checklist against 55.5 for Sierra I
 ### Do Sierra Interactive and CINC have free trials?
 
 Sierra Interactive has no free trial; CINC has no free trial.
+
+### Who should choose Sierra Interactive and who should choose CINC?
+
+Sierra Interactive is the better fit for offices. The full reports: [Sierra Interactive](../reports/sierra-interactive.md) and [CINC](../reports/cinc.md).
 
 ## Related comparisons
 

@@ -91,12 +91,12 @@ For a solo agent on a tight budget who values ease of use over automation, RealO
 
 |  | Wise Agent | RealOffice360 |
 | --- | --- | --- |
-| New Agent | Ideal | Not rated |
-| Average Agent | Ideal | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Ideal | Not rated |
-| Office | Suitable | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | Ideal | Ideal |
+| Average Agent | Ideal | Ideal |
+| Agent + Assistant | **Ideal** ✓ | Suitable |
+| High-Volume Team | **Ideal** ✓ | Poor fit |
+| Office | **Suitable** ✓ | Poor fit |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -359,6 +359,10 @@ Wise Agent, with 95.5 of 119 points on our feature checklist against 46.5 for Re
 ### Do Wise Agent and RealOffice360 have free trials?
 
 Wise Agent has a 14-day free trial (credit card required); RealOffice360 has a 14-day free trial (no credit card needed).
+
+### Who should choose Wise Agent and who should choose RealOffice360?
+
+Wise Agent is the better fit for agents with an assistant, high-volume teams and offices. The full reports: [Wise Agent](../reports/wise-agent.md) and [RealOffice360](../reports/realoffice360.md).
 
 ## Related comparisons
 

@@ -101,7 +101,14 @@ The broker is the buyer, while agents are the users, so the key question is whet
 
 Individual agents, agents with an assistant, and teams are not the buyers Front Office is sold to: it is offered as a brokerage package on an annual contract, and Lone Wolf directs new agents to its separate Relationships CRM. Most agents who use Front Office get it through their broker. Franchises, on the other hand, use Lone Wolf’s wider platform rather than this product.
 
-![How well Lone Wolf Front Office fits each type of agent](https://realestatecrmcompare.com/img/lone-wolf-front-office/fit-chart.png)
+| Type of buyer | Fit |
+| --- | --- |
+| New Agent | Poor fit |
+| Average Agent | Poor fit |
+| Agent + Assistant | Poor fit |
+| High-Volume Team | Poor fit |
+| Office | Ideal |
+| Franchise | Poor fit |
 
 ## Features
 
@@ -578,7 +585,7 @@ No, we found no free trial.
 
 ### Who is Lone Wolf Front Office best for?
 
-Lone Wolf Front Office is built for real estate. Its best fit: Real estate office.
+Lone Wolf Front Office is built for real estate. We rate it ideal for offices.
 
 ### Is Lone Wolf Front Office a good CRM for real estate agents?
 

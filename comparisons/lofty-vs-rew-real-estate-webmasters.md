@@ -93,12 +93,12 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 |  | REW (Real Estate Webmasters) | Lofty |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Poor fit |
-| Agent + Assistant | Not rated | Poor fit |
-| High-Volume Team | Not rated | Ideal |
-| Office | Not rated | Suitable |
-| Franchise | Not rated | Suitable |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | **Suitable** ✓ | Poor fit |
+| High-Volume Team | Ideal | Ideal |
+| Office | **Ideal** ✓ | Suitable |
+| Franchise | Suitable | Suitable |
 
 ## Features
 
@@ -395,6 +395,10 @@ Lofty, with 102 of 119 points on our feature checklist against 46 for REW (Real 
 ### Do REW (Real Estate Webmasters) and Lofty have free trials?
 
 REW (Real Estate Webmasters) has no free trial; Lofty has no free trial.
+
+### Who should choose REW (Real Estate Webmasters) and who should choose Lofty?
+
+REW (Real Estate Webmasters) is the better fit for agents with an assistant and offices. The full reports: [REW (Real Estate Webmasters)](../reports/rew-real-estate-webmasters.md) and [Lofty](../reports/lofty.md).
 
 ## Related comparisons
 

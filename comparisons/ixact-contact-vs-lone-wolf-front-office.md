@@ -90,12 +90,12 @@ At about $4,188 USD/year, Front Office is poor value as a CRM alone, though a br
 
 |  | IXACT Contact | Lone Wolf Front Office |
 | --- | --- | --- |
-| New Agent | Suitable | Not rated |
-| Average Agent | Ideal | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Ideal | Not rated |
-| Office | Suitable | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | **Suitable** ✓ | Poor fit |
+| Average Agent | **Ideal** ✓ | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Poor fit |
+| High-Volume Team | **Ideal** ✓ | Poor fit |
+| Office | Suitable | **Ideal** ✓ |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -346,6 +346,10 @@ IXACT Contact, with 83.5 of 119 points on our feature checklist against 60.5 for
 ### Do IXACT Contact and Lone Wolf Front Office have free trials?
 
 IXACT Contact has a 14-day free trial (credit card required); Lone Wolf Front Office has no free trial.
+
+### Who should choose IXACT Contact and who should choose Lone Wolf Front Office?
+
+IXACT Contact is the better fit for new agents, average agents, agents with an assistant and high-volume teams; Lone Wolf Front Office is the better fit for offices. The full reports: [IXACT Contact](../reports/ixact-contact.md) and [Lone Wolf Front Office](../reports/lone-wolf-front-office.md).
 
 ## Related comparisons
 

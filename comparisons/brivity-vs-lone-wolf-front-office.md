@@ -88,12 +88,12 @@ At about $4,188 USD/year, Front Office is poor value as a CRM alone, though a br
 
 |  | Brivity | Lone Wolf Front Office |
 | --- | --- | --- |
-| New Agent | Poor fit | Not rated |
-| Average Agent | Poor fit | Not rated |
-| Agent + Assistant | Poor fit | Not rated |
-| High-Volume Team | Ideal | Not rated |
-| Office | Suitable | Not rated |
-| Franchise | Suitable | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | Poor fit | Poor fit |
+| High-Volume Team | **Ideal** ✓ | Poor fit |
+| Office | Suitable | **Ideal** ✓ |
+| Franchise | **Suitable** ✓ | Poor fit |
 
 ## Features
 
@@ -356,6 +356,10 @@ Brivity, with 72.5 of 119 points on our feature checklist against 60.5 for Lone 
 ### Do Brivity and Lone Wolf Front Office have free trials?
 
 Brivity has no free trial; Lone Wolf Front Office has no free trial.
+
+### Who should choose Brivity and who should choose Lone Wolf Front Office?
+
+Brivity is the better fit for high-volume teams and franchises; Lone Wolf Front Office is the better fit for offices. The full reports: [Brivity](../reports/brivity.md) and [Lone Wolf Front Office](../reports/lone-wolf-front-office.md).
 
 ## Related comparisons
 

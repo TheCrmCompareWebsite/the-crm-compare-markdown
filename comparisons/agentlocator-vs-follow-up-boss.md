@@ -90,12 +90,12 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 
 |  | AgentLocator | Follow Up Boss |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Poor fit |
-| Agent + Assistant | Not rated | Ideal |
-| High-Volume Team | Not rated | Ideal |
-| Office | Not rated | Suitable |
-| Franchise | Not rated | Poor fit |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | Ideal | Ideal |
+| High-Volume Team | Ideal | Ideal |
+| Office | **Ideal** ✓ | Suitable |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -363,6 +363,10 @@ Follow Up Boss, with 79.5 of 119 points on our feature checklist against 67 for 
 ### Do AgentLocator and Follow Up Boss have free trials?
 
 AgentLocator has no free trial; Follow Up Boss has a 14-day free trial (no credit card needed).
+
+### Who should choose AgentLocator and who should choose Follow Up Boss?
+
+AgentLocator is the better fit for offices. The full reports: [AgentLocator](../reports/agentlocator.md) and [Follow Up Boss](../reports/follow-up-boss.md).
 
 ## Related comparisons
 

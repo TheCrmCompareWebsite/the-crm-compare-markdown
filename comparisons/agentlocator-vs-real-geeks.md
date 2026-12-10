@@ -91,12 +91,12 @@ As a CRM alone, RealGeeks is poor value, priced near the top of the market for a
 
 |  | AgentLocator | Real Geeks |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Poor fit |
-| Agent + Assistant | Not rated | Suitable |
-| High-Volume Team | Not rated | Ideal |
-| Office | Not rated | Suitable |
-| Franchise | Not rated | Poor fit |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Suitable |
+| High-Volume Team | Ideal | Ideal |
+| Office | **Ideal** ✓ | Suitable |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -363,6 +363,10 @@ Real Geeks, with 74.5 of 119 points on our feature checklist against 67 for Agen
 ### Do AgentLocator and Real Geeks have free trials?
 
 AgentLocator has no free trial; Real Geeks has no free trial.
+
+### Who should choose AgentLocator and who should choose Real Geeks?
+
+AgentLocator is the better fit for agents with an assistant and offices. The full reports: [AgentLocator](../reports/agentlocator.md) and [Real Geeks](../reports/real-geeks.md).
 
 ## Related comparisons
 

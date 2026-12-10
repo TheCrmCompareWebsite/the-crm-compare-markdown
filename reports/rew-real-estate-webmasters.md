@@ -105,7 +105,14 @@ An agent with an assistant can share their database with their assistant for $50
 
 A franchise can have REW build a network-wide ordering platform, with branded sites, multi-office management, and the same follow-up tools at every level. It falls short of ideal because that customized, service-heavy approach is the opposite of the simple system franchises usually license cheaply at scale: REW publishes no franchise or site-license pricing, and special work is billed by the hour.
 
-![How well REW (Real Estate Webmasters) fits each type of agent](https://realestatecrmcompare.com/img/rew-real-estate-webmasters/fit-chart.png)
+| Type of buyer | Fit |
+| --- | --- |
+| New Agent | Poor fit |
+| Average Agent | Poor fit |
+| Agent + Assistant | Suitable |
+| High-Volume Team | Ideal |
+| Office | Ideal |
+| Franchise | Suitable |
 
 ## Features
 
@@ -608,7 +615,7 @@ No, we found no free trial.
 
 ### Who is REW (Real Estate Webmasters) best for?
 
-REW (Real Estate Webmasters) is built for real estate. Its best fit: Ideal for high-volume teams and real estate offices.
+REW (Real Estate Webmasters) is built for real estate. We rate it ideal for high-volume teams and offices.
 
 ### Is REW (Real Estate Webmasters) a good CRM for real estate agents?
 

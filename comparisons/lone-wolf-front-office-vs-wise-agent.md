@@ -88,12 +88,12 @@ At about $4,188 USD/year, Front Office is poor value as a CRM alone, though a br
 
 |  | Wise Agent | Lone Wolf Front Office |
 | --- | --- | --- |
-| New Agent | Ideal | Not rated |
-| Average Agent | Ideal | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Ideal | Not rated |
-| Office | Suitable | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | **Ideal** ✓ | Poor fit |
+| Average Agent | **Ideal** ✓ | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Poor fit |
+| High-Volume Team | **Ideal** ✓ | Poor fit |
+| Office | Suitable | **Ideal** ✓ |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -349,6 +349,10 @@ Wise Agent, with 95.5 of 119 points on our feature checklist against 60.5 for Lo
 ### Do Wise Agent and Lone Wolf Front Office have free trials?
 
 Wise Agent has a 14-day free trial (credit card required); Lone Wolf Front Office has no free trial.
+
+### Who should choose Wise Agent and who should choose Lone Wolf Front Office?
+
+Wise Agent is the better fit for new agents, average agents, agents with an assistant and high-volume teams; Lone Wolf Front Office is the better fit for offices. The full reports: [Wise Agent](../reports/wise-agent.md) and [Lone Wolf Front Office](../reports/lone-wolf-front-office.md).
 
 ## Related comparisons
 

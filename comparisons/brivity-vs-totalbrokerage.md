@@ -88,12 +88,12 @@ For an office that wants a single back-office system and is comfortable with the
 
 |  | Brivity | TotalBrokerage |
 | --- | --- | --- |
-| New Agent | Poor fit | Not rated |
-| Average Agent | Poor fit | Not rated |
-| Agent + Assistant | Poor fit | Not rated |
-| High-Volume Team | Ideal | Not rated |
-| Office | Suitable | Not rated |
-| Franchise | Suitable | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | Poor fit | Poor fit |
+| High-Volume Team | **Ideal** ✓ | Poor fit |
+| Office | Suitable | **Ideal** ✓ |
+| Franchise | Suitable | Suitable |
 
 ## Features
 
@@ -357,6 +357,10 @@ Brivity, with 72.5 of 119 points on our feature checklist against 63.5 for Total
 ### Do Brivity and TotalBrokerage have free trials?
 
 Brivity has no free trial; TotalBrokerage has no free trial.
+
+### Who should choose Brivity and who should choose TotalBrokerage?
+
+Brivity is the better fit for high-volume teams; TotalBrokerage is the better fit for offices. The full reports: [Brivity](../reports/brivity.md) and [TotalBrokerage](../reports/totalbrokerage.md).
 
 ## Related comparisons
 

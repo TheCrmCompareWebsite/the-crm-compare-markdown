@@ -88,12 +88,12 @@ REW is a poor value for a new or solo agent. For a team or office that will use 
 
 |  | RealtyJuggler | REW (Real Estate Webmasters) |
 | --- | --- | --- |
-| New Agent | Ideal | Not rated |
-| Average Agent | Ideal | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Poor fit | Not rated |
-| Office | Ideal | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | **Ideal** ✓ | Poor fit |
+| Average Agent | **Ideal** ✓ | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Suitable |
+| High-Volume Team | Poor fit | **Ideal** ✓ |
+| Office | Ideal | Ideal |
+| Franchise | Poor fit | **Suitable** ✓ |
 
 ## Features
 
@@ -385,6 +385,10 @@ RealtyJuggler, with 103.5 of 119 points on our feature checklist against 46 for 
 ### Do RealtyJuggler and REW (Real Estate Webmasters) have free trials?
 
 RealtyJuggler has a 90-day free trial (no credit card needed); REW (Real Estate Webmasters) has no free trial.
+
+### Who should choose RealtyJuggler and who should choose REW (Real Estate Webmasters)?
+
+RealtyJuggler is the better fit for new agents, average agents and agents with an assistant; REW (Real Estate Webmasters) is the better fit for high-volume teams and franchises. The full reports: [RealtyJuggler](../reports/realtyjuggler.md) and [REW (Real Estate Webmasters)](../reports/rew-real-estate-webmasters.md).
 
 ## Related comparisons
 

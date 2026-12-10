@@ -91,12 +91,12 @@ At its price, it is fair value rather than a bargain: the cost is moderate, and 
 
 |  | RealOffice360 | Referral Maker CRM |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Ideal |
-| Agent + Assistant | Not rated | Ideal |
-| High-Volume Team | Not rated | Poor fit |
-| Office | Not rated | Poor fit |
-| Franchise | Not rated | Poor fit |
+| New Agent | **Ideal** ✓ | Poor fit |
+| Average Agent | Ideal | Ideal |
+| Agent + Assistant | Suitable | **Ideal** ✓ |
+| High-Volume Team | Poor fit | Poor fit |
+| Office | Poor fit | Poor fit |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -309,6 +309,10 @@ RealOffice360, with 46.5 of 119 points on our feature checklist against 30.5 for
 ### Do RealOffice360 and Referral Maker CRM have free trials?
 
 RealOffice360 has a 14-day free trial (no credit card needed); Referral Maker CRM has a 30-day free trial.
+
+### Who should choose RealOffice360 and who should choose Referral Maker CRM?
+
+RealOffice360 is the better fit for new agents; Referral Maker CRM is the better fit for agents with an assistant. The full reports: [RealOffice360](../reports/realoffice360.md) and [Referral Maker CRM](../reports/referral-maker-crm.md).
 
 ## Related comparisons
 

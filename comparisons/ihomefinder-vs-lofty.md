@@ -93,12 +93,12 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 |  | iHomefinder | Lofty |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Poor fit |
-| Agent + Assistant | Not rated | Poor fit |
-| High-Volume Team | Not rated | Ideal |
-| Office | Not rated | Suitable |
-| Franchise | Not rated | Suitable |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | **Ideal** ✓ | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Poor fit |
+| High-Volume Team | Suitable | **Ideal** ✓ |
+| Office | Poor fit | **Suitable** ✓ |
+| Franchise | Poor fit | **Suitable** ✓ |
 
 ## Features
 
@@ -390,6 +390,10 @@ Lofty, with 102 of 119 points on our feature checklist against 48.5 for iHomefin
 ### Do iHomefinder and Lofty have free trials?
 
 iHomefinder has a 30-day free trial; Lofty has no free trial.
+
+### Who should choose iHomefinder and who should choose Lofty?
+
+iHomefinder is the better fit for average agents and agents with an assistant; Lofty is the better fit for high-volume teams, offices and franchises. The full reports: [iHomefinder](../reports/ihomefinder.md) and [Lofty](../reports/lofty.md).
 
 ## Related comparisons
 

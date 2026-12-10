@@ -89,12 +89,12 @@ As a value, iHomefinder is a poor buy for a solo agent who mainly wants a CRM. I
 
 |  | AgentLocator | iHomefinder |
 | --- | --- | --- |
-| New Agent | Not rated | Not rated |
-| Average Agent | Not rated | Not rated |
-| Agent + Assistant | Not rated | Not rated |
-| High-Volume Team | Not rated | Not rated |
-| Office | Not rated | Not rated |
-| Franchise | Not rated | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | **Ideal** ✓ |
+| Agent + Assistant | Ideal | Ideal |
+| High-Volume Team | **Ideal** ✓ | Suitable |
+| Office | **Ideal** ✓ | Poor fit |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -349,6 +349,10 @@ AgentLocator, with 67 of 119 points on our feature checklist against 48.5 for iH
 ### Do AgentLocator and iHomefinder have free trials?
 
 AgentLocator has no free trial; iHomefinder has a 30-day free trial.
+
+### Who should choose AgentLocator and who should choose iHomefinder?
+
+AgentLocator is the better fit for high-volume teams and offices; iHomefinder is the better fit for average agents. The full reports: [AgentLocator](../reports/agentlocator.md) and [iHomefinder](../reports/ihomefinder.md).
 
 ## Related comparisons
 

@@ -95,12 +95,12 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 |  | GoHighLevel | CINC |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Poor fit |
-| Agent + Assistant | Not rated | Suitable |
-| High-Volume Team | Not rated | Ideal |
-| Office | Not rated | Suitable |
-| Franchise | Not rated | Poor fit |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | Poor fit | **Suitable** ✓ |
+| High-Volume Team | Poor fit | **Ideal** ✓ |
+| Office | Poor fit | **Suitable** ✓ |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -373,6 +373,10 @@ CINC, with 69.5 of 119 points on our feature checklist against 66 for GoHighLeve
 ### Do GoHighLevel and CINC have free trials?
 
 GoHighLevel has a 14-day free trial (credit card required); CINC has no free trial.
+
+### Who should choose GoHighLevel and who should choose CINC?
+
+CINC is the better fit for agents with an assistant, high-volume teams and offices. The full reports: [GoHighLevel](../reports/gohighlevel.md) and [CINC](../reports/cinc.md).
 
 ## Related comparisons
 

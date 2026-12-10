@@ -92,12 +92,12 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 |  | REW (Real Estate Webmasters) | CINC |
 | --- | --- | --- |
-| New Agent | Not rated | Poor fit |
-| Average Agent | Not rated | Poor fit |
-| Agent + Assistant | Not rated | Suitable |
-| High-Volume Team | Not rated | Ideal |
-| Office | Not rated | Suitable |
-| Franchise | Not rated | Poor fit |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | Suitable | Suitable |
+| High-Volume Team | Ideal | Ideal |
+| Office | **Ideal** ✓ | Suitable |
+| Franchise | **Suitable** ✓ | Poor fit |
 
 ## Features
 
@@ -361,6 +361,10 @@ CINC, with 69.5 of 119 points on our feature checklist against 46 for REW (Real 
 ### Do REW (Real Estate Webmasters) and CINC have free trials?
 
 REW (Real Estate Webmasters) has no free trial; CINC has no free trial.
+
+### Who should choose REW (Real Estate Webmasters) and who should choose CINC?
+
+REW (Real Estate Webmasters) is the better fit for offices and franchises. The full reports: [REW (Real Estate Webmasters)](../reports/rew-real-estate-webmasters.md) and [CINC](../reports/cinc.md).
 
 ## Related comparisons
 

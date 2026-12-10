@@ -87,12 +87,12 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 
 |  | Luxury Presence | Sierra Interactive |
 | --- | --- | --- |
-| New Agent | Not rated | Not rated |
-| Average Agent | Not rated | Not rated |
-| Agent + Assistant | Not rated | Not rated |
-| High-Volume Team | Not rated | Not rated |
-| Office | Not rated | Not rated |
-| Franchise | Not rated | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | Poor fit |
+| Agent + Assistant | **Ideal** ✓ | Suitable |
+| High-Volume Team | Ideal | Ideal |
+| Office | Suitable | **Ideal** ✓ |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -357,6 +357,10 @@ Sierra Interactive, with 55.5 of 119 points on our feature checklist against 41.
 ### Do Luxury Presence and Sierra Interactive have free trials?
 
 Luxury Presence has no free trial; Sierra Interactive has no free trial.
+
+### Who should choose Luxury Presence and who should choose Sierra Interactive?
+
+Luxury Presence is the better fit for agents with an assistant; Sierra Interactive is the better fit for offices. The full reports: [Luxury Presence](../reports/luxury-presence.md) and [Sierra Interactive](../reports/sierra-interactive.md).
 
 ## Related comparisons
 

@@ -93,12 +93,12 @@ As a value, iHomefinder is a poor buy for a solo agent who mainly wants a CRM. I
 
 |  | Real Geeks | iHomefinder |
 | --- | --- | --- |
-| New Agent | Poor fit | Not rated |
-| Average Agent | Poor fit | Not rated |
-| Agent + Assistant | Suitable | Not rated |
-| High-Volume Team | Ideal | Not rated |
-| Office | Suitable | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | Poor fit | Poor fit |
+| Average Agent | Poor fit | **Ideal** ✓ |
+| Agent + Assistant | Suitable | **Ideal** ✓ |
+| High-Volume Team | **Ideal** ✓ | Suitable |
+| Office | **Suitable** ✓ | Poor fit |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -362,6 +362,10 @@ Real Geeks, with 74.5 of 119 points on our feature checklist against 48.5 for iH
 ### Do Real Geeks and iHomefinder have free trials?
 
 Real Geeks has no free trial; iHomefinder has a 30-day free trial.
+
+### Who should choose Real Geeks and who should choose iHomefinder?
+
+Real Geeks is the better fit for high-volume teams and offices; iHomefinder is the better fit for average agents and agents with an assistant. The full reports: [Real Geeks](../reports/real-geeks.md) and [iHomefinder](../reports/ihomefinder.md).
 
 ## Related comparisons
 

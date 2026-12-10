@@ -89,12 +89,12 @@ As a CRM alone, AgentLocator is expensive for what it offers. Its value depends 
 
 |  | RealtyJuggler | AgentLocator |
 | --- | --- | --- |
-| New Agent | Ideal | Not rated |
-| Average Agent | Ideal | Not rated |
-| Agent + Assistant | Ideal | Not rated |
-| High-Volume Team | Poor fit | Not rated |
-| Office | Ideal | Not rated |
-| Franchise | Poor fit | Not rated |
+| New Agent | **Ideal** ✓ | Poor fit |
+| Average Agent | **Ideal** ✓ | Poor fit |
+| Agent + Assistant | Ideal | Ideal |
+| High-Volume Team | Poor fit | **Ideal** ✓ |
+| Office | Ideal | Ideal |
+| Franchise | Poor fit | Poor fit |
 
 ## Features
 
@@ -372,6 +372,10 @@ RealtyJuggler, with 103.5 of 119 points on our feature checklist against 67 for 
 ### Do RealtyJuggler and AgentLocator have free trials?
 
 RealtyJuggler has a 90-day free trial (no credit card needed); AgentLocator has no free trial.
+
+### Who should choose RealtyJuggler and who should choose AgentLocator?
+
+RealtyJuggler is the better fit for new agents and average agents; AgentLocator is the better fit for high-volume teams. The full reports: [RealtyJuggler](../reports/realtyjuggler.md) and [AgentLocator](../reports/agentlocator.md).
 
 ## Related comparisons
 
