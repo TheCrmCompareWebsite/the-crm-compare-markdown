@@ -323,7 +323,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | AgentLocator | REW (Real Estate Webmasters) |
 | --- | --- | --- |
 | Company | AgentLocator Inc. (privately held) | Real Estate Webmasters Inc. |
-| Location | Not known | Not known |
+| Location | Oakville, Ontario, Canada | Nanaimo, British Columbia, Canada |
 | Website | [agentlocator.ca](https://www.agentlocator.ca/) | [realestatewebmasters.com](https://www.realestatewebmasters.com/) |
 | Full report | [AgentLocator report](../reports/agentlocator.md) | [REW (Real Estate Webmasters) report](../reports/rew-real-estate-webmasters.md) |
 

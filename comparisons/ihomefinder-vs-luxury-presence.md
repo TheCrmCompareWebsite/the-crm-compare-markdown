@@ -313,7 +313,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | iHomefinder | Luxury Presence |
 | --- | --- | --- |
 | Company | iHomefinder, Inc., part of FRONTSTEPS | Luxury Presence, Inc. |
-| Location | Not known | Not known |
+| Location | Eugene, Oregon, United States | Austin, Texas, United States |
 | Website | [ihomefinder.com](https://www.ihomefinder.com/) | [luxurypresence.com](https://www.luxurypresence.com/) |
 | Full report | [iHomefinder report](../reports/ihomefinder.md) | [Luxury Presence report](../reports/luxury-presence.md) |
 

@@ -334,7 +334,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Cloze | BoldTrail |
 | --- | --- | --- |
 | Company | Cloze, Inc. | Inside Real Estate (InsideRE, LLC) |
-| Location | Not known | Murray, Utah, United States |
+| Location | Wellesley, Massachusetts, United States | Murray, Utah, United States |
 | Website | [cloze.com](https://www.cloze.com/) | [boldtrail.com](https://boldtrail.com) |
 | Full report | [Cloze report](../reports/cloze.md) | [BoldTrail report](../reports/boldtrail.md) |
 

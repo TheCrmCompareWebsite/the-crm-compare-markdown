@@ -359,7 +359,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | TotalBrokerage | Lofty |
 | --- | --- | --- |
 | Company | Brokerage Management Solutions, Inc. | Lofty Inc. (formerly Chime Technologies), a subsidiary of Moatable, Inc. |
-| Location | Not known | Phoenix, Arizona, United States |
+| Location | Boca Raton, Florida, United States | Phoenix, Arizona, United States |
 | Website | [totalbrokerage.com](https://www.totalbrokerage.com) | [lofty.com](https://lofty.com/real-estate/crm) |
 | Full report | [TotalBrokerage report](../reports/totalbrokerage.md) | [Lofty report](../reports/lofty.md) |
 

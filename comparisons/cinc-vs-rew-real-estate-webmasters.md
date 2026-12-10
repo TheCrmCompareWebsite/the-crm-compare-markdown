@@ -340,7 +340,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | REW (Real Estate Webmasters) | CINC |
 | --- | --- | --- |
 | Company | Real Estate Webmasters Inc. | Commissions, Inc. (HBN Media, Inc. d/b/a Commissions, Inc.), a subsidiary of Fidelity National Financial (NYSE: FNF) |
-| Location | Not known | Atlanta, Georgia, United States |
+| Location | Nanaimo, British Columbia, Canada | Atlanta, Georgia, United States |
 | Website | [realestatewebmasters.com](https://www.realestatewebmasters.com/) | [cincpro.com](https://www.cincpro.com) |
 | Full report | [REW (Real Estate Webmasters) report](../reports/rew-real-estate-webmasters.md) | [CINC report](../reports/cinc.md) |
 

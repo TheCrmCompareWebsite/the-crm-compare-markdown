@@ -302,7 +302,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | AgentLocator | CINC |
 | --- | --- | --- |
 | Company | AgentLocator Inc. (privately held) | Commissions, Inc. (HBN Media, Inc. d/b/a Commissions, Inc.), a subsidiary of Fidelity National Financial (NYSE: FNF) |
-| Location | Not known | Atlanta, Georgia, United States |
+| Location | Oakville, Ontario, Canada | Atlanta, Georgia, United States |
 | Website | [agentlocator.ca](https://www.agentlocator.ca/) | [cincpro.com](https://www.cincpro.com) |
 | Full report | [AgentLocator report](../reports/agentlocator.md) | [CINC report](../reports/cinc.md) |
 

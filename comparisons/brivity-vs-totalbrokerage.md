@@ -336,7 +336,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Brivity | TotalBrokerage |
 | --- | --- | --- |
 | Company | Brivity, Inc. (part of PLACE) | Brokerage Management Solutions, Inc. |
-| Location | Bellingham, Washington, United States | Not known |
+| Location | Bellingham, Washington, United States | Boca Raton, Florida, United States |
 | Website | [brivity.com](https://www.brivity.com/) | [totalbrokerage.com](https://www.totalbrokerage.com) |
 | Full report | [Brivity report](../reports/brivity.md) | [TotalBrokerage report](../reports/totalbrokerage.md) |
 

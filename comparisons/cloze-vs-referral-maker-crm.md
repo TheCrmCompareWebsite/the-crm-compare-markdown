@@ -343,7 +343,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Cloze | Referral Maker CRM |
 | --- | --- | --- |
 | Company | Cloze, Inc. | Buffini & Company |
-| Location | Not known | Carlsbad, California, United States |
+| Location | Wellesley, Massachusetts, United States | Carlsbad, California, United States |
 | Website | [cloze.com](https://www.cloze.com/) | [buffini.com/solutions/referral-maker-crm](https://www.buffini.com/solutions/referral-maker-crm/) |
 | Full report | [Cloze report](../reports/cloze.md) | [Referral Maker CRM report](../reports/referral-maker-crm.md) |
 

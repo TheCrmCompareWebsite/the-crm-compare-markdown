@@ -359,7 +359,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | IXACT Contact | GoHighLevel |
 | --- | --- | --- |
 | Company | IXACT Contact Solutions Inc., part of Elm Street Technology | HighLevel LLC, a subsidiary of GoHighLevel Inc. (Dallas, Texas) |
-| Location | Frisco, Texas, United States | Not known |
+| Location | Frisco, Texas, United States | Dallas, Texas, United States |
 | Website | [ixactcontact.com](https://www.ixactcontact.com) | [gohighlevel.com](https://www.gohighlevel.com/) |
 | Full report | [IXACT Contact report](../reports/ixact-contact.md) | [GoHighLevel report](../reports/gohighlevel.md) |
 

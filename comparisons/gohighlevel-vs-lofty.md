@@ -361,7 +361,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | GoHighLevel | Lofty |
 | --- | --- | --- |
 | Company | HighLevel LLC, a subsidiary of GoHighLevel Inc. (Dallas, Texas) | Lofty Inc. (formerly Chime Technologies), a subsidiary of Moatable, Inc. |
-| Location | Not known | Phoenix, Arizona, United States |
+| Location | Dallas, Texas, United States | Phoenix, Arizona, United States |
 | Website | [gohighlevel.com](https://www.gohighlevel.com/) | [lofty.com](https://lofty.com/real-estate/crm) |
 | Full report | [GoHighLevel report](../reports/gohighlevel.md) | [Lofty report](../reports/lofty.md) |
 

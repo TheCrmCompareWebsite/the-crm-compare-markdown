@@ -29,7 +29,7 @@ website_page: "https://realestatecrmcompare.com/reviews/realoffice360"
 | ---: | --- |
 | Product | RealOffice360 |
 | Company | RO360 Software Inc. (Calgary, Alberta, Canada) |
-| Location | Not known |
+| Location | Calgary, Alberta, Canada |
 | Website | [realoffice360.com](https://realoffice360.com) |
 | Price | $300 USD/year (Premium Solo) |
 | Final Score | **6.4/10** (#11 of 34 CRMs) |
@@ -639,7 +639,7 @@ Yes. CSV import wizard with column mapping.
 
 ### Who makes RealOffice360?
 
-RO360 Software Inc. (Calgary, Alberta, Canada).
+RO360 Software Inc. (Calgary, Alberta, Canada), based in Calgary, Alberta, Canada.
 
 ### What are the best alternatives to RealOffice360?
 

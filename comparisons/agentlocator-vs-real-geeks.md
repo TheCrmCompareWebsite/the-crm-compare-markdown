@@ -342,7 +342,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | AgentLocator | Real Geeks |
 | --- | --- | --- |
 | Company | AgentLocator Inc. (privately held) | Real Geeks LLC, a subsidiary of Fidelity National Financial (NYSE: FNF) |
-| Location | Not known | Dallas, Texas, United States |
+| Location | Oakville, Ontario, Canada | Dallas, Texas, United States |
 | Website | [agentlocator.ca](https://www.agentlocator.ca/) | [realgeeks.com](https://www.realgeeks.com/) |
 | Full report | [AgentLocator report](../reports/agentlocator.md) | [Real Geeks report](../reports/real-geeks.md) |
 

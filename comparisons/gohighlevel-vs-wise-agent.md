@@ -346,7 +346,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Wise Agent | GoHighLevel |
 | --- | --- | --- |
 | Company | Wise Agent, LLC | HighLevel LLC, a subsidiary of GoHighLevel Inc. (Dallas, Texas) |
-| Location | Fountain Hills, Arizona, United States | Not known |
+| Location | Fountain Hills, Arizona, United States | Dallas, Texas, United States |
 | Website | [wiseagent.com](https://wiseagent.com) | [gohighlevel.com](https://www.gohighlevel.com/) |
 | Full report | [Wise Agent report](../reports/wise-agent.md) | [GoHighLevel report](../reports/gohighlevel.md) |
 

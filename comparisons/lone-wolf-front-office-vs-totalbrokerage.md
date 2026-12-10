@@ -320,7 +320,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | TotalBrokerage | Lone Wolf Front Office |
 | --- | --- | --- |
 | Company | Brokerage Management Solutions, Inc. | Lone Wolf Real Estate Technologies Inc. (Lone Wolf Technologies) |
-| Location | Not known | Dallas, Texas, United States |
+| Location | Boca Raton, Florida, United States | Dallas, Texas, United States |
 | Website | [totalbrokerage.com](https://www.totalbrokerage.com) | [lwolf.com/engage/websites](https://www.lwolf.com/engage/websites) |
 | Full report | [TotalBrokerage report](../reports/totalbrokerage.md) | [Lone Wolf Front Office report](../reports/lone-wolf-front-office.md) |
 

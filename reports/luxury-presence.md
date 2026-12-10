@@ -29,7 +29,7 @@ website_page: "https://realestatecrmcompare.com/reviews/luxury-presence"
 | ---: | --- |
 | Product | Luxury Presence (Presence® Platform with AI CRM) |
 | Company | Luxury Presence, Inc. |
-| Location | Not known |
+| Location | Austin, Texas, United States |
 | Website | [luxurypresence.com](https://www.luxurypresence.com/) |
 | Price | $7,140 USD/year (Brand) |
 | Final Score | **5/10** (#27 of 34 CRMs) |
@@ -648,7 +648,7 @@ Yes. CSV import of contacts and saved searches, carried out by the support team 
 
 ### Who makes Luxury Presence?
 
-Luxury Presence, Inc..
+Luxury Presence, Inc., based in Austin, Texas, United States.
 
 ### What are the best alternatives to Luxury Presence?
 

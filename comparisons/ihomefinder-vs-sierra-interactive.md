@@ -320,7 +320,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | iHomefinder | Sierra Interactive |
 | --- | --- | --- |
 | Company | iHomefinder, Inc., part of FRONTSTEPS | Sierra Interactive LLC (part of Alpine Software Group) |
-| Location | Not known | Louisville, Kentucky, United States |
+| Location | Eugene, Oregon, United States | Louisville, Kentucky, United States |
 | Website | [ihomefinder.com](https://www.ihomefinder.com/) | [sierrainteractive.com](https://www.sierrainteractive.com/) |
 | Full report | [iHomefinder report](../reports/ihomefinder.md) | [Sierra Interactive report](../reports/sierra-interactive.md) |
 

@@ -367,7 +367,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | GoHighLevel | Top Producer |
 | --- | --- | --- |
 | Company | HighLevel LLC, a subsidiary of GoHighLevel Inc. (Dallas, Texas) | Top Producer Software Inc., part of Constellation1 (Constellation Software) |
-| Location | Not known | Hunt Valley, Maryland, United States |
+| Location | Dallas, Texas, United States | Hunt Valley, Maryland, United States |
 | Website | [gohighlevel.com](https://www.gohighlevel.com/) | [topproducer.com](https://www.topproducer.com) |
 | Full report | [GoHighLevel report](../reports/gohighlevel.md) | [Top Producer report](../reports/top-producer.md) |
 

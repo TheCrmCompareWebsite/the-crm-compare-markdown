@@ -367,7 +367,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | RealtyJuggler | Luxury Presence |
 | --- | --- | --- |
 | Company | RealOrganized, Inc. | Luxury Presence, Inc. |
-| Location | Fort Collins, Colorado, United States | Not known |
+| Location | Fort Collins, Colorado, United States | Austin, Texas, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [luxurypresence.com](https://www.luxurypresence.com/) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Luxury Presence report](../reports/luxury-presence.md) |
 

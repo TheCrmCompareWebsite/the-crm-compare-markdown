@@ -328,7 +328,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Follow Up Boss | TotalBrokerage |
 | --- | --- | --- |
 | Company | Zillow, Inc., part of Zillow Group (Nasdaq: Z) | Brokerage Management Solutions, Inc. |
-| Location | Seattle, Washington, United States | Not known |
+| Location | Seattle, Washington, United States | Boca Raton, Florida, United States |
 | Website | [followupboss.com](https://www.followupboss.com) | [totalbrokerage.com](https://www.totalbrokerage.com) |
 | Full report | [Follow Up Boss report](../reports/follow-up-boss.md) | [TotalBrokerage report](../reports/totalbrokerage.md) |
 

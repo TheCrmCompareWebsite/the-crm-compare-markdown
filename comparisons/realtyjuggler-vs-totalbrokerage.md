@@ -336,7 +336,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | RealtyJuggler | TotalBrokerage |
 | --- | --- | --- |
 | Company | RealOrganized, Inc. | Brokerage Management Solutions, Inc. |
-| Location | Fort Collins, Colorado, United States | Not known |
+| Location | Fort Collins, Colorado, United States | Boca Raton, Florida, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [totalbrokerage.com](https://www.totalbrokerage.com) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [TotalBrokerage report](../reports/totalbrokerage.md) |
 

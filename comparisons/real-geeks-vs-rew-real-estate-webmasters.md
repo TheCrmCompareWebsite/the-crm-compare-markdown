@@ -346,7 +346,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Real Geeks | REW (Real Estate Webmasters) |
 | --- | --- | --- |
 | Company | Real Geeks LLC, a subsidiary of Fidelity National Financial (NYSE: FNF) | Real Estate Webmasters Inc. |
-| Location | Dallas, Texas, United States | Not known |
+| Location | Dallas, Texas, United States | Nanaimo, British Columbia, Canada |
 | Website | [realgeeks.com](https://www.realgeeks.com/) | [realestatewebmasters.com](https://www.realestatewebmasters.com/) |
 | Full report | [Real Geeks report](../reports/real-geeks.md) | [REW (Real Estate Webmasters) report](../reports/rew-real-estate-webmasters.md) |
 

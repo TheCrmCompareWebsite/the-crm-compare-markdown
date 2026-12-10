@@ -320,7 +320,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | RealOffice360 | Grove |
 | --- | --- | --- |
 | Company | RO360 Software Inc. (Calgary, Alberta, Canada) | Elm Street Technology, LLC |
-| Location | Not known | Frisco, Texas, United States |
+| Location | Calgary, Alberta, Canada | Frisco, Texas, United States |
 | Website | [realoffice360.com](https://realoffice360.com) | [getgrove.com](https://getgrove.com/) |
 | Full report | [RealOffice360 report](../reports/realoffice360.md) | [Grove report](../reports/grove.md) |
 

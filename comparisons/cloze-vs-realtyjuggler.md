@@ -359,7 +359,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | RealtyJuggler | Cloze |
 | --- | --- | --- |
 | Company | RealOrganized, Inc. | Cloze, Inc. |
-| Location | Fort Collins, Colorado, United States | Not known |
+| Location | Fort Collins, Colorado, United States | Wellesley, Massachusetts, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [cloze.com](https://www.cloze.com/) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Cloze report](../reports/cloze.md) |
 

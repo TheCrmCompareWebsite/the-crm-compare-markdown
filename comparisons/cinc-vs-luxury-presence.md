@@ -345,7 +345,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Luxury Presence | CINC |
 | --- | --- | --- |
 | Company | Luxury Presence, Inc. | Commissions, Inc. (HBN Media, Inc. d/b/a Commissions, Inc.), a subsidiary of Fidelity National Financial (NYSE: FNF) |
-| Location | Not known | Atlanta, Georgia, United States |
+| Location | Austin, Texas, United States | Atlanta, Georgia, United States |
 | Website | [luxurypresence.com](https://www.luxurypresence.com/) | [cincpro.com](https://www.cincpro.com) |
 | Full report | [Luxury Presence report](../reports/luxury-presence.md) | [CINC report](../reports/cinc.md) |
 

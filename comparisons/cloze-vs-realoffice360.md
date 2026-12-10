@@ -341,7 +341,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Cloze | RealOffice360 |
 | --- | --- | --- |
 | Company | Cloze, Inc. | RO360 Software Inc. (Calgary, Alberta, Canada) |
-| Location | Not known | Not known |
+| Location | Wellesley, Massachusetts, United States | Calgary, Alberta, Canada |
 | Website | [cloze.com](https://www.cloze.com/) | [realoffice360.com](https://realoffice360.com) |
 | Full report | [Cloze report](../reports/cloze.md) | [RealOffice360 report](../reports/realoffice360.md) |
 

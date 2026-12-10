@@ -29,7 +29,7 @@ website_page: "https://realestatecrmcompare.com/reviews/rew-real-estate-webmaste
 | ---: | --- |
 | Product | REW CRM with the Renaissance website platform |
 | Company | Real Estate Webmasters Inc. |
-| Location | Not known |
+| Location | Nanaimo, British Columbia, Canada |
 | Website | [realestatewebmasters.com](https://www.realestatewebmasters.com/) |
 | Price | $4,200 USD/year (Single User) |
 | Final Score | **5.5/10** (#19 of 34 CRMs) |
@@ -636,7 +636,7 @@ Yes. CSV import tool with column mapping and custom fields.
 
 ### Who makes REW (Real Estate Webmasters)?
 
-Real Estate Webmasters Inc..
+Real Estate Webmasters Inc., based in Nanaimo, British Columbia, Canada.
 
 ### What are the best alternatives to REW (Real Estate Webmasters)?
 

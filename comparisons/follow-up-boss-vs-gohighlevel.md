@@ -359,7 +359,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Follow Up Boss | GoHighLevel |
 | --- | --- | --- |
 | Company | Zillow, Inc., part of Zillow Group (Nasdaq: Z) | HighLevel LLC, a subsidiary of GoHighLevel Inc. (Dallas, Texas) |
-| Location | Seattle, Washington, United States | Not known |
+| Location | Seattle, Washington, United States | Dallas, Texas, United States |
 | Website | [followupboss.com](https://www.followupboss.com) | [gohighlevel.com](https://www.gohighlevel.com/) |
 | Full report | [Follow Up Boss report](../reports/follow-up-boss.md) | [GoHighLevel report](../reports/gohighlevel.md) |
 

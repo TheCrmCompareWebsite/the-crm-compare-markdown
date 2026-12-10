@@ -343,7 +343,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | iHomefinder | BoldTrail |
 | --- | --- | --- |
 | Company | iHomefinder, Inc., part of FRONTSTEPS | Inside Real Estate (InsideRE, LLC) |
-| Location | Not known | Murray, Utah, United States |
+| Location | Eugene, Oregon, United States | Murray, Utah, United States |
 | Website | [ihomefinder.com](https://www.ihomefinder.com/) | [boldtrail.com](https://boldtrail.com) |
 | Full report | [iHomefinder report](../reports/ihomefinder.md) | [BoldTrail report](../reports/boldtrail.md) |
 

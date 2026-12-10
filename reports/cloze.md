@@ -29,7 +29,7 @@ website_page: "https://realestatecrmcompare.com/reviews/cloze"
 | ---: | --- |
 | Product | Cloze |
 | Company | Cloze, Inc. |
-| Location | Not known |
+| Location | Wellesley, Massachusetts, United States |
 | Website | [cloze.com](https://www.cloze.com/) |
 | Price | $504 USD/year (Business Platinum) |
 | Final Score | **6.9/10** (#5 of 34 CRMs) |
@@ -650,7 +650,7 @@ Yes. CSV and Excel import with column mapping.
 
 ### Who makes Cloze?
 
-Cloze, Inc..
+Cloze, Inc., based in Wellesley, Massachusetts, United States.
 
 ### What are the best alternatives to Cloze?
 

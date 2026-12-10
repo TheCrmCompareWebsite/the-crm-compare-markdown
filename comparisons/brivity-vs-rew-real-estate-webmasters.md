@@ -348,7 +348,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Brivity | REW (Real Estate Webmasters) |
 | --- | --- | --- |
 | Company | Brivity, Inc. (part of PLACE) | Real Estate Webmasters Inc. |
-| Location | Bellingham, Washington, United States | Not known |
+| Location | Bellingham, Washington, United States | Nanaimo, British Columbia, Canada |
 | Website | [brivity.com](https://www.brivity.com/) | [realestatewebmasters.com](https://www.realestatewebmasters.com/) |
 | Full report | [Brivity report](../reports/brivity.md) | [REW (Real Estate Webmasters) report](../reports/rew-real-estate-webmasters.md) |
 

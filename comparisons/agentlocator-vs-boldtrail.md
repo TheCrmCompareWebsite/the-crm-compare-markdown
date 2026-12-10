@@ -316,7 +316,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | AgentLocator | BoldTrail |
 | --- | --- | --- |
 | Company | AgentLocator Inc. (privately held) | Inside Real Estate (InsideRE, LLC) |
-| Location | Not known | Murray, Utah, United States |
+| Location | Oakville, Ontario, Canada | Murray, Utah, United States |
 | Website | [agentlocator.ca](https://www.agentlocator.ca/) | [boldtrail.com](https://boldtrail.com) |
 | Full report | [AgentLocator report](../reports/agentlocator.md) | [BoldTrail report](../reports/boldtrail.md) |
 

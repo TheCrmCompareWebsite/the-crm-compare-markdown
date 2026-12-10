@@ -336,7 +336,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Luxury Presence | Sierra Interactive |
 | --- | --- | --- |
 | Company | Luxury Presence, Inc. | Sierra Interactive LLC (part of Alpine Software Group) |
-| Location | Not known | Louisville, Kentucky, United States |
+| Location | Austin, Texas, United States | Louisville, Kentucky, United States |
 | Website | [luxurypresence.com](https://www.luxurypresence.com/) | [sierrainteractive.com](https://www.sierrainteractive.com/) |
 | Full report | [Luxury Presence report](../reports/luxury-presence.md) | [Sierra Interactive report](../reports/sierra-interactive.md) |
 

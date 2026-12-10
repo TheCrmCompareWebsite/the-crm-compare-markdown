@@ -341,7 +341,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Real Geeks | iHomefinder |
 | --- | --- | --- |
 | Company | Real Geeks LLC, a subsidiary of Fidelity National Financial (NYSE: FNF) | iHomefinder, Inc., part of FRONTSTEPS |
-| Location | Dallas, Texas, United States | Not known |
+| Location | Dallas, Texas, United States | Eugene, Oregon, United States |
 | Website | [realgeeks.com](https://www.realgeeks.com/) | [ihomefinder.com](https://www.ihomefinder.com/) |
 | Full report | [Real Geeks report](../reports/real-geeks.md) | [iHomefinder report](../reports/ihomefinder.md) |
 

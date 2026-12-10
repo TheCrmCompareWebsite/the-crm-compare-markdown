@@ -29,7 +29,7 @@ website_page: "https://realestatecrmcompare.com/reviews/gohighlevel"
 | ---: | --- |
 | Product | GoHighLevel, now sold under the name HighLevel: a general-purpose sales and marketing platform |
 | Company | HighLevel LLC, a subsidiary of GoHighLevel Inc. (Dallas, Texas) |
-| Location | Not known |
+| Location | Dallas, Texas, United States |
 | Website | [gohighlevel.com](https://www.gohighlevel.com/) |
 | Price | $970 USD/year (Starter plan) |
 | Final Score | **5.4/10** (#20 of 34 CRMs) |
@@ -672,7 +672,7 @@ Yes.
 
 ### Who makes GoHighLevel?
 
-HighLevel LLC, a subsidiary of GoHighLevel Inc. (Dallas, Texas).
+HighLevel LLC, a subsidiary of GoHighLevel Inc. (Dallas, Texas), based in Dallas, Texas, United States.
 
 ### What are the best alternatives to GoHighLevel?
 

@@ -335,7 +335,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Follow Up Boss | REW (Real Estate Webmasters) |
 | --- | --- | --- |
 | Company | Zillow, Inc., part of Zillow Group (Nasdaq: Z) | Real Estate Webmasters Inc. |
-| Location | Seattle, Washington, United States | Not known |
+| Location | Seattle, Washington, United States | Nanaimo, British Columbia, Canada |
 | Website | [followupboss.com](https://www.followupboss.com) | [realestatewebmasters.com](https://www.realestatewebmasters.com/) |
 | Full report | [Follow Up Boss report](../reports/follow-up-boss.md) | [REW (Real Estate Webmasters) report](../reports/rew-real-estate-webmasters.md) |
 

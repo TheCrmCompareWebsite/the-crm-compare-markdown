@@ -370,7 +370,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | GoHighLevel | BoldTrail |
 | --- | --- | --- |
 | Company | HighLevel LLC, a subsidiary of GoHighLevel Inc. (Dallas, Texas) | Inside Real Estate (InsideRE, LLC) |
-| Location | Not known | Murray, Utah, United States |
+| Location | Dallas, Texas, United States | Murray, Utah, United States |
 | Website | [gohighlevel.com](https://www.gohighlevel.com/) | [boldtrail.com](https://boldtrail.com) |
 | Full report | [GoHighLevel report](../reports/gohighlevel.md) | [BoldTrail report](../reports/boldtrail.md) |
 

@@ -289,7 +289,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | REW (Real Estate Webmasters) | Sierra Interactive |
 | --- | --- | --- |
 | Company | Real Estate Webmasters Inc. | Sierra Interactive LLC (part of Alpine Software Group) |
-| Location | Not known | Louisville, Kentucky, United States |
+| Location | Nanaimo, British Columbia, Canada | Louisville, Kentucky, United States |
 | Website | [realestatewebmasters.com](https://www.realestatewebmasters.com/) | [sierrainteractive.com](https://www.sierrainteractive.com/) |
 | Full report | [REW (Real Estate Webmasters) report](../reports/rew-real-estate-webmasters.md) | [Sierra Interactive report](../reports/sierra-interactive.md) |
 

@@ -294,7 +294,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | REW (Real Estate Webmasters) | iHomefinder |
 | --- | --- | --- |
 | Company | Real Estate Webmasters Inc. | iHomefinder, Inc., part of FRONTSTEPS |
-| Location | Not known | Not known |
+| Location | Nanaimo, British Columbia, Canada | Eugene, Oregon, United States |
 | Website | [realestatewebmasters.com](https://www.realestatewebmasters.com/) | [ihomefinder.com](https://www.ihomefinder.com/) |
 | Full report | [REW (Real Estate Webmasters) report](../reports/rew-real-estate-webmasters.md) | [iHomefinder report](../reports/ihomefinder.md) |
 

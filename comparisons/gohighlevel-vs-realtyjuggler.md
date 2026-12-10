@@ -366,7 +366,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | RealtyJuggler | GoHighLevel |
 | --- | --- | --- |
 | Company | RealOrganized, Inc. | HighLevel LLC, a subsidiary of GoHighLevel Inc. (Dallas, Texas) |
-| Location | Fort Collins, Colorado, United States | Not known |
+| Location | Fort Collins, Colorado, United States | Dallas, Texas, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [gohighlevel.com](https://www.gohighlevel.com/) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [GoHighLevel report](../reports/gohighlevel.md) |
 

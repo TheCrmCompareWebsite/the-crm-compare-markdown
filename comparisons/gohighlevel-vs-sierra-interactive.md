@@ -324,7 +324,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | GoHighLevel | Sierra Interactive |
 | --- | --- | --- |
 | Company | HighLevel LLC, a subsidiary of GoHighLevel Inc. (Dallas, Texas) | Sierra Interactive LLC (part of Alpine Software Group) |
-| Location | Not known | Louisville, Kentucky, United States |
+| Location | Dallas, Texas, United States | Louisville, Kentucky, United States |
 | Website | [gohighlevel.com](https://www.gohighlevel.com/) | [sierrainteractive.com](https://www.sierrainteractive.com/) |
 | Full report | [GoHighLevel report](../reports/gohighlevel.md) | [Sierra Interactive report](../reports/sierra-interactive.md) |
 

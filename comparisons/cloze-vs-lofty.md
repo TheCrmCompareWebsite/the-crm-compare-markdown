@@ -347,7 +347,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Cloze | Lofty |
 | --- | --- | --- |
 | Company | Cloze, Inc. | Lofty Inc. (formerly Chime Technologies), a subsidiary of Moatable, Inc. |
-| Location | Not known | Phoenix, Arizona, United States |
+| Location | Wellesley, Massachusetts, United States | Phoenix, Arizona, United States |
 | Website | [cloze.com](https://www.cloze.com/) | [lofty.com](https://lofty.com/real-estate/crm) |
 | Full report | [Cloze report](../reports/cloze.md) | [Lofty report](../reports/lofty.md) |
 

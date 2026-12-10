@@ -327,7 +327,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | REW (Real Estate Webmasters) | BoldTrail |
 | --- | --- | --- |
 | Company | Real Estate Webmasters Inc. | Inside Real Estate (InsideRE, LLC) |
-| Location | Not known | Murray, Utah, United States |
+| Location | Nanaimo, British Columbia, Canada | Murray, Utah, United States |
 | Website | [realestatewebmasters.com](https://www.realestatewebmasters.com/) | [boldtrail.com](https://boldtrail.com) |
 | Full report | [REW (Real Estate Webmasters) report](../reports/rew-real-estate-webmasters.md) | [BoldTrail report](../reports/boldtrail.md) |
 

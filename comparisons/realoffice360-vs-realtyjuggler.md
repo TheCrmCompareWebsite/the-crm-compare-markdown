@@ -342,7 +342,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | RealtyJuggler | RealOffice360 |
 | --- | --- | --- |
 | Company | RealOrganized, Inc. | RO360 Software Inc. (Calgary, Alberta, Canada) |
-| Location | Fort Collins, Colorado, United States | Not known |
+| Location | Fort Collins, Colorado, United States | Calgary, Alberta, Canada |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [realoffice360.com](https://realoffice360.com) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [RealOffice360 report](../reports/realoffice360.md) |
 

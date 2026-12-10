@@ -346,7 +346,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | TotalBrokerage | BoldTrail |
 | --- | --- | --- |
 | Company | Brokerage Management Solutions, Inc. | Inside Real Estate (InsideRE, LLC) |
-| Location | Not known | Murray, Utah, United States |
+| Location | Boca Raton, Florida, United States | Murray, Utah, United States |
 | Website | [totalbrokerage.com](https://www.totalbrokerage.com) | [boldtrail.com](https://boldtrail.com) |
 | Full report | [TotalBrokerage report](../reports/totalbrokerage.md) | [BoldTrail report](../reports/boldtrail.md) |
 

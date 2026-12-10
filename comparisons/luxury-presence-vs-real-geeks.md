@@ -339,7 +339,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Real Geeks | Luxury Presence |
 | --- | --- | --- |
 | Company | Real Geeks LLC, a subsidiary of Fidelity National Financial (NYSE: FNF) | Luxury Presence, Inc. |
-| Location | Dallas, Texas, United States | Not known |
+| Location | Dallas, Texas, United States | Austin, Texas, United States |
 | Website | [realgeeks.com](https://www.realgeeks.com/) | [luxurypresence.com](https://www.luxurypresence.com/) |
 | Full report | [Real Geeks report](../reports/real-geeks.md) | [Luxury Presence report](../reports/luxury-presence.md) |
 

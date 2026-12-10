@@ -338,7 +338,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Wise Agent | RealOffice360 |
 | --- | --- | --- |
 | Company | Wise Agent, LLC | RO360 Software Inc. (Calgary, Alberta, Canada) |
-| Location | Fountain Hills, Arizona, United States | Not known |
+| Location | Fountain Hills, Arizona, United States | Calgary, Alberta, Canada |
 | Website | [wiseagent.com](https://wiseagent.com) | [realoffice360.com](https://realoffice360.com) |
 | Full report | [Wise Agent report](../reports/wise-agent.md) | [RealOffice360 report](../reports/realoffice360.md) |
 

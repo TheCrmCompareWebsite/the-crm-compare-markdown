@@ -324,7 +324,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Cloze | Follow Up Boss |
 | --- | --- | --- |
 | Company | Cloze, Inc. | Zillow, Inc., part of Zillow Group (Nasdaq: Z) |
-| Location | Not known | Seattle, Washington, United States |
+| Location | Wellesley, Massachusetts, United States | Seattle, Washington, United States |
 | Website | [cloze.com](https://www.cloze.com/) | [followupboss.com](https://www.followupboss.com) |
 | Full report | [Cloze report](../reports/cloze.md) | [Follow Up Boss report](../reports/follow-up-boss.md) |
 

@@ -328,7 +328,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | AgentLocator | iHomefinder |
 | --- | --- | --- |
 | Company | AgentLocator Inc. (privately held) | iHomefinder, Inc., part of FRONTSTEPS |
-| Location | Not known | Not known |
+| Location | Oakville, Ontario, Canada | Eugene, Oregon, United States |
 | Website | [agentlocator.ca](https://www.agentlocator.ca/) | [ihomefinder.com](https://www.ihomefinder.com/) |
 | Full report | [AgentLocator report](../reports/agentlocator.md) | [iHomefinder report](../reports/ihomefinder.md) |
 

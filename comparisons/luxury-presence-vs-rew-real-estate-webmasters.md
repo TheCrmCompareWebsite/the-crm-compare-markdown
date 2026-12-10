@@ -321,7 +321,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | REW (Real Estate Webmasters) | Luxury Presence |
 | --- | --- | --- |
 | Company | Real Estate Webmasters Inc. | Luxury Presence, Inc. |
-| Location | Not known | Not known |
+| Location | Nanaimo, British Columbia, Canada | Austin, Texas, United States |
 | Website | [realestatewebmasters.com](https://www.realestatewebmasters.com/) | [luxurypresence.com](https://www.luxurypresence.com/) |
 | Full report | [REW (Real Estate Webmasters) report](../reports/rew-real-estate-webmasters.md) | [Luxury Presence report](../reports/luxury-presence.md) |
 

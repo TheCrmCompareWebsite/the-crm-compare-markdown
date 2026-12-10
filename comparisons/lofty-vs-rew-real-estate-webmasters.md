@@ -374,7 +374,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | REW (Real Estate Webmasters) | Lofty |
 | --- | --- | --- |
 | Company | Real Estate Webmasters Inc. | Lofty Inc. (formerly Chime Technologies), a subsidiary of Moatable, Inc. |
-| Location | Not known | Phoenix, Arizona, United States |
+| Location | Nanaimo, British Columbia, Canada | Phoenix, Arizona, United States |
 | Website | [realestatewebmasters.com](https://www.realestatewebmasters.com/) | [lofty.com](https://lofty.com/real-estate/crm) |
 | Full report | [REW (Real Estate Webmasters) report](../reports/rew-real-estate-webmasters.md) | [Lofty report](../reports/lofty.md) |
 

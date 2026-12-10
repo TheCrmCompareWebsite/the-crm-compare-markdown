@@ -321,7 +321,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | REW (Real Estate Webmasters) | PropertyBase Salesforce Edition |
 | --- | --- | --- |
 | Company | Real Estate Webmasters Inc. | Lone Wolf Real Estate Technologies, Inc. |
-| Location | Not known | Dallas, Texas, United States |
+| Location | Nanaimo, British Columbia, Canada | Dallas, Texas, United States |
 | Website | [realestatewebmasters.com](https://www.realestatewebmasters.com/) | [propertybase.lwolf.com](https://propertybase.lwolf.com/) |
 | Full report | [REW (Real Estate Webmasters) report](../reports/rew-real-estate-webmasters.md) | [PropertyBase Salesforce Edition report](../reports/propertybase-salesforce-edition.md) |
 

@@ -309,7 +309,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | IXACT Contact | RealOffice360 |
 | --- | --- | --- |
 | Company | IXACT Contact Solutions Inc., part of Elm Street Technology | RO360 Software Inc. (Calgary, Alberta, Canada) |
-| Location | Frisco, Texas, United States | Not known |
+| Location | Frisco, Texas, United States | Calgary, Alberta, Canada |
 | Website | [ixactcontact.com](https://www.ixactcontact.com) | [realoffice360.com](https://realoffice360.com) |
 | Full report | [IXACT Contact report](../reports/ixact-contact.md) | [RealOffice360 report](../reports/realoffice360.md) |
 

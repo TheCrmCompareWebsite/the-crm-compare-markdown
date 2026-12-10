@@ -352,7 +352,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | GoHighLevel | CINC |
 | --- | --- | --- |
 | Company | HighLevel LLC, a subsidiary of GoHighLevel Inc. (Dallas, Texas) | Commissions, Inc. (HBN Media, Inc. d/b/a Commissions, Inc.), a subsidiary of Fidelity National Financial (NYSE: FNF) |
-| Location | Not known | Atlanta, Georgia, United States |
+| Location | Dallas, Texas, United States | Atlanta, Georgia, United States |
 | Website | [gohighlevel.com](https://www.gohighlevel.com/) | [cincpro.com](https://www.cincpro.com) |
 | Full report | [GoHighLevel report](../reports/gohighlevel.md) | [CINC report](../reports/cinc.md) |
 

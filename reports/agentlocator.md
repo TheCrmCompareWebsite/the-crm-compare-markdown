@@ -29,7 +29,7 @@ website_page: "https://realestatecrmcompare.com/reviews/agentlocator"
 | ---: | --- |
 | Product | AgentLocator |
 | Company | AgentLocator Inc. (privately held) |
-| Location | Not known |
+| Location | Oakville, Ontario, Canada |
 | Website | [agentlocator.ca](https://www.agentlocator.ca/) |
 | Price | US$1,680 USD/year (Grow 12, billed annually; CA$2,388 USD) |
 | Final Score | **6.5/10** (#8 of 34 CRMs) |
@@ -623,7 +623,7 @@ Yes. Self-serve CSV import with field mapping, or support imports the file for y
 
 ### Who makes AgentLocator?
 
-AgentLocator Inc. (privately held).
+AgentLocator Inc. (privately held), based in Oakville, Ontario, Canada.
 
 ### What are the best alternatives to AgentLocator?
 

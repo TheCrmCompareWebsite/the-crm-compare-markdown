@@ -369,7 +369,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Real Geeks | GoHighLevel |
 | --- | --- | --- |
 | Company | Real Geeks LLC, a subsidiary of Fidelity National Financial (NYSE: FNF) | HighLevel LLC, a subsidiary of GoHighLevel Inc. (Dallas, Texas) |
-| Location | Dallas, Texas, United States | Not known |
+| Location | Dallas, Texas, United States | Dallas, Texas, United States |
 | Website | [realgeeks.com](https://www.realgeeks.com/) | [gohighlevel.com](https://www.gohighlevel.com/) |
 | Full report | [Real Geeks report](../reports/real-geeks.md) | [GoHighLevel report](../reports/gohighlevel.md) |
 

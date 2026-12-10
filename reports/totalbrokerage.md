@@ -29,7 +29,7 @@ website_page: "https://realestatecrmcompare.com/reviews/totalbrokerage"
 | ---: | --- |
 | Product | TotalBrokerage (CRM included in the brokerage platform) |
 | Company | Brokerage Management Solutions, Inc. |
-| Location | Not known |
+| Location | Boca Raton, Florida, United States |
 | Website | [totalbrokerage.com](https://www.totalbrokerage.com) |
 | Price | $1,800 USD/year (Full Platform) |
 | Final Score | **6/10** (#17 of 34 CRMs) |
@@ -647,7 +647,7 @@ Yes. CSV import with field matching.
 
 ### Who makes TotalBrokerage?
 
-Brokerage Management Solutions, Inc..
+Brokerage Management Solutions, Inc., based in Boca Raton, Florida, United States.
 
 ### What are the best alternatives to TotalBrokerage?
 

@@ -337,7 +337,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Follow Up Boss | iHomefinder |
 | --- | --- | --- |
 | Company | Zillow, Inc., part of Zillow Group (Nasdaq: Z) | iHomefinder, Inc., part of FRONTSTEPS |
-| Location | Seattle, Washington, United States | Not known |
+| Location | Seattle, Washington, United States | Eugene, Oregon, United States |
 | Website | [followupboss.com](https://www.followupboss.com) | [ihomefinder.com](https://www.ihomefinder.com/) |
 | Full report | [Follow Up Boss report](../reports/follow-up-boss.md) | [iHomefinder report](../reports/ihomefinder.md) |
 

@@ -288,7 +288,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | RealOffice360 | Referral Maker CRM |
 | --- | --- | --- |
 | Company | RO360 Software Inc. (Calgary, Alberta, Canada) | Buffini & Company |
-| Location | Not known | Carlsbad, California, United States |
+| Location | Calgary, Alberta, Canada | Carlsbad, California, United States |
 | Website | [realoffice360.com](https://realoffice360.com) | [buffini.com/solutions/referral-maker-crm](https://www.buffini.com/solutions/referral-maker-crm/) |
 | Full report | [RealOffice360 report](../reports/realoffice360.md) | [Referral Maker CRM report](../reports/referral-maker-crm.md) |
 

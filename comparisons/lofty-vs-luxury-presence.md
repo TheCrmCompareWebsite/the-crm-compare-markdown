@@ -380,7 +380,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Lofty | Luxury Presence |
 | --- | --- | --- |
 | Company | Lofty Inc. (formerly Chime Technologies), a subsidiary of Moatable, Inc. | Luxury Presence, Inc. |
-| Location | Phoenix, Arizona, United States | Not known |
+| Location | Phoenix, Arizona, United States | Austin, Texas, United States |
 | Website | [lofty.com](https://lofty.com/real-estate/crm) | [luxurypresence.com](https://www.luxurypresence.com/) |
 | Full report | [Lofty report](../reports/lofty.md) | [Luxury Presence report](../reports/luxury-presence.md) |
 

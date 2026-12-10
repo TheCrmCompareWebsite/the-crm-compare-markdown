@@ -363,7 +363,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | RealtyJuggler | iHomefinder |
 | --- | --- | --- |
 | Company | RealOrganized, Inc. | iHomefinder, Inc., part of FRONTSTEPS |
-| Location | Fort Collins, Colorado, United States | Not known |
+| Location | Fort Collins, Colorado, United States | Eugene, Oregon, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [ihomefinder.com](https://www.ihomefinder.com/) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [iHomefinder report](../reports/ihomefinder.md) |
 

@@ -351,7 +351,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | AgentLocator | Lofty |
 | --- | --- | --- |
 | Company | AgentLocator Inc. (privately held) | Lofty Inc. (formerly Chime Technologies), a subsidiary of Moatable, Inc. |
-| Location | Not known | Phoenix, Arizona, United States |
+| Location | Oakville, Ontario, Canada | Phoenix, Arizona, United States |
 | Website | [agentlocator.ca](https://www.agentlocator.ca/) | [lofty.com](https://lofty.com/real-estate/crm) |
 | Full report | [AgentLocator report](../reports/agentlocator.md) | [Lofty report](../reports/lofty.md) |
 

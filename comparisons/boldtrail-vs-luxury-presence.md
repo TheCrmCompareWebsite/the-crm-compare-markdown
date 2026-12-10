@@ -358,7 +358,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Luxury Presence | BoldTrail |
 | --- | --- | --- |
 | Company | Luxury Presence, Inc. | Inside Real Estate (InsideRE, LLC) |
-| Location | Not known | Murray, Utah, United States |
+| Location | Austin, Texas, United States | Murray, Utah, United States |
 | Website | [luxurypresence.com](https://www.luxurypresence.com/) | [boldtrail.com](https://boldtrail.com) |
 | Full report | [Luxury Presence report](../reports/luxury-presence.md) | [BoldTrail report](../reports/boldtrail.md) |
 

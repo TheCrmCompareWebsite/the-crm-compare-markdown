@@ -364,7 +364,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | RealtyJuggler | REW (Real Estate Webmasters) |
 | --- | --- | --- |
 | Company | RealOrganized, Inc. | Real Estate Webmasters Inc. |
-| Location | Fort Collins, Colorado, United States | Not known |
+| Location | Fort Collins, Colorado, United States | Nanaimo, British Columbia, Canada |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [realestatewebmasters.com](https://www.realestatewebmasters.com/) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [REW (Real Estate Webmasters) report](../reports/rew-real-estate-webmasters.md) |
 

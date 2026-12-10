@@ -353,7 +353,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Follow Up Boss | Luxury Presence |
 | --- | --- | --- |
 | Company | Zillow, Inc., part of Zillow Group (Nasdaq: Z) | Luxury Presence, Inc. |
-| Location | Seattle, Washington, United States | Not known |
+| Location | Seattle, Washington, United States | Austin, Texas, United States |
 | Website | [followupboss.com](https://www.followupboss.com) | [luxurypresence.com](https://www.luxurypresence.com/) |
 | Full report | [Follow Up Boss report](../reports/follow-up-boss.md) | [Luxury Presence report](../reports/luxury-presence.md) |
 

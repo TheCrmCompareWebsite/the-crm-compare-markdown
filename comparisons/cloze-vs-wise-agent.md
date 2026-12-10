@@ -317,7 +317,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | Wise Agent | Cloze |
 | --- | --- | --- |
 | Company | Wise Agent, LLC | Cloze, Inc. |
-| Location | Fountain Hills, Arizona, United States | Not known |
+| Location | Fountain Hills, Arizona, United States | Wellesley, Massachusetts, United States |
 | Website | [wiseagent.com](https://wiseagent.com) | [cloze.com](https://www.cloze.com/) |
 | Full report | [Wise Agent report](../reports/wise-agent.md) | [Cloze report](../reports/cloze.md) |
 

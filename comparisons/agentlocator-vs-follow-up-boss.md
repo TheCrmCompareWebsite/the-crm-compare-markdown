@@ -342,7 +342,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | AgentLocator | Follow Up Boss |
 | --- | --- | --- |
 | Company | AgentLocator Inc. (privately held) | Zillow, Inc., part of Zillow Group (Nasdaq: Z) |
-| Location | Not known | Seattle, Washington, United States |
+| Location | Oakville, Ontario, Canada | Seattle, Washington, United States |
 | Website | [agentlocator.ca](https://www.agentlocator.ca/) | [followupboss.com](https://www.followupboss.com) |
 | Full report | [AgentLocator report](../reports/agentlocator.md) | [Follow Up Boss report](../reports/follow-up-boss.md) |
 

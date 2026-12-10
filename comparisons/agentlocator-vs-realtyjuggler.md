@@ -351,7 +351,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | RealtyJuggler | AgentLocator |
 | --- | --- | --- |
 | Company | RealOrganized, Inc. | AgentLocator Inc. (privately held) |
-| Location | Fort Collins, Colorado, United States | Not known |
+| Location | Fort Collins, Colorado, United States | Oakville, Ontario, Canada |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [agentlocator.ca](https://www.agentlocator.ca/) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [AgentLocator report](../reports/agentlocator.md) |
 

@@ -323,7 +323,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | TotalBrokerage | PropertyBase Salesforce Edition |
 | --- | --- | --- |
 | Company | Brokerage Management Solutions, Inc. | Lone Wolf Real Estate Technologies, Inc. |
-| Location | Not known | Dallas, Texas, United States |
+| Location | Boca Raton, Florida, United States | Dallas, Texas, United States |
 | Website | [totalbrokerage.com](https://www.totalbrokerage.com) | [propertybase.lwolf.com](https://propertybase.lwolf.com/) |
 | Full report | [TotalBrokerage report](../reports/totalbrokerage.md) | [PropertyBase Salesforce Edition report](../reports/propertybase-salesforce-edition.md) |
 

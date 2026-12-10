@@ -369,7 +369,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 |  | iHomefinder | Lofty |
 | --- | --- | --- |
 | Company | iHomefinder, Inc., part of FRONTSTEPS | Lofty Inc. (formerly Chime Technologies), a subsidiary of Moatable, Inc. |
-| Location | Not known | Phoenix, Arizona, United States |
+| Location | Eugene, Oregon, United States | Phoenix, Arizona, United States |
 | Website | [ihomefinder.com](https://www.ihomefinder.com/) | [lofty.com](https://lofty.com/real-estate/crm) |
 | Full report | [iHomefinder report](../reports/ihomefinder.md) | [Lofty report](../reports/lofty.md) |
 

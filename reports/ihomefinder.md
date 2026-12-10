@@ -29,7 +29,7 @@ website_page: "https://realestatecrmcompare.com/reviews/ihomefinder"
 | ---: | --- |
 | Product | iHomefinder (Lead Essentials, Lead Maximizer and Growth Pro plans) |
 | Company | iHomefinder, Inc., part of FRONTSTEPS |
-| Location | Not known |
+| Location | Eugene, Oregon, United States |
 | Website | [ihomefinder.com](https://www.ihomefinder.com/) |
 | Price | $4,309.20 USD/year (Lead Maximizer, billed annually) |
 | Final Score | **5.4/10** (#23 of 34 CRMs) |
@@ -643,7 +643,7 @@ Yes. Self-service CSV import with template and field validation.
 
 ### Who makes iHomefinder?
 
-iHomefinder, Inc., part of FRONTSTEPS.
+iHomefinder, Inc., part of FRONTSTEPS, based in Eugene, Oregon, United States.
 
 ### What are the best alternatives to iHomefinder?
 
