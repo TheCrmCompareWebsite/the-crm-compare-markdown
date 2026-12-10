@@ -382,6 +382,6 @@ Top Producer is the better fit for agents with an assistant and high-volume team
 - [Grove vs IXACT Contact](grove-vs-ixact-contact.md)
 - [Grove vs Follow Up Boss](follow-up-boss-vs-grove.md)
 - [Grove vs Referral Maker CRM](grove-vs-referral-maker-crm.md)
+- [Grove vs RealOffice360](grove-vs-realoffice360.md)
 - [Grove vs Realvolve](grove-vs-realvolve.md)
 - [Grove vs BoldTrail](boldtrail-vs-grove.md)
-- [Top Producer vs RealtyJuggler](realtyjuggler-vs-top-producer.md)

@@ -3,8 +3,8 @@ title: "monday CRM report"
 crm: "monday CRM"
 slug: "monday-crm"
 score: 5.2
-rank: 17
-of: 26
+rank: 24
+of: 34
 features: 5
 reviews: 2
 value: 5.5
@@ -32,7 +32,7 @@ website_page: "https://realestatecrmcompare.com/reviews/monday-crm"
 | Location | Tel Aviv, Israel |
 | Website | [monday.com/crm](https://monday.com/crm) |
 | Price | $1,008 USD/year (Pro plan, three-seat minimum) |
-| Final Score | **5.2/10** (#17 of 26 CRMs) |
+| Final Score | **5.2/10** (#24 of 34 CRMs) |
 | Best For | None: a generic sales CRM, not built for real estate |
 | Type | General business CRM |
 | Free trial | 14-day free trial (card not required) |
@@ -622,7 +622,7 @@ As a value proposition, it sits in the middle: the price is fair for a polished 
 
 ### How much does monday CRM cost?
 
-monday CRM's typical plan, Pro, costs $1,008 USD/year, less than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $432 USD/year (Basic) to $1,008 USD/year (Pro). Add-ons such as Additional AI credits and Smart Call connected minutes cost extra.
+monday CRM's typical plan, Pro, costs $1,008 USD/year, less than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $432 USD/year (Basic) to $1,008 USD/year (Pro). Add-ons such as Additional AI credits and Smart Call connected minutes cost extra.
 
 ### Does monday CRM have a free trial?
 
@@ -634,7 +634,7 @@ monday CRM is a general business CRM, not one built for real estate, so an agent
 
 ### Is monday CRM a good CRM for real estate agents?
 
-monday CRM scores 5.2 out of 10, #17 of the 26 CRMs we scored. Its best category is support (6.5) and its weakest is reviews (2). Monday CRM is a generic sales CRM built for businesses in every industry, and it is not an ideal fit for any kind of real estate buyer.
+monday CRM scores 5.2 out of 10, #24 of the 34 CRMs we scored. Its best category is support (6.5) and its weakest is reviews (2). Monday CRM is a generic sales CRM built for businesses in every industry, and it is not an ideal fit for any kind of real estate buyer.
 
 ### What do customers say about monday CRM?
 

@@ -384,9 +384,9 @@ Top Producer is the better fit for high-volume teams. The full reports: [Referra
 
 - [Referral Maker CRM vs RealtyJuggler](realtyjuggler-vs-referral-maker-crm.md)
 - [Referral Maker CRM vs Wise Agent](referral-maker-crm-vs-wise-agent.md)
+- [Referral Maker CRM vs Cloze](cloze-vs-referral-maker-crm.md)
 - [Referral Maker CRM vs IXACT Contact](ixact-contact-vs-referral-maker-crm.md)
 - [Referral Maker CRM vs Follow Up Boss](follow-up-boss-vs-referral-maker-crm.md)
+- [Referral Maker CRM vs RealOffice360](realoffice360-vs-referral-maker-crm.md)
 - [Referral Maker CRM vs Realvolve](realvolve-vs-referral-maker-crm.md)
 - [Referral Maker CRM vs Grove](grove-vs-referral-maker-crm.md)
-- [Referral Maker CRM vs Lofty](lofty-vs-referral-maker-crm.md)
-- [Referral Maker CRM vs BoldTrail](boldtrail-vs-referral-maker-crm.md)

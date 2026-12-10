@@ -377,4 +377,4 @@ Brivity is the better fit for high-volume teams and franchises; RethinkCRM is th
 - [Brivity vs Follow Up Boss](brivity-vs-follow-up-boss.md)
 - [Brivity vs Insightly](brivity-vs-insightly.md)
 - [Brivity vs Realvolve](brivity-vs-realvolve.md)
-- [Brivity vs Real Geeks](brivity-vs-real-geeks.md)
+- [Brivity vs TotalBrokerage](brivity-vs-totalbrokerage.md)

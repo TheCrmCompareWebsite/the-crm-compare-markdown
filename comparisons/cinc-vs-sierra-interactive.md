@@ -355,5 +355,5 @@ Sierra Interactive has no free trial; CINC has no free trial.
 - [Sierra Interactive vs Follow Up Boss](follow-up-boss-vs-sierra-interactive.md)
 - [Sierra Interactive vs Realvolve](realvolve-vs-sierra-interactive.md)
 - [Sierra Interactive vs Brivity](brivity-vs-sierra-interactive.md)
-- [Sierra Interactive vs Lofty](lofty-vs-sierra-interactive.md)
-- [Sierra Interactive vs Top Producer](sierra-interactive-vs-top-producer.md)
+- [Sierra Interactive vs REW (Real Estate Webmasters)](rew-real-estate-webmasters-vs-sierra-interactive.md)
+- [Sierra Interactive vs GoHighLevel](gohighlevel-vs-sierra-interactive.md)

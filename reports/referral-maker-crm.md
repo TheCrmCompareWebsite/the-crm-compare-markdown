@@ -3,8 +3,8 @@ title: "Referral Maker CRM report"
 crm: "Referral Maker CRM"
 slug: "referral-maker-crm"
 score: 6.4
-rank: 9
-of: 26
+rank: 12
+of: 34
 features: 2.6
 reviews: 6
 value: 5.7
@@ -32,7 +32,7 @@ website_page: "https://realestatecrmcompare.com/reviews/referral-maker-crm"
 | Location | Carlsbad, California, United States |
 | Website | [buffini.com/solutions/referral-maker-crm](https://www.buffini.com/solutions/referral-maker-crm/) |
 | Price | $468 USD/year (Referral Maker CRM, billed yearly) |
-| Final Score | **6.4/10** (#9 of 26 CRMs) |
+| Final Score | **6.4/10** (#12 of 34 CRMs) |
 | Best For | Average agents, agents with an assistant |
 | Type | Built for real estate |
 | Free trial | 30-day free trial (card requirement not stated) |
@@ -606,7 +606,7 @@ At its price, it is fair value rather than a bargain: the cost is moderate, and 
 
 ### How much does Referral Maker CRM cost?
 
-Referral Maker CRM's typical plan costs $468 USD/year, less than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $468 USD/year (Referral Maker CRM) to $15,740 USD/year (Leadership Coaching). Add-ons such as Referral Maker CRM | Team seat (per user), Video Messaging (BombBomb) and Activation fee (monthly billing only; amount not published) cost extra.
+Referral Maker CRM's typical plan costs $468 USD/year, less than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $468 USD/year (Referral Maker CRM) to $15,740 USD/year (Leadership Coaching). Add-ons such as Referral Maker CRM | Team seat (per user), Video Messaging (BombBomb) and Activation fee (monthly billing only; amount not published) cost extra.
 
 ### Does Referral Maker CRM have a free trial?
 
@@ -618,7 +618,7 @@ Referral Maker CRM is built for real estate. We rate it ideal for average agents
 
 ### Is Referral Maker CRM a good CRM for real estate agents?
 
-Referral Maker CRM scores 6.4 out of 10, #9 of the 26 CRMs we scored. Its best category is support (9) and its weakest is features (2.6). Referral Maker CRM is a real estate-specific CRM designed for established agents, with or without an assistant.
+Referral Maker CRM scores 6.4 out of 10, #12 of the 34 CRMs we scored. Its best category is support (9) and its weakest is features (2.6). Referral Maker CRM is a real estate-specific CRM designed for established agents, with or without an assistant.
 
 ### What do customers say about Referral Maker CRM?
 

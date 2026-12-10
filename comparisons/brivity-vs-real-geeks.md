@@ -390,4 +390,4 @@ Brivity is the better fit for franchises; Real Geeks is the better fit for agent
 - [Brivity vs Follow Up Boss](brivity-vs-follow-up-boss.md)
 - [Brivity vs Insightly](brivity-vs-insightly.md)
 - [Brivity vs Realvolve](brivity-vs-realvolve.md)
-- [Brivity vs HubSpot Sales Hub](brivity-vs-hubspot-sales-hub.md)
+- [Brivity vs TotalBrokerage](brivity-vs-totalbrokerage.md)

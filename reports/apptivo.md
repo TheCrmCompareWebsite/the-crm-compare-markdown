@@ -4,7 +4,7 @@ crm: "Apptivo"
 slug: "apptivo"
 score: 7.7
 rank: 3
-of: 26
+of: 34
 features: 5.3
 reviews: 7
 value: 7.2
@@ -32,7 +32,7 @@ website_page: "https://realestatecrmcompare.com/reviews/apptivo"
 | Location | Plano, Texas, United States |
 | Website | [apptivo.com](https://www.apptivo.com) |
 | Price | $480 USD/year (Ultimate) |
-| Final Score | **7.7/10** (#3 of 26 CRMs) |
+| Final Score | **7.7/10** (#3 of 34 CRMs) |
 | Best For | None ideal: a general business CRM, not built for real estate |
 | Type | General business CRM |
 | Free trial | 14-day free trial (card not required) |
@@ -604,7 +604,7 @@ Judged on price, Apptivo is good value, but for most agents, much of that value 
 
 ### How much does Apptivo cost?
 
-Apptivo's typical plan, Ultimate, costs $480 USD/year per user, less than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $180 USD/year per user (Lite) to $480 USD/year per user (Ultimate). Add-ons such as Quick Start Setup (60-minute session), Remote training or configuration and On-site training and configuration cost extra.
+Apptivo's typical plan, Ultimate, costs $480 USD/year per user, less than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $180 USD/year per user (Lite) to $480 USD/year per user (Ultimate). Add-ons such as Quick Start Setup (60-minute session), Remote training or configuration and On-site training and configuration cost extra.
 
 ### Does Apptivo have a free trial?
 
@@ -616,7 +616,7 @@ Apptivo is a general business CRM, not one built for real estate, so an agent ha
 
 ### Is Apptivo a good CRM for real estate agents?
 
-Apptivo scores 7.7 out of 10, #3 of the 26 CRMs we scored. Its best category is terms of service (10) and its weakest is features (5.3). Apptivo is a general business CRM, not a real estate product, so it is a poor fit for every kind of real estate buyer, from a new agent to a franchise: whoever chooses it has to design their own real estate processes and keep part of the work in other software.
+Apptivo scores 7.7 out of 10, #3 of the 34 CRMs we scored. Its best category is terms of service (10) and its weakest is features (5.3). Apptivo is a general business CRM, not a real estate product, so it is a poor fit for every kind of real estate buyer, from a new agent to a franchise: whoever chooses it has to design their own real estate processes and keep part of the work in other software.
 
 ### What do customers say about Apptivo?
 

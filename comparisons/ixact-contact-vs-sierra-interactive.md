@@ -377,6 +377,6 @@ IXACT Contact has a 14-day free trial (credit card required); Sierra Interactive
 - [IXACT Contact vs Apptivo](apptivo-vs-ixact-contact.md)
 - [IXACT Contact vs Follow Up Boss](follow-up-boss-vs-ixact-contact.md)
 - [IXACT Contact vs Referral Maker CRM](ixact-contact-vs-referral-maker-crm.md)
+- [IXACT Contact vs RealOffice360](ixact-contact-vs-realoffice360.md)
 - [IXACT Contact vs Realvolve](ixact-contact-vs-realvolve.md)
 - [IXACT Contact vs Brivity](brivity-vs-ixact-contact.md)
-- [IXACT Contact vs Grove](grove-vs-ixact-contact.md)

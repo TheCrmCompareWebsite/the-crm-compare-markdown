@@ -3,8 +3,8 @@ title: "RethinkCRM report"
 crm: "RethinkCRM"
 slug: "rethinkcrm"
 score: 5.4
-rank: 16
-of: 26
+rank: 22
+of: 34
 features: 5.2
 reviews: 6
 value: 4.6
@@ -32,7 +32,7 @@ website_page: "https://realestatecrmcompare.com/reviews/rethinkcrm"
 | Location | Rolling Meadows, Illinois, United States |
 | Website | [buildout.com/platform/rethink-by-buildout](https://www.buildout.com/platform/rethink-by-buildout) |
 | Price | $1,548 USD/year (Rethink) |
-| Final Score | **5.4/10** (#16 of 26 CRMs) |
+| Final Score | **5.4/10** (#22 of 34 CRMs) |
 | Best For | Commercial real estate: individual agents, agents with an assistant, real estate offices |
 | Type | Built for real estate |
 | Free trial | No free trial |
@@ -599,7 +599,7 @@ Judged on features for the price, Rethink is below average in value. It makes mo
 
 ### How much does RethinkCRM cost?
 
-RethinkCRM's typical plan, Rethink, costs $1,548 USD/year per user, more than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $1,548 USD/year per user (Rethink) to $3,588 USD/year per user (Rethink+). Add-ons such as Additional user (Rethink), Onboarding and data migration and Platform maintenance cost extra.
+RethinkCRM's typical plan, Rethink, costs $1,548 USD/year per user, more than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $1,548 USD/year per user (Rethink) to $3,588 USD/year per user (Rethink+). Add-ons such as Additional user (Rethink), Onboarding and data migration and Platform maintenance cost extra.
 
 ### Does RethinkCRM have a free trial?
 
@@ -611,7 +611,7 @@ RethinkCRM is built for real estate. We rate it ideal for average agents, agents
 
 ### Is RethinkCRM a good CRM for real estate agents?
 
-RethinkCRM scores 5.4 out of 10, #16 of the 26 CRMs we scored. Its best category is support (7.5) and its weakest is terms of service (2.5). Rethink is a real estate CRM designed for selling commercial real estate.
+RethinkCRM scores 5.4 out of 10, #22 of the 34 CRMs we scored. Its best category is support (7.5) and its weakest is terms of service (2.5). Rethink is a real estate CRM designed for selling commercial real estate.
 
 ### What do customers say about RethinkCRM?
 

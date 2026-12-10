@@ -367,4 +367,4 @@ Brivity is the better fit for franchises; CINC is the better fit for agents with
 - [Brivity vs Follow Up Boss](brivity-vs-follow-up-boss.md)
 - [Brivity vs Insightly](brivity-vs-insightly.md)
 - [Brivity vs Realvolve](brivity-vs-realvolve.md)
-- [Brivity vs Real Geeks](brivity-vs-real-geeks.md)
+- [Brivity vs TotalBrokerage](brivity-vs-totalbrokerage.md)

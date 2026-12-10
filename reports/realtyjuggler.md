@@ -4,7 +4,7 @@ crm: "RealtyJuggler"
 slug: "realtyjuggler"
 score: 9.8
 rank: 1
-of: 26
+of: 34
 features: 8.7
 reviews: 10
 value: 10
@@ -32,7 +32,7 @@ website_page: "https://realestatecrmcompare.com/reviews/realtyjuggler"
 | Location | Fort Collins, Colorado, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) |
 | Price | $179 USD/year (RealtyJuggler, the only plan) |
-| Final Score | **9.8/10** (#1 of 26 CRMs) |
+| Final Score | **9.8/10** (#1 of 34 CRMs) |
 | Best For | New agents, individual agents, agents with an assistant, real estate offices |
 | Type | Built for real estate |
 | Free trial | 90-day free trial (card not required) |
@@ -602,7 +602,7 @@ With setup, training, and support included in a low annual fee, RealtyJuggler is
 
 ### How much does RealtyJuggler cost?
 
-RealtyJuggler's typical plan costs $179 USD/year, less than the median of $1,044 USD/year across the 26 CRMs we scored.
+RealtyJuggler's typical plan costs $179 USD/year, less than the median of $1,134 USD/year across the 34 CRMs we scored.
 
 ### Does RealtyJuggler have a free trial?
 
@@ -614,7 +614,7 @@ RealtyJuggler is built for real estate. We rate it ideal for new agents, average
 
 ### Is RealtyJuggler a good CRM for real estate agents?
 
-RealtyJuggler scores 9.8 out of 10, #1 of the 26 CRMs we scored. Its best category is reviews (10) and its weakest is features (8.7). RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant.
+RealtyJuggler scores 9.8 out of 10, #1 of the 34 CRMs we scored. Its best category is reviews (10) and its weakest is features (8.7). RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant.
 
 ### What do customers say about RealtyJuggler?
 

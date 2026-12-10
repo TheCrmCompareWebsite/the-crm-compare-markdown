@@ -3,8 +3,8 @@ title: "Market Leader report"
 crm: "Market Leader"
 slug: "market-leader"
 score: 4.4
-rank: 24
-of: 26
+rank: 32
+of: 34
 features: 4.3
 reviews: 1
 value: 3.4
@@ -32,7 +32,7 @@ website_page: "https://realestatecrmcompare.com/reviews/market-leader"
 | Location | Bellevue, Washington, United States |
 | Website | [marketleader.com](https://www.marketleader.com/) |
 | Price | $2,268 USD/year (Market Leader Professional) |
-| Final Score | **4.4/10** (#24 of 26 CRMs) |
+| Final Score | **4.4/10** (#32 of 34 CRMs) |
 | Best For | Agent with an assistant, high-volume team |
 | Type | Built for real estate |
 | Free trial | No free trial |
@@ -610,7 +610,7 @@ As a value proposition, Market Leader falls short. It can make sense for a team 
 
 ### How much does Market Leader cost?
 
-Market Leader's typical plan, Market Leader Professional, costs $2,268 USD/year, more than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $2,268 USD/year (Market Leader Professional) to $3,948 USD/year (Market Leader Teams). Add-ons such as Network Boost (social media leads), HouseValues and Leads Direct leads and Setup or activation fee cost extra.
+Market Leader's typical plan, Market Leader Professional, costs $2,268 USD/year, more than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $2,268 USD/year (Market Leader Professional) to $3,948 USD/year (Market Leader Teams). Add-ons such as Network Boost (social media leads), HouseValues and Leads Direct leads and Setup or activation fee cost extra.
 
 ### Does Market Leader have a free trial?
 
@@ -622,7 +622,7 @@ Market Leader is built for real estate. We rate it ideal for agents with an assi
 
 ### Is Market Leader a good CRM for real estate agents?
 
-Market Leader scores 4.4 out of 10, #24 of the 26 CRMs we scored. Its best category is support (8.5) and its weakest is terms of service (1). MarketLeader is a real estate CRM built for agents with assistants and for high-volume teams that buy leads and need them worked quickly.
+Market Leader scores 4.4 out of 10, #32 of the 34 CRMs we scored. Its best category is support (8.5) and its weakest is terms of service (1). MarketLeader is a real estate CRM built for agents with assistants and for high-volume teams that buy leads and need them worked quickly.
 
 ### What do customers say about Market Leader?
 

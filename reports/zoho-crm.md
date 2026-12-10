@@ -3,8 +3,8 @@ title: "Zoho CRM report"
 crm: "Zoho CRM"
 slug: "zoho-crm"
 score: 6.3
-rank: 11
-of: 26
+rank: 14
+of: 34
 features: 5.9
 reviews: 2
 value: 8.6
@@ -32,7 +32,7 @@ website_page: "https://realestatecrmcompare.com/reviews/zoho-crm"
 | Location | Chennai, Tamil Nadu, India |
 | Website | [zoho.com/crm](https://www.zoho.com/crm/) |
 | Price | $276 USD/year (Professional) |
-| Final Score | **6.3/10** (#11 of 26 CRMs) |
+| Final Score | **6.3/10** (#14 of 34 CRMs) |
 | Best For | None ideal: a general business CRM without real estate tools |
 | Type | General business CRM |
 | Free trial | 15-day free trial (card not required) |
@@ -617,7 +617,7 @@ Few CRMs offer as much for the money, but the savings apply only to a do-it-your
 
 ### How much does Zoho CRM cost?
 
-Zoho CRM's typical plan, Professional, costs $276 USD/year, less than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from free (Free) to $624 USD/year (Ultimate). Add-ons such as Premium Support, Jumpstart setup by a Zoho expert and Additional data storage cost extra.
+Zoho CRM's typical plan, Professional, costs $276 USD/year, less than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from free (Free) to $624 USD/year (Ultimate). Add-ons such as Premium Support, Jumpstart setup by a Zoho expert and Additional data storage cost extra.
 
 ### Does Zoho CRM have a free trial?
 
@@ -629,7 +629,7 @@ Zoho CRM is a general business CRM, not one built for real estate, so an agent h
 
 ### Is Zoho CRM a good CRM for real estate agents?
 
-Zoho CRM scores 6.3 out of 10, #11 of the 26 CRMs we scored. Its best category is terms of service (9) and its weakest is reviews (2). Zoho CRM is a general business CRM, not designed for real estate, so it is not an ideal choice for any real estate buyer.
+Zoho CRM scores 6.3 out of 10, #14 of the 34 CRMs we scored. Its best category is terms of service (9) and its weakest is reviews (2). Zoho CRM is a general business CRM, not designed for real estate, so it is not an ideal choice for any real estate buyer.
 
 ### What do customers say about Zoho CRM?
 

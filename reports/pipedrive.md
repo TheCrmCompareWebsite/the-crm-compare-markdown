@@ -3,8 +3,8 @@ title: "Pipedrive report"
 crm: "Pipedrive"
 slug: "pipedrive"
 score: 6.6
-rank: 6
-of: 26
+rank: 7
+of: 34
 features: 5.2
 reviews: 5
 value: 7.2
@@ -32,7 +32,7 @@ website_page: "https://realestatecrmcompare.com/reviews/pipedrive"
 | Location | New York, New York, United States |
 | Website | [pipedrive.com](https://www.pipedrive.com) |
 | Price | $468 USD/year (Growth) |
-| Final Score | **6.6/10** (#6 of 26 CRMs) |
+| Final Score | **6.6/10** (#7 of 34 CRMs) |
 | Best For | None ideal: a generic sales CRM, not built for real estate |
 | Type | General business CRM |
 | Free trial | 14-day free trial (card not required) |
@@ -616,7 +616,7 @@ At its modest price, Pipedrive is a good value as a general sales tool. It suits
 
 ### How much does Pipedrive cost?
 
-Pipedrive's typical plan, Growth, costs $468 USD/year, less than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $168 USD/year (Lite) to $948 USD/year (Ultimate). Add-ons such as LeadBooster (web forms, chatbot, Prospector), Smart Docs (documents and e-signatures) and Projects cost extra.
+Pipedrive's typical plan, Growth, costs $468 USD/year, less than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $168 USD/year (Lite) to $948 USD/year (Ultimate). Add-ons such as LeadBooster (web forms, chatbot, Prospector), Smart Docs (documents and e-signatures) and Projects cost extra.
 
 ### Does Pipedrive have a free trial?
 
@@ -628,7 +628,7 @@ Pipedrive is a general business CRM, not one built for real estate, so an agent 
 
 ### Is Pipedrive a good CRM for real estate agents?
 
-Pipedrive scores 6.6 out of 10, #6 of the 26 CRMs we scored. Its best category is terms of service (8) and its weakest is reviews (5). Pipedrive is a general-purpose CRM built for salespeople across industries, not an ideal fit for any type of real estate buyer.
+Pipedrive scores 6.6 out of 10, #7 of the 34 CRMs we scored. Its best category is terms of service (8) and its weakest is reviews (5). Pipedrive is a general-purpose CRM built for salespeople across industries, not an ideal fit for any type of real estate buyer.
 
 ### What do customers say about Pipedrive?
 

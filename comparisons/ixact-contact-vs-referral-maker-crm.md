@@ -368,7 +368,7 @@ IXACT Contact is the better fit for new agents, high-volume teams and offices. T
 - [IXACT Contact vs Wise Agent](ixact-contact-vs-wise-agent.md)
 - [IXACT Contact vs Apptivo](apptivo-vs-ixact-contact.md)
 - [IXACT Contact vs Follow Up Boss](follow-up-boss-vs-ixact-contact.md)
+- [IXACT Contact vs RealOffice360](ixact-contact-vs-realoffice360.md)
 - [IXACT Contact vs Realvolve](ixact-contact-vs-realvolve.md)
 - [IXACT Contact vs Brivity](brivity-vs-ixact-contact.md)
 - [IXACT Contact vs Grove](grove-vs-ixact-contact.md)
-- [IXACT Contact vs Real Geeks](ixact-contact-vs-real-geeks.md)

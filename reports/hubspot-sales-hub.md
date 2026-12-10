@@ -3,8 +3,8 @@ title: "HubSpot Sales Hub report"
 crm: "HubSpot Sales Hub"
 slug: "hubspot-sales-hub"
 score: 5.4
-rank: 15
-of: 26
+rank: 21
+of: 34
 features: 5.9
 reviews: 2
 value: 5.7
@@ -32,7 +32,7 @@ website_page: "https://realestatecrmcompare.com/reviews/hubspot-sales-hub"
 | Location | Cambridge, Massachusetts, United States |
 | Website | [hubspot.com](https://www.hubspot.com/products/sales) |
 | Price | $1,080 USD/year (Sales Hub Professional) |
-| Final Score | **5.4/10** (#15 of 26 CRMs) |
+| Final Score | **5.4/10** (#21 of 34 CRMs) |
 | Best For | None; a generic business CRM that needs extensive setup before it can serve real estate agents. |
 | Type | General business CRM |
 | Free trial | 14-day free trial (card not required) |
@@ -632,7 +632,7 @@ On value, it sits in the middle: the price is fair for the software, but an agen
 
 ### How much does HubSpot Sales Hub cost?
 
-HubSpot Sales Hub's typical plan, Sales Hub Professional, costs $1,080 USD/year per seat, more than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from free (Sales Hub Free) to $1,800 USD/year per seat (Sales Hub Enterprise). Add-ons such as Professional Onboarding (required with Professional), Enterprise Onboarding (required with Enterprise) and Additional Sales Seat (Professional) cost extra.
+HubSpot Sales Hub's typical plan, Sales Hub Professional, costs $1,080 USD/year per seat, less than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from free (Sales Hub Free) to $1,800 USD/year per seat (Sales Hub Enterprise). Add-ons such as Professional Onboarding (required with Professional), Enterprise Onboarding (required with Enterprise) and Additional Sales Seat (Professional) cost extra.
 
 ### Does HubSpot Sales Hub have a free trial?
 
@@ -644,7 +644,7 @@ HubSpot Sales Hub is a general business CRM, not one built for real estate, so a
 
 ### Is HubSpot Sales Hub a good CRM for real estate agents?
 
-HubSpot Sales Hub scores 5.4 out of 10, #15 of the 26 CRMs we scored. Its best category is governance (7.3) and its weakest is reviews (2). HubSpot Sales Hub is a generic CRM designed for sales teams in any industry rather than for real estate, so it is not an ideal fit for real estate sales.
+HubSpot Sales Hub scores 5.4 out of 10, #21 of the 34 CRMs we scored. Its best category is governance (7.3) and its weakest is reviews (2). HubSpot Sales Hub is a generic CRM designed for sales teams in any industry rather than for real estate, so it is not an ideal fit for real estate sales.
 
 ### What do customers say about HubSpot Sales Hub?
 

@@ -3,8 +3,8 @@ title: "Real Geeks report"
 crm: "Real Geeks"
 slug: "real-geeks"
 score: 5.6
-rank: 14
-of: 26
+rank: 18
+of: 34
 features: 6.3
 reviews: 7
 value: 3
@@ -32,7 +32,7 @@ website_page: "https://realestatecrmcompare.com/reviews/real-geeks"
 | Location | Dallas, Texas, United States |
 | Website | [realgeeks.com](https://www.realgeeks.com/) |
 | Price | $3,990 USD/year (Real Geeks Platform, billed annually) |
-| Final Score | **5.6/10** (#14 of 26 CRMs) |
+| Final Score | **5.6/10** (#18 of 34 CRMs) |
 | Best For | High-volume teams |
 | Type | Built for real estate |
 | Free trial | No free trial |
@@ -623,7 +623,7 @@ As a CRM alone, RealGeeks is poor value, priced near the top of the market for a
 
 ### How much does Real Geeks cost?
 
-Real Geeks's typical plan, Real Geeks Platform, costs $3,990 USD/year, more than the median of $1,044 USD/year across the 26 CRMs we scored. Add-ons such as Platform setup fee, Additional user (3rd to 10th; $10 USD for 11th to 40th, less beyond) and IDX feed (per MLS board, 1 to 3 boards) cost extra.
+Real Geeks's typical plan, Real Geeks Platform, costs $3,990 USD/year, more than the median of $1,134 USD/year across the 34 CRMs we scored. Add-ons such as Platform setup fee, Additional user (3rd to 10th; $10 USD for 11th to 40th, less beyond) and IDX feed (per MLS board, 1 to 3 boards) cost extra.
 
 ### Does Real Geeks have a free trial?
 
@@ -635,7 +635,7 @@ Real Geeks is built for real estate. We rate it ideal for high-volume teams.
 
 ### Is Real Geeks a good CRM for real estate agents?
 
-Real Geeks scores 5.6 out of 10, #14 of the 26 CRMs we scored. Its best category is support (10) and its weakest is value (3). Real Geeks is a real estate platform built from the ground up for high-volume teams that rely on online leads and want a single company to provide the website, lead handling, and advertising.
+Real Geeks scores 5.6 out of 10, #18 of the 34 CRMs we scored. Its best category is support (10) and its weakest is value (3). Real Geeks is a real estate platform built from the ground up for high-volume teams that rely on online leads and want a single company to provide the website, lead handling, and advertising.
 
 ### What do customers say about Real Geeks?
 

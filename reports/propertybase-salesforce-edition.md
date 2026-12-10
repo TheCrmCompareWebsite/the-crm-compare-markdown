@@ -3,8 +3,8 @@ title: "PropertyBase Salesforce Edition report"
 crm: "PropertyBase Salesforce Edition"
 slug: "propertybase-salesforce-edition"
 score: 4.6
-rank: 21
-of: 26
+rank: 29
+of: 34
 features: 6.2
 reviews: 3
 value: 1
@@ -32,7 +32,7 @@ website_page: "https://realestatecrmcompare.com/reviews/propertybase-salesforce-
 | Location | Dallas, Texas, United States |
 | Website | [propertybase.lwolf.com](https://propertybase.lwolf.com/) |
 | Price | $10,680 USD/year (Propertybase Salesforce Edition, 10-license minimum) |
-| Final Score | **4.6/10** (#21 of 26 CRMs) |
+| Final Score | **4.6/10** (#29 of 34 CRMs) |
 | Best For | Real estate offices, franchises |
 | Type | Built for real estate |
 | Free trial | No free trial |
@@ -603,7 +603,7 @@ At more than $10,000 USD/year for the smallest purchase, it is poor value for an
 
 ### How much does PropertyBase Salesforce Edition cost?
 
-PropertyBase Salesforce Edition's typical plan, Propertybase Salesforce Edition, costs $10,680 USD/year, more than the median of $1,044 USD/year across the 26 CRMs we scored. Add-ons such as Additional user, Implementation (professional services) and Premier onboarding cost extra.
+PropertyBase Salesforce Edition's typical plan, Propertybase Salesforce Edition, costs $10,680 USD/year, more than the median of $1,134 USD/year across the 34 CRMs we scored. Add-ons such as Additional user, Implementation (professional services) and Premier onboarding cost extra.
 
 ### Does PropertyBase Salesforce Edition have a free trial?
 
@@ -615,7 +615,7 @@ PropertyBase Salesforce Edition is built for real estate. We rate it ideal for o
 
 ### Is PropertyBase Salesforce Edition a good CRM for real estate agents?
 
-PropertyBase Salesforce Edition scores 4.6 out of 10, #21 of the 26 CRMs we scored. Its best category is governance (8.3) and its weakest is value (1). Propertybase Salesforce Edition is a real estate-specific CRM built for brokerage offices and franchise groups that want every agent working in one controlled system.
+PropertyBase Salesforce Edition scores 4.6 out of 10, #29 of the 34 CRMs we scored. Its best category is governance (8.3) and its weakest is value (1). Propertybase Salesforce Edition is a real estate-specific CRM built for brokerage offices and franchise groups that want every agent working in one controlled system.
 
 ### What do customers say about PropertyBase Salesforce Edition?
 

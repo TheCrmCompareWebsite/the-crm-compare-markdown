@@ -355,9 +355,9 @@ BoldTrail is the better fit for offices and franchises; CINC is the better fit f
 
 - [BoldTrail vs RealtyJuggler](boldtrail-vs-realtyjuggler.md)
 - [BoldTrail vs Wise Agent](boldtrail-vs-wise-agent.md)
+- [BoldTrail vs Cloze](boldtrail-vs-cloze.md)
 - [BoldTrail vs IXACT Contact](boldtrail-vs-ixact-contact.md)
+- [BoldTrail vs AgentLocator](agentlocator-vs-boldtrail.md)
 - [BoldTrail vs Follow Up Boss](boldtrail-vs-follow-up-boss.md)
 - [BoldTrail vs Referral Maker CRM](boldtrail-vs-referral-maker-crm.md)
 - [BoldTrail vs Zoho CRM](boldtrail-vs-zoho-crm.md)
-- [BoldTrail vs Brivity](boldtrail-vs-brivity.md)
-- [BoldTrail vs Grove](boldtrail-vs-grove.md)

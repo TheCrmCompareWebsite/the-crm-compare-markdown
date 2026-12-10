@@ -3,8 +3,8 @@ title: "Follow Up Boss report"
 crm: "Follow Up Boss"
 slug: "follow-up-boss"
 score: 6.5
-rank: 7
-of: 26
+rank: 9
+of: 34
 features: 6.7
 reviews: 6
 value: 6.9
@@ -32,7 +32,7 @@ website_page: "https://realestatecrmcompare.com/reviews/follow-up-boss"
 | Location | Seattle, Washington, United States |
 | Website | [followupboss.com](https://www.followupboss.com) |
 | Price | $696 USD/year (Grow) |
-| Final Score | **6.5/10** (#7 of 26 CRMs) |
+| Final Score | **6.5/10** (#9 of 34 CRMs) |
 | Best For | High-volume teams; agents with an assistant |
 | Type | Built for real estate |
 | Free trial | 14-day free trial (card not required) |
@@ -625,7 +625,7 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 
 ### How much does Follow Up Boss cost?
 
-Follow Up Boss's typical plan, Grow, costs $696 USD/year per user, less than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $696 USD/year per user (Grow) to $9,996 USD/year (Platform). Add-ons such as FUB Calling (Grow plan) cost extra.
+Follow Up Boss's typical plan, Grow, costs $696 USD/year per user, less than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $696 USD/year per user (Grow) to $9,996 USD/year (Platform). Add-ons such as FUB Calling (Grow plan) cost extra.
 
 ### Does Follow Up Boss have a free trial?
 
@@ -637,7 +637,7 @@ Follow Up Boss is built for real estate. We rate it ideal for agents with an ass
 
 ### Is Follow Up Boss a good CRM for real estate agents?
 
-Follow Up Boss scores 6.5 out of 10, #7 of the 26 CRMs we scored. Its best category is terms of service (9) and its weakest is governance (1.5). Follow Up Boss is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant.
+Follow Up Boss scores 6.5 out of 10, #9 of the 34 CRMs we scored. Its best category is terms of service (9) and its weakest is governance (1.5). Follow Up Boss is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant.
 
 ### What do customers say about Follow Up Boss?
 

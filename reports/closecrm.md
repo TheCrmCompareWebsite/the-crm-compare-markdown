@@ -4,7 +4,7 @@ crm: "CloseCRM"
 slug: "closecrm"
 score: 6.9
 rank: 4
-of: 26
+of: 34
 features: 4.7
 reviews: 8
 value: 5
@@ -32,7 +32,7 @@ website_page: "https://realestatecrmcompare.com/reviews/closecrm"
 | Location | Austin, Texas, United States |
 | Website | [close.com](https://www.close.com) |
 | Price | $1,188 USD/year (Growth, billed annually) |
-| Final Score | **6.9/10** (#4 of 26 CRMs) |
+| Final Score | **6.9/10** (#4 of 34 CRMs) |
 | Best For | None: a generic sales CRM with no real estate tools |
 | Type | General business CRM |
 | Free trial | 14-day free trial (card not required) |
@@ -609,7 +609,7 @@ For a sales team that lives on the phone, Close offers reasonable value. An agen
 
 ### How much does CloseCRM cost?
 
-CloseCRM's typical plan, Growth, costs $1,188 USD/year per user, more than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $108 USD/year (Solo) to $1,668 USD/year per user (Scale). Add-ons such as Call Assistant (call transcripts and summaries), Additional organization (one included with Growth and Scale) and AI credit packs cost extra.
+CloseCRM's typical plan, Growth, costs $1,188 USD/year per user, more than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $108 USD/year (Solo) to $1,668 USD/year per user (Scale). Add-ons such as Call Assistant (call transcripts and summaries), Additional organization (one included with Growth and Scale) and AI credit packs cost extra.
 
 ### Does CloseCRM have a free trial?
 
@@ -621,7 +621,7 @@ CloseCRM is a general business CRM, not one built for real estate, so an agent h
 
 ### Is CloseCRM a good CRM for real estate agents?
 
-CloseCRM scores 6.9 out of 10, #4 of the 26 CRMs we scored. Its best category is terms of service (10) and its weakest is features (4.7). Close is a generic CRM sold to sales teams across many industries, and it is a poor fit for any real estate buyer: an agent would have to build the real estate side of the business around it or keep that work elsewhere.
+CloseCRM scores 6.9 out of 10, #4 of the 34 CRMs we scored. Its best category is terms of service (10) and its weakest is features (4.7). Close is a generic CRM sold to sales teams across many industries, and it is a poor fit for any real estate buyer: an agent would have to build the real estate side of the business around it or keep that work elsewhere.
 
 ### What do customers say about CloseCRM?
 

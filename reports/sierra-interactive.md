@@ -3,8 +3,8 @@ title: "Sierra Interactive report"
 crm: "Sierra Interactive"
 slug: "sierra-interactive"
 score: 4.5
-rank: 23
-of: 26
+rank: 31
+of: 34
 features: 4.7
 reviews: 1
 value: 2.6
@@ -32,7 +32,7 @@ website_page: "https://realestatecrmcompare.com/reviews/sierra-interactive"
 | Location | Louisville, Kentucky, United States |
 | Website | [sierrainteractive.com](https://www.sierrainteractive.com/) |
 | Price | $3,599.40 USD/year (Starter, billed annually) |
-| Final Score | **4.5/10** (#23 of 26 CRMs) |
+| Final Score | **4.5/10** (#31 of 34 CRMs) |
 | Best For | High-volume team, real estate office |
 | Type | Built for real estate |
 | Free trial | No free trial |
@@ -611,7 +611,7 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 
 ### How much does Sierra Interactive cost?
 
-Sierra Interactive's typical plan, Starter, costs $3,599 USD/year, more than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $3,599 USD/year (Starter) to $7,199 USD/year (Growth). Add-ons such as Setup fee (monthly billing only), Sierra Dialer (Starter) and Additional user (Starter) cost extra.
+Sierra Interactive's typical plan, Starter, costs $3,599 USD/year, more than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $3,599 USD/year (Starter) to $7,199 USD/year (Growth). Add-ons such as Setup fee (monthly billing only), Sierra Dialer (Starter) and Additional user (Starter) cost extra.
 
 ### Does Sierra Interactive have a free trial?
 
@@ -623,7 +623,7 @@ Sierra Interactive is built for real estate. Its best fit: High-volume team, rea
 
 ### Is Sierra Interactive a good CRM for real estate agents?
 
-Sierra Interactive scores 4.5 out of 10, #23 of the 26 CRMs we scored. Its best category is support (10) and its weakest is reviews (1). Sierra Interactive is a real estate IDX Website and CRM platform built for high-volume teams and brokerages.
+Sierra Interactive scores 4.5 out of 10, #31 of the 34 CRMs we scored. Its best category is support (10) and its weakest is reviews (1). Sierra Interactive is a real estate IDX Website and CRM platform built for high-volume teams and brokerages.
 
 ### What do customers say about Sierra Interactive?
 

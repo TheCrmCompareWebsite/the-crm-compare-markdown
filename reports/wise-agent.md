@@ -4,7 +4,7 @@ crm: "Wise Agent"
 slug: "wise-agent"
 score: 8.4
 rank: 2
-of: 26
+of: 34
 features: 8
 reviews: 9
 value: 8
@@ -32,7 +32,7 @@ website_page: "https://realestatecrmcompare.com/reviews/wise-agent"
 | Location | Fountain Hills, Arizona, United States |
 | Website | [wiseagent.com](https://wiseagent.com) |
 | Price | $499 USD/year (CRM) |
-| Final Score | **8.4/10** (#2 of 26 CRMs) |
+| Final Score | **8.4/10** (#2 of 34 CRMs) |
 | Best For | Average solo agents; agents with an assistant; high-volume teams; new agents |
 | Type | Built for real estate |
 | Free trial | 14-day free trial (card required) |
@@ -614,7 +614,7 @@ At $499 USD/year, Wise Agent is one of the best values in real estate software. 
 
 ### How much does Wise Agent cost?
 
-Wise Agent's typical plan, CRM, costs $499 USD/year, less than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $499 USD/year (CRM) to $699 USD/year (CRM + WiseSocial). Add-ons such as Additional team members (batch of 5), Additional login with permissions and Lead Enhancement (unlimited credits) cost extra.
+Wise Agent's typical plan, CRM, costs $499 USD/year, less than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $499 USD/year (CRM) to $699 USD/year (CRM + WiseSocial). Add-ons such as Additional team members (batch of 5), Additional login with permissions and Lead Enhancement (unlimited credits) cost extra.
 
 ### Does Wise Agent have a free trial?
 
@@ -626,7 +626,7 @@ Wise Agent is built for real estate. We rate it ideal for new agents, average ag
 
 ### Is Wise Agent a good CRM for real estate agents?
 
-Wise Agent scores 8.4 out of 10, #2 of the 26 CRMs we scored. Its best category is support (10) and its weakest is terms of service (7). Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well.
+Wise Agent scores 8.4 out of 10, #2 of the 34 CRMs we scored. Its best category is support (10) and its weakest is terms of service (7). Wise Agent is built specifically for real estate and serves new agents, established solo agents, and even real estate teams equally well.
 
 ### What do customers say about Wise Agent?
 

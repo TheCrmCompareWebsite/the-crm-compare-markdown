@@ -3,8 +3,8 @@ title: "Lone Wolf Relationships report"
 crm: "Lone Wolf Relationships"
 slug: "lone-wolf-relationships"
 score: 5.1
-rank: 19
-of: 26
+rank: 26
+of: 34
 features: 2.5
 reviews: 1
 value: 6
@@ -32,7 +32,7 @@ website_page: "https://realestatecrmcompare.com/reviews/lone-wolf-relationships"
 | Location | Dallas, Texas, United States |
 | Website | [lwolf.com/products/relationships](https://www.lwolf.com/products/relationships) |
 | Price | $399 USD/year (Relationships, billed yearly) |
-| Final Score | **5.1/10** (#19 of 26 CRMs) |
+| Final Score | **5.1/10** (#26 of 34 CRMs) |
 | Best For | Real estate offices and franchises |
 | Type | Built for real estate |
 | Free trial | 14-day free trial (card not required) |
@@ -589,7 +589,7 @@ For an office or franchise already committed to Lone Wolf, Relationships is a re
 
 ### How much does Lone Wolf Relationships cost?
 
-Lone Wolf Relationships's typical plan, Relationships, costs $399 USD/year, less than the median of $1,044 USD/year across the 26 CRMs we scored. Add-ons such as EZ Texting (texting add-on) cost extra.
+Lone Wolf Relationships's typical plan, Relationships, costs $399 USD/year, less than the median of $1,134 USD/year across the 34 CRMs we scored. Add-ons such as EZ Texting (texting add-on) cost extra.
 
 ### Does Lone Wolf Relationships have a free trial?
 
@@ -601,7 +601,7 @@ Lone Wolf Relationships is built for real estate. We rate it ideal for offices a
 
 ### Is Lone Wolf Relationships a good CRM for real estate agents?
 
-Lone Wolf Relationships scores 5.1 out of 10, #19 of the 26 CRMs we scored. Its best category is support (8) and its weakest is reviews (1). Lone Wolf Relationships is a real estate CRM rather than a general-purpose one, built for real estate offices and franchises that already use Lone Wolf and want a single contact manager for every agent.
+Lone Wolf Relationships scores 5.1 out of 10, #26 of the 34 CRMs we scored. Its best category is support (8) and its weakest is reviews (1). Lone Wolf Relationships is a real estate CRM rather than a general-purpose one, built for real estate offices and franchises that already use Lone Wolf and want a single contact manager for every agent.
 
 ### What do customers say about Lone Wolf Relationships?
 

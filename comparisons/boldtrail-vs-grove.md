@@ -391,6 +391,6 @@ Grove is the better fit for average agents; BoldTrail is the better fit for high
 - [Grove vs IXACT Contact](grove-vs-ixact-contact.md)
 - [Grove vs Follow Up Boss](follow-up-boss-vs-grove.md)
 - [Grove vs Referral Maker CRM](grove-vs-referral-maker-crm.md)
+- [Grove vs RealOffice360](grove-vs-realoffice360.md)
 - [Grove vs Realvolve](grove-vs-realvolve.md)
 - [Grove vs Top Producer](grove-vs-top-producer.md)
-- [BoldTrail vs RealtyJuggler](boldtrail-vs-realtyjuggler.md)

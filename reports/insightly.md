@@ -3,8 +3,8 @@ title: "Insightly report"
 crm: "Insightly"
 slug: "insightly"
 score: 6.4
-rank: 8
-of: 26
+rank: 10
+of: 34
 features: 4.9
 reviews: 2
 value: 6.6
@@ -32,7 +32,7 @@ website_page: "https://realestatecrmcompare.com/reviews/insightly"
 | Location | San Francisco, California, United States |
 | Website | [insightly.com](https://www.insightly.com) |
 | Price | $588 USD/year (Professional) |
-| Final Score | **6.4/10** (#8 of 26 CRMs) |
+| Final Score | **6.4/10** (#10 of 34 CRMs) |
 | Best For | None. A general business CRM that would need extensive setup for real estate work. |
 | Type | General business CRM |
 | Free trial | 14-day free trial (card not required) |
@@ -610,7 +610,7 @@ As a purchase, the subscription is reasonable for what it does, but the paid set
 
 ### How much does Insightly cost?
 
-Insightly's typical plan, Professional, costs $588 USD/year, less than the median of $1,044 USD/year across the 26 CRMs we scored. Its plans run from $348 USD/year (Plus) to $1,188 USD/year (Enterprise). Add-ons such as Guided Onboarding, Premier Support & Success Plan (20% of license, $3,000 USD minimum per year) and Insightly Marketing (Plus) cost extra.
+Insightly's typical plan, Professional, costs $588 USD/year, less than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $348 USD/year (Plus) to $1,188 USD/year (Enterprise). Add-ons such as Guided Onboarding, Premier Support & Success Plan (20% of license, $3,000 USD minimum per year) and Insightly Marketing (Plus) cost extra.
 
 ### Does Insightly have a free trial?
 
@@ -622,7 +622,7 @@ Insightly is a general business CRM, not one built for real estate, so an agent 
 
 ### Is Insightly a good CRM for real estate agents?
 
-Insightly scores 6.4 out of 10, #8 of the 26 CRMs we scored. Its best category is terms of service (9) and its weakest is reviews (2). Insightly is a generic business CRM rather than a real estate system, and it suits no type of real estate buyer well: agents, teams, and offices would have to adapt it to their work at their own expense and would still lack some of the everyday tools a real estate CRM provides.
+Insightly scores 6.4 out of 10, #10 of the 34 CRMs we scored. Its best category is terms of service (9) and its weakest is reviews (2). Insightly is a generic business CRM rather than a real estate system, and it suits no type of real estate buyer well: agents, teams, and offices would have to adapt it to their work at their own expense and would still lack some of the everyday tools a real estate CRM provides.
 
 ### What do customers say about Insightly?
 
