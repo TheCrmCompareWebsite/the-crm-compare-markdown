@@ -502,7 +502,13 @@ New members can get an onboarding call, which reviewers describe as patient and 
 
 Reviews largely support these promises. Praise for support far outweighs complaints, but a minority report long hold times, callbacks that are easy to miss, and client care that cannot resolve app problems. Those complaints cluster around the mobile app and cancellations rather than everyday questions.
 
-> **How the score was calculated:** The score starts at 7. We added 1 because phone support is included with every plan, and ½ because onboarding is available. Still, monthly memberships pay an activation fee for setup, and ½ for one-on-one coaching, which requires the One2One Coaching membership. 7 + 2 = **9**.
+> **How the score was calculated:** Starts at 7, then:
+>
+> - +1: Phone support is included with every plan
+> - +0.5: Onboarding is available (monthly memberships pay an activation fee for setup)
+> - +0.5: One-on-one coaching, which requires the One2One Coaching membership
+>
+> 7 + 2 = **9**
 
 ## Governance
 

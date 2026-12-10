@@ -59,9 +59,9 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 |  | AgentLocator | Lofty |
 | --- | --- | --- |
-| Typical plan | **Grow 12 $2,388 USD/year** ✓ | Lofty Agent $3,588 USD/year |
-| Cost per feature point | $424.14 USD | **$418.60 USD** ✓ |
-| All plans | Grow 12: $2,388 USD/year *(typical)*<br>Level Up: $3,588 USD/year<br>Mortgage Agents: $1,992 USD/year | Lofty Agent: $3,588 USD/year *(typical)*<br>Lofty Team: $7,788 USD/year<br>Lofty Broker 15: $11,988 USD/year<br>Lofty Broker 50: $15,588 USD/year<br>Lofty Enterprise: $27,588 USD/year |
+| Typical plan | **Grow 12 $1,680 USD/year** ✓ | Lofty Agent $3,588 USD/year |
+| Cost per feature point | **$298.41 USD** ✓ | $418.60 USD |
+| All plans | Grow 12: $1,680 USD/year *(typical)*<br>Level Up: $2,524 USD/year<br>Mortgage Agents: $1,402 USD/year | Lofty Agent: $3,588 USD/year *(typical)*<br>Lofty Team: $7,788 USD/year<br>Lofty Broker 15: $11,988 USD/year<br>Lofty Broker 50: $15,588 USD/year<br>Lofty Enterprise: $27,588 USD/year |
 | Add-ons | Setup fee (Grow 12, annual billing) (CA$699 USD)<br>Additional user beyond those included (CA$15 USD)<br>Mass email beyond 10,000 a month (per 1,000) (CA$2 USD)<br>Follow Up Boss integration (CA$99 USD)<br>Social media management (CA$249 USD)<br>Branded listing posts (set of four) (CA$90 USD)<br>Newsletter design service (12 newsletters, billed yearly) (CA$20 USD)<br>Custom email template (each) (CA$50 USD)<br>Google remarketing setup (fee not published) ()<br>Extra AI assistant conversations ()<br>Twilio phone number for calling and texting (billed by Twilio in US dollars, plus usage) (US$1.15 USD) | Account activation (setup) fee ($500 USD)<br>Additional user (beyond the 2 included) ($99 USD)<br>Growth call package (500 minutes) ($15 USD)<br>Elite call package (unlimited minutes, power dialer) ($79 USD)<br>Growth text package (5,000 texts) ($49 USD)<br>Elite text package (10,000 texts) ($89 USD)<br>AI Sales Agent (200 leads) ($60 USD)<br>Lofty Present listing presentations ($19.99 USD)<br>Branding Bundle Growth (per user) ($99 USD)<br>Branding Bundle Elite (per user) ($149 USD)<br>Additional lead pond ($50 USD)<br>Office or team add-on (each) ($299 USD) |
 
 ## Free trial
@@ -363,7 +363,7 @@ AgentLocator scores higher overall: 6.5 to 5.1 out of 10. It wins on reviews, va
 
 ### Which is cheaper, AgentLocator or Lofty?
 
-AgentLocator: its typical plan (Grow 12) costs $2,388 USD/year, against $3,588 USD for Lofty (Lofty Agent).
+AgentLocator: its typical plan (Grow 12) costs $1,680 USD/year, against $3,588 USD for Lofty (Lofty Agent).
 
 ### Which has more features, AgentLocator or Lofty?
 

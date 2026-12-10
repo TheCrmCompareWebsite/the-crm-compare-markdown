@@ -532,7 +532,18 @@ IXACT's own development has slowed. The blog shifted from dozens of product post
 
 The company is hard to pin down physically. The [About page](https://www.ixactcontact.com/about/) says it is headquartered in Seattle, but the [contact page](https://www.ixactcontact.com/contact/) lists only a private mailbox there, while its Google Business Profile lists Morris Marketing's offices in North York, Ontario. Elm Street's [BBB profile](https://www.bbb.org/us/tx/frisco/profile/marketing-software/elm-street-technology-0875-91331466), which lists IXACT Contact among its other names, carries a C- grade and is not accredited, while IXACT's own Canadian BBB profile is not rated. The ixactcontact.com domain dates from 2008, and the site's copyright is current.
 
-> **How the score was calculated:** The score starts at 7. We added ½ for a company more than 10 years old, ½ for a Google Business Profile listing, and ½ for a domain more than 10 years old. We deducted ½ because the only address on the website is a mailbox, 1 because the parent company sells a competing CRM (Grove), 1 for a BBB grade of C- or worse (Elm Street Technology's US profile, which covers IXACT Contact, is graded C-; IXACT's Canadian profile is not rated, so C- is the only grade to average), 1 because the website names no one in management, and 1. After all, the latest company news or upgrade notice is more than a year old. 7 + 1½ − 4½ = **4**.
+> **How the company score was calculated:** Starts at 7, then:
+>
+> - +0.5: A company more than 10 years old
+> - +0.5: A Google Business Profile listing
+> - +0.5: A domain more than 10 years old
+> - −0.5: The only address on the website is a mailbox
+> - −1: The parent company sells a competing CRM (Grove)
+> - −1: A BBB grade of C- or worse (Elm Street Technology's US profile, which covers IXACT Contact, is graded C-; IXACT's Canadian profile is not rated, so C- is the only grade to average)
+> - −1: The website names no one in management
+> - −1: The latest company news or upgrade notice is more than a year old
+>
+> 7 + 1.5 − 4.5 = **4**
 
 ### Privacy Policy
 

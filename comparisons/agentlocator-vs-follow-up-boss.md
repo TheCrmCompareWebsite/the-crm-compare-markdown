@@ -59,9 +59,9 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 
 |  | AgentLocator | Follow Up Boss |
 | --- | --- | --- |
-| Typical plan | Grow 12 $2,388 USD/year | **Grow $696 USD/year** ✓ |
-| Cost per feature point | $424.14 USD | **$104.18 USD** ✓ |
-| All plans | Grow 12: $2,388 USD/year *(typical)*<br>Level Up: $3,588 USD/year<br>Mortgage Agents: $1,992 USD/year | Grow: $696 USD/year *(typical)*<br>Pro: $4,992 USD/year<br>Platform: $9,996 USD/year |
+| Typical plan | Grow 12 $1,680 USD/year | **Grow $696 USD/year** ✓ |
+| Cost per feature point | $298.41 USD | **$104.18 USD** ✓ |
+| All plans | Grow 12: $1,680 USD/year *(typical)*<br>Level Up: $2,524 USD/year<br>Mortgage Agents: $1,402 USD/year | Grow: $696 USD/year *(typical)*<br>Pro: $4,992 USD/year<br>Platform: $9,996 USD/year |
 | Add-ons | Setup fee (Grow 12, annual billing) (CA$699 USD)<br>Additional user beyond those included (CA$15 USD)<br>Mass email beyond 10,000 a month (per 1,000) (CA$2 USD)<br>Follow Up Boss integration (CA$99 USD)<br>Social media management (CA$249 USD)<br>Branded listing posts (set of four) (CA$90 USD)<br>Newsletter design service (12 newsletters, billed yearly) (CA$20 USD)<br>Custom email template (each) (CA$50 USD)<br>Google remarketing setup (fee not published) ()<br>Extra AI assistant conversations ()<br>Twilio phone number for calling and texting (billed by Twilio in US dollars, plus usage) (US$1.15 USD) | FUB Calling (Grow plan) ($39 USD per user ($33 USD billed annually)) |
 
 ## Free trial
@@ -354,7 +354,7 @@ They tie at 6.5 out of 10.
 
 ### Which is cheaper, AgentLocator or Follow Up Boss?
 
-Follow Up Boss: its typical plan (Grow) costs $696 USD/year, against $2,388 USD for AgentLocator (Grow 12).
+Follow Up Boss: its typical plan (Grow) costs $696 USD/year, against $1,680 USD for AgentLocator (Grow 12).
 
 ### Which has more features, AgentLocator or Follow Up Boss?
 

@@ -12,7 +12,7 @@ terms_of_service: 3.5
 support: 9
 governance: 8.5
 type: "real estate"
-typical_plan_annual: 2388
+typical_plan_annual: 1680.15
 free_trial_days: null
 date_published: "2026-11-24"
 date_modified: "2026-12-07"
@@ -378,7 +378,7 @@ The gaps are mostly on the back end. AgentLocator documents no transaction manag
 
 AgentLocator publishes three plans, priced in Canadian dollars: two for real estate agents and one for mortgage agents. The typical plan, Grow 12, costs CA$2,388 USD/year when billed annually (about US$1,680 USD), and with its CA$699 USD setup fee in the first year, it comes to CA$3,087 USD (about US$2,172 USD). Every plan includes a lead-generation website, a branded website, the CRM, and the mobile apps; the advertising budget is paid separately to Google or Facebook.
 
-**Typical price: $2,388 USD/year** (Grow 12, one of 3 plans) · CA$249 USD/month
+**Typical price: $1,680.15 USD/year** (Grow 12, one of 3 plans) · CA$249 USD/month
 
 | Plan | Monthly | Annual | What's included |
 | --- | --- | --- | --- |
@@ -460,7 +460,14 @@ Most Capterra reviews date from 2024, and new ones there have nearly stopped sin
 
 AgentLocator earns a value score of **4.6 out of 10**. Its typical plan, Grow 12, costs US$1,680 USD/year, and its normalized feature score is 5.6, so each feature point costs about US$298 USD. That price buys a mid-range set of CRM features, and much of what the agent pays for, such as the websites and the management of ad campaigns, does not show up in the feature count. Agents who use the full lead generation package get more for their money than the score suggests; agents who only want a CRM will find the software costly.
 
-> **How we calculated the value score:** AgentLocator's typical annual price (US$1,680.15 USD) divided by its normalized feature score (5.630) yields US$298.42 USD per feature point. We convert cost per feature point to a 1-10 value range using a logarithmic scale because real estate CRM prices span a wide range, from about $179 to $15,000 USD/year. The formula we used is 17 − 5 × log₁₀(cost per point). For AgentLocator: log₁₀(298.42) = 2.4748, so 17 − 5 × 2.4748 = 17 − 12.374 = **4.6**.
+> **How the value score was calculated:** Cost per feature point, on a log scale:
+>
+> - Typical plan: $1,680.15 USD/year
+> - Feature score: 5.630
+> - Cost per point: $1,680.15 USD ÷ 5.630 = $298.41 USD
+> - Value formula: 17 − 5 × log₁₀(298.41) = 4.63
+>
+> 4.63 rounds to **4.6**
 
 Value 4.6 against reviews 8: well reviewed, poor value.
 
@@ -526,7 +533,14 @@ According to CB Insights, the company was founded in 2011 and has owned its web 
 
 AgentLocator has no parent company, sells no other CRM, and does not lend money, insure homes, or broker real estate; its plan for mortgage agents is a version of the same software. The product is actively developed: the AgentLocator Go app was released in 2026, and an AI connection to the CRM was announced in November 2026.
 
-> **How the score was calculated:** The score starts at 7. We added ½ for each of the following: the company is more than 10 years old, is listed on Google Business Profile, holds a BBB grade of A-, and has owned its domain for more than 10 years. 7 + 2 = **9**.
+> **How the company score was calculated:** Starts at 7, then:
+>
+> - +0.5: A company more than 10 years old
+> - +0.5: A Google Business Profile listing
+> - +0.5: A BBB grade of A-
+> - +0.5: A domain owned for more than 10 years
+>
+> 7 + 2 = **9**
 
 ### Privacy Policy
 
@@ -594,7 +608,7 @@ As a CRM alone, AgentLocator is expensive for what it offers. Its value depends 
 
 ### How much does AgentLocator cost?
 
-AgentLocator's typical plan, Grow 12, costs $2,388 USD/year, more than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $1,992 USD/year (Mortgage Agents) to $3,588 USD/year (Level Up). Add-ons such as Setup fee (Grow 12, annual billing), Additional user beyond those included and Mass email beyond 10,000 a month (per 1,000) cost extra.
+AgentLocator's typical plan, Grow 12, costs $1,680 USD/year, more than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $1,402 USD/year (Mortgage Agents) to $2,524 USD/year (Level Up). Add-ons such as Setup fee (Grow 12, annual billing), Additional user beyond those included and Mass email beyond 10,000 a month (per 1,000) cost extra.
 
 ### Does AgentLocator have a free trial?
 

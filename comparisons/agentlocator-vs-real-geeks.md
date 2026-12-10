@@ -61,9 +61,9 @@ As a CRM alone, RealGeeks is poor value, priced near the top of the market for a
 
 |  | AgentLocator | Real Geeks |
 | --- | --- | --- |
-| Typical plan | **Grow 12 $2,388 USD/year** ✓ | Real Geeks Platform $3,990 USD/year |
-| Cost per feature point | **$424.14 USD** ✓ | $637.33 USD |
-| All plans | Grow 12: $2,388 USD/year *(typical)*<br>Level Up: $3,588 USD/year<br>Mortgage Agents: $1,992 USD/year | Real Geeks Platform: $3,990 USD/year *(typical)* |
+| Typical plan | **Grow 12 $1,680 USD/year** ✓ | Real Geeks Platform $3,990 USD/year |
+| Cost per feature point | **$298.41 USD** ✓ | $637.33 USD |
+| All plans | Grow 12: $1,680 USD/year *(typical)*<br>Level Up: $2,524 USD/year<br>Mortgage Agents: $1,402 USD/year | Real Geeks Platform: $3,990 USD/year *(typical)* |
 | Add-ons | Setup fee (Grow 12, annual billing) (CA$699 USD)<br>Additional user beyond those included (CA$15 USD)<br>Mass email beyond 10,000 a month (per 1,000) (CA$2 USD)<br>Follow Up Boss integration (CA$99 USD)<br>Social media management (CA$249 USD)<br>Branded listing posts (set of four) (CA$90 USD)<br>Newsletter design service (12 newsletters, billed yearly) (CA$20 USD)<br>Custom email template (each) (CA$50 USD)<br>Google remarketing setup (fee not published) ()<br>Extra AI assistant conversations ()<br>Twilio phone number for calling and texting (billed by Twilio in US dollars, plus usage) (US$1.15 USD) | Platform setup fee ($500.00 USD)<br>Additional user (3rd to 10th; $10 USD for 11th to 40th, less beyond) ($25.00 USD per user)<br>IDX feed (per MLS board, 1 to 3 boards) ($10.00 USD per board)<br>Social Lead Package (12-month term) ($299.00 USD)<br>Search Lead Package (12-month term) ($599.00 USD)<br>Seller Lead Package (12-month term) ($599.00 USD)<br>Geek AI Text (included with any lead package) ($49.00 USD)<br>Domain transfer ($50.00 USD) |
 
 ## Free trial
@@ -354,7 +354,7 @@ AgentLocator scores higher overall: 6.5 to 5.6 out of 10. It wins on reviews, va
 
 ### Which is cheaper, AgentLocator or Real Geeks?
 
-AgentLocator: its typical plan (Grow 12) costs $2,388 USD/year, against $3,990 USD for Real Geeks (Real Geeks Platform).
+AgentLocator: its typical plan (Grow 12) costs $1,680 USD/year, against $3,990 USD for Real Geeks (Real Geeks Platform).
 
 ### Which has more features, AgentLocator or Real Geeks?
 

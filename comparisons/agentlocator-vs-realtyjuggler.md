@@ -59,9 +59,9 @@ As a CRM alone, AgentLocator is expensive for what it offers. Its value depends 
 
 |  | RealtyJuggler | AgentLocator |
 | --- | --- | --- |
-| Typical plan | **RealtyJuggler $179 USD/year** ✓ | Grow 12 $2,388 USD/year |
-| Cost per feature point | **$20.58 USD** ✓ | $424.14 USD |
-| All plans | RealtyJuggler: $179 USD/year *(typical)* | Grow 12: $2,388 USD/year *(typical)*<br>Level Up: $3,588 USD/year<br>Mortgage Agents: $1,992 USD/year |
+| Typical plan | **RealtyJuggler $179 USD/year** ✓ | Grow 12 $1,680 USD/year |
+| Cost per feature point | **$20.58 USD** ✓ | $298.41 USD |
+| All plans | RealtyJuggler: $179 USD/year *(typical)* | Grow 12: $1,680 USD/year *(typical)*<br>Level Up: $2,524 USD/year<br>Mortgage Agents: $1,402 USD/year |
 | Add-ons | None listed | Setup fee (Grow 12, annual billing) (CA$699 USD)<br>Additional user beyond those included (CA$15 USD)<br>Mass email beyond 10,000 a month (per 1,000) (CA$2 USD)<br>Follow Up Boss integration (CA$99 USD)<br>Social media management (CA$249 USD)<br>Branded listing posts (set of four) (CA$90 USD)<br>Newsletter design service (12 newsletters, billed yearly) (CA$20 USD)<br>Custom email template (each) (CA$50 USD)<br>Google remarketing setup (fee not published) ()<br>Extra AI assistant conversations ()<br>Twilio phone number for calling and texting (billed by Twilio in US dollars, plus usage) (US$1.15 USD) |
 
 ## Free trial
@@ -363,7 +363,7 @@ RealtyJuggler scores higher overall: 9.8 to 6.5 out of 10. It wins on features, 
 
 ### Which is cheaper, RealtyJuggler or AgentLocator?
 
-RealtyJuggler: its typical plan costs $179 USD/year, against $2,388 USD for AgentLocator (Grow 12).
+RealtyJuggler: its typical plan costs $179 USD/year, against $1,680 USD for AgentLocator (Grow 12).
 
 ### Which has more features, RealtyJuggler or AgentLocator?
 

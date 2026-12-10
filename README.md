@@ -24,7 +24,7 @@ Each file starts with YAML front matter (score, rank, dates, its web page) for o
 | 5 | [Cloze](reports/cloze.md) | 6.9/10 | Real estate | $504 USD/year | 14-day free trial (card not required) | [page](https://realestatecrmcompare.com/reviews/cloze) |
 | 6 | [IXACT Contact](reports/ixact-contact.md) | 6.7/10 | Real estate | $561 USD/year | 14-day free trial (card required) | [page](https://realestatecrmcompare.com/reviews/ixact-contact) |
 | 7 | [Pipedrive](reports/pipedrive.md) | 6.6/10 | General | $468 USD/year | 14-day free trial (card not required) | [page](https://realestatecrmcompare.com/reviews/pipedrive) |
-| 8 | [AgentLocator](reports/agentlocator.md) | 6.5/10 | Real estate | $2,388 USD/year | No free trial | [page](https://realestatecrmcompare.com/reviews/agentlocator) |
+| 8 | [AgentLocator](reports/agentlocator.md) | 6.5/10 | Real estate | $1,680 USD/year | No free trial | [page](https://realestatecrmcompare.com/reviews/agentlocator) |
 | 9 | [Follow Up Boss](reports/follow-up-boss.md) | 6.5/10 | Real estate | $696 USD/year | 14-day free trial (card not required) | [page](https://realestatecrmcompare.com/reviews/follow-up-boss) |
 | 10 | [Insightly](reports/insightly.md) | 6.4/10 | General | $588 USD/year | 14-day free trial (card not required) | [page](https://realestatecrmcompare.com/reviews/insightly) |
 | 11 | [RealOffice360](reports/realoffice360.md) | 6.4/10 | Real estate | $300 USD/year | 14-day free trial (card not required) | [page](https://realestatecrmcompare.com/reviews/realoffice360) |

@@ -59,9 +59,9 @@ As a value, iHomefinder is a poor buy for a solo agent who mainly wants a CRM. I
 
 |  | AgentLocator | iHomefinder |
 | --- | --- | --- |
-| Typical plan | **Grow 12 $2,388 USD/year** ✓ | Lead Maximizer $4,309 USD/year |
-| Cost per feature point | **$424.14 USD** ✓ | $1,057.31 USD |
-| All plans | Grow 12: $2,388 USD/year *(typical)*<br>Level Up: $3,588 USD/year<br>Mortgage Agents: $1,992 USD/year | Lead Essentials: $1,825 USD/year<br>Lead Maximizer: $4,309 USD/year *(typical)*<br>Growth Pro: $6,469 USD/year |
+| Typical plan | **Grow 12 $1,680 USD/year** ✓ | Lead Maximizer $4,309 USD/year |
+| Cost per feature point | **$298.41 USD** ✓ | $1,057.31 USD |
+| All plans | Grow 12: $1,680 USD/year *(typical)*<br>Level Up: $2,524 USD/year<br>Mortgage Agents: $1,402 USD/year | Lead Essentials: $1,825 USD/year<br>Lead Maximizer: $4,309 USD/year *(typical)*<br>Growth Pro: $6,469 USD/year |
 | Add-ons | Setup fee (Grow 12, annual billing) (CA$699 USD)<br>Additional user beyond those included (CA$15 USD)<br>Mass email beyond 10,000 a month (per 1,000) (CA$2 USD)<br>Follow Up Boss integration (CA$99 USD)<br>Social media management (CA$249 USD)<br>Branded listing posts (set of four) (CA$90 USD)<br>Newsletter design service (12 newsletters, billed yearly) (CA$20 USD)<br>Custom email template (each) (CA$50 USD)<br>Google remarketing setup (fee not published) ()<br>Extra AI assistant conversations ()<br>Twilio phone number for calling and texting (billed by Twilio in US dollars, plus usage) (US$1.15 USD) | Setup fee, Lead Essentials ($250 USD)<br>Setup fee, Lead Maximizer ($750 USD)<br>Setup fee, Growth Pro ($750 USD)<br>Hosted website (Lead Essentials) ($50 USD)<br>Seller Leads, 50 a month (Lead Maximizer, Growth Pro) ($50 USD)<br>Agent 2 (Lead Essentials) ($30 USD)<br>Agents 8-40 (Lead Maximizer), per agent ($25 USD)<br>Extra MLS feed (Lead Essentials) ($25 USD)<br>Extra MLS feed (Lead Maximizer) ($50 USD) |
 
 ## Free trial
@@ -340,7 +340,7 @@ AgentLocator scores higher overall: 6.5 to 5.4 out of 10. It wins on features, r
 
 ### Which is cheaper, AgentLocator or iHomefinder?
 
-AgentLocator: its typical plan (Grow 12) costs $2,388 USD/year, against $4,309 USD for iHomefinder (Lead Maximizer).
+AgentLocator: its typical plan (Grow 12) costs $1,680 USD/year, against $4,309 USD for iHomefinder (Lead Maximizer).
 
 ### Which has more features, AgentLocator or iHomefinder?
 

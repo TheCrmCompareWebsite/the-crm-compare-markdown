@@ -59,9 +59,9 @@ For an individual agent, an agent with an assistant, or a small team, BoldTrail 
 
 |  | AgentLocator | BoldTrail |
 | --- | --- | --- |
-| Typical plan | **Grow 12 $2,388 USD/year** ✓ | Base $5,988 USD/year |
-| Cost per feature point | **$424.14 USD** ✓ | $896.32 USD |
-| All plans | Grow 12: $2,388 USD/year *(typical)*<br>Level Up: $3,588 USD/year<br>Mortgage Agents: $1,992 USD/year | Base: $5,988 USD/year *(typical)*<br>Plus: <br>Pro: |
+| Typical plan | **Grow 12 $1,680 USD/year** ✓ | Base $5,988 USD/year |
+| Cost per feature point | **$298.41 USD** ✓ | $896.32 USD |
+| All plans | Grow 12: $1,680 USD/year *(typical)*<br>Level Up: $2,524 USD/year<br>Mortgage Agents: $1,402 USD/year | Base: $5,988 USD/year *(typical)*<br>Plus: <br>Pro: |
 | Add-ons | Setup fee (Grow 12, annual billing) (CA$699 USD)<br>Additional user beyond those included (CA$15 USD)<br>Mass email beyond 10,000 a month (per 1,000) (CA$2 USD)<br>Follow Up Boss integration (CA$99 USD)<br>Social media management (CA$249 USD)<br>Branded listing posts (set of four) (CA$90 USD)<br>Newsletter design service (12 newsletters, billed yearly) (CA$20 USD)<br>Custom email template (each) (CA$50 USD)<br>Google remarketing setup (fee not published) ()<br>Extra AI assistant conversations ()<br>Twilio phone number for calling and texting (billed by Twilio in US dollars, plus usage) (US$1.15 USD) | Implementation (setup) fee ($500 USD)<br>1-on-1 Breakthrough coaching session ()<br>Streams (AI mobile app and assistant) ()<br>BoldTrail BackOffice ()<br>BoldTrail Recruit ()<br>Leads360 managed lead generation ()<br>PropertyBoost listing ads () |
 
 ## Free trial
@@ -328,7 +328,7 @@ AgentLocator scores higher overall: 6.5 to 4.5 out of 10. It wins on reviews, va
 
 ### Which is cheaper, AgentLocator or BoldTrail?
 
-AgentLocator: its typical plan (Grow 12) costs $2,388 USD/year, against $5,988 USD for BoldTrail (Base).
+AgentLocator: its typical plan (Grow 12) costs $1,680 USD/year, against $5,988 USD for BoldTrail (Base).
 
 ### Which has more features, AgentLocator or BoldTrail?
 

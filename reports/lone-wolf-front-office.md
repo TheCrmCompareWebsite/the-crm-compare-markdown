@@ -509,7 +509,16 @@ Leadership has changed rapidly. Matt Fischer replaced longtime chief executive J
 
 Lone Wolf’s public record is mixed. Its main BBB profile in Dallas has an F grade, driven by unanswered complaints, while its Canadian profiles and the Propertybase profile hold A+ grades with no complaints ([BBB](https://www.bbb.org/us/tx/dallas/profile/computer-software/lone-wolf-technologies-0875-91137051)). The company sells software and leads but has no mortgage, title, insurance, or brokerage business.
 
-> **How the score was calculated:** The score starts at 7. We added ½ for company age over 10 years, ½ for a Google Business Profile listing, ½ for a domain registered more than 10 years ago, and ½ for an average BBB grade of B+ across four graded profiles (Dallas F, two Langley A+ profiles, and Propertybase A+; not accredited). We deducted 1 because Lone Wolf also sells competing CRMs (Relationships and Propertybase Salesforce Edition) and 1. After all, leadership changed three or more times in the past two years. 7 + 2 − 2 = **7**.
+> **How the company score was calculated:** Starts at 7, then:
+>
+> - +0.5: Company age over 10 years
+> - +0.5: A Google Business Profile listing
+> - +0.5: A domain registered more than 10 years ago
+> - +0.5: An average BBB grade of B+ across four graded profiles (Dallas F, two Langley A+ profiles, and Propertybase A+; not accredited)
+> - −1: Lone Wolf also sells competing CRMs (Relationships and Propertybase Salesforce Edition)
+> - −1: Leadership changed three or more times in the past two years
+>
+> 7 + 2 − 2 = **7**
 
 ### Privacy Policy
 

@@ -61,9 +61,9 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 |  | AgentLocator | CINC |
 | --- | --- | --- |
-| Typical plan | **Grow 12 $2,388 USD/year** ✓ | Solo $11,988 USD/year |
-| Cost per feature point | **$424.14 USD** ✓ | $2,052.62 USD |
-| All plans | Grow 12: $2,388 USD/year *(typical)*<br>Level Up: $3,588 USD/year<br>Mortgage Agents: $1,992 USD/year | Solo: $11,988 USD/year *(typical)*<br>Ramp: $15,588 USD/year<br>Pro: $18,000 USD/year<br>Select: |
+| Typical plan | **Grow 12 $1,680 USD/year** ✓ | Solo $11,988 USD/year |
+| Cost per feature point | **$298.41 USD** ✓ | $2,052.62 USD |
+| All plans | Grow 12: $1,680 USD/year *(typical)*<br>Level Up: $2,524 USD/year<br>Mortgage Agents: $1,402 USD/year | Solo: $11,988 USD/year *(typical)*<br>Ramp: $15,588 USD/year<br>Pro: $18,000 USD/year<br>Select: |
 | Add-ons | Setup fee (Grow 12, annual billing) (CA$699 USD)<br>Additional user beyond those included (CA$15 USD)<br>Mass email beyond 10,000 a month (per 1,000) (CA$2 USD)<br>Follow Up Boss integration (CA$99 USD)<br>Social media management (CA$249 USD)<br>Branded listing posts (set of four) (CA$90 USD)<br>Newsletter design service (12 newsletters, billed yearly) (CA$20 USD)<br>Custom email template (each) (CA$50 USD)<br>Google remarketing setup (fee not published) ()<br>Extra AI assistant conversations ()<br>Twilio phone number for calling and texting (billed by Twilio in US dollars, plus usage) (US$1.15 USD) | Advertising (minimum ad spend) ($500 USD)<br>Ad management fee ()<br>CINC AI ($200 USD)<br>Dialer (3 lines) ($75 USD)<br>Set-up fee ($1,000 USD) |
 
 ## Free trial
@@ -314,7 +314,7 @@ AgentLocator scores higher overall: 6.5 to 4.3 out of 10. It wins on reviews, va
 
 ### Which is cheaper, AgentLocator or CINC?
 
-AgentLocator: its typical plan (Grow 12) costs $2,388 USD/year, against $11,988 USD for CINC (Solo).
+AgentLocator: its typical plan (Grow 12) costs $1,680 USD/year, against $11,988 USD for CINC (Solo).
 
 ### Which has more features, AgentLocator or CINC?
 

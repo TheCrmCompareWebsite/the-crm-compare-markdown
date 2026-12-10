@@ -516,7 +516,16 @@ Relationships is one of four CRMs Lone Wolf sells, alongside Front Office, Prope
 
 Lone Wolf's main US profile on the [BBB](https://www.bbb.org/us/tx/dallas/profile/computer-software/lone-wolf-technologies-0875-91137051) carries an F grade, while its two Canadian profiles are rated A+.
 
-> **How the score was calculated:** The score starts at 7. We added ½ for company age over 10 years, ½ for a Google Business Profile listing, ½ for a BBB grade of C+ or better (the average of F, A+, and A+ is a B; not a member), and ½ for a domain older than 10 years. We deducted 1 because Lone Wolf also sells competing CRMs (Front Office, Propertybase GO and Propertybase Salesforce Edition) and 1. After all, its leadership changed three times in the past two years. 7 + 2 − 2 = **7**.
+> **How the company score was calculated:** Starts at 7, then:
+>
+> - +0.5: Company age over 10 years
+> - +0.5: A Google Business Profile listing
+> - +0.5: A BBB grade of C+ or better (the average of F, A+, and A+ is a B; not a member)
+> - +0.5: A domain older than 10 years
+> - −1: Lone Wolf also sells competing CRMs (Front Office, Propertybase GO and Propertybase Salesforce Edition)
+> - −1: Its leadership changed three times in the past two years
+>
+> 7 + 2 − 2 = **7**
 
 ### Privacy Policy
 

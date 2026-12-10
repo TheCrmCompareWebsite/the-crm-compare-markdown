@@ -59,9 +59,9 @@ REW is a poor value for a new or solo agent. For a team or office that will use 
 
 |  | AgentLocator | REW (Real Estate Webmasters) |
 | --- | --- | --- |
-| Typical plan | **Grow 12 $2,388 USD/year** ✓ | Single User $4,200 USD/year |
-| Cost per feature point | **$424.14 USD** ✓ | $1,086.52 USD |
-| All plans | Grow 12: $2,388 USD/year *(typical)*<br>Level Up: $3,588 USD/year<br>Mortgage Agents: $1,992 USD/year | Single User: $4,200 USD/year *(typical)*<br>Small Team: $5,988 USD/year<br>Large Team: $9,588 USD/year<br>Brokerage: $11,988 USD/year |
+| Typical plan | **Grow 12 $1,680 USD/year** ✓ | Single User $4,200 USD/year |
+| Cost per feature point | **$298.41 USD** ✓ | $1,086.52 USD |
+| All plans | Grow 12: $1,680 USD/year *(typical)*<br>Level Up: $2,524 USD/year<br>Mortgage Agents: $1,402 USD/year | Single User: $4,200 USD/year *(typical)*<br>Small Team: $5,988 USD/year<br>Large Team: $9,588 USD/year<br>Brokerage: $11,988 USD/year |
 | Add-ons | Setup fee (Grow 12, annual billing) (CA$699 USD)<br>Additional user beyond those included (CA$15 USD)<br>Mass email beyond 10,000 a month (per 1,000) (CA$2 USD)<br>Follow Up Boss integration (CA$99 USD)<br>Social media management (CA$249 USD)<br>Branded listing posts (set of four) (CA$90 USD)<br>Newsletter design service (12 newsletters, billed yearly) (CA$20 USD)<br>Custom email template (each) (CA$50 USD)<br>Google remarketing setup (fee not published) ()<br>Extra AI assistant conversations ()<br>Twilio phone number for calling and texting (billed by Twilio in US dollars, plus usage) (US$1.15 USD) | Additional user (Single User plan) ($50 USD)<br>Dialer and texting (Single User plan) () |
 
 ## Free trial
@@ -335,7 +335,7 @@ AgentLocator scores higher overall: 6.5 to 5.5 out of 10. It wins on features, v
 
 ### Which is cheaper, AgentLocator or REW (Real Estate Webmasters)?
 
-AgentLocator: its typical plan (Grow 12) costs $2,388 USD/year, against $4,200 USD for REW (Real Estate Webmasters) (Single User).
+AgentLocator: its typical plan (Grow 12) costs $1,680 USD/year, against $4,200 USD for REW (Real Estate Webmasters) (Single User).
 
 ### Which has more features, AgentLocator or REW (Real Estate Webmasters)?
 
