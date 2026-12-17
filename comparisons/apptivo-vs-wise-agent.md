@@ -100,7 +100,7 @@ Judged on price, Apptivo is good value, but for most agents, much of that value 
 
 ## Features
 
-Wise Agent earns **95.5** and Apptivo **63.5** of 119 checklist points. They differ on **52** features: Wise Agent is ahead on 42, Apptivo on 10.
+Wise Agent earns **95.5** and Apptivo **63.5** of 120 checklist points. They differ on **52** features: Wise Agent is ahead on 42, Apptivo on 10.
 
 |  | Wise Agent | Apptivo |
 | --- | ---: | ---: |
@@ -344,7 +344,7 @@ Apptivo: its typical plan (Ultimate) costs $480 USD/year, against $499 USD for W
 
 ### Which has more features, Wise Agent or Apptivo?
 
-Wise Agent, with 95.5 of 119 points on our feature checklist against 63.5 for Apptivo.
+Wise Agent, with 95.5 of 120 points on our feature checklist against 63.5 for Apptivo.
 
 ### Do Wise Agent and Apptivo have free trials?
 
@@ -357,10 +357,10 @@ Wise Agent is the better fit for new agents, average agents, agents with an assi
 ## Related comparisons
 
 - [Wise Agent vs RealtyJuggler](realtyjuggler-vs-wise-agent.md)
+- [Wise Agent vs CarrotCRM](carrotcrm-vs-wise-agent.md)
+- [Wise Agent vs REI BlackBook](rei-blackbook-vs-wise-agent.md)
+- [Wise Agent vs REsimpli](resimpli-vs-wise-agent.md)
 - [Wise Agent vs CloseCRM](closecrm-vs-wise-agent.md)
 - [Wise Agent vs Cloze](cloze-vs-wise-agent.md)
 - [Wise Agent vs IXACT Contact](ixact-contact-vs-wise-agent.md)
 - [Wise Agent vs Pipedrive](pipedrive-vs-wise-agent.md)
-- [Wise Agent vs Follow Up Boss](follow-up-boss-vs-wise-agent.md)
-- [Wise Agent vs Insightly](insightly-vs-wise-agent.md)
-- [Wise Agent vs RealOffice360](realoffice360-vs-wise-agent.md)

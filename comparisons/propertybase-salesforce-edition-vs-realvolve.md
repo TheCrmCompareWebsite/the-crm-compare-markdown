@@ -97,7 +97,7 @@ At more than $10,000 USD/year for the smallest purchase, it is poor value for an
 
 ## Features
 
-Realvolve earns **74.5** and PropertyBase Salesforce Edition **74** of 119 checklist points. They differ on **49** features: Realvolve is ahead on 26, PropertyBase Salesforce Edition on 23.
+Realvolve earns **74.5** and PropertyBase Salesforce Edition **74** of 120 checklist points. They differ on **49** features: Realvolve is ahead on 26, PropertyBase Salesforce Edition on 23.
 
 |  | Realvolve | PropertyBase Salesforce Edition |
 | --- | ---: | ---: |
@@ -343,7 +343,7 @@ Realvolve: its typical plan (Professional) costs $790 USD/year, against $10,680 
 
 ### Which has more features, Realvolve or PropertyBase Salesforce Edition?
 
-Realvolve, with 74.5 of 119 points on our feature checklist against 74 for PropertyBase Salesforce Edition.
+Realvolve, with 74.5 of 120 points on our feature checklist against 74 for PropertyBase Salesforce Edition.
 
 ### Do Realvolve and PropertyBase Salesforce Edition have free trials?
 
@@ -361,5 +361,5 @@ Realvolve is the better fit for agents with an assistant and high-volume teams; 
 - [Realvolve vs CloseCRM](closecrm-vs-realvolve.md)
 - [Realvolve vs IXACT Contact](ixact-contact-vs-realvolve.md)
 - [Realvolve vs Pipedrive](pipedrive-vs-realvolve.md)
+- [Realvolve vs Zoho CRM](realvolve-vs-zoho-crm.md)
 - [Realvolve vs Follow Up Boss](follow-up-boss-vs-realvolve.md)
-- [Realvolve vs Referral Maker CRM](realvolve-vs-referral-maker-crm.md)

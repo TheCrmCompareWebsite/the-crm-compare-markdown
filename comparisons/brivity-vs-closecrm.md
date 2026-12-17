@@ -101,7 +101,7 @@ For the customer it targets, Brivity is a reasonable purchase: a team that will 
 
 ## Features
 
-CloseCRM earns **55.5** and Brivity **72.5** of 119 checklist points. They differ on **60** features: CloseCRM is ahead on 19, Brivity on 41.
+CloseCRM earns **55.5** and Brivity **72.5** of 120 checklist points. They differ on **60** features: CloseCRM is ahead on 19, Brivity on 41.
 
 |  | CloseCRM | Brivity |
 | --- | ---: | ---: |
@@ -365,7 +365,7 @@ CloseCRM: its typical plan (Growth) costs $1,188 USD/year, against $3,588 USD fo
 
 ### Which has more features, CloseCRM or Brivity?
 
-Brivity, with 72.5 of 119 points on our feature checklist against 55.5 for CloseCRM.
+Brivity, with 72.5 of 120 points on our feature checklist against 55.5 for CloseCRM.
 
 ### Do CloseCRM and Brivity have free trials?
 
@@ -379,9 +379,9 @@ Brivity is the better fit for high-volume teams, offices and franchises. The ful
 
 - [CloseCRM vs RealtyJuggler](closecrm-vs-realtyjuggler.md)
 - [CloseCRM vs Wise Agent](closecrm-vs-wise-agent.md)
+- [CloseCRM vs CarrotCRM](carrotcrm-vs-closecrm.md)
+- [CloseCRM vs REI BlackBook](closecrm-vs-rei-blackbook.md)
+- [CloseCRM vs REsimpli](closecrm-vs-resimpli.md)
 - [CloseCRM vs Pipedrive](closecrm-vs-pipedrive.md)
-- [CloseCRM vs Follow Up Boss](closecrm-vs-follow-up-boss.md)
-- [CloseCRM vs Insightly](closecrm-vs-insightly.md)
-- [CloseCRM vs Realvolve](closecrm-vs-realvolve.md)
 - [CloseCRM vs Zoho CRM](closecrm-vs-zoho-crm.md)
-- [CloseCRM vs HubSpot Sales Hub](closecrm-vs-hubspot-sales-hub.md)
+- [CloseCRM vs Follow Up Boss](closecrm-vs-follow-up-boss.md)

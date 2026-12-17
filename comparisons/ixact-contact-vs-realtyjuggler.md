@@ -7,13 +7,13 @@ crms:
 scores:
   - 9.8
   - 6.7
-date_modified: "2026-11-15"
+date_modified: "2026-12-10"
 website_page: "https://realestatecrmcompare.com/compare/ixact-contact-vs-realtyjuggler"
 ---
 
 # RealtyJuggler vs IXACT Contact
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/ixact-contact-vs-realtyjuggler)*
+*Based on reports updated December 10, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/ixact-contact-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 6.7 and wins 6 of the 6 categories.
 
@@ -21,7 +21,7 @@ website_page: "https://realestatecrmcompare.com/compare/ixact-contact-vs-realtyj
 
 ### RealtyJuggler
 
-RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+RealtyJuggler earns a final score of **9.8** out of 10. It is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
 
 RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
 
@@ -60,7 +60,7 @@ Taken as a whole, IXACT is good value for the agents it was built for: a referra
 |  | RealtyJuggler | IXACT Contact |
 | --- | --- | --- |
 | Typical plan | **RealtyJuggler $179 USD/year** ✓ | IXACT Contact $561 USD/year |
-| Cost per feature point | **$20.58 USD** ✓ | $79.95 USD |
+| Cost per feature point | **$20.48 USD** ✓ | $79.95 USD |
 | All plans | RealtyJuggler: $179 USD/year *(typical)* | IXACT Contact: $561 USD/year *(typical)*<br>Broker Program: |
 | Add-ons | None listed | IDX Broker Core (listings on the agent website) ($50 USD)<br>IDX setup ($69 USD)<br>Website domain registration ($2 USD)<br>Social Stream (automated social media posts) ($20 USD)<br>Custom texting number (includes 100 credits a month) ($5 USD)<br>Extra texting credits ($15 USD for 500)<br>Extra mass emails ($10 USD for 1,000) |
 
@@ -75,12 +75,12 @@ Taken as a whole, IXACT is good value for the agents it was built for: a referra
 
 |  | RealtyJuggler | IXACT Contact |
 | --- | ---: | ---: |
-| **Average rating, all sites** | **4.74★** ✓ | 3.75★ |
-| Ratings tallied | 149 | 183 |
-| G2 | **4.9★ (35)** ✓ | 4.6★ (50) |
-| Capterra | 4.3★ (34) | — |
+| **Average rating, all sites** | **4.75★** ✓ | 3.75★ |
+| Ratings tallied | 159 | 183 |
+| G2 | **4.9★ (50)** ✓ | 4.6★ (50) |
+| Capterra | 4.3★ (32) | — |
 | Trustpilot | **4.0★ (4)** ✓ | 1.6★ (7) |
-| BBB | 5.0★ (26) | — |
+| BBB | 5.0★ (23) | — |
 | Google Business Profile | **4.9★ (50)** ✓ | 2.3★ (50) |
 | Software Advice | — | 4.3★ (50) |
 | Google Play | — | 4.4★ (13) |
@@ -99,7 +99,7 @@ Taken as a whole, IXACT is good value for the agents it was built for: a referra
 
 ## Features
 
-RealtyJuggler earns **103.5** and IXACT Contact **83.5** of 119 checklist points. They differ on **49** features: RealtyJuggler is ahead on 36, IXACT Contact on 13.
+RealtyJuggler earns **104** and IXACT Contact **83.5** of 120 checklist points. They differ on **48** features: RealtyJuggler is ahead on 36, IXACT Contact on 12.
 
 |  | RealtyJuggler | IXACT Contact |
 | --- | ---: | ---: |
@@ -120,7 +120,7 @@ RealtyJuggler earns **103.5** and IXACT Contact **83.5** of 119 checklist points
 | MLS *(1 differ)* | 1/3 | **1.5/3** ✓ |
 | Sync *(same)* | 2/3 | 2/3 |
 | Mobile *(1 differ)* | **2/2** ✓ | 1/2 |
-| Team *(4 differ)* | 4/6 | **4.5/6** ✓ |
+| Team *(3 differ)* | 4.5/6 | 4.5/6 |
 | Infrastructure *(2 differ)* | **3/3** ✓ | 1.5/3 |
 | Content *(3 differ)* | 5.5/7 | **6/7** ✓ |
 | Calculator *(5 differ)* | **5/5** ✓ | 0.5/5 |
@@ -268,11 +268,10 @@ RealtyJuggler earns **103.5** and IXACT Contact **83.5** of 119 checklist points
 |  | RealtyJuggler | IXACT Contact |
 | --- | :---: | :---: |
 | Limit assistant’s access to certain sections of the database | ✓ | ◐ |
-| Limit permissions for some team members | ◐ | ✓ |
 | Record-Level Permissions | ✕ | ✓ |
 | Outside Vendor Database Access | ◐ | ✕ |
 
-2 other features are the same in both.
+3 other features are the same in both.
 
 #### Infrastructure
 
@@ -318,7 +317,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | IXACT Contact |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. | IXACT Contact Solutions Inc., part of Elm Street Technology |
+| Company | RealOrganized, Inc. (privately owned) | IXACT Contact Solutions Inc., part of Elm Street Technology |
 | Location | Fort Collins, Colorado, United States | Frisco, Texas, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [ixactcontact.com](https://www.ixactcontact.com) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [IXACT Contact report](../reports/ixact-contact.md) |
@@ -335,7 +334,7 @@ RealtyJuggler: its typical plan costs $179 USD/year, against $561 USD for IXACT 
 
 ### Which has more features, RealtyJuggler or IXACT Contact?
 
-RealtyJuggler, with 103.5 of 119 points on our feature checklist against 83.5 for IXACT Contact.
+RealtyJuggler, with 104 of 120 points on our feature checklist against 83.5 for IXACT Contact.
 
 ### Do RealtyJuggler and IXACT Contact have free trials?
 
@@ -349,9 +348,9 @@ RealtyJuggler is the better fit for new agents and offices; IXACT Contact is the
 
 - [RealtyJuggler vs Wise Agent](realtyjuggler-vs-wise-agent.md)
 - [RealtyJuggler vs Apptivo](apptivo-vs-realtyjuggler.md)
+- [RealtyJuggler vs CarrotCRM](carrotcrm-vs-realtyjuggler.md)
+- [RealtyJuggler vs REI BlackBook](realtyjuggler-vs-rei-blackbook.md)
+- [RealtyJuggler vs REsimpli](realtyjuggler-vs-resimpli.md)
 - [RealtyJuggler vs CloseCRM](closecrm-vs-realtyjuggler.md)
 - [RealtyJuggler vs Cloze](cloze-vs-realtyjuggler.md)
 - [RealtyJuggler vs Pipedrive](pipedrive-vs-realtyjuggler.md)
-- [RealtyJuggler vs AgentLocator](agentlocator-vs-realtyjuggler.md)
-- [RealtyJuggler vs Follow Up Boss](follow-up-boss-vs-realtyjuggler.md)
-- [RealtyJuggler vs Insightly](insightly-vs-realtyjuggler.md)

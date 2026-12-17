@@ -7,13 +7,13 @@ crms:
 scores:
   - 5.4
   - 5.1
-date_modified: "2026-12-08"
+date_modified: "2026-12-12"
 website_page: "https://realestatecrmcompare.com/compare/gohighlevel-vs-lofty"
 ---
 
 # GoHighLevel vs Lofty
 
-*Based on reports updated December 8, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/gohighlevel-vs-lofty)*
+*Based on reports updated December 12, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/gohighlevel-vs-lofty)*
 
 **GoHighLevel** scores 5.4 to 5.1 and wins 3 of the 6 categories; Lofty wins features and support.
 
@@ -60,7 +60,7 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 |  | GoHighLevel | Lofty |
 | --- | --- | --- |
 | Typical plan | **Starter $970 USD/year** ✓ | Lofty Agent $3,588 USD/year |
-| Cost per feature point | **$174.89 USD** ✓ | $418.60 USD |
+| Cost per feature point | **$177.58 USD** ✓ | $418.60 USD |
 | All plans | Starter: $970 USD/year *(typical)*<br>Unlimited: $2,970 USD/year<br>Founder: $4,970 USD/year<br>Enterprise: | Lofty Agent: $3,588 USD/year *(typical)*<br>Lofty Team: $7,788 USD/year<br>Lofty Broker 15: $11,988 USD/year<br>Lofty Broker 50: $15,588 USD/year<br>Lofty Enterprise: $27,588 USD/year |
 | Add-ons | Premium Support (dedicated representative) ($500 USD)<br>AI Employee ($50 USD per sub-account (Growth plan))<br>Branded client portal app ($49 USD per sub-account)<br>Dedicated email IP address ($59 USD per IP address)<br>HIPAA compliance ($297 USD)<br>Online listings management ($30 USD per sub-account)<br>Premium prospecting tool ($29 USD per sub-account)<br>SEO (powered by Search Atlas) ($79 USD per sub-account)<br>WhatsApp integration ($10 USD per sub-account)<br>White-label mobile app ($497 USD)<br>WordPress hosting ($10 USD per site) | Account activation (setup) fee ($500 USD)<br>Additional user (beyond the 2 included) ($99 USD)<br>Growth call package (500 minutes) ($15 USD)<br>Elite call package (unlimited minutes, power dialer) ($79 USD)<br>Growth text package (5,000 texts) ($49 USD)<br>Elite text package (10,000 texts) ($89 USD)<br>AI Sales Agent (200 leads) ($60 USD)<br>Lofty Present listing presentations ($19.99 USD)<br>Branding Bundle Growth (per user) ($99 USD)<br>Branding Bundle Elite (per user) ($149 USD)<br>Additional lead pond ($50 USD)<br>Office or team add-on (each) ($299 USD) |
 
@@ -103,7 +103,7 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 ## Features
 
-GoHighLevel earns **66** and Lofty **102** of 119 checklist points. They differ on **60** features: GoHighLevel is ahead on 7, Lofty on 53.
+GoHighLevel earns **65** and Lofty **102** of 120 checklist points. They differ on **62** features: GoHighLevel is ahead on 7, Lofty on 55.
 
 |  | GoHighLevel | Lofty |
 | --- | ---: | ---: |
@@ -111,10 +111,10 @@ GoHighLevel earns **66** and Lofty **102** of 119 checklist points. They differ 
 | Import *(same)* | 1.5/4 | 1.5/4 |
 | Export *(3 differ)* | 2.5/5 | **3/5** ✓ |
 | Calendar *(1 differ)* | **4/4** ✓ | 3.5/4 |
-| Tasks *(5 differ)* | 5.5/9 | **8/9** ✓ |
+| Tasks *(6 differ)* | 5/9 | **8/9** ✓ |
 | Email *(1 differ)* | **11/11** ✓ | 10.5/11 |
 | Print *(6 differ)* | 1.5/7 | **5.5/7** ✓ |
-| SMS *(3 differ)* | 6/8 | **7/8** ✓ |
+| SMS *(4 differ)* | 5.5/8 | **7/8** ✓ |
 | Phone *(1 differ)* | 0.5/1 | **1/1** ✓ |
 | API *(2 differ)* | 1/3 | **3/3** ✓ |
 | Leads *(5 differ)* | 5/8 | **6.5/8** ✓ |
@@ -166,13 +166,14 @@ GoHighLevel earns **66** and Lofty **102** of 119 checklist points. They differ 
 
 |  | GoHighLevel | Lofty |
 | --- | :---: | :---: |
+| Activity Plans | ◐ | ✓ |
 | Relative Date Scheduling | ◐ | ✓ |
 | Sortable & Filterable List | ✓ | ◐ |
 | Touch Cycle Reminders | ✕ | ✓ |
 | Daily Call List | ✕ | ◐ |
 | B-Day/Anniversary Reminders | ✕ | ✓ |
 
-4 other features are the same in both.
+3 other features are the same in both.
 
 #### Email
 
@@ -202,8 +203,9 @@ GoHighLevel earns **66** and Lofty **102** of 119 checklist points. They differ 
 | Tasks / Appointments Notifications | ◐ | ✓ |
 | Notifications of new leads | ✕ | ✓ |
 | Opened/Read status of text messages | ◐ | ✕ |
+| Bulk texting | ◐ | ✓ |
 
-5 other features are the same in both.
+4 other features are the same in both.
 
 #### Phone
 
@@ -330,7 +332,7 @@ GoHighLevel earns **66** and Lofty **102** of 119 checklist points. They differ 
 
 |  | GoHighLevel | Lofty |
 | --- | :---: | :---: |
-| Website builder (no IDX) | ◐ | — |
+| Website builder (no IDX) | ✕ | — |
 | Hosted landing pages | ✓ | — |
 | Social media posting automation | ✓ | — |
 | E-signature documents | ✓ | — |
@@ -377,7 +379,7 @@ GoHighLevel: its typical plan (Starter) costs $970 USD/year, against $3,588 USD 
 
 ### Which has more features, GoHighLevel or Lofty?
 
-Lofty, with 102 of 119 points on our feature checklist against 66 for GoHighLevel.
+Lofty, with 102 of 120 points on our feature checklist against 65 for GoHighLevel.
 
 ### Do GoHighLevel and Lofty have free trials?
 
@@ -391,9 +393,9 @@ Lofty is the better fit for high-volume teams, offices and franchises. The full 
 
 - [GoHighLevel vs RealtyJuggler](gohighlevel-vs-realtyjuggler.md)
 - [GoHighLevel vs Wise Agent](gohighlevel-vs-wise-agent.md)
+- [GoHighLevel vs CarrotCRM](carrotcrm-vs-gohighlevel.md)
+- [GoHighLevel vs REI BlackBook](gohighlevel-vs-rei-blackbook.md)
+- [GoHighLevel vs REsimpli](gohighlevel-vs-resimpli.md)
 - [GoHighLevel vs IXACT Contact](gohighlevel-vs-ixact-contact.md)
 - [GoHighLevel vs Follow Up Boss](follow-up-boss-vs-gohighlevel.md)
 - [GoHighLevel vs Real Geeks](gohighlevel-vs-real-geeks.md)
-- [GoHighLevel vs Top Producer](gohighlevel-vs-top-producer.md)
-- [GoHighLevel vs BoldTrail](boldtrail-vs-gohighlevel.md)
-- [GoHighLevel vs Sierra Interactive](gohighlevel-vs-sierra-interactive.md)

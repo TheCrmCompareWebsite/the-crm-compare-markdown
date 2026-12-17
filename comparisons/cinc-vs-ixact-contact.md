@@ -102,7 +102,7 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 ## Features
 
-IXACT Contact earns **83.5** and CINC **69.5** of 119 checklist points. They differ on **61** features: IXACT Contact is ahead on 43, CINC on 18.
+IXACT Contact earns **83.5** and CINC **69.5** of 120 checklist points. They differ on **61** features: IXACT Contact is ahead on 43, CINC on 18.
 
 |  | IXACT Contact | CINC |
 | --- | ---: | ---: |
@@ -353,7 +353,7 @@ IXACT Contact: its typical plan costs $561 USD/year, against $11,988 USD for CIN
 
 ### Which has more features, IXACT Contact or CINC?
 
-IXACT Contact, with 83.5 of 119 points on our feature checklist against 69.5 for CINC.
+IXACT Contact, with 83.5 of 120 points on our feature checklist against 69.5 for CINC.
 
 ### Do IXACT Contact and CINC have free trials?
 

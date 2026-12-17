@@ -3,8 +3,8 @@ title: "Brivity report"
 crm: "Brivity"
 slug: "brivity"
 score: 6.2
-rank: 15
-of: 34
+rank: 18
+of: 40
 features: 6.1
 reviews: 5
 value: 3.1
@@ -32,11 +32,11 @@ website_page: "https://realestatecrmcompare.com/reviews/brivity"
 | Location | Bellingham, Washington, United States |
 | Website | [brivity.com](https://www.brivity.com/) |
 | Price | $3,588 USD/year (Growth, Solo Agent) |
-| Final Score | **6.2/10** (#15 of 34 CRMs) |
+| Final Score | **6.2/10** (#18 of 40 CRMs) |
 | Best For | High-volume team |
 | Type | Built for real estate |
 | Free trial | No free trial |
-| Features | 72.5 of 119 checklist points |
+| Features | 72.5 of 120 checklist points |
 | Ratings tallied | 208 |
 
 ## Introduction
@@ -618,7 +618,7 @@ For the customer it targets, Brivity is a reasonable purchase: a team that will 
 
 ### How much does Brivity cost?
 
-Brivity's typical plan, Growth (Solo Agent), costs $3,588 USD/year, more than the median of $1,134 USD/year across the 34 CRMs we scored. Add-ons such as Setup fee, Phone System and Opportunities (expired and FSBO leads) cost extra.
+Brivity's typical plan, Growth (Solo Agent), costs $3,588 USD/year, more than the median of $1,368 USD/year across the 40 CRMs we scored. Add-ons such as Setup fee, Phone System and Opportunities (expired and FSBO leads) cost extra.
 
 ### Does Brivity have a free trial?
 
@@ -630,7 +630,7 @@ Brivity is built for real estate. We rate it ideal for high-volume teams.
 
 ### Is Brivity a good CRM for real estate agents?
 
-Brivity scores 6.2 out of 10, #15 of the 34 CRMs we scored. Its best category is support (10) and its weakest is value (3.1). Brivity is a real estate platform rather than a generic CRM, built for high-volume teams.
+Brivity scores 6.2 out of 10, #18 of the 40 CRMs we scored. Its best category is support (10) and its weakest is value (3.1). Brivity is a real estate platform rather than a generic CRM, built for high-volume teams.
 
 ### What do customers say about Brivity?
 

@@ -102,7 +102,7 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 ## Features
 
-Referral Maker CRM earns **30.5** and Lofty **102** of 119 checklist points. They differ on **85** features: Referral Maker CRM is ahead on 4, Lofty on 81.
+Referral Maker CRM earns **30.5** and Lofty **102** of 120 checklist points. They differ on **85** features: Referral Maker CRM is ahead on 4, Lofty on 81.
 
 |  | Referral Maker CRM | Lofty |
 | --- | ---: | ---: |
@@ -394,7 +394,7 @@ Referral Maker CRM: its typical plan costs $468 USD/year, against $3,588 USD for
 
 ### Which has more features, Referral Maker CRM or Lofty?
 
-Lofty, with 102 of 119 points on our feature checklist against 30.5 for Referral Maker CRM.
+Lofty, with 102 of 120 points on our feature checklist against 30.5 for Referral Maker CRM.
 
 ### Do Referral Maker CRM and Lofty have free trials?
 

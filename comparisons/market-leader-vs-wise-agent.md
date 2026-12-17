@@ -103,7 +103,7 @@ As a value proposition, Market Leader falls short. It can make sense for a team 
 
 ## Features
 
-Wise Agent earns **95.5** and Market Leader **51** of 119 checklist points. They differ on **62** features: Wise Agent is ahead on 56, Market Leader on 6.
+Wise Agent earns **95.5** and Market Leader **51** of 120 checklist points. They differ on **62** features: Wise Agent is ahead on 56, Market Leader on 6.
 
 |  | Wise Agent | Market Leader |
 | --- | ---: | ---: |
@@ -369,7 +369,7 @@ Wise Agent: its typical plan (CRM) costs $499 USD/year, against $2,268 USD for M
 
 ### Which has more features, Wise Agent or Market Leader?
 
-Wise Agent, with 95.5 of 119 points on our feature checklist against 51 for Market Leader.
+Wise Agent, with 95.5 of 120 points on our feature checklist against 51 for Market Leader.
 
 ### Do Wise Agent and Market Leader have free trials?
 
@@ -383,9 +383,9 @@ Wise Agent is the better fit for new agents, average agents and offices. The ful
 
 - [Wise Agent vs RealtyJuggler](realtyjuggler-vs-wise-agent.md)
 - [Wise Agent vs Apptivo](apptivo-vs-wise-agent.md)
+- [Wise Agent vs CarrotCRM](carrotcrm-vs-wise-agent.md)
+- [Wise Agent vs REI BlackBook](rei-blackbook-vs-wise-agent.md)
+- [Wise Agent vs REsimpli](resimpli-vs-wise-agent.md)
 - [Wise Agent vs CloseCRM](closecrm-vs-wise-agent.md)
 - [Wise Agent vs Cloze](cloze-vs-wise-agent.md)
 - [Wise Agent vs IXACT Contact](ixact-contact-vs-wise-agent.md)
-- [Wise Agent vs Pipedrive](pipedrive-vs-wise-agent.md)
-- [Wise Agent vs Follow Up Boss](follow-up-boss-vs-wise-agent.md)
-- [Wise Agent vs Insightly](insightly-vs-wise-agent.md)

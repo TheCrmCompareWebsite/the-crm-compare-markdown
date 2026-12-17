@@ -102,7 +102,7 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 ## Features
 
-iHomefinder earns **48.5** and Lofty **102** of 119 checklist points. They differ on **74** features: iHomefinder is ahead on 3, Lofty on 71.
+iHomefinder earns **48.5** and Lofty **102** of 120 checklist points. They differ on **74** features: iHomefinder is ahead on 3, Lofty on 71.
 
 |  | iHomefinder | Lofty |
 | --- | ---: | ---: |
@@ -385,7 +385,7 @@ Lofty: its typical plan (Lofty Agent) costs $3,588 USD/year, against $4,309 USD 
 
 ### Which has more features, iHomefinder or Lofty?
 
-Lofty, with 102 of 119 points on our feature checklist against 48.5 for iHomefinder.
+Lofty, with 102 of 120 points on our feature checklist against 48.5 for iHomefinder.
 
 ### Do iHomefinder and Lofty have free trials?
 

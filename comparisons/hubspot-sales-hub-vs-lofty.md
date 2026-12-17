@@ -103,7 +103,7 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 ## Features
 
-HubSpot Sales Hub earns **70.5** and Lofty **102** of 119 checklist points. They differ on **61** features: HubSpot Sales Hub is ahead on 9, Lofty on 52.
+HubSpot Sales Hub earns **70.5** and Lofty **102** of 120 checklist points. They differ on **61** features: HubSpot Sales Hub is ahead on 9, Lofty on 52.
 
 |  | HubSpot Sales Hub | Lofty |
 | --- | ---: | ---: |
@@ -384,7 +384,7 @@ HubSpot Sales Hub: its typical plan (Sales Hub Professional) costs $1,080 USD/ye
 
 ### Which has more features, HubSpot Sales Hub or Lofty?
 
-Lofty, with 102 of 119 points on our feature checklist against 70.5 for HubSpot Sales Hub.
+Lofty, with 102 of 120 points on our feature checklist against 70.5 for HubSpot Sales Hub.
 
 ### Do HubSpot Sales Hub and Lofty have free trials?
 
@@ -397,10 +397,10 @@ Lofty is the better fit for high-volume teams, offices and franchises. The full 
 ## Related comparisons
 
 - [HubSpot Sales Hub vs RealtyJuggler](hubspot-sales-hub-vs-realtyjuggler.md)
+- [HubSpot Sales Hub vs CarrotCRM](carrotcrm-vs-hubspot-sales-hub.md)
+- [HubSpot Sales Hub vs REI BlackBook](hubspot-sales-hub-vs-rei-blackbook.md)
+- [HubSpot Sales Hub vs REsimpli](hubspot-sales-hub-vs-resimpli.md)
 - [HubSpot Sales Hub vs CloseCRM](closecrm-vs-hubspot-sales-hub.md)
 - [HubSpot Sales Hub vs Pipedrive](hubspot-sales-hub-vs-pipedrive.md)
-- [HubSpot Sales Hub vs Follow Up Boss](follow-up-boss-vs-hubspot-sales-hub.md)
-- [HubSpot Sales Hub vs Insightly](hubspot-sales-hub-vs-insightly.md)
-- [HubSpot Sales Hub vs Realvolve](hubspot-sales-hub-vs-realvolve.md)
 - [HubSpot Sales Hub vs Zoho CRM](hubspot-sales-hub-vs-zoho-crm.md)
-- [HubSpot Sales Hub vs Brivity](brivity-vs-hubspot-sales-hub.md)
+- [HubSpot Sales Hub vs Follow Up Boss](follow-up-boss-vs-hubspot-sales-hub.md)

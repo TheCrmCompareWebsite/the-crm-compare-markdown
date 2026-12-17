@@ -97,7 +97,7 @@ At more than $10,000 USD/year for the smallest purchase, it is poor value for an
 
 ## Features
 
-RethinkCRM earns **62** and PropertyBase Salesforce Edition **74** of 119 checklist points. They differ on **47** features: RethinkCRM is ahead on 14, PropertyBase Salesforce Edition on 33.
+RethinkCRM earns **62** and PropertyBase Salesforce Edition **74** of 120 checklist points. They differ on **47** features: RethinkCRM is ahead on 14, PropertyBase Salesforce Edition on 33.
 
 |  | RethinkCRM | PropertyBase Salesforce Edition |
 | --- | ---: | ---: |
@@ -342,7 +342,7 @@ RethinkCRM: its typical plan (Rethink) costs $1,548 USD/year, against $10,680 US
 
 ### Which has more features, RethinkCRM or PropertyBase Salesforce Edition?
 
-PropertyBase Salesforce Edition, with 74 of 119 points on our feature checklist against 62 for RethinkCRM.
+PropertyBase Salesforce Edition, with 74 of 120 points on our feature checklist against 62 for RethinkCRM.
 
 ### Do RethinkCRM and PropertyBase Salesforce Edition have free trials?
 
@@ -357,8 +357,8 @@ RethinkCRM is the better fit for average agents and agents with an assistant; Pr
 - [RethinkCRM vs RealtyJuggler](realtyjuggler-vs-rethinkcrm.md)
 - [RethinkCRM vs Wise Agent](rethinkcrm-vs-wise-agent.md)
 - [RethinkCRM vs IXACT Contact](ixact-contact-vs-rethinkcrm.md)
-- [RethinkCRM vs Realvolve](realvolve-vs-rethinkcrm.md)
 - [RethinkCRM vs Zoho CRM](rethinkcrm-vs-zoho-crm.md)
+- [RethinkCRM vs Realvolve](realvolve-vs-rethinkcrm.md)
 - [RethinkCRM vs Brivity](brivity-vs-rethinkcrm.md)
 - [RethinkCRM vs monday CRM](monday-crm-vs-rethinkcrm.md)
 - [RethinkCRM vs Lofty](lofty-vs-rethinkcrm.md)

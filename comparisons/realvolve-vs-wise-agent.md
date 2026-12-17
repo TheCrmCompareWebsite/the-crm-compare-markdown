@@ -97,7 +97,7 @@ At a modest price for an above-average feature set, Realvolve is a good value fo
 
 ## Features
 
-Wise Agent earns **95.5** and Realvolve **74.5** of 119 checklist points. They differ on **46** features: Wise Agent is ahead on 33, Realvolve on 13.
+Wise Agent earns **95.5** and Realvolve **74.5** of 120 checklist points. They differ on **46** features: Wise Agent is ahead on 33, Realvolve on 13.
 
 |  | Wise Agent | Realvolve |
 | --- | ---: | ---: |
@@ -343,7 +343,7 @@ Wise Agent: its typical plan (CRM) costs $499 USD/year, against $790 USD for Rea
 
 ### Which has more features, Wise Agent or Realvolve?
 
-Wise Agent, with 95.5 of 119 points on our feature checklist against 74.5 for Realvolve.
+Wise Agent, with 95.5 of 120 points on our feature checklist against 74.5 for Realvolve.
 
 ### Do Wise Agent and Realvolve have free trials?
 
@@ -357,9 +357,9 @@ Wise Agent is the better fit for new agents, average agents and offices. The ful
 
 - [Wise Agent vs RealtyJuggler](realtyjuggler-vs-wise-agent.md)
 - [Wise Agent vs Apptivo](apptivo-vs-wise-agent.md)
+- [Wise Agent vs CarrotCRM](carrotcrm-vs-wise-agent.md)
+- [Wise Agent vs REI BlackBook](rei-blackbook-vs-wise-agent.md)
+- [Wise Agent vs REsimpli](resimpli-vs-wise-agent.md)
 - [Wise Agent vs CloseCRM](closecrm-vs-wise-agent.md)
 - [Wise Agent vs Cloze](cloze-vs-wise-agent.md)
 - [Wise Agent vs IXACT Contact](ixact-contact-vs-wise-agent.md)
-- [Wise Agent vs Pipedrive](pipedrive-vs-wise-agent.md)
-- [Wise Agent vs Follow Up Boss](follow-up-boss-vs-wise-agent.md)
-- [Wise Agent vs Insightly](insightly-vs-wise-agent.md)

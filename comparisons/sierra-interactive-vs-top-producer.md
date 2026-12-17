@@ -99,7 +99,7 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 
 ## Features
 
-Top Producer earns **68.5** and Sierra Interactive **55.5** of 119 checklist points. They differ on **68** features: Top Producer is ahead on 45, Sierra Interactive on 23.
+Top Producer earns **68.5** and Sierra Interactive **55.5** of 120 checklist points. They differ on **68** features: Top Producer is ahead on 45, Sierra Interactive on 23.
 
 |  | Top Producer | Sierra Interactive |
 | --- | ---: | ---: |
@@ -375,7 +375,7 @@ Top Producer: its typical plan (Pro) costs $2,148 USD/year, against $3,599 USD f
 
 ### Which has more features, Top Producer or Sierra Interactive?
 
-Top Producer, with 68.5 of 119 points on our feature checklist against 55.5 for Sierra Interactive.
+Top Producer, with 68.5 of 120 points on our feature checklist against 55.5 for Sierra Interactive.
 
 ### Do Top Producer and Sierra Interactive have free trials?
 

@@ -97,7 +97,7 @@ Judged on features for the price, Rethink is below average in value. It makes mo
 
 ## Features
 
-Brivity earns **72.5** and RethinkCRM **62** of 119 checklist points. They differ on **58** features: Brivity is ahead on 36, RethinkCRM on 22.
+Brivity earns **72.5** and RethinkCRM **62** of 120 checklist points. They differ on **58** features: Brivity is ahead on 36, RethinkCRM on 22.
 
 |  | Brivity | RethinkCRM |
 | --- | ---: | ---: |
@@ -358,7 +358,7 @@ RethinkCRM: its typical plan (Rethink) costs $1,548 USD/year, against $3,588 USD
 
 ### Which has more features, Brivity or RethinkCRM?
 
-Brivity, with 72.5 of 119 points on our feature checklist against 62 for RethinkCRM.
+Brivity, with 72.5 of 120 points on our feature checklist against 62 for RethinkCRM.
 
 ### Do Brivity and RethinkCRM have free trials?
 

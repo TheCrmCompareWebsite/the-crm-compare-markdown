@@ -101,7 +101,7 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 ## Features
 
-Brivity earns **72.5** and Lofty **102** of 119 checklist points. They differ on **54** features: Brivity is ahead on 7, Lofty on 47.
+Brivity earns **72.5** and Lofty **102** of 120 checklist points. They differ on **54** features: Brivity is ahead on 7, Lofty on 47.
 
 |  | Brivity | Lofty |
 | --- | ---: | ---: |
@@ -357,7 +357,7 @@ Neither: both typical plans cost $3,588 USD/year.
 
 ### Which has more features, Brivity or Lofty?
 
-Lofty, with 102 of 119 points on our feature checklist against 72.5 for Brivity.
+Lofty, with 102 of 120 points on our feature checklist against 72.5 for Brivity.
 
 ### Do Brivity and Lofty have free trials?
 

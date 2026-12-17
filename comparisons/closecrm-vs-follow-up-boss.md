@@ -7,13 +7,13 @@ crms:
 scores:
   - 6.9
   - 6.5
-date_modified: "2026-11-15"
+date_modified: "2026-12-16"
 website_page: "https://realestatecrmcompare.com/compare/closecrm-vs-follow-up-boss"
 ---
 
 # CloseCRM vs Follow Up Boss
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/closecrm-vs-follow-up-boss)*
+*Based on reports updated December 16, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/closecrm-vs-follow-up-boss)*
 
 **CloseCRM** scores 6.9 to 6.5 and wins 3 of the 6 categories; Follow Up Boss wins features, value and support.
 
@@ -33,13 +33,13 @@ For a sales team that lives on the phone, Close offers reasonable value. An agen
 
 ### Follow Up Boss
 
-Follow Up Boss is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
+Follow Up Boss earns a final score of **6.5 out of 10**. It is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
 
 Its strengths are speed and order. It is easy to learn, routes each new lead to the right person quickly, keeps follow-up from slipping, and comes with flexible monthly terms and generous written support. Its weaknesses lie outside that focus: it does less to keep past clients close and earn referrals, offers little help with marketing by mail or the steps between contract and closing, charges a single user extra for several useful tools, its phone apps draw steady bug complaints, and an agent who leaves takes only part of each client's history.
 
-The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program onto this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
+The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program into this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
 
-For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients into it.
+For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients to it.
 
 [Read the full Follow Up Boss report](../reports/follow-up-boss.md)
 
@@ -48,7 +48,7 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 |  | CloseCRM | Follow Up Boss |
 | --- | ---: | ---: |
 | **Overall score** | **6.9/10** ✓ | 6.5/10 |
-| Features | 4.7/10 | **6.7/10** ✓ |
+| Features | 4.7/10 | **6.6/10** ✓ |
 | Reviews | **8/10** ✓ | 6/10 |
 | Value | 5/10 | **6.9/10** ✓ |
 | Terms of Service | **10/10** ✓ | 9/10 |
@@ -60,7 +60,7 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 |  | CloseCRM | Follow Up Boss |
 | --- | --- | --- |
 | Typical plan | Growth $1,188 USD/year | **Grow $696 USD/year** ✓ |
-| Cost per feature point | $254.72 USD | **$104.18 USD** ✓ |
+| Cost per feature point | $254.72 USD | **$105.06 USD** ✓ |
 | All plans | Solo: $108 USD/year<br>Essentials: $420 USD/year<br>Growth: $1,188 USD/year *(typical)*<br>Scale: $1,668 USD/year | Grow: $696 USD/year *(typical)*<br>Pro: $4,992 USD/year<br>Platform: $9,996 USD/year |
 | Add-ons | Call Assistant (call transcripts and summaries) ($50 USD per organization, plus $0.02 USD per transcribed minute)<br>Additional organization (one included with Growth and Scale) ($50 USD per organization)<br>AI credit packs ($20 USD and up)<br>Premium Support (priority email queue and screen-share sessions) ($750 USD/month minimum (15% of the monthly subscription))<br>Onboarding and implementation ()<br>Complex data migration (simple migrations are free) () | FUB Calling (Grow plan) ($39 USD per user ($33 USD billed annually)) |
 
@@ -100,7 +100,7 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 
 ## Features
 
-CloseCRM earns **55.5** and Follow Up Boss **79.5** of 119 checklist points. They differ on **54** features: CloseCRM is ahead on 7, Follow Up Boss on 47.
+CloseCRM earns **55.5** and Follow Up Boss **79.5** of 120 checklist points. They differ on **54** features: CloseCRM is ahead on 7, Follow Up Boss on 47.
 
 |  | CloseCRM | Follow Up Boss |
 | --- | ---: | ---: |
@@ -121,7 +121,7 @@ CloseCRM earns **55.5** and Follow Up Boss **79.5** of 119 checklist points. The
 | MLS *(2 differ)* | 0/3 | **1/3** ✓ |
 | Sync *(1 differ)* | 1.5/3 | **2/3** ✓ |
 | Mobile *(same)* | 1/2 | 1/2 |
-| Team *(4 differ)* | 3.5/6 | **5.5/6** ✓ |
+| Team *(4 differ)* | 3.5/6 | **5.5/7** ✓ |
 | Infrastructure *(2 differ)* | 1.5/3 | 1.5/3 |
 | Content *(2 differ)* | 1/7 | **1.5/7** ✓ |
 | Calculator *(1 differ)* | 0/5 | **0.5/5** ✓ |
@@ -353,7 +353,7 @@ Follow Up Boss: its typical plan (Grow) costs $696 USD/year, against $1,188 USD 
 
 ### Which has more features, CloseCRM or Follow Up Boss?
 
-Follow Up Boss, with 79.5 of 119 points on our feature checklist against 55.5 for CloseCRM.
+Follow Up Boss, with 79.5 of 120 points on our feature checklist against 55.5 for CloseCRM.
 
 ### Do CloseCRM and Follow Up Boss have free trials?
 
@@ -367,9 +367,9 @@ Follow Up Boss is the better fit for agents with an assistant, high-volume teams
 
 - [CloseCRM vs RealtyJuggler](closecrm-vs-realtyjuggler.md)
 - [CloseCRM vs Wise Agent](closecrm-vs-wise-agent.md)
+- [CloseCRM vs CarrotCRM](carrotcrm-vs-closecrm.md)
+- [CloseCRM vs REI BlackBook](closecrm-vs-rei-blackbook.md)
+- [CloseCRM vs REsimpli](closecrm-vs-resimpli.md)
 - [CloseCRM vs Pipedrive](closecrm-vs-pipedrive.md)
-- [CloseCRM vs Insightly](closecrm-vs-insightly.md)
-- [CloseCRM vs Realvolve](closecrm-vs-realvolve.md)
 - [CloseCRM vs Zoho CRM](closecrm-vs-zoho-crm.md)
-- [CloseCRM vs Brivity](brivity-vs-closecrm.md)
-- [CloseCRM vs HubSpot Sales Hub](closecrm-vs-hubspot-sales-hub.md)
+- [CloseCRM vs Insightly](closecrm-vs-insightly.md)

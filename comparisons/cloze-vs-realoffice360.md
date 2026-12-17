@@ -104,7 +104,7 @@ For a solo agent on a tight budget who values ease of use over automation, RealO
 
 ## Features
 
-Cloze earns **72.5** and RealOffice360 **46.5** of 119 checklist points. They differ on **53** features: Cloze is ahead on 44, RealOffice360 on 9.
+Cloze earns **72.5** and RealOffice360 **46.5** of 120 checklist points. They differ on **53** features: Cloze is ahead on 44, RealOffice360 on 9.
 
 |  | Cloze | RealOffice360 |
 | --- | ---: | ---: |
@@ -357,7 +357,7 @@ RealOffice360: its typical plan (Premium Solo) costs $300 USD/year, against $504
 
 ### Which has more features, Cloze or RealOffice360?
 
-Cloze, with 72.5 of 119 points on our feature checklist against 46.5 for RealOffice360.
+Cloze, with 72.5 of 120 points on our feature checklist against 46.5 for RealOffice360.
 
 ### Do Cloze and RealOffice360 have free trials?
 

@@ -99,7 +99,7 @@ At its price, it is fair value rather than a bargain: the cost is moderate, and 
 
 ## Features
 
-Wise Agent earns **95.5** and Referral Maker CRM **30.5** of 119 checklist points. They differ on **79** features: Wise Agent is ahead on 74, Referral Maker CRM on 5.
+Wise Agent earns **95.5** and Referral Maker CRM **30.5** of 120 checklist points. They differ on **79** features: Wise Agent is ahead on 74, Referral Maker CRM on 5.
 
 |  | Wise Agent | Referral Maker CRM |
 | --- | ---: | ---: |
@@ -369,7 +369,7 @@ Referral Maker CRM: its typical plan costs $468 USD/year, against $499 USD for W
 
 ### Which has more features, Wise Agent or Referral Maker CRM?
 
-Wise Agent, with 95.5 of 119 points on our feature checklist against 30.5 for Referral Maker CRM.
+Wise Agent, with 95.5 of 120 points on our feature checklist against 30.5 for Referral Maker CRM.
 
 ### Do Wise Agent and Referral Maker CRM have free trials?
 
@@ -383,9 +383,9 @@ Wise Agent is the better fit for new agents, high-volume teams and offices. The 
 
 - [Wise Agent vs RealtyJuggler](realtyjuggler-vs-wise-agent.md)
 - [Wise Agent vs Apptivo](apptivo-vs-wise-agent.md)
+- [Wise Agent vs CarrotCRM](carrotcrm-vs-wise-agent.md)
+- [Wise Agent vs REI BlackBook](rei-blackbook-vs-wise-agent.md)
+- [Wise Agent vs REsimpli](resimpli-vs-wise-agent.md)
 - [Wise Agent vs CloseCRM](closecrm-vs-wise-agent.md)
 - [Wise Agent vs Cloze](cloze-vs-wise-agent.md)
 - [Wise Agent vs IXACT Contact](ixact-contact-vs-wise-agent.md)
-- [Wise Agent vs Pipedrive](pipedrive-vs-wise-agent.md)
-- [Wise Agent vs Follow Up Boss](follow-up-boss-vs-wise-agent.md)
-- [Wise Agent vs Insightly](insightly-vs-wise-agent.md)

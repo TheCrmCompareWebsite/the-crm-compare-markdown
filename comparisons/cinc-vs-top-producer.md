@@ -104,7 +104,7 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 ## Features
 
-Top Producer earns **68.5** and CINC **69.5** of 119 checklist points. They differ on **63** features: Top Producer is ahead on 37, CINC on 26.
+Top Producer earns **68.5** and CINC **69.5** of 120 checklist points. They differ on **63** features: Top Producer is ahead on 37, CINC on 26.
 
 |  | Top Producer | CINC |
 | --- | ---: | ---: |
@@ -378,7 +378,7 @@ Top Producer: its typical plan (Pro) costs $2,148 USD/year, against $11,988 USD 
 
 ### Which has more features, Top Producer or CINC?
 
-CINC, with 69.5 of 119 points on our feature checklist against 68.5 for Top Producer.
+CINC, with 69.5 of 120 points on our feature checklist against 68.5 for Top Producer.
 
 ### Do Top Producer and CINC have free trials?
 

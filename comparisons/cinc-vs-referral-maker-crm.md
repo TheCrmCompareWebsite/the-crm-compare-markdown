@@ -102,7 +102,7 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 ## Features
 
-Referral Maker CRM earns **30.5** and CINC **69.5** of 119 checklist points. They differ on **69** features: Referral Maker CRM is ahead on 13, CINC on 56.
+Referral Maker CRM earns **30.5** and CINC **69.5** of 120 checklist points. They differ on **69** features: Referral Maker CRM is ahead on 13, CINC on 56.
 
 |  | Referral Maker CRM | CINC |
 | --- | ---: | ---: |
@@ -365,7 +365,7 @@ Referral Maker CRM: its typical plan costs $468 USD/year, against $11,988 USD fo
 
 ### Which has more features, Referral Maker CRM or CINC?
 
-CINC, with 69.5 of 119 points on our feature checklist against 30.5 for Referral Maker CRM.
+CINC, with 69.5 of 120 points on our feature checklist against 30.5 for Referral Maker CRM.
 
 ### Do Referral Maker CRM and CINC have free trials?
 

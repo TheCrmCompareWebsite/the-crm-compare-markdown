@@ -99,7 +99,7 @@ At a modest price for an above-average feature set, Realvolve is a good value fo
 
 ## Features
 
-IXACT Contact earns **83.5** and Realvolve **74.5** of 119 checklist points. They differ on **44** features: IXACT Contact is ahead on 26, Realvolve on 18.
+IXACT Contact earns **83.5** and Realvolve **74.5** of 120 checklist points. They differ on **44** features: IXACT Contact is ahead on 26, Realvolve on 18.
 
 |  | IXACT Contact | Realvolve |
 | --- | ---: | ---: |
@@ -327,7 +327,7 @@ IXACT Contact: its typical plan costs $561 USD/year, against $790 USD for Realvo
 
 ### Which has more features, IXACT Contact or Realvolve?
 
-IXACT Contact, with 83.5 of 119 points on our feature checklist against 74.5 for Realvolve.
+IXACT Contact, with 83.5 of 120 points on our feature checklist against 74.5 for Realvolve.
 
 ### Do IXACT Contact and Realvolve have free trials?
 

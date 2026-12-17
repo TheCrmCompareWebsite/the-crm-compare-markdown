@@ -97,7 +97,7 @@ REW is a poor value for a new or solo agent. For a team or office that will use 
 
 ## Features
 
-AgentLocator earns **67** and REW (Real Estate Webmasters) **46** of 119 checklist points. They differ on **48** features: AgentLocator is ahead on 35, REW (Real Estate Webmasters) on 13.
+AgentLocator earns **67** and REW (Real Estate Webmasters) **46** of 120 checklist points. They differ on **48** features: AgentLocator is ahead on 35, REW (Real Estate Webmasters) on 13.
 
 |  | AgentLocator | REW (Real Estate Webmasters) |
 | --- | ---: | ---: |
@@ -339,7 +339,7 @@ AgentLocator: its typical plan (Grow 12) costs $1,680 USD/year, against $4,200 U
 
 ### Which has more features, AgentLocator or REW (Real Estate Webmasters)?
 
-AgentLocator, with 67 of 119 points on our feature checklist against 46 for REW (Real Estate Webmasters).
+AgentLocator, with 67 of 120 points on our feature checklist against 46 for REW (Real Estate Webmasters).
 
 ### Do AgentLocator and REW (Real Estate Webmasters) have free trials?
 

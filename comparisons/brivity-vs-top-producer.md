@@ -102,7 +102,7 @@ At its price, Top Producer is below average in value, and familiarity determines
 
 ## Features
 
-Brivity earns **72.5** and Top Producer **68.5** of 119 checklist points. They differ on **58** features: Brivity is ahead on 32, Top Producer on 26.
+Brivity earns **72.5** and Top Producer **68.5** of 120 checklist points. They differ on **58** features: Brivity is ahead on 32, Top Producer on 26.
 
 |  | Brivity | Top Producer |
 | --- | ---: | ---: |
@@ -360,7 +360,7 @@ Top Producer: its typical plan (Pro) costs $2,148 USD/year, against $3,588 USD f
 
 ### Which has more features, Brivity or Top Producer?
 
-Brivity, with 72.5 of 119 points on our feature checklist against 68.5 for Top Producer.
+Brivity, with 72.5 of 120 points on our feature checklist against 68.5 for Top Producer.
 
 ### Do Brivity and Top Producer have free trials?
 

@@ -102,7 +102,7 @@ As a CRM alone, RealGeeks is poor value, priced near the top of the market for a
 
 ## Features
 
-Wise Agent earns **95.5** and Real Geeks **74.5** of 119 checklist points. They differ on **57** features: Wise Agent is ahead on 43, Real Geeks on 14.
+Wise Agent earns **95.5** and Real Geeks **74.5** of 120 checklist points. They differ on **57** features: Wise Agent is ahead on 43, Real Geeks on 14.
 
 |  | Wise Agent | Real Geeks |
 | --- | ---: | ---: |
@@ -366,7 +366,7 @@ Wise Agent: its typical plan (CRM) costs $499 USD/year, against $3,990 USD for R
 
 ### Which has more features, Wise Agent or Real Geeks?
 
-Wise Agent, with 95.5 of 119 points on our feature checklist against 74.5 for Real Geeks.
+Wise Agent, with 95.5 of 120 points on our feature checklist against 74.5 for Real Geeks.
 
 ### Do Wise Agent and Real Geeks have free trials?
 
@@ -380,9 +380,9 @@ Wise Agent is the better fit for new agents, average agents and agents with an a
 
 - [Wise Agent vs RealtyJuggler](realtyjuggler-vs-wise-agent.md)
 - [Wise Agent vs Apptivo](apptivo-vs-wise-agent.md)
+- [Wise Agent vs CarrotCRM](carrotcrm-vs-wise-agent.md)
+- [Wise Agent vs REI BlackBook](rei-blackbook-vs-wise-agent.md)
+- [Wise Agent vs REsimpli](resimpli-vs-wise-agent.md)
 - [Wise Agent vs CloseCRM](closecrm-vs-wise-agent.md)
 - [Wise Agent vs Cloze](cloze-vs-wise-agent.md)
 - [Wise Agent vs IXACT Contact](ixact-contact-vs-wise-agent.md)
-- [Wise Agent vs Pipedrive](pipedrive-vs-wise-agent.md)
-- [Wise Agent vs Follow Up Boss](follow-up-boss-vs-wise-agent.md)
-- [Wise Agent vs Insightly](insightly-vs-wise-agent.md)

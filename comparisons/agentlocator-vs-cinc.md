@@ -100,7 +100,7 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 ## Features
 
-AgentLocator earns **67** and CINC **69.5** of 119 checklist points. They differ on **34** features: AgentLocator is ahead on 14, CINC on 20.
+AgentLocator earns **67** and CINC **69.5** of 120 checklist points. They differ on **34** features: AgentLocator is ahead on 14, CINC on 20.
 
 |  | AgentLocator | CINC |
 | --- | ---: | ---: |
@@ -318,7 +318,7 @@ AgentLocator: its typical plan (Grow 12) costs $1,680 USD/year, against $11,988 
 
 ### Which has more features, AgentLocator or CINC?
 
-CINC, with 69.5 of 119 points on our feature checklist against 67 for AgentLocator.
+CINC, with 69.5 of 120 points on our feature checklist against 67 for AgentLocator.
 
 ### Do AgentLocator and CINC have free trials?
 

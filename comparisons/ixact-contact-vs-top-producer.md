@@ -100,7 +100,7 @@ At its price, Top Producer is below average in value, and familiarity determines
 
 ## Features
 
-IXACT Contact earns **83.5** and Top Producer **68.5** of 119 checklist points. They differ on **53** features: IXACT Contact is ahead on 38, Top Producer on 15.
+IXACT Contact earns **83.5** and Top Producer **68.5** of 120 checklist points. They differ on **53** features: IXACT Contact is ahead on 38, Top Producer on 15.
 
 |  | IXACT Contact | Top Producer |
 | --- | ---: | ---: |
@@ -347,7 +347,7 @@ IXACT Contact: its typical plan costs $561 USD/year, against $2,148 USD for Top 
 
 ### Which has more features, IXACT Contact or Top Producer?
 
-IXACT Contact, with 83.5 of 119 points on our feature checklist against 68.5 for Top Producer.
+IXACT Contact, with 83.5 of 120 points on our feature checklist against 68.5 for Top Producer.
 
 ### Do IXACT Contact and Top Producer have free trials?
 

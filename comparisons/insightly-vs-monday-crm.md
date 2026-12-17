@@ -103,7 +103,7 @@ As a value proposition, it sits in the middle: the price is fair for a polished 
 
 ## Features
 
-Insightly earns **58.5** and monday CRM **59.5** of 119 checklist points. They differ on **38** features: Insightly is ahead on 19, monday CRM on 19.
+Insightly earns **58.5** and monday CRM **59.5** of 120 checklist points. They differ on **38** features: Insightly is ahead on 19, monday CRM on 19.
 
 |  | Insightly | monday CRM |
 | --- | ---: | ---: |
@@ -315,7 +315,7 @@ Insightly: its typical plan (Professional) costs $588 USD/year, against $1,008 U
 
 ### Which has more features, Insightly or monday CRM?
 
-monday CRM, with 59.5 of 119 points on our feature checklist against 58.5 for Insightly.
+monday CRM, with 59.5 of 120 points on our feature checklist against 58.5 for Insightly.
 
 ### Do Insightly and monday CRM have free trials?
 
@@ -327,7 +327,7 @@ Insightly has a 14-day free trial (no credit card needed); monday CRM has a 14-d
 - [Insightly vs Wise Agent](insightly-vs-wise-agent.md)
 - [Insightly vs CloseCRM](closecrm-vs-insightly.md)
 - [Insightly vs Pipedrive](insightly-vs-pipedrive.md)
-- [Insightly vs Follow Up Boss](follow-up-boss-vs-insightly.md)
 - [Insightly vs Zoho CRM](insightly-vs-zoho-crm.md)
+- [Insightly vs Follow Up Boss](follow-up-boss-vs-insightly.md)
 - [Insightly vs Brivity](brivity-vs-insightly.md)
 - [Insightly vs HubSpot Sales Hub](hubspot-sales-hub-vs-insightly.md)

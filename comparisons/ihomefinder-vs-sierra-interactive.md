@@ -98,7 +98,7 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 
 ## Features
 
-iHomefinder earns **48.5** and Sierra Interactive **55.5** of 119 checklist points. They differ on **43** features: iHomefinder is ahead on 15, Sierra Interactive on 28.
+iHomefinder earns **48.5** and Sierra Interactive **55.5** of 120 checklist points. They differ on **43** features: iHomefinder is ahead on 15, Sierra Interactive on 28.
 
 |  | iHomefinder | Sierra Interactive |
 | --- | ---: | ---: |
@@ -336,7 +336,7 @@ Sierra Interactive: its typical plan (Starter) costs $3,599 USD/year, against $4
 
 ### Which has more features, iHomefinder or Sierra Interactive?
 
-Sierra Interactive, with 55.5 of 119 points on our feature checklist against 48.5 for iHomefinder.
+Sierra Interactive, with 55.5 of 120 points on our feature checklist against 48.5 for iHomefinder.
 
 ### Do iHomefinder and Sierra Interactive have free trials?
 

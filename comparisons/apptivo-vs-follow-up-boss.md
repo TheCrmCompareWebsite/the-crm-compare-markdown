@@ -7,13 +7,13 @@ crms:
 scores:
   - 7.7
   - 6.5
-date_modified: "2026-11-15"
+date_modified: "2026-12-16"
 website_page: "https://realestatecrmcompare.com/compare/apptivo-vs-follow-up-boss"
 ---
 
 # Apptivo vs Follow Up Boss
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/apptivo-vs-follow-up-boss)*
+*Based on reports updated December 16, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/apptivo-vs-follow-up-boss)*
 
 **Apptivo** scores 7.7 to 6.5 and wins 4 of the 6 categories; Follow Up Boss wins features and support.
 
@@ -33,13 +33,13 @@ Judged on price, Apptivo is good value, but for most agents, much of that value 
 
 ### Follow Up Boss
 
-Follow Up Boss is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
+Follow Up Boss earns a final score of **6.5 out of 10**. It is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
 
 Its strengths are speed and order. It is easy to learn, routes each new lead to the right person quickly, keeps follow-up from slipping, and comes with flexible monthly terms and generous written support. Its weaknesses lie outside that focus: it does less to keep past clients close and earn referrals, offers little help with marketing by mail or the steps between contract and closing, charges a single user extra for several useful tools, its phone apps draw steady bug complaints, and an agent who leaves takes only part of each client's history.
 
-The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program onto this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
+The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program into this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
 
-For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients into it.
+For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients to it.
 
 [Read the full Follow Up Boss report](../reports/follow-up-boss.md)
 
@@ -48,7 +48,7 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 |  | Apptivo | Follow Up Boss |
 | --- | ---: | ---: |
 | **Overall score** | **7.7/10** ✓ | 6.5/10 |
-| Features | 5.3/10 | **6.7/10** ✓ |
+| Features | 5.3/10 | **6.6/10** ✓ |
 | Reviews | **7/10** ✓ | 6/10 |
 | Value | **7.2/10** ✓ | 6.9/10 |
 | Terms of Service | **10/10** ✓ | 9/10 |
@@ -60,7 +60,7 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 |  | Apptivo | Follow Up Boss |
 | --- | --- | --- |
 | Typical plan | **Ultimate $480 USD/year** ✓ | Grow $696 USD/year |
-| Cost per feature point | **$89.95 USD** ✓ | $104.18 USD |
+| Cost per feature point | **$89.95 USD** ✓ | $105.06 USD |
 | All plans | Lite: $180 USD/year<br>Premium: $300 USD/year<br>Ultimate: $480 USD/year *(typical)*<br>Enterprise: | Grow: $696 USD/year *(typical)*<br>Pro: $4,992 USD/year<br>Platform: $9,996 USD/year |
 | Add-ons | Quick Start Setup (60-minute session) ($125 USD per session)<br>Remote training or configuration ($125 USD per hour)<br>On-site training and configuration ($850 USD per day)<br>Professional implementation ()<br>Data migration () | FUB Calling (Grow plan) ($39 USD per user ($33 USD billed annually)) |
 
@@ -102,7 +102,7 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 
 ## Features
 
-Apptivo earns **63.5** and Follow Up Boss **79.5** of 119 checklist points. They differ on **56** features: Apptivo is ahead on 17, Follow Up Boss on 39.
+Apptivo earns **63.5** and Follow Up Boss **79.5** of 120 checklist points. They differ on **56** features: Apptivo is ahead on 17, Follow Up Boss on 39.
 
 |  | Apptivo | Follow Up Boss |
 | --- | ---: | ---: |
@@ -123,7 +123,7 @@ Apptivo earns **63.5** and Follow Up Boss **79.5** of 119 checklist points. They
 | MLS *(3 differ)* | 1/3 | 1/3 |
 | Sync *(1 differ)* | **2.5/3** ✓ | 2/3 |
 | Mobile *(same)* | 1/2 | 1/2 |
-| Team *(3 differ)* | 5/6 | **5.5/6** ✓ |
+| Team *(3 differ)* | **5/6** ✓ | 5.5/7 |
 | Infrastructure *(1 differ)* | **2/3** ✓ | 1.5/3 |
 | Content *(3 differ)* | 0.5/7 | **1.5/7** ✓ |
 | Calculator *(1 differ)* | 0/5 | **0.5/5** ✓ |
@@ -350,7 +350,7 @@ Apptivo: its typical plan (Ultimate) costs $480 USD/year, against $696 USD for F
 
 ### Which has more features, Apptivo or Follow Up Boss?
 
-Follow Up Boss, with 79.5 of 119 points on our feature checklist against 63.5 for Apptivo.
+Follow Up Boss, with 79.5 of 120 points on our feature checklist against 63.5 for Apptivo.
 
 ### Do Apptivo and Follow Up Boss have free trials?
 
@@ -369,4 +369,4 @@ Follow Up Boss is the better fit for agents with an assistant, high-volume teams
 - [Apptivo vs Realvolve](apptivo-vs-realvolve.md)
 - [Follow Up Boss vs RealtyJuggler](follow-up-boss-vs-realtyjuggler.md)
 - [Follow Up Boss vs Wise Agent](follow-up-boss-vs-wise-agent.md)
-- [Follow Up Boss vs CloseCRM](closecrm-vs-follow-up-boss.md)
+- [Follow Up Boss vs CarrotCRM](carrotcrm-vs-follow-up-boss.md)

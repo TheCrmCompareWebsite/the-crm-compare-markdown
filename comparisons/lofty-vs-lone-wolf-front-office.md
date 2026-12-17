@@ -101,7 +101,7 @@ At about $4,188 USD/year, Front Office is poor value as a CRM alone, though a br
 
 ## Features
 
-Lofty earns **102** and Lone Wolf Front Office **60.5** of 119 checklist points. They differ on **63** features: Lofty is ahead on 59, Lone Wolf Front Office on 4.
+Lofty earns **102** and Lone Wolf Front Office **60.5** of 120 checklist points. They differ on **63** features: Lofty is ahead on 59, Lone Wolf Front Office on 4.
 
 |  | Lofty | Lone Wolf Front Office |
 | --- | ---: | ---: |
@@ -369,7 +369,7 @@ Lofty: its typical plan (Lofty Agent) costs $3,588 USD/year, against $4,188 USD 
 
 ### Which has more features, Lofty or Lone Wolf Front Office?
 
-Lofty, with 102 of 119 points on our feature checklist against 60.5 for Lone Wolf Front Office.
+Lofty, with 102 of 120 points on our feature checklist against 60.5 for Lone Wolf Front Office.
 
 ### Do Lofty and Lone Wolf Front Office have free trials?
 
@@ -387,5 +387,5 @@ Lofty is the better fit for high-volume teams and franchises; Lone Wolf Front Of
 - [Lofty vs Cloze](cloze-vs-lofty.md)
 - [Lofty vs IXACT Contact](ixact-contact-vs-lofty.md)
 - [Lofty vs Pipedrive](lofty-vs-pipedrive.md)
+- [Lofty vs Zoho CRM](lofty-vs-zoho-crm.md)
 - [Lofty vs AgentLocator](agentlocator-vs-lofty.md)
-- [Lofty vs Follow Up Boss](follow-up-boss-vs-lofty.md)

@@ -97,7 +97,7 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 
 ## Features
 
-Wise Agent earns **95.5** and Sierra Interactive **55.5** of 119 checklist points. They differ on **65** features: Wise Agent is ahead on 56, Sierra Interactive on 9.
+Wise Agent earns **95.5** and Sierra Interactive **55.5** of 120 checklist points. They differ on **65** features: Wise Agent is ahead on 56, Sierra Interactive on 9.
 
 |  | Wise Agent | Sierra Interactive |
 | --- | ---: | ---: |
@@ -353,7 +353,7 @@ Wise Agent: its typical plan (CRM) costs $499 USD/year, against $3,599 USD for S
 
 ### Which has more features, Wise Agent or Sierra Interactive?
 
-Wise Agent, with 95.5 of 119 points on our feature checklist against 55.5 for Sierra Interactive.
+Wise Agent, with 95.5 of 120 points on our feature checklist against 55.5 for Sierra Interactive.
 
 ### Do Wise Agent and Sierra Interactive have free trials?
 
@@ -367,9 +367,9 @@ Wise Agent is the better fit for new agents, average agents and agents with an a
 
 - [Wise Agent vs RealtyJuggler](realtyjuggler-vs-wise-agent.md)
 - [Wise Agent vs Apptivo](apptivo-vs-wise-agent.md)
+- [Wise Agent vs CarrotCRM](carrotcrm-vs-wise-agent.md)
+- [Wise Agent vs REI BlackBook](rei-blackbook-vs-wise-agent.md)
+- [Wise Agent vs REsimpli](resimpli-vs-wise-agent.md)
 - [Wise Agent vs CloseCRM](closecrm-vs-wise-agent.md)
 - [Wise Agent vs Cloze](cloze-vs-wise-agent.md)
 - [Wise Agent vs IXACT Contact](ixact-contact-vs-wise-agent.md)
-- [Wise Agent vs Pipedrive](pipedrive-vs-wise-agent.md)
-- [Wise Agent vs Follow Up Boss](follow-up-boss-vs-wise-agent.md)
-- [Wise Agent vs Insightly](insightly-vs-wise-agent.md)

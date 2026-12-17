@@ -101,7 +101,7 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 ## Features
 
-AgentLocator earns **67** and Lofty **102** of 119 checklist points. They differ on **57** features: AgentLocator is ahead on 4, Lofty on 53.
+AgentLocator earns **67** and Lofty **102** of 120 checklist points. They differ on **57** features: AgentLocator is ahead on 4, Lofty on 53.
 
 |  | AgentLocator | Lofty |
 | --- | ---: | ---: |
@@ -367,7 +367,7 @@ AgentLocator: its typical plan (Grow 12) costs $1,680 USD/year, against $3,588 U
 
 ### Which has more features, AgentLocator or Lofty?
 
-Lofty, with 102 of 119 points on our feature checklist against 67 for AgentLocator.
+Lofty, with 102 of 120 points on our feature checklist against 67 for AgentLocator.
 
 ### Do AgentLocator and Lofty have free trials?
 

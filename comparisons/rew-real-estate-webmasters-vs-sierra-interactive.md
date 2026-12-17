@@ -96,7 +96,7 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 
 ## Features
 
-REW (Real Estate Webmasters) earns **46** and Sierra Interactive **55.5** of 119 checklist points. They differ on **38** features: REW (Real Estate Webmasters) is ahead on 15, Sierra Interactive on 23.
+REW (Real Estate Webmasters) earns **46** and Sierra Interactive **55.5** of 120 checklist points. They differ on **38** features: REW (Real Estate Webmasters) is ahead on 15, Sierra Interactive on 23.
 
 |  | REW (Real Estate Webmasters) | Sierra Interactive |
 | --- | ---: | ---: |
@@ -305,7 +305,7 @@ Sierra Interactive: its typical plan (Starter) costs $3,599 USD/year, against $4
 
 ### Which has more features, REW (Real Estate Webmasters) or Sierra Interactive?
 
-Sierra Interactive, with 55.5 of 119 points on our feature checklist against 46 for REW (Real Estate Webmasters).
+Sierra Interactive, with 55.5 of 120 points on our feature checklist against 46 for REW (Real Estate Webmasters).
 
 ### Do REW (Real Estate Webmasters) and Sierra Interactive have free trials?
 

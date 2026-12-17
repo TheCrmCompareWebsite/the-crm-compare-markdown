@@ -7,13 +7,13 @@ crms:
 scores:
   - 9.8
   - 5.1
-date_modified: "2026-11-15"
+date_modified: "2026-12-10"
 website_page: "https://realestatecrmcompare.com/compare/lofty-vs-realtyjuggler"
 ---
 
 # RealtyJuggler vs Lofty
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/lofty-vs-realtyjuggler)*
+*Based on reports updated December 10, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/lofty-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 5.1 and wins 6 of the 6 categories.
 
@@ -21,7 +21,7 @@ website_page: "https://realestatecrmcompare.com/compare/lofty-vs-realtyjuggler"
 
 ### RealtyJuggler
 
-RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+RealtyJuggler earns a final score of **9.8** out of 10. It is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
 
 RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
 
@@ -60,7 +60,7 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 |  | RealtyJuggler | Lofty |
 | --- | --- | --- |
 | Typical plan | **RealtyJuggler $179 USD/year** ✓ | Lofty Agent $3,588 USD/year |
-| Cost per feature point | **$20.58 USD** ✓ | $418.60 USD |
+| Cost per feature point | **$20.48 USD** ✓ | $418.60 USD |
 | All plans | RealtyJuggler: $179 USD/year *(typical)* | Lofty Agent: $3,588 USD/year *(typical)*<br>Lofty Team: $7,788 USD/year<br>Lofty Broker 15: $11,988 USD/year<br>Lofty Broker 50: $15,588 USD/year<br>Lofty Enterprise: $27,588 USD/year |
 | Add-ons | None listed | Account activation (setup) fee ($500 USD)<br>Additional user (beyond the 2 included) ($99 USD)<br>Growth call package (500 minutes) ($15 USD)<br>Elite call package (unlimited minutes, power dialer) ($79 USD)<br>Growth text package (5,000 texts) ($49 USD)<br>Elite text package (10,000 texts) ($89 USD)<br>AI Sales Agent (200 leads) ($60 USD)<br>Lofty Present listing presentations ($19.99 USD)<br>Branding Bundle Growth (per user) ($99 USD)<br>Branding Bundle Elite (per user) ($149 USD)<br>Additional lead pond ($50 USD)<br>Office or team add-on (each) ($299 USD) |
 
@@ -75,12 +75,12 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 |  | RealtyJuggler | Lofty |
 | --- | ---: | ---: |
-| **Average rating, all sites** | **4.74★** ✓ | 2.84★ |
-| Ratings tallied | 149 | 296 |
-| G2 | **4.9★ (35)** ✓ | 4.1★ (50) |
-| Capterra | **4.3★ (34)** ✓ | 3.7★ (50) |
+| **Average rating, all sites** | **4.75★** ✓ | 2.84★ |
+| Ratings tallied | 159 | 296 |
+| G2 | **4.9★ (50)** ✓ | 4.1★ (50) |
+| Capterra | **4.3★ (32)** ✓ | 3.7★ (50) |
 | Trustpilot | **4.0★ (4)** ✓ | 1.1★ (22) |
-| BBB | **5.0★ (26)** ✓ | 1.2★ (31) |
+| BBB | **5.0★ (23)** ✓ | 1.2★ (31) |
 | Google Business Profile | **4.9★ (50)** ✓ | 2.8★ (23) |
 | Apple App Store | — | 2.4★ (47) |
 | Google Play | — | 2.3★ (50) |
@@ -101,7 +101,7 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 ## Features
 
-RealtyJuggler earns **103.5** and Lofty **102** of 119 checklist points. They differ on **54** features: RealtyJuggler is ahead on 34, Lofty on 20.
+RealtyJuggler earns **104** and Lofty **102** of 120 checklist points. They differ on **53** features: RealtyJuggler is ahead on 34, Lofty on 19.
 
 |  | RealtyJuggler | Lofty |
 | --- | ---: | ---: |
@@ -122,7 +122,7 @@ RealtyJuggler earns **103.5** and Lofty **102** of 119 checklist points. They di
 | MLS *(3 differ)* | 1/3 | **2.5/3** ✓ |
 | Sync *(2 differ)* | 2/3 | 2/3 |
 | Mobile *(same)* | 2/2 | 2/2 |
-| Team *(3 differ)* | 4/6 | **6/6** ✓ |
+| Team *(2 differ)* | 4.5/6 | **6/6** ✓ |
 | Infrastructure *(1 differ)* | **3/3** ✓ | 2.5/3 |
 | Content *(5 differ)* | **5.5/7** ✓ | 4/7 |
 | Calculator *(1 differ)* | **5/5** ✓ | 4/5 |
@@ -276,11 +276,10 @@ RealtyJuggler earns **103.5** and Lofty **102** of 119 checklist points. They di
 
 |  | RealtyJuggler | Lofty |
 | --- | :---: | :---: |
-| Limit permissions for some team members | ◐ | ✓ |
 | Record-Level Permissions | ✕ | ✓ |
 | Outside Vendor Database Access | ◐ | ✓ |
 
-3 other features are the same in both.
+4 other features are the same in both.
 
 #### Infrastructure
 
@@ -336,7 +335,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Lofty |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. | Lofty Inc. (formerly Chime Technologies), a subsidiary of Moatable, Inc. |
+| Company | RealOrganized, Inc. (privately owned) | Lofty Inc. (formerly Chime Technologies), a subsidiary of Moatable, Inc. |
 | Location | Fort Collins, Colorado, United States | Phoenix, Arizona, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [lofty.com](https://lofty.com/real-estate/crm) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Lofty report](../reports/lofty.md) |
@@ -353,7 +352,7 @@ RealtyJuggler: its typical plan costs $179 USD/year, against $3,588 USD for Loft
 
 ### Which has more features, RealtyJuggler or Lofty?
 
-RealtyJuggler, with 103.5 of 119 points on our feature checklist against 102 for Lofty.
+RealtyJuggler, with 104 of 120 points on our feature checklist against 102 for Lofty.
 
 ### Do RealtyJuggler and Lofty have free trials?
 
@@ -367,9 +366,9 @@ RealtyJuggler is the better fit for new agents, average agents, agents with an a
 
 - [RealtyJuggler vs Wise Agent](realtyjuggler-vs-wise-agent.md)
 - [RealtyJuggler vs Apptivo](apptivo-vs-realtyjuggler.md)
+- [RealtyJuggler vs CarrotCRM](carrotcrm-vs-realtyjuggler.md)
+- [RealtyJuggler vs REI BlackBook](realtyjuggler-vs-rei-blackbook.md)
+- [RealtyJuggler vs REsimpli](realtyjuggler-vs-resimpli.md)
 - [RealtyJuggler vs CloseCRM](closecrm-vs-realtyjuggler.md)
 - [RealtyJuggler vs Cloze](cloze-vs-realtyjuggler.md)
 - [RealtyJuggler vs IXACT Contact](ixact-contact-vs-realtyjuggler.md)
-- [RealtyJuggler vs Pipedrive](pipedrive-vs-realtyjuggler.md)
-- [RealtyJuggler vs AgentLocator](agentlocator-vs-realtyjuggler.md)
-- [RealtyJuggler vs Follow Up Boss](follow-up-boss-vs-realtyjuggler.md)

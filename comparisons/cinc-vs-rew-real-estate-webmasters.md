@@ -101,7 +101,7 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 ## Features
 
-REW (Real Estate Webmasters) earns **46** and CINC **69.5** of 119 checklist points. They differ on **48** features: REW (Real Estate Webmasters) is ahead on 11, CINC on 37.
+REW (Real Estate Webmasters) earns **46** and CINC **69.5** of 120 checklist points. They differ on **48** features: REW (Real Estate Webmasters) is ahead on 11, CINC on 37.
 
 |  | REW (Real Estate Webmasters) | CINC |
 | --- | ---: | ---: |
@@ -356,7 +356,7 @@ REW (Real Estate Webmasters): its typical plan (Single User) costs $4,200 USD/ye
 
 ### Which has more features, REW (Real Estate Webmasters) or CINC?
 
-CINC, with 69.5 of 119 points on our feature checklist against 46 for REW (Real Estate Webmasters).
+CINC, with 69.5 of 120 points on our feature checklist against 46 for REW (Real Estate Webmasters).
 
 ### Do REW (Real Estate Webmasters) and CINC have free trials?
 

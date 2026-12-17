@@ -100,7 +100,7 @@ For an individual agent, an agent with an assistant, or a small team, BoldTrail 
 
 ## Features
 
-Lone Wolf Relationships earns **30** and BoldTrail **79.5** of 119 checklist points. They differ on **82** features: Lone Wolf Relationships is ahead on 10, BoldTrail on 72.
+Lone Wolf Relationships earns **30** and BoldTrail **79.5** of 120 checklist points. They differ on **82** features: Lone Wolf Relationships is ahead on 10, BoldTrail on 72.
 
 |  | Lone Wolf Relationships | BoldTrail |
 | --- | ---: | ---: |
@@ -382,7 +382,7 @@ Lone Wolf Relationships: its typical plan (Relationships) costs $399 USD/year, a
 
 ### Which has more features, Lone Wolf Relationships or BoldTrail?
 
-BoldTrail, with 79.5 of 119 points on our feature checklist against 30 for Lone Wolf Relationships.
+BoldTrail, with 79.5 of 120 points on our feature checklist against 30 for Lone Wolf Relationships.
 
 ### Do Lone Wolf Relationships and BoldTrail have free trials?
 
@@ -401,4 +401,4 @@ BoldTrail is the better fit for high-volume teams. The full reports: [Lone Wolf 
 - [Lone Wolf Relationships vs Brivity](brivity-vs-lone-wolf-relationships.md)
 - [Lone Wolf Relationships vs Lofty](lofty-vs-lone-wolf-relationships.md)
 - [Lone Wolf Relationships vs Top Producer](lone-wolf-relationships-vs-top-producer.md)
-- [Lone Wolf Relationships vs PropertyBase Salesforce Edition](lone-wolf-relationships-vs-propertybase-salesforce-edition.md)
+- [Lone Wolf Relationships vs KW Command](kw-command-vs-lone-wolf-relationships.md)

@@ -104,7 +104,7 @@ At its price, Top Producer is below average in value, and familiarity determines
 
 ## Features
 
-Pipedrive earns **62** and Top Producer **68.5** of 119 checklist points. They differ on **62** features: Pipedrive is ahead on 26, Top Producer on 36.
+Pipedrive earns **62** and Top Producer **68.5** of 120 checklist points. They differ on **62** features: Pipedrive is ahead on 26, Top Producer on 36.
 
 |  | Pipedrive | Top Producer |
 | --- | ---: | ---: |
@@ -368,7 +368,7 @@ Pipedrive: its typical plan (Growth) costs $468 USD/year, against $2,148 USD for
 
 ### Which has more features, Pipedrive or Top Producer?
 
-Top Producer, with 68.5 of 119 points on our feature checklist against 62 for Pipedrive.
+Top Producer, with 68.5 of 120 points on our feature checklist against 62 for Pipedrive.
 
 ### Do Pipedrive and Top Producer have free trials?
 
@@ -383,8 +383,8 @@ Top Producer is the better fit for average agents, agents with an assistant and 
 - [Pipedrive vs RealtyJuggler](pipedrive-vs-realtyjuggler.md)
 - [Pipedrive vs Wise Agent](pipedrive-vs-wise-agent.md)
 - [Pipedrive vs CloseCRM](closecrm-vs-pipedrive.md)
+- [Pipedrive vs Zoho CRM](pipedrive-vs-zoho-crm.md)
 - [Pipedrive vs Follow Up Boss](follow-up-boss-vs-pipedrive.md)
 - [Pipedrive vs Insightly](insightly-vs-pipedrive.md)
-- [Pipedrive vs Zoho CRM](pipedrive-vs-zoho-crm.md)
 - [Pipedrive vs Realvolve](pipedrive-vs-realvolve.md)
 - [Pipedrive vs HubSpot Sales Hub](hubspot-sales-hub-vs-pipedrive.md)

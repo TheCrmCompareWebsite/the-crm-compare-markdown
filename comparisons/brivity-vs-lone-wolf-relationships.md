@@ -98,7 +98,7 @@ For an office or franchise already committed to Lone Wolf, Relationships is a re
 
 ## Features
 
-Brivity earns **72.5** and Lone Wolf Relationships **30** of 119 checklist points. They differ on **76** features: Brivity is ahead on 64, Lone Wolf Relationships on 12.
+Brivity earns **72.5** and Lone Wolf Relationships **30** of 120 checklist points. They differ on **76** features: Brivity is ahead on 64, Lone Wolf Relationships on 12.
 
 |  | Brivity | Lone Wolf Relationships |
 | --- | ---: | ---: |
@@ -379,7 +379,7 @@ Lone Wolf Relationships: its typical plan (Relationships) costs $399 USD/year, a
 
 ### Which has more features, Brivity or Lone Wolf Relationships?
 
-Brivity, with 72.5 of 119 points on our feature checklist against 30 for Lone Wolf Relationships.
+Brivity, with 72.5 of 120 points on our feature checklist against 30 for Lone Wolf Relationships.
 
 ### Do Brivity and Lone Wolf Relationships have free trials?
 

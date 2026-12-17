@@ -7,13 +7,13 @@ crms:
 scores:
   - 6.7
   - 5.4
-date_modified: "2026-12-08"
+date_modified: "2026-12-12"
 website_page: "https://realestatecrmcompare.com/compare/gohighlevel-vs-ixact-contact"
 ---
 
 # IXACT Contact vs GoHighLevel
 
-*Based on reports updated December 8, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/gohighlevel-vs-ixact-contact)*
+*Based on reports updated December 12, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/gohighlevel-vs-ixact-contact)*
 
 **IXACT Contact** scores 6.7 to 5.4 and wins 4 of the 6 categories; GoHighLevel wins governance.
 
@@ -60,7 +60,7 @@ On price alone, GoHighLevel is a fair value, and an agent who wants a marketing 
 |  | IXACT Contact | GoHighLevel |
 | --- | --- | --- |
 | Typical plan | **IXACT Contact $561 USD/year** ✓ | Starter $970 USD/year |
-| Cost per feature point | **$79.95 USD** ✓ | $174.89 USD |
+| Cost per feature point | **$79.95 USD** ✓ | $177.58 USD |
 | All plans | IXACT Contact: $561 USD/year *(typical)*<br>Broker Program: | Starter: $970 USD/year *(typical)*<br>Unlimited: $2,970 USD/year<br>Founder: $4,970 USD/year<br>Enterprise: |
 | Add-ons | IDX Broker Core (listings on the agent website) ($50 USD)<br>IDX setup ($69 USD)<br>Website domain registration ($2 USD)<br>Social Stream (automated social media posts) ($20 USD)<br>Custom texting number (includes 100 credits a month) ($5 USD)<br>Extra texting credits ($15 USD for 500)<br>Extra mass emails ($10 USD for 1,000) | Premium Support (dedicated representative) ($500 USD)<br>AI Employee ($50 USD per sub-account (Growth plan))<br>Branded client portal app ($49 USD per sub-account)<br>Dedicated email IP address ($59 USD per IP address)<br>HIPAA compliance ($297 USD)<br>Online listings management ($30 USD per sub-account)<br>Premium prospecting tool ($29 USD per sub-account)<br>SEO (powered by Search Atlas) ($79 USD per sub-account)<br>WhatsApp integration ($10 USD per sub-account)<br>White-label mobile app ($497 USD)<br>WordPress hosting ($10 USD per site) |
 
@@ -103,7 +103,7 @@ On price alone, GoHighLevel is a fair value, and an agent who wants a marketing 
 
 ## Features
 
-IXACT Contact earns **83.5** and GoHighLevel **66** of 119 checklist points. They differ on **60** features: IXACT Contact is ahead on 42, GoHighLevel on 18.
+IXACT Contact earns **83.5** and GoHighLevel **65** of 120 checklist points. They differ on **62** features: IXACT Contact is ahead on 44, GoHighLevel on 18.
 
 |  | IXACT Contact | GoHighLevel |
 | --- | ---: | ---: |
@@ -111,10 +111,10 @@ IXACT Contact earns **83.5** and GoHighLevel **66** of 119 checklist points. The
 | Import *(1 differ)* | 1/4 | **1.5/4** ✓ |
 | Export *(3 differ)* | **3.5/5** ✓ | 2.5/5 |
 | Calendar *(1 differ)* | 3/4 | **4/4** ✓ |
-| Tasks *(5 differ)* | **7/9** ✓ | 5.5/9 |
+| Tasks *(6 differ)* | **7/9** ✓ | 5/9 |
 | Email *(2 differ)* | 9.5/11 | **11/11** ✓ |
 | Print *(7 differ)* | **6.5/7** ✓ | 1.5/7 |
-| SMS *(4 differ)* | 5/8 | **6/8** ✓ |
+| SMS *(5 differ)* | 5/8 | **5.5/8** ✓ |
 | Phone *(1 differ)* | **1/1** ✓ | 0.5/1 |
 | API *(2 differ)* | **3/3** ✓ | 1/3 |
 | Leads *(3 differ)* | **5.5/8** ✓ | 5/8 |
@@ -175,13 +175,14 @@ IXACT Contact earns **83.5** and GoHighLevel **66** of 119 checklist points. The
 
 |  | IXACT Contact | GoHighLevel |
 | --- | :---: | :---: |
+| Activity Plans | ✓ | ◐ |
 | Conditional Workflows | ✕ | ✓ |
 | Sortable & Filterable List | ◐ | ✓ |
 | Touch Cycle Reminders | ✓ | ✕ |
 | Daily Call List | ✓ | ✕ |
 | B-Day/Anniversary Reminders | ✓ | ✕ |
 
-4 other features are the same in both.
+3 other features are the same in both.
 
 #### Email
 
@@ -211,9 +212,10 @@ IXACT Contact earns **83.5** and GoHighLevel **66** of 119 checklist points. The
 | Tasks / Appointments Notifications | ✕ | ◐ |
 | Notifications of new leads | ✓ | ✕ |
 | Opened/Read status of text messages | ✕ | ◐ |
+| Bulk texting | ✓ | ◐ |
 | Multi-Party Group Chat | ✕ | ✓ |
 
-4 other features are the same in both.
+3 other features are the same in both.
 
 #### Phone
 
@@ -341,7 +343,7 @@ IXACT Contact earns **83.5** and GoHighLevel **66** of 119 checklist points. The
 | --- | :---: | :---: |
 | Agent website (IDX is a paid add-on) | ◐ | — |
 | Unlimited Contacts | ✓ | — |
-| Website builder (no IDX) | — | ◐ |
+| Website builder (no IDX) | — | ✕ |
 | Hosted landing pages | — | ✓ |
 | Social media posting automation | — | ✓ |
 | E-signature documents | — | ✓ |
@@ -375,7 +377,7 @@ IXACT Contact: its typical plan costs $561 USD/year, against $970 USD for GoHigh
 
 ### Which has more features, IXACT Contact or GoHighLevel?
 
-IXACT Contact, with 83.5 of 119 points on our feature checklist against 66 for GoHighLevel.
+IXACT Contact, with 83.5 of 120 points on our feature checklist against 65 for GoHighLevel.
 
 ### Do IXACT Contact and GoHighLevel have free trials?
 

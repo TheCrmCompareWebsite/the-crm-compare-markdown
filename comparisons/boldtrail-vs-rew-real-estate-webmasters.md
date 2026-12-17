@@ -101,7 +101,7 @@ For an individual agent, an agent with an assistant, or a small team, BoldTrail 
 
 ## Features
 
-REW (Real Estate Webmasters) earns **46** and BoldTrail **79.5** of 119 checklist points. They differ on **54** features: REW (Real Estate Webmasters) is ahead on 7, BoldTrail on 47.
+REW (Real Estate Webmasters) earns **46** and BoldTrail **79.5** of 120 checklist points. They differ on **54** features: REW (Real Estate Webmasters) is ahead on 7, BoldTrail on 47.
 
 |  | REW (Real Estate Webmasters) | BoldTrail |
 | --- | ---: | ---: |
@@ -343,7 +343,7 @@ REW (Real Estate Webmasters): its typical plan (Single User) costs $4,200 USD/ye
 
 ### Which has more features, REW (Real Estate Webmasters) or BoldTrail?
 
-BoldTrail, with 79.5 of 119 points on our feature checklist against 46 for REW (Real Estate Webmasters).
+BoldTrail, with 79.5 of 120 points on our feature checklist against 46 for REW (Real Estate Webmasters).
 
 ### Do REW (Real Estate Webmasters) and BoldTrail have free trials?
 

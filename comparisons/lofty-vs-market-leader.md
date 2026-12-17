@@ -103,7 +103,7 @@ As a value proposition, Market Leader falls short. It can make sense for a team 
 
 ## Features
 
-Lofty earns **102** and Market Leader **51** of 119 checklist points. They differ on **70** features: Lofty is ahead on 65, Market Leader on 5.
+Lofty earns **102** and Market Leader **51** of 120 checklist points. They differ on **70** features: Lofty is ahead on 65, Market Leader on 5.
 
 |  | Lofty | Market Leader |
 | --- | ---: | ---: |
@@ -382,7 +382,7 @@ Market Leader: its typical plan (Market Leader Professional) costs $2,268 USD/ye
 
 ### Which has more features, Lofty or Market Leader?
 
-Lofty, with 102 of 119 points on our feature checklist against 51 for Market Leader.
+Lofty, with 102 of 120 points on our feature checklist against 51 for Market Leader.
 
 ### Do Lofty and Market Leader have free trials?
 
@@ -400,5 +400,5 @@ Lofty is the better fit for offices and franchises; Market Leader is the better 
 - [Lofty vs Cloze](cloze-vs-lofty.md)
 - [Lofty vs IXACT Contact](ixact-contact-vs-lofty.md)
 - [Lofty vs Pipedrive](lofty-vs-pipedrive.md)
+- [Lofty vs Zoho CRM](lofty-vs-zoho-crm.md)
 - [Lofty vs AgentLocator](agentlocator-vs-lofty.md)
-- [Lofty vs Follow Up Boss](follow-up-boss-vs-lofty.md)

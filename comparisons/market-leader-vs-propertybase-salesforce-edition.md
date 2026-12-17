@@ -102,7 +102,7 @@ As a value proposition, Market Leader falls short. It can make sense for a team 
 
 ## Features
 
-PropertyBase Salesforce Edition earns **74** and Market Leader **51** of 119 checklist points. They differ on **53** features: PropertyBase Salesforce Edition is ahead on 41, Market Leader on 12.
+PropertyBase Salesforce Edition earns **74** and Market Leader **51** of 120 checklist points. They differ on **53** features: PropertyBase Salesforce Edition is ahead on 41, Market Leader on 12.
 
 |  | PropertyBase Salesforce Edition | Market Leader |
 | --- | ---: | ---: |
@@ -351,7 +351,7 @@ Market Leader: its typical plan (Market Leader Professional) costs $2,268 USD/ye
 
 ### Which has more features, PropertyBase Salesforce Edition or Market Leader?
 
-PropertyBase Salesforce Edition, with 74 of 119 points on our feature checklist against 51 for Market Leader.
+PropertyBase Salesforce Edition, with 74 of 120 points on our feature checklist against 51 for Market Leader.
 
 ### Do PropertyBase Salesforce Edition and Market Leader have free trials?
 

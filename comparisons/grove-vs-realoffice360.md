@@ -98,7 +98,7 @@ Grove is a fair value for a solo agent focused on past clients and referrals who
 
 ## Features
 
-RealOffice360 earns **46.5** and Grove **37** of 119 checklist points. They differ on **45** features: RealOffice360 is ahead on 28, Grove on 17.
+RealOffice360 earns **46.5** and Grove **37** of 120 checklist points. They differ on **45** features: RealOffice360 is ahead on 28, Grove on 17.
 
 |  | RealOffice360 | Grove |
 | --- | ---: | ---: |
@@ -336,7 +336,7 @@ RealOffice360: its typical plan (Premium Solo) costs $300 USD/year, against $600
 
 ### Which has more features, RealOffice360 or Grove?
 
-RealOffice360, with 46.5 of 119 points on our feature checklist against 37 for Grove.
+RealOffice360, with 46.5 of 120 points on our feature checklist against 37 for Grove.
 
 ### Do RealOffice360 and Grove have free trials?
 

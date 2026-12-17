@@ -101,7 +101,7 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 ## Features
 
-Realvolve earns **74.5** and Lofty **102** of 119 checklist points. They differ on **61** features: Realvolve is ahead on 17, Lofty on 44.
+Realvolve earns **74.5** and Lofty **102** of 120 checklist points. They differ on **61** features: Realvolve is ahead on 17, Lofty on 44.
 
 |  | Realvolve | Lofty |
 | --- | ---: | ---: |
@@ -369,7 +369,7 @@ Realvolve: its typical plan (Professional) costs $790 USD/year, against $3,588 U
 
 ### Which has more features, Realvolve or Lofty?
 
-Lofty, with 102 of 119 points on our feature checklist against 74.5 for Realvolve.
+Lofty, with 102 of 120 points on our feature checklist against 74.5 for Realvolve.
 
 ### Do Realvolve and Lofty have free trials?
 
@@ -387,5 +387,5 @@ Realvolve is the better fit for agents with an assistant; Lofty is the better fi
 - [Realvolve vs CloseCRM](closecrm-vs-realvolve.md)
 - [Realvolve vs IXACT Contact](ixact-contact-vs-realvolve.md)
 - [Realvolve vs Pipedrive](pipedrive-vs-realvolve.md)
+- [Realvolve vs Zoho CRM](realvolve-vs-zoho-crm.md)
 - [Realvolve vs Follow Up Boss](follow-up-boss-vs-realvolve.md)
-- [Realvolve vs Referral Maker CRM](realvolve-vs-referral-maker-crm.md)

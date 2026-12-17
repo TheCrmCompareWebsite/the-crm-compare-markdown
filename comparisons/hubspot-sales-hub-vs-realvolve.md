@@ -102,7 +102,7 @@ On value, it sits in the middle: the price is fair for the software, but an agen
 
 ## Features
 
-Realvolve earns **74.5** and HubSpot Sales Hub **70.5** of 119 checklist points. They differ on **57** features: Realvolve is ahead on 33, HubSpot Sales Hub on 24.
+Realvolve earns **74.5** and HubSpot Sales Hub **70.5** of 120 checklist points. They differ on **57** features: Realvolve is ahead on 33, HubSpot Sales Hub on 24.
 
 |  | Realvolve | HubSpot Sales Hub |
 | --- | ---: | ---: |
@@ -354,7 +354,7 @@ Realvolve: its typical plan (Professional) costs $790 USD/year, against $1,080 U
 
 ### Which has more features, Realvolve or HubSpot Sales Hub?
 
-Realvolve, with 74.5 of 119 points on our feature checklist against 70.5 for HubSpot Sales Hub.
+Realvolve, with 74.5 of 120 points on our feature checklist against 70.5 for HubSpot Sales Hub.
 
 ### Do Realvolve and HubSpot Sales Hub have free trials?
 
@@ -372,5 +372,5 @@ Realvolve is the better fit for agents with an assistant and high-volume teams. 
 - [Realvolve vs CloseCRM](closecrm-vs-realvolve.md)
 - [Realvolve vs IXACT Contact](ixact-contact-vs-realvolve.md)
 - [Realvolve vs Pipedrive](pipedrive-vs-realvolve.md)
+- [Realvolve vs Zoho CRM](realvolve-vs-zoho-crm.md)
 - [Realvolve vs Follow Up Boss](follow-up-boss-vs-realvolve.md)
-- [Realvolve vs Referral Maker CRM](realvolve-vs-referral-maker-crm.md)

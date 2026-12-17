@@ -100,7 +100,7 @@ As a CRM alone, RealGeeks is poor value, priced near the top of the market for a
 
 ## Features
 
-Brivity earns **72.5** and Real Geeks **74.5** of 119 checklist points. They differ on **63** features: Brivity is ahead on 34, Real Geeks on 29.
+Brivity earns **72.5** and Real Geeks **74.5** of 120 checklist points. They differ on **63** features: Brivity is ahead on 34, Real Geeks on 29.
 
 |  | Brivity | Real Geeks |
 | --- | ---: | ---: |
@@ -371,7 +371,7 @@ Brivity: its typical plan (Growth (Solo Agent)) costs $3,588 USD/year, against $
 
 ### Which has more features, Brivity or Real Geeks?
 
-Real Geeks, with 74.5 of 119 points on our feature checklist against 72.5 for Brivity.
+Real Geeks, with 74.5 of 120 points on our feature checklist against 72.5 for Brivity.
 
 ### Do Brivity and Real Geeks have free trials?
 

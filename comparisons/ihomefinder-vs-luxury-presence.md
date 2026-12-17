@@ -100,7 +100,7 @@ Measured as a CRM, Luxury Presence is poor value. For a team or an established a
 
 ## Features
 
-iHomefinder earns **48.5** and Luxury Presence **41.5** of 119 checklist points. They differ on **43** features: iHomefinder is ahead on 26, Luxury Presence on 17.
+iHomefinder earns **48.5** and Luxury Presence **41.5** of 120 checklist points. They differ on **43** features: iHomefinder is ahead on 26, Luxury Presence on 17.
 
 |  | iHomefinder | Luxury Presence |
 | --- | ---: | ---: |
@@ -329,7 +329,7 @@ iHomefinder: its typical plan (Lead Maximizer) costs $4,309 USD/year, against $7
 
 ### Which has more features, iHomefinder or Luxury Presence?
 
-iHomefinder, with 48.5 of 119 points on our feature checklist against 41.5 for Luxury Presence.
+iHomefinder, with 48.5 of 120 points on our feature checklist against 41.5 for Luxury Presence.
 
 ### Do iHomefinder and Luxury Presence have free trials?
 

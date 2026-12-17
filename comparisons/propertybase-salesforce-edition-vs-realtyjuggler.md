@@ -7,13 +7,13 @@ crms:
 scores:
   - 9.8
   - 4.6
-date_modified: "2026-11-15"
+date_modified: "2026-12-10"
 website_page: "https://realestatecrmcompare.com/compare/propertybase-salesforce-edition-vs-realtyjuggler"
 ---
 
 # RealtyJuggler vs PropertyBase Salesforce Edition
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/propertybase-salesforce-edition-vs-realtyjuggler)*
+*Based on reports updated December 10, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/propertybase-salesforce-edition-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 4.6 and wins 6 of the 6 categories.
 
@@ -21,7 +21,7 @@ website_page: "https://realestatecrmcompare.com/compare/propertybase-salesforce-
 
 ### RealtyJuggler
 
-RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+RealtyJuggler earns a final score of **9.8** out of 10. It is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
 
 RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
 
@@ -60,7 +60,7 @@ At more than $10,000 USD/year for the smallest purchase, it is poor value for an
 |  | RealtyJuggler | PropertyBase Salesforce Edition |
 | --- | --- | --- |
 | Typical plan | **RealtyJuggler $179 USD/year** ✓ | Propertybase Salesforce Edition $10,680 USD/year |
-| Cost per feature point | **$20.58 USD** ✓ | $1,717.46 USD |
+| Cost per feature point | **$20.48 USD** ✓ | $1,717.46 USD |
 | All plans | RealtyJuggler: $179 USD/year *(typical)* | Propertybase Salesforce Edition: $10,680 USD/year *(typical)* |
 | Add-ons | None listed | Additional user ($89 USD/month)<br>Implementation (professional services) ()<br>Premier onboarding () |
 
@@ -75,12 +75,12 @@ At more than $10,000 USD/year for the smallest purchase, it is poor value for an
 
 |  | RealtyJuggler | PropertyBase Salesforce Edition |
 | --- | ---: | ---: |
-| **Average rating, all sites** | **4.74★** ✓ | 3.44★ |
-| Ratings tallied | 149 | 86 |
-| G2 | **4.9★ (35)** ✓ | 3.1★ (33) |
-| Capterra | **4.3★ (34)** ✓ | 3.8★ (49) |
+| **Average rating, all sites** | **4.75★** ✓ | 3.44★ |
+| Ratings tallied | 159 | 86 |
+| G2 | **4.9★ (50)** ✓ | 3.1★ (33) |
+| Capterra | **4.3★ (32)** ✓ | 3.8★ (49) |
 | Trustpilot | **4.0★ (4)** ✓ | 1.0★ (1) |
-| BBB | **5.0★ (26)** ✓ | 1.0★ (1) |
+| BBB | **5.0★ (23)** ✓ | 1.0★ (1) |
 | Google Business Profile | **4.9★ (50)** ✓ | 4.0★ (1) |
 | TrustRadius | — | 1.0★ (1) |
 
@@ -97,7 +97,7 @@ At more than $10,000 USD/year for the smallest purchase, it is poor value for an
 
 ## Features
 
-RealtyJuggler earns **103.5** and PropertyBase Salesforce Edition **74** of 119 checklist points. They differ on **60** features: RealtyJuggler is ahead on 47, PropertyBase Salesforce Edition on 13.
+RealtyJuggler earns **104** and PropertyBase Salesforce Edition **74** of 120 checklist points. They differ on **59** features: RealtyJuggler is ahead on 47, PropertyBase Salesforce Edition on 12.
 
 |  | RealtyJuggler | PropertyBase Salesforce Edition |
 | --- | ---: | ---: |
@@ -118,7 +118,7 @@ RealtyJuggler earns **103.5** and PropertyBase Salesforce Edition **74** of 119 
 | MLS *(2 differ)* | 1/3 | **2/3** ✓ |
 | Sync *(1 differ)* | 2/3 | **2.5/3** ✓ |
 | Mobile *(1 differ)* | **2/2** ✓ | 1/2 |
-| Team *(2 differ)* | 4/6 | **5/6** ✓ |
+| Team *(1 differ)* | 4.5/6 | **5/6** ✓ |
 | Infrastructure *(1 differ)* | **3/3** ✓ | 2/3 |
 | Content *(5 differ)* | **5.5/7** ✓ | 2/7 |
 | Calculator *(5 differ)* | **5/5** ✓ | 0.5/5 |
@@ -294,10 +294,9 @@ RealtyJuggler earns **103.5** and PropertyBase Salesforce Edition **74** of 119 
 
 |  | RealtyJuggler | PropertyBase Salesforce Edition |
 | --- | :---: | :---: |
-| Limit permissions for some team members | ◐ | ✓ |
 | Record-Level Permissions | ✕ | ◐ |
 
-4 other features are the same in both.
+5 other features are the same in both.
 
 #### Infrastructure
 
@@ -347,7 +346,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | PropertyBase Salesforce Edition |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. | Lone Wolf Real Estate Technologies, Inc. |
+| Company | RealOrganized, Inc. (privately owned) | Lone Wolf Real Estate Technologies, Inc. |
 | Location | Fort Collins, Colorado, United States | Dallas, Texas, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [propertybase.lwolf.com](https://propertybase.lwolf.com/) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [PropertyBase Salesforce Edition report](../reports/propertybase-salesforce-edition.md) |
@@ -364,7 +363,7 @@ RealtyJuggler: its typical plan costs $179 USD/year, against $10,680 USD for Pro
 
 ### Which has more features, RealtyJuggler or PropertyBase Salesforce Edition?
 
-RealtyJuggler, with 103.5 of 119 points on our feature checklist against 74 for PropertyBase Salesforce Edition.
+RealtyJuggler, with 104 of 120 points on our feature checklist against 74 for PropertyBase Salesforce Edition.
 
 ### Do RealtyJuggler and PropertyBase Salesforce Edition have free trials?
 
@@ -378,9 +377,9 @@ RealtyJuggler is the better fit for new agents, average agents and agents with a
 
 - [RealtyJuggler vs Wise Agent](realtyjuggler-vs-wise-agent.md)
 - [RealtyJuggler vs Apptivo](apptivo-vs-realtyjuggler.md)
+- [RealtyJuggler vs CarrotCRM](carrotcrm-vs-realtyjuggler.md)
+- [RealtyJuggler vs REI BlackBook](realtyjuggler-vs-rei-blackbook.md)
+- [RealtyJuggler vs REsimpli](realtyjuggler-vs-resimpli.md)
 - [RealtyJuggler vs CloseCRM](closecrm-vs-realtyjuggler.md)
 - [RealtyJuggler vs Cloze](cloze-vs-realtyjuggler.md)
 - [RealtyJuggler vs IXACT Contact](ixact-contact-vs-realtyjuggler.md)
-- [RealtyJuggler vs Pipedrive](pipedrive-vs-realtyjuggler.md)
-- [RealtyJuggler vs AgentLocator](agentlocator-vs-realtyjuggler.md)
-- [RealtyJuggler vs Follow Up Boss](follow-up-boss-vs-realtyjuggler.md)

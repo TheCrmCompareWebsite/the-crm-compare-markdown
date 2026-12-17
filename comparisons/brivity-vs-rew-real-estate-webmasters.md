@@ -98,7 +98,7 @@ REW is a poor value for a new or solo agent. For a team or office that will use 
 
 ## Features
 
-Brivity earns **72.5** and REW (Real Estate Webmasters) **46** of 119 checklist points. They differ on **62** features: Brivity is ahead on 45, REW (Real Estate Webmasters) on 17.
+Brivity earns **72.5** and REW (Real Estate Webmasters) **46** of 120 checklist points. They differ on **62** features: Brivity is ahead on 45, REW (Real Estate Webmasters) on 17.
 
 |  | Brivity | REW (Real Estate Webmasters) |
 | --- | ---: | ---: |
@@ -364,7 +364,7 @@ Brivity: its typical plan (Growth (Solo Agent)) costs $3,588 USD/year, against $
 
 ### Which has more features, Brivity or REW (Real Estate Webmasters)?
 
-Brivity, with 72.5 of 119 points on our feature checklist against 46 for REW (Real Estate Webmasters).
+Brivity, with 72.5 of 120 points on our feature checklist against 46 for REW (Real Estate Webmasters).
 
 ### Do Brivity and REW (Real Estate Webmasters) have free trials?
 

@@ -100,7 +100,7 @@ For an individual agent, an agent with an assistant, or a small team, BoldTrail 
 
 ## Features
 
-PropertyBase Salesforce Edition earns **74** and BoldTrail **79.5** of 119 checklist points. They differ on **55** features: PropertyBase Salesforce Edition is ahead on 27, BoldTrail on 28.
+PropertyBase Salesforce Edition earns **74** and BoldTrail **79.5** of 120 checklist points. They differ on **55** features: PropertyBase Salesforce Edition is ahead on 27, BoldTrail on 28.
 
 |  | PropertyBase Salesforce Edition | BoldTrail |
 | --- | ---: | ---: |
@@ -364,7 +364,7 @@ BoldTrail: its typical plan (Base) costs $5,988 USD/year, against $10,680 USD fo
 
 ### Which has more features, PropertyBase Salesforce Edition or BoldTrail?
 
-BoldTrail, with 79.5 of 119 points on our feature checklist against 74 for PropertyBase Salesforce Edition.
+BoldTrail, with 79.5 of 120 points on our feature checklist against 74 for PropertyBase Salesforce Edition.
 
 ### Do PropertyBase Salesforce Edition and BoldTrail have free trials?
 

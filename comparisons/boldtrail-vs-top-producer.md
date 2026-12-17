@@ -102,7 +102,7 @@ For an individual agent, an agent with an assistant, or a small team, BoldTrail 
 
 ## Features
 
-Top Producer earns **68.5** and BoldTrail **79.5** of 119 checklist points. They differ on **61** features: Top Producer is ahead on 27, BoldTrail on 34.
+Top Producer earns **68.5** and BoldTrail **79.5** of 120 checklist points. They differ on **61** features: Top Producer is ahead on 27, BoldTrail on 34.
 
 |  | Top Producer | BoldTrail |
 | --- | ---: | ---: |
@@ -373,7 +373,7 @@ Top Producer: its typical plan (Pro) costs $2,148 USD/year, against $5,988 USD f
 
 ### Which has more features, Top Producer or BoldTrail?
 
-BoldTrail, with 79.5 of 119 points on our feature checklist against 68.5 for Top Producer.
+BoldTrail, with 79.5 of 120 points on our feature checklist against 68.5 for Top Producer.
 
 ### Do Top Producer and BoldTrail have free trials?
 

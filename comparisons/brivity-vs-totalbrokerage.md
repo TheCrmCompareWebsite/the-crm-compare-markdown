@@ -97,7 +97,7 @@ For an office that wants a single back-office system and is comfortable with the
 
 ## Features
 
-Brivity earns **72.5** and TotalBrokerage **63.5** of 119 checklist points. They differ on **60** features: Brivity is ahead on 35, TotalBrokerage on 25.
+Brivity earns **72.5** and TotalBrokerage **63.5** of 120 checklist points. They differ on **60** features: Brivity is ahead on 35, TotalBrokerage on 25.
 
 |  | Brivity | TotalBrokerage |
 | --- | ---: | ---: |
@@ -352,7 +352,7 @@ TotalBrokerage: its typical plan (Full Platform) costs $1,800 USD/year, against 
 
 ### Which has more features, Brivity or TotalBrokerage?
 
-Brivity, with 72.5 of 119 points on our feature checklist against 63.5 for TotalBrokerage.
+Brivity, with 72.5 of 120 points on our feature checklist against 63.5 for TotalBrokerage.
 
 ### Do Brivity and TotalBrokerage have free trials?
 

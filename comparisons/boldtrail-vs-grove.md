@@ -100,7 +100,7 @@ For an individual agent, an agent with an assistant, or a small team, BoldTrail 
 
 ## Features
 
-Grove earns **37** and BoldTrail **79.5** of 119 checklist points. They differ on **66** features: Grove is ahead on 10, BoldTrail on 56.
+Grove earns **37** and BoldTrail **79.5** of 120 checklist points. They differ on **66** features: Grove is ahead on 10, BoldTrail on 56.
 
 |  | Grove | BoldTrail |
 | --- | ---: | ---: |
@@ -374,7 +374,7 @@ Grove: its typical plan costs $600 USD/year, against $5,988 USD for BoldTrail (B
 
 ### Which has more features, Grove or BoldTrail?
 
-BoldTrail, with 79.5 of 119 points on our feature checklist against 37 for Grove.
+BoldTrail, with 79.5 of 120 points on our feature checklist against 37 for Grove.
 
 ### Do Grove and BoldTrail have free trials?
 

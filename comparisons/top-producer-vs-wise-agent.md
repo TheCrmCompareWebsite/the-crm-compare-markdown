@@ -99,7 +99,7 @@ At its price, Top Producer is below average in value, and familiarity determines
 
 ## Features
 
-Wise Agent earns **95.5** and Top Producer **68.5** of 119 checklist points. They differ on **58** features: Wise Agent is ahead on 45, Top Producer on 13.
+Wise Agent earns **95.5** and Top Producer **68.5** of 120 checklist points. They differ on **58** features: Wise Agent is ahead on 45, Top Producer on 13.
 
 |  | Wise Agent | Top Producer |
 | --- | ---: | ---: |
@@ -357,7 +357,7 @@ Wise Agent: its typical plan (CRM) costs $499 USD/year, against $2,148 USD for T
 
 ### Which has more features, Wise Agent or Top Producer?
 
-Wise Agent, with 95.5 of 119 points on our feature checklist against 68.5 for Top Producer.
+Wise Agent, with 95.5 of 120 points on our feature checklist against 68.5 for Top Producer.
 
 ### Do Wise Agent and Top Producer have free trials?
 
@@ -371,9 +371,9 @@ Wise Agent is the better fit for new agents and offices. The full reports: [Wise
 
 - [Wise Agent vs RealtyJuggler](realtyjuggler-vs-wise-agent.md)
 - [Wise Agent vs Apptivo](apptivo-vs-wise-agent.md)
+- [Wise Agent vs CarrotCRM](carrotcrm-vs-wise-agent.md)
+- [Wise Agent vs REI BlackBook](rei-blackbook-vs-wise-agent.md)
+- [Wise Agent vs REsimpli](resimpli-vs-wise-agent.md)
 - [Wise Agent vs CloseCRM](closecrm-vs-wise-agent.md)
 - [Wise Agent vs Cloze](cloze-vs-wise-agent.md)
 - [Wise Agent vs IXACT Contact](ixact-contact-vs-wise-agent.md)
-- [Wise Agent vs Pipedrive](pipedrive-vs-wise-agent.md)
-- [Wise Agent vs Follow Up Boss](follow-up-boss-vs-wise-agent.md)
-- [Wise Agent vs Insightly](insightly-vs-wise-agent.md)

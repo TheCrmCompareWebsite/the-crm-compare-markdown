@@ -99,7 +99,7 @@ At about $4,188 USD/year, Front Office is poor value as a CRM alone, though a br
 
 ## Features
 
-IXACT Contact earns **83.5** and Lone Wolf Front Office **60.5** of 119 checklist points. They differ on **51** features: IXACT Contact is ahead on 41, Lone Wolf Front Office on 10.
+IXACT Contact earns **83.5** and Lone Wolf Front Office **60.5** of 120 checklist points. They differ on **51** features: IXACT Contact is ahead on 41, Lone Wolf Front Office on 10.
 
 |  | IXACT Contact | Lone Wolf Front Office |
 | --- | ---: | ---: |
@@ -341,7 +341,7 @@ IXACT Contact: its typical plan costs $561 USD/year, against $4,188 USD for Lone
 
 ### Which has more features, IXACT Contact or Lone Wolf Front Office?
 
-IXACT Contact, with 83.5 of 119 points on our feature checklist against 60.5 for Lone Wolf Front Office.
+IXACT Contact, with 83.5 of 120 points on our feature checklist against 60.5 for Lone Wolf Front Office.
 
 ### Do IXACT Contact and Lone Wolf Front Office have free trials?
 

@@ -3,8 +3,8 @@ title: "Lofty report"
 crm: "Lofty"
 slug: "lofty"
 score: 5.1
-rank: 25
-of: 34
+rank: 29
+of: 40
 features: 8.6
 reviews: 2
 value: 3.9
@@ -32,11 +32,11 @@ website_page: "https://realestatecrmcompare.com/reviews/lofty"
 | Location | Phoenix, Arizona, United States |
 | Website | [lofty.com](https://lofty.com/real-estate/crm) |
 | Price | $3,588 USD/year (Lofty Agent) |
-| Final Score | **5.1/10** (#25 of 34 CRMs) |
+| Final Score | **5.1/10** (#29 of 40 CRMs) |
 | Best For | High-volume team |
 | Type | Built for real estate |
 | Free trial | No free trial |
-| Features | 102 of 119 checklist points |
+| Features | 102 of 120 checklist points |
 | Ratings tallied | 296 |
 
 ## Introduction
@@ -648,7 +648,7 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 ### How much does Lofty cost?
 
-Lofty's typical plan, Lofty Agent, costs $3,588 USD/year, more than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $3,588 USD/year (Lofty Agent) to $27,588 USD/year (Lofty Enterprise). Add-ons such as Account activation (setup) fee, Additional user (beyond the 2 included) and Growth call package (500 minutes) cost extra.
+Lofty's typical plan, Lofty Agent, costs $3,588 USD/year, more than the median of $1,368 USD/year across the 40 CRMs we scored. Its plans run from $3,588 USD/year (Lofty Agent) to $27,588 USD/year (Lofty Enterprise). Add-ons such as Account activation (setup) fee, Additional user (beyond the 2 included) and Growth call package (500 minutes) cost extra.
 
 ### Does Lofty have a free trial?
 
@@ -660,7 +660,7 @@ Lofty is built for real estate. We rate it ideal for high-volume teams.
 
 ### Is Lofty a good CRM for real estate agents?
 
-Lofty scores 5.1 out of 10, #25 of the 34 CRMs we scored. Its best category is features (8.6) and its weakest is terms of service (1). Lofty is built only for real estate and best serves high-volume teams with a steady flow of new leads.
+Lofty scores 5.1 out of 10, #29 of the 40 CRMs we scored. Its best category is features (8.6) and its weakest is terms of service (1). Lofty is built only for real estate and best serves high-volume teams with a steady flow of new leads.
 
 ### What do customers say about Lofty?
 

@@ -104,7 +104,7 @@ As a purchase, the subscription is reasonable for what it does, but the paid set
 
 ## Features
 
-Wise Agent earns **95.5** and Insightly **58.5** of 119 checklist points. They differ on **62** features: Wise Agent is ahead on 52, Insightly on 10.
+Wise Agent earns **95.5** and Insightly **58.5** of 120 checklist points. They differ on **62** features: Wise Agent is ahead on 52, Insightly on 10.
 
 |  | Wise Agent | Insightly |
 | --- | ---: | ---: |
@@ -362,7 +362,7 @@ Wise Agent: its typical plan (CRM) costs $499 USD/year, against $588 USD for Ins
 
 ### Which has more features, Wise Agent or Insightly?
 
-Wise Agent, with 95.5 of 119 points on our feature checklist against 58.5 for Insightly.
+Wise Agent, with 95.5 of 120 points on our feature checklist against 58.5 for Insightly.
 
 ### Do Wise Agent and Insightly have free trials?
 
@@ -376,9 +376,9 @@ Wise Agent is the better fit for new agents, average agents, agents with an assi
 
 - [Wise Agent vs RealtyJuggler](realtyjuggler-vs-wise-agent.md)
 - [Wise Agent vs Apptivo](apptivo-vs-wise-agent.md)
+- [Wise Agent vs CarrotCRM](carrotcrm-vs-wise-agent.md)
+- [Wise Agent vs REI BlackBook](rei-blackbook-vs-wise-agent.md)
+- [Wise Agent vs REsimpli](resimpli-vs-wise-agent.md)
 - [Wise Agent vs CloseCRM](closecrm-vs-wise-agent.md)
 - [Wise Agent vs Cloze](cloze-vs-wise-agent.md)
 - [Wise Agent vs IXACT Contact](ixact-contact-vs-wise-agent.md)
-- [Wise Agent vs Pipedrive](pipedrive-vs-wise-agent.md)
-- [Wise Agent vs Follow Up Boss](follow-up-boss-vs-wise-agent.md)
-- [Wise Agent vs RealOffice360](realoffice360-vs-wise-agent.md)

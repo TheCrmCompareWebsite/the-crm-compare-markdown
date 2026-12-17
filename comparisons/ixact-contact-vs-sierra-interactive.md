@@ -97,7 +97,7 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 
 ## Features
 
-IXACT Contact earns **83.5** and Sierra Interactive **55.5** of 119 checklist points. They differ on **70** features: IXACT Contact is ahead on 55, Sierra Interactive on 15.
+IXACT Contact earns **83.5** and Sierra Interactive **55.5** of 120 checklist points. They differ on **70** features: IXACT Contact is ahead on 55, Sierra Interactive on 15.
 
 |  | IXACT Contact | Sierra Interactive |
 | --- | ---: | ---: |
@@ -364,7 +364,7 @@ IXACT Contact: its typical plan costs $561 USD/year, against $3,599 USD for Sier
 
 ### Which has more features, IXACT Contact or Sierra Interactive?
 
-IXACT Contact, with 83.5 of 119 points on our feature checklist against 55.5 for Sierra Interactive.
+IXACT Contact, with 83.5 of 120 points on our feature checklist against 55.5 for Sierra Interactive.
 
 ### Do IXACT Contact and Sierra Interactive have free trials?
 

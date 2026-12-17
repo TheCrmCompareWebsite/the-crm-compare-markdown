@@ -5,29 +5,29 @@ crms:
   - "Zoho CRM"
   - "Lofty"
 scores:
-  - 6.3
+  - 6.6
   - 5.1
-date_modified: "2026-11-15"
+date_modified: "2026-12-12"
 website_page: "https://realestatecrmcompare.com/compare/lofty-vs-zoho-crm"
 ---
 
 # Zoho CRM vs Lofty
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/lofty-vs-zoho-crm)*
+*Based on reports updated December 12, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/lofty-vs-zoho-crm)*
 
-**Zoho CRM** scores 6.3 to 5.1 and wins 2 of the 6 categories; Lofty wins features, support and governance.
+**Zoho CRM** scores 6.6 to 5.1 and wins 2 of the 6 categories; Lofty wins features and governance.
 
 ## Zoho CRM and Lofty in brief
 
 ### Zoho CRM
 
-Zoho CRM is a general business CRM, not designed for real estate, so it is not an ideal choice for any real estate buyer. An agent would have to extensively customize Zoho to fit their needs, and even then they would miss capabilities available out of the box in a real estate-specific CRM.
+Zoho CRM earns a final score of **6.6**. It is a general business CRM, not designed for real estate, so it is not an ideal choice for real estate agents. An agent would need to customize Zoho extensively to meet their needs, and even then they would miss out on out-of-the-box capabilities available in a real estate-specific CRM.
 
-Its strengths are mostly on paper: a broad, adaptable system at a low price, terms that let a customer try it free, pay month to month, and leave, and a privacy policy that treats an agent's clients as the agent's own. Daily use tells a weaker story. Customers describe a long, demanding setup, slow, hard-to-reach support, and an unreliable mobile app. About three in ten of the reviews we studied give one or two stars.
+On paper, its strengths are clear: a broad, adaptable system at a low price; terms that let customers try it for free, pay month to month, and leave; a full range of support channels; and a privacy policy that treats an agent's clients as the agent's own. In daily use, however, the picture is less favorable. Customers describe a lengthy, demanding setup, slow support, and unreliable phone software.
 
-The red flags concern how the company treats its customers and who controls it. Customers repeatedly report charges after canceling and refunds being refused despite Zoho's own promises. The company holds the lowest BBB grade, along with a warning about its customer service, and a court case involving its founder has reached into the ownership of its US business.
+The red flags concern how the company treats its customers and who controls it. Customers repeatedly report charges after canceling and refusals of refunds despite Zoho's own promises. The company holds the lowest BBB grade, has a warning about its customer service, and a court case involving its founder has reached into the ownership of its US business.
 
-Few CRMs offer as much for the money, but the savings apply only to a do-it-yourself agent with the time, skill, and patience to set it up and work around slow support. Most agents are better served by using a CRM built for real estate.
+Few CRMs offer as much value for the price, but the savings apply only to a do-it-yourself agent with the time, skill, and patience to set it up and work around slow support. Most agents are better served by using a real estate-specific CRM.
 
 [Read the full Zoho CRM report](../reports/zoho-crm.md)
 
@@ -47,12 +47,12 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 |  | Zoho CRM | Lofty |
 | --- | ---: | ---: |
-| **Overall score** | **6.3/10** ✓ | 5.1/10 |
+| **Overall score** | **6.6/10** ✓ | 5.1/10 |
 | Features | 5.9/10 | **8.6/10** ✓ |
 | Reviews | 2/10 | 2/10 |
 | Value | **8.6/10** ✓ | 3.9/10 |
 | Terms of Service | **9/10** ✓ | 1/10 |
-| Support | 5.5/10 | **7.5/10** ✓ |
+| Support | 7.5/10 | 7.5/10 |
 | Governance | 6.8/10 | **7.8/10** ✓ |
 
 ## Price
@@ -62,7 +62,7 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 | Typical plan | **Professional $276 USD/year** ✓ | Lofty Agent $3,588 USD/year |
 | Cost per feature point | **$46.92 USD** ✓ | $418.60 USD |
 | All plans | Free: $0 USD/year<br>Standard: $168 USD/year<br>Professional: $276 USD/year *(typical)*<br>Enterprise: $480 USD/year<br>Ultimate: $624 USD/year | Lofty Agent: $3,588 USD/year *(typical)*<br>Lofty Team: $7,788 USD/year<br>Lofty Broker 15: $11,988 USD/year<br>Lofty Broker 50: $15,588 USD/year<br>Lofty Enterprise: $27,588 USD/year |
-| Add-ons | Premium Support (20% of the subscription (about $4.60 USD for one Professional user))<br>Jumpstart setup by a Zoho expert ($2,000 USD (10-hour minimum at $200 USD an hour))<br>Additional data storage ($4 USD per 100 MB)<br>Additional file storage ($4.60 USD per 5 GB)<br>Extra data backup ($12 USD per backup request) | Account activation (setup) fee ($500 USD)<br>Additional user (beyond the 2 included) ($99 USD)<br>Growth call package (500 minutes) ($15 USD)<br>Elite call package (unlimited minutes, power dialer) ($79 USD)<br>Growth text package (5,000 texts) ($49 USD)<br>Elite text package (10,000 texts) ($89 USD)<br>AI Sales Agent (200 leads) ($60 USD)<br>Lofty Present listing presentations ($19.99 USD)<br>Branding Bundle Growth (per user) ($99 USD)<br>Branding Bundle Elite (per user) ($149 USD)<br>Additional lead pond ($50 USD)<br>Office or team add-on (each) ($299 USD) |
+| Add-ons | Premium Support ($4.60 USD for one Professional user (20% of the subscription fee))<br>Jumpstart setup by a Zoho expert ($2,000 USD (CRM package with 20 hours of setup work))<br>Additional data storage ($4 USD per 100 MB)<br>Additional file storage ($4.60 USD per 5 GB)<br>Extra data backup ($12 USD per backup request) | Account activation (setup) fee ($500 USD)<br>Additional user (beyond the 2 included) ($99 USD)<br>Growth call package (500 minutes) ($15 USD)<br>Elite call package (unlimited minutes, power dialer) ($79 USD)<br>Growth text package (5,000 texts) ($49 USD)<br>Elite text package (10,000 texts) ($89 USD)<br>AI Sales Agent (200 leads) ($60 USD)<br>Lofty Present listing presentations ($19.99 USD)<br>Branding Bundle Growth (per user) ($99 USD)<br>Branding Bundle Elite (per user) ($149 USD)<br>Additional lead pond ($50 USD)<br>Office or team add-on (each) ($299 USD) |
 
 ## Free trial
 
@@ -75,20 +75,20 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 |  | Zoho CRM | Lofty |
 | --- | ---: | ---: |
-| **Average rating, all sites** | **3.53★** ✓ | 2.84★ |
-| Ratings tallied | 551 | 296 |
+| **Average rating, all sites** | **3.57★** ✓ | 2.84★ |
+| Ratings tallied | 552 | 296 |
 | Apple App Store | 1.9★ (50) | **2.4★ (47)** ✓ |
 | BBB | **1.8★ (50)** ✓ | 1.2★ (31) |
-| Capterra | **4.4★ (49)** ✓ | 3.7★ (50) |
-| G2 | **4.6★ (50)** ✓ | 4.1★ (50) |
+| Capterra | **4.3★ (50)** ✓ | 3.7★ (50) |
+| G2 | **4.5★ (50)** ✓ | 4.1★ (50) |
 | Gartner Peer Insights | 4.4★ (50) | — |
 | Google Business Profile | **3.7★ (23)** ✓ | 2.8★ (23) |
-| Google Play | **2.9★ (50)** ✓ | 2.3★ (50) |
+| Google Play | **3.1★ (50)** ✓ | 2.3★ (50) |
 | PissedConsumer | 1.8★ (12) | — |
-| Software Finder | **4.4★ (50)** ✓ | 3.7★ (6) |
+| Software Finder | **4.2★ (50)** ✓ | 3.7★ (6) |
 | SourceForge | 4.3★ (50) | **4.8★ (16)** ✓ |
 | TrustRadius | **4.3★ (50)** ✓ | 2.0★ (1) |
-| Trustpilot | **3.4★ (50)** ✓ | 1.1★ (22) |
+| Trustpilot | **4.0★ (50)** ✓ | 1.1★ (22) |
 | Yelp | 1.6★ (17) | — |
 
 ## Fit by type of buyer
@@ -104,7 +104,7 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 ## Features
 
-Zoho CRM earns **70** and Lofty **102** of 119 checklist points. They differ on **56** features: Zoho CRM is ahead on 11, Lofty on 45.
+Zoho CRM earns **70** and Lofty **102** of 120 checklist points. They differ on **56** features: Zoho CRM is ahead on 11, Lofty on 45.
 
 |  | Zoho CRM | Lofty |
 | --- | ---: | ---: |
@@ -358,7 +358,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | Zoho CRM | Lofty |
 | --- | --- | --- |
-| Company | Zoho Corporation Pvt. Ltd. (privately held) | Lofty Inc. (formerly Chime Technologies), a subsidiary of Moatable, Inc. |
+| Company | Zoho Corporation Pvt. Ltd. (privately held, Chennai, India; US subsidiary Zoho Corporation, Austin, Texas) | Lofty Inc. (formerly Chime Technologies), a subsidiary of Moatable, Inc. |
 | Location | Chennai, Tamil Nadu, India | Phoenix, Arizona, United States |
 | Website | [zoho.com/crm](https://www.zoho.com/crm/) | [lofty.com](https://lofty.com/real-estate/crm) |
 | Full report | [Zoho CRM report](../reports/zoho-crm.md) | [Lofty report](../reports/lofty.md) |
@@ -367,7 +367,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 ### Which is better, Zoho CRM or Lofty?
 
-Zoho CRM scores higher overall: 6.3 to 5.1 out of 10. It wins on value and terms of service; Lofty wins on features, support and governance.
+Zoho CRM scores higher overall: 6.6 to 5.1 out of 10. It wins on value and terms of service; Lofty wins on features and governance.
 
 ### Which is cheaper, Zoho CRM or Lofty?
 
@@ -375,7 +375,7 @@ Zoho CRM: its typical plan (Professional) costs $276 USD/year, against $3,588 US
 
 ### Which has more features, Zoho CRM or Lofty?
 
-Lofty, with 102 of 119 points on our feature checklist against 70 for Zoho CRM.
+Lofty, with 102 of 120 points on our feature checklist against 70 for Zoho CRM.
 
 ### Do Zoho CRM and Lofty have free trials?
 
@@ -390,8 +390,8 @@ Lofty is the better fit for high-volume teams, offices and franchises. The full 
 - [Zoho CRM vs RealtyJuggler](realtyjuggler-vs-zoho-crm.md)
 - [Zoho CRM vs Wise Agent](wise-agent-vs-zoho-crm.md)
 - [Zoho CRM vs Apptivo](apptivo-vs-zoho-crm.md)
+- [Zoho CRM vs CarrotCRM](carrotcrm-vs-zoho-crm.md)
+- [Zoho CRM vs REI BlackBook](rei-blackbook-vs-zoho-crm.md)
+- [Zoho CRM vs REsimpli](resimpli-vs-zoho-crm.md)
 - [Zoho CRM vs CloseCRM](closecrm-vs-zoho-crm.md)
 - [Zoho CRM vs Pipedrive](pipedrive-vs-zoho-crm.md)
-- [Zoho CRM vs Follow Up Boss](follow-up-boss-vs-zoho-crm.md)
-- [Zoho CRM vs Insightly](insightly-vs-zoho-crm.md)
-- [Zoho CRM vs Realvolve](realvolve-vs-zoho-crm.md)

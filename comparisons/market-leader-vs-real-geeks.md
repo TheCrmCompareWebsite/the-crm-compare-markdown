@@ -104,7 +104,7 @@ As a value proposition, Market Leader falls short. It can make sense for a team 
 
 ## Features
 
-Real Geeks earns **74.5** and Market Leader **51** of 119 checklist points. They differ on **51** features: Real Geeks is ahead on 38, Market Leader on 13.
+Real Geeks earns **74.5** and Market Leader **51** of 120 checklist points. They differ on **51** features: Real Geeks is ahead on 38, Market Leader on 13.
 
 |  | Real Geeks | Market Leader |
 | --- | ---: | ---: |
@@ -346,7 +346,7 @@ Market Leader: its typical plan (Market Leader Professional) costs $2,268 USD/ye
 
 ### Which has more features, Real Geeks or Market Leader?
 
-Real Geeks, with 74.5 of 119 points on our feature checklist against 51 for Market Leader.
+Real Geeks, with 74.5 of 120 points on our feature checklist against 51 for Market Leader.
 
 ### Do Real Geeks and Market Leader have free trials?
 
@@ -361,8 +361,8 @@ Real Geeks is the better fit for offices; Market Leader is the better fit for ag
 - [Real Geeks vs RealtyJuggler](real-geeks-vs-realtyjuggler.md)
 - [Real Geeks vs Wise Agent](real-geeks-vs-wise-agent.md)
 - [Real Geeks vs IXACT Contact](ixact-contact-vs-real-geeks.md)
+- [Real Geeks vs Zoho CRM](real-geeks-vs-zoho-crm.md)
 - [Real Geeks vs AgentLocator](agentlocator-vs-real-geeks.md)
 - [Real Geeks vs Follow Up Boss](follow-up-boss-vs-real-geeks.md)
 - [Real Geeks vs Realvolve](real-geeks-vs-realvolve.md)
-- [Real Geeks vs Zoho CRM](real-geeks-vs-zoho-crm.md)
 - [Real Geeks vs Brivity](brivity-vs-real-geeks.md)

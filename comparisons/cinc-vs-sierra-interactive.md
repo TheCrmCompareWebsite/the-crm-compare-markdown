@@ -98,7 +98,7 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 ## Features
 
-Sierra Interactive earns **55.5** and CINC **69.5** of 119 checklist points. They differ on **47** features: Sierra Interactive is ahead on 14, CINC on 33.
+Sierra Interactive earns **55.5** and CINC **69.5** of 120 checklist points. They differ on **47** features: Sierra Interactive is ahead on 14, CINC on 33.
 
 |  | Sierra Interactive | CINC |
 | --- | ---: | ---: |
@@ -341,7 +341,7 @@ Sierra Interactive: its typical plan (Starter) costs $3,599 USD/year, against $1
 
 ### Which has more features, Sierra Interactive or CINC?
 
-CINC, with 69.5 of 119 points on our feature checklist against 55.5 for Sierra Interactive.
+CINC, with 69.5 of 120 points on our feature checklist against 55.5 for Sierra Interactive.
 
 ### Do Sierra Interactive and CINC have free trials?
 

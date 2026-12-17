@@ -105,7 +105,7 @@ On value, it sits in the middle: the price is fair for the software, but an agen
 
 ## Features
 
-Real Geeks earns **74.5** and HubSpot Sales Hub **70.5** of 119 checklist points. They differ on **56** features: Real Geeks is ahead on 31, HubSpot Sales Hub on 25.
+Real Geeks earns **74.5** and HubSpot Sales Hub **70.5** of 120 checklist points. They differ on **56** features: Real Geeks is ahead on 31, HubSpot Sales Hub on 25.
 
 |  | Real Geeks | HubSpot Sales Hub |
 | --- | ---: | ---: |
@@ -375,7 +375,7 @@ HubSpot Sales Hub: its typical plan (Sales Hub Professional) costs $1,080 USD/ye
 
 ### Which has more features, Real Geeks or HubSpot Sales Hub?
 
-Real Geeks, with 74.5 of 119 points on our feature checklist against 70.5 for HubSpot Sales Hub.
+Real Geeks, with 74.5 of 120 points on our feature checklist against 70.5 for HubSpot Sales Hub.
 
 ### Do Real Geeks and HubSpot Sales Hub have free trials?
 
@@ -390,8 +390,8 @@ Real Geeks is the better fit for agents with an assistant, high-volume teams and
 - [Real Geeks vs RealtyJuggler](real-geeks-vs-realtyjuggler.md)
 - [Real Geeks vs Wise Agent](real-geeks-vs-wise-agent.md)
 - [Real Geeks vs IXACT Contact](ixact-contact-vs-real-geeks.md)
+- [Real Geeks vs Zoho CRM](real-geeks-vs-zoho-crm.md)
 - [Real Geeks vs AgentLocator](agentlocator-vs-real-geeks.md)
 - [Real Geeks vs Follow Up Boss](follow-up-boss-vs-real-geeks.md)
 - [Real Geeks vs Realvolve](real-geeks-vs-realvolve.md)
-- [Real Geeks vs Zoho CRM](real-geeks-vs-zoho-crm.md)
 - [Real Geeks vs Brivity](brivity-vs-real-geeks.md)

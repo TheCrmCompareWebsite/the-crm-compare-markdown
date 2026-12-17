@@ -103,7 +103,7 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 ## Features
 
-Pipedrive earns **62** and Lofty **102** of 119 checklist points. They differ on **65** features: Pipedrive is ahead on 8, Lofty on 57.
+Pipedrive earns **62** and Lofty **102** of 120 checklist points. They differ on **65** features: Pipedrive is ahead on 8, Lofty on 57.
 
 |  | Pipedrive | Lofty |
 | --- | ---: | ---: |
@@ -376,7 +376,7 @@ Pipedrive: its typical plan (Growth) costs $468 USD/year, against $3,588 USD for
 
 ### Which has more features, Pipedrive or Lofty?
 
-Lofty, with 102 of 119 points on our feature checklist against 62 for Pipedrive.
+Lofty, with 102 of 120 points on our feature checklist against 62 for Pipedrive.
 
 ### Do Pipedrive and Lofty have free trials?
 
@@ -391,8 +391,8 @@ Lofty is the better fit for high-volume teams, offices and franchises. The full 
 - [Pipedrive vs RealtyJuggler](pipedrive-vs-realtyjuggler.md)
 - [Pipedrive vs Wise Agent](pipedrive-vs-wise-agent.md)
 - [Pipedrive vs CloseCRM](closecrm-vs-pipedrive.md)
+- [Pipedrive vs Zoho CRM](pipedrive-vs-zoho-crm.md)
 - [Pipedrive vs Follow Up Boss](follow-up-boss-vs-pipedrive.md)
 - [Pipedrive vs Insightly](insightly-vs-pipedrive.md)
-- [Pipedrive vs Zoho CRM](pipedrive-vs-zoho-crm.md)
 - [Pipedrive vs Realvolve](pipedrive-vs-realvolve.md)
 - [Pipedrive vs HubSpot Sales Hub](hubspot-sales-hub-vs-pipedrive.md)

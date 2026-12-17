@@ -7,13 +7,13 @@ crms:
 scores:
   - 6.5
   - 4.5
-date_modified: "2026-11-15"
+date_modified: "2026-12-16"
 website_page: "https://realestatecrmcompare.com/compare/follow-up-boss-vs-sierra-interactive"
 ---
 
 # Follow Up Boss vs Sierra Interactive
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/follow-up-boss-vs-sierra-interactive)*
+*Based on reports updated December 16, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/follow-up-boss-vs-sierra-interactive)*
 
 **Follow Up Boss** scores 6.5 to 4.5 and wins 4 of the 6 categories; Sierra Interactive wins support and governance.
 
@@ -21,13 +21,13 @@ website_page: "https://realestatecrmcompare.com/compare/follow-up-boss-vs-sierra
 
 ### Follow Up Boss
 
-Follow Up Boss is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
+Follow Up Boss earns a final score of **6.5 out of 10**. It is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
 
 Its strengths are speed and order. It is easy to learn, routes each new lead to the right person quickly, keeps follow-up from slipping, and comes with flexible monthly terms and generous written support. Its weaknesses lie outside that focus: it does less to keep past clients close and earn referrals, offers little help with marketing by mail or the steps between contract and closing, charges a single user extra for several useful tools, its phone apps draw steady bug complaints, and an agent who leaves takes only part of each client's history.
 
-The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program onto this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
+The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program into this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
 
-For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients into it.
+For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients to it.
 
 [Read the full Follow Up Boss report](../reports/follow-up-boss.md)
 
@@ -46,7 +46,7 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 |  | Follow Up Boss | Sierra Interactive |
 | --- | ---: | ---: |
 | **Overall score** | **6.5/10** ✓ | 4.5/10 |
-| Features | **6.7/10** ✓ | 4.7/10 |
+| Features | **6.6/10** ✓ | 4.7/10 |
 | Reviews | **6/10** ✓ | 1/10 |
 | Value | **6.9/10** ✓ | 2.6/10 |
 | Terms of Service | **9/10** ✓ | 2.5/10 |
@@ -58,7 +58,7 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 |  | Follow Up Boss | Sierra Interactive |
 | --- | --- | --- |
 | Typical plan | **Grow $696 USD/year** ✓ | Starter $3,599 USD/year |
-| Cost per feature point | **$104.18 USD** ✓ | $771.76 USD |
+| Cost per feature point | **$105.06 USD** ✓ | $771.76 USD |
 | All plans | Grow: $696 USD/year *(typical)*<br>Pro: $4,992 USD/year<br>Platform: $9,996 USD/year | Starter: $3,599 USD/year *(typical)*<br>Essential: $4,799 USD/year<br>Growth: $7,199 USD/year |
 | Add-ons | FUB Calling (Grow plan) ($39 USD per user ($33 USD billed annually)) | Setup fee (monthly billing only) ($500 USD)<br>Sierra Dialer (Starter) ($100 USD)<br>Additional user (Starter) ($75 USD per user)<br>Additional user (Essential, users 4-10) ($60 USD per user)<br>Additional user (Growth, users 6-10) ($20 USD per user)<br>Additional MLS feed ($25 USD)<br>Website design upgrade (Starter, Essential) ($100 USD)<br>Seller lead site (Starter) ($25 USD per site)<br>Single property site (Starter) ($25 USD per site)<br>100 extra website pages (Starter) ($25 USD)<br>Agent Site Manager ($50 USD)<br>Lead Engage AI nurture (Essential and Growth only) ($199 USD)<br>Facebook ad management, Lite ($75 USD)<br>Facebook ad management, Full ($200 USD)<br>Google PPC management (10% of ad spend) () |
 
@@ -98,7 +98,7 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 
 ## Features
 
-Follow Up Boss earns **79.5** and Sierra Interactive **55.5** of 119 checklist points. They differ on **54** features: Follow Up Boss is ahead on 46, Sierra Interactive on 8.
+Follow Up Boss earns **79.5** and Sierra Interactive **55.5** of 120 checklist points. They differ on **54** features: Follow Up Boss is ahead on 46, Sierra Interactive on 8.
 
 |  | Follow Up Boss | Sierra Interactive |
 | --- | ---: | ---: |
@@ -119,7 +119,7 @@ Follow Up Boss earns **79.5** and Sierra Interactive **55.5** of 119 checklist p
 | MLS *(2 differ)* | 1/3 | **2/3** ✓ |
 | Sync *(1 differ)* | **2/3** ✓ | 1.5/3 |
 | Mobile *(2 differ)* | 1/2 | **1.5/2** ✓ |
-| Team *(1 differ)* | 5.5/6 | **6/6** ✓ |
+| Team *(1 differ)* | 5.5/7 | **6/6** ✓ |
 | Infrastructure *(2 differ)* | **1.5/3** ✓ | 0.5/3 |
 | Content *(2 differ)* | **1.5/7** ✓ | 1/7 |
 | Calculator *(1 differ)* | **0.5/5** ✓ | 0/5 |
@@ -291,7 +291,7 @@ Follow Up Boss earns **79.5** and Sierra Interactive **55.5** of 119 checklist p
 | --- | :---: | :---: |
 | Limit assistant’s access to certain sections of the database | ◐ | ✓ |
 
-5 other features are the same in both.
+6 other features are the same in both.
 
 #### Infrastructure
 
@@ -359,7 +359,7 @@ Follow Up Boss: its typical plan (Grow) costs $696 USD/year, against $3,599 USD 
 
 ### Which has more features, Follow Up Boss or Sierra Interactive?
 
-Follow Up Boss, with 79.5 of 119 points on our feature checklist against 55.5 for Sierra Interactive.
+Follow Up Boss, with 79.5 of 120 points on our feature checklist against 55.5 for Sierra Interactive.
 
 ### Do Follow Up Boss and Sierra Interactive have free trials?
 
@@ -374,8 +374,8 @@ Follow Up Boss is the better fit for agents with an assistant; Sierra Interactiv
 - [Follow Up Boss vs RealtyJuggler](follow-up-boss-vs-realtyjuggler.md)
 - [Follow Up Boss vs Wise Agent](follow-up-boss-vs-wise-agent.md)
 - [Follow Up Boss vs Apptivo](apptivo-vs-follow-up-boss.md)
+- [Follow Up Boss vs CarrotCRM](carrotcrm-vs-follow-up-boss.md)
+- [Follow Up Boss vs REI BlackBook](follow-up-boss-vs-rei-blackbook.md)
+- [Follow Up Boss vs REsimpli](follow-up-boss-vs-resimpli.md)
 - [Follow Up Boss vs CloseCRM](closecrm-vs-follow-up-boss.md)
 - [Follow Up Boss vs Cloze](cloze-vs-follow-up-boss.md)
-- [Follow Up Boss vs IXACT Contact](follow-up-boss-vs-ixact-contact.md)
-- [Follow Up Boss vs Pipedrive](follow-up-boss-vs-pipedrive.md)
-- [Follow Up Boss vs AgentLocator](agentlocator-vs-follow-up-boss.md)

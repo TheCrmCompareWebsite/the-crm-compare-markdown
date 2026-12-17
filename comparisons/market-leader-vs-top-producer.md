@@ -103,7 +103,7 @@ As a value proposition, Market Leader falls short. It can make sense for a team 
 
 ## Features
 
-Top Producer earns **68.5** and Market Leader **51** of 119 checklist points. They differ on **57** features: Top Producer is ahead on 41, Market Leader on 16.
+Top Producer earns **68.5** and Market Leader **51** of 120 checklist points. They differ on **57** features: Top Producer is ahead on 41, Market Leader on 16.
 
 |  | Top Producer | Market Leader |
 | --- | ---: | ---: |
@@ -360,7 +360,7 @@ Top Producer: its typical plan (Pro) costs $2,148 USD/year, against $2,268 USD f
 
 ### Which has more features, Top Producer or Market Leader?
 
-Top Producer, with 68.5 of 119 points on our feature checklist against 51 for Market Leader.
+Top Producer, with 68.5 of 120 points on our feature checklist against 51 for Market Leader.
 
 ### Do Top Producer and Market Leader have free trials?
 

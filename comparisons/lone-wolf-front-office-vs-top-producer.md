@@ -100,7 +100,7 @@ At about $4,188 USD/year, Front Office is poor value as a CRM alone, though a br
 
 ## Features
 
-Top Producer earns **68.5** and Lone Wolf Front Office **60.5** of 119 checklist points. They differ on **58** features: Top Producer is ahead on 38, Lone Wolf Front Office on 20.
+Top Producer earns **68.5** and Lone Wolf Front Office **60.5** of 120 checklist points. They differ on **58** features: Top Producer is ahead on 38, Lone Wolf Front Office on 20.
 
 |  | Top Producer | Lone Wolf Front Office |
 | --- | ---: | ---: |
@@ -354,7 +354,7 @@ Top Producer: its typical plan (Pro) costs $2,148 USD/year, against $4,188 USD f
 
 ### Which has more features, Top Producer or Lone Wolf Front Office?
 
-Top Producer, with 68.5 of 119 points on our feature checklist against 60.5 for Lone Wolf Front Office.
+Top Producer, with 68.5 of 120 points on our feature checklist against 60.5 for Lone Wolf Front Office.
 
 ### Do Top Producer and Lone Wolf Front Office have free trials?
 

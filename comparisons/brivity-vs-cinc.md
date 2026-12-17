@@ -100,7 +100,7 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 ## Features
 
-Brivity earns **72.5** and CINC **69.5** of 119 checklist points. They differ on **59** features: Brivity is ahead on 34, CINC on 25.
+Brivity earns **72.5** and CINC **69.5** of 120 checklist points. They differ on **59** features: Brivity is ahead on 34, CINC on 25.
 
 |  | Brivity | CINC |
 | --- | ---: | ---: |
@@ -348,7 +348,7 @@ Brivity: its typical plan (Growth (Solo Agent)) costs $3,588 USD/year, against $
 
 ### Which has more features, Brivity or CINC?
 
-Brivity, with 72.5 of 119 points on our feature checklist against 69.5 for CINC.
+Brivity, with 72.5 of 120 points on our feature checklist against 69.5 for CINC.
 
 ### Do Brivity and CINC have free trials?
 

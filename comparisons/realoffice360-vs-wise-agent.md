@@ -100,7 +100,7 @@ For a solo agent on a tight budget who values ease of use over automation, RealO
 
 ## Features
 
-Wise Agent earns **95.5** and RealOffice360 **46.5** of 119 checklist points. They differ on **63** features: Wise Agent is ahead on 59, RealOffice360 on 4.
+Wise Agent earns **95.5** and RealOffice360 **46.5** of 120 checklist points. They differ on **63** features: Wise Agent is ahead on 59, RealOffice360 on 4.
 
 |  | Wise Agent | RealOffice360 |
 | --- | ---: | ---: |
@@ -354,7 +354,7 @@ RealOffice360: its typical plan (Premium Solo) costs $300 USD/year, against $499
 
 ### Which has more features, Wise Agent or RealOffice360?
 
-Wise Agent, with 95.5 of 119 points on our feature checklist against 46.5 for RealOffice360.
+Wise Agent, with 95.5 of 120 points on our feature checklist against 46.5 for RealOffice360.
 
 ### Do Wise Agent and RealOffice360 have free trials?
 
@@ -368,9 +368,9 @@ Wise Agent is the better fit for agents with an assistant, high-volume teams and
 
 - [Wise Agent vs RealtyJuggler](realtyjuggler-vs-wise-agent.md)
 - [Wise Agent vs Apptivo](apptivo-vs-wise-agent.md)
+- [Wise Agent vs CarrotCRM](carrotcrm-vs-wise-agent.md)
+- [Wise Agent vs REI BlackBook](rei-blackbook-vs-wise-agent.md)
+- [Wise Agent vs REsimpli](resimpli-vs-wise-agent.md)
 - [Wise Agent vs CloseCRM](closecrm-vs-wise-agent.md)
 - [Wise Agent vs Cloze](cloze-vs-wise-agent.md)
 - [Wise Agent vs IXACT Contact](ixact-contact-vs-wise-agent.md)
-- [Wise Agent vs Pipedrive](pipedrive-vs-wise-agent.md)
-- [Wise Agent vs Follow Up Boss](follow-up-boss-vs-wise-agent.md)
-- [Wise Agent vs Insightly](insightly-vs-wise-agent.md)

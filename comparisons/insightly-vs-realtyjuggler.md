@@ -7,13 +7,13 @@ crms:
 scores:
   - 9.8
   - 6.4
-date_modified: "2026-11-15"
+date_modified: "2026-12-10"
 website_page: "https://realestatecrmcompare.com/compare/insightly-vs-realtyjuggler"
 ---
 
 # RealtyJuggler vs Insightly
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/insightly-vs-realtyjuggler)*
+*Based on reports updated December 10, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/insightly-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 6.4 and wins 6 of the 6 categories.
 
@@ -21,7 +21,7 @@ website_page: "https://realestatecrmcompare.com/compare/insightly-vs-realtyjuggl
 
 ### RealtyJuggler
 
-RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+RealtyJuggler earns a final score of **9.8** out of 10. It is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
 
 RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
 
@@ -60,7 +60,7 @@ As a purchase, the subscription is reasonable for what it does, but the paid set
 |  | RealtyJuggler | Insightly |
 | --- | --- | --- |
 | Typical plan | **RealtyJuggler $179 USD/year** ✓ | Professional $588 USD/year |
-| Cost per feature point | **$20.58 USD** ✓ | $119.61 USD |
+| Cost per feature point | **$20.48 USD** ✓ | $119.61 USD |
 | All plans | RealtyJuggler: $179 USD/year *(typical)* | Plus: $348 USD/year<br>Professional: $588 USD/year *(typical)*<br>Enterprise: $1,188 USD/year |
 | Add-ons | None listed | Guided Onboarding ($1,500 USD)<br>Premier Support & Success Plan (20% of license, $3,000 USD minimum per year) ($250 USD)<br>Insightly Marketing (Plus) ($99 USD)<br>Professional Services (migrations, integrations) () |
 
@@ -75,12 +75,12 @@ As a purchase, the subscription is reasonable for what it does, but the paid set
 
 |  | RealtyJuggler | Insightly |
 | --- | ---: | ---: |
-| **Average rating, all sites** | **4.74★** ✓ | 3.66★ |
-| Ratings tallied | 149 | 314 |
-| G2 | **4.9★ (35)** ✓ | 4.4★ (50) |
-| Capterra | **4.3★ (34)** ✓ | 4.3★ (50) |
+| **Average rating, all sites** | **4.75★** ✓ | 3.66★ |
+| Ratings tallied | 159 | 314 |
+| G2 | **4.9★ (50)** ✓ | 4.4★ (50) |
+| Capterra | **4.3★ (32)** ✓ | 4.3★ (50) |
 | Trustpilot | **4.0★ (4)** ✓ | 1.5★ (13) |
-| BBB | **5.0★ (26)** ✓ | 1.0★ (1) |
+| BBB | **5.0★ (23)** ✓ | 1.0★ (1) |
 | Google Business Profile | **4.9★ (50)** ✓ | 3.0★ (36) |
 | TrustRadius | — | 4.0★ (50) |
 | Gartner Peer Insights | — | 4.1★ (50) |
@@ -102,7 +102,7 @@ As a purchase, the subscription is reasonable for what it does, but the paid set
 
 ## Features
 
-RealtyJuggler earns **103.5** and Insightly **58.5** of 119 checklist points. They differ on **78** features: RealtyJuggler is ahead on 65, Insightly on 13.
+RealtyJuggler earns **104** and Insightly **58.5** of 120 checklist points. They differ on **77** features: RealtyJuggler is ahead on 65, Insightly on 12.
 
 |  | RealtyJuggler | Insightly |
 | --- | ---: | ---: |
@@ -123,7 +123,7 @@ RealtyJuggler earns **103.5** and Insightly **58.5** of 119 checklist points. Th
 | MLS *(1 differ)* | **1/3** ✓ | 0/3 |
 | Sync *(2 differ)* | 2/3 | **2.5/3** ✓ |
 | Mobile *(1 differ)* | **2/2** ✓ | 1/2 |
-| Team *(2 differ)* | 4/6 | **5.5/6** ✓ |
+| Team *(1 differ)* | 4.5/6 | **5.5/6** ✓ |
 | Infrastructure *(2 differ)* | **3/3** ✓ | 1.5/3 |
 | Content *(6 differ)* | **5.5/7** ✓ | 1/7 |
 | Calculator *(5 differ)* | **5/5** ✓ | 0/5 |
@@ -308,10 +308,9 @@ RealtyJuggler earns **103.5** and Insightly **58.5** of 119 checklist points. Th
 
 |  | RealtyJuggler | Insightly |
 | --- | :---: | :---: |
-| Limit permissions for some team members | ◐ | ✓ |
 | Record-Level Permissions | ✕ | ✓ |
 
-4 other features are the same in both.
+5 other features are the same in both.
 
 #### Infrastructure
 
@@ -362,7 +361,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Insightly |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. | Insightly, Inc., an Unbounce company |
+| Company | RealOrganized, Inc. (privately owned) | Insightly, Inc., an Unbounce company |
 | Location | Fort Collins, Colorado, United States | San Francisco, California, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [insightly.com](https://www.insightly.com) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Insightly report](../reports/insightly.md) |
@@ -379,7 +378,7 @@ RealtyJuggler: its typical plan costs $179 USD/year, against $588 USD for Insigh
 
 ### Which has more features, RealtyJuggler or Insightly?
 
-RealtyJuggler, with 103.5 of 119 points on our feature checklist against 58.5 for Insightly.
+RealtyJuggler, with 104 of 120 points on our feature checklist against 58.5 for Insightly.
 
 ### Do RealtyJuggler and Insightly have free trials?
 
@@ -393,9 +392,9 @@ RealtyJuggler is the better fit for new agents, average agents, agents with an a
 
 - [RealtyJuggler vs Wise Agent](realtyjuggler-vs-wise-agent.md)
 - [RealtyJuggler vs Apptivo](apptivo-vs-realtyjuggler.md)
+- [RealtyJuggler vs CarrotCRM](carrotcrm-vs-realtyjuggler.md)
+- [RealtyJuggler vs REI BlackBook](realtyjuggler-vs-rei-blackbook.md)
+- [RealtyJuggler vs REsimpli](realtyjuggler-vs-resimpli.md)
 - [RealtyJuggler vs CloseCRM](closecrm-vs-realtyjuggler.md)
 - [RealtyJuggler vs Cloze](cloze-vs-realtyjuggler.md)
 - [RealtyJuggler vs IXACT Contact](ixact-contact-vs-realtyjuggler.md)
-- [RealtyJuggler vs Pipedrive](pipedrive-vs-realtyjuggler.md)
-- [RealtyJuggler vs AgentLocator](agentlocator-vs-realtyjuggler.md)
-- [RealtyJuggler vs Follow Up Boss](follow-up-boss-vs-realtyjuggler.md)

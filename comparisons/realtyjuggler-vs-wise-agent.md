@@ -7,13 +7,13 @@ crms:
 scores:
   - 9.8
   - 8.4
-date_modified: "2026-11-15"
+date_modified: "2026-12-10"
 website_page: "https://realestatecrmcompare.com/compare/realtyjuggler-vs-wise-agent"
 ---
 
 # RealtyJuggler vs Wise Agent
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/realtyjuggler-vs-wise-agent)*
+*Based on reports updated December 10, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/realtyjuggler-vs-wise-agent)*
 
 **RealtyJuggler** scores 9.8 to 8.4 and wins 5 of the 6 categories.
 
@@ -21,7 +21,7 @@ website_page: "https://realestatecrmcompare.com/compare/realtyjuggler-vs-wise-ag
 
 ### RealtyJuggler
 
-RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+RealtyJuggler earns a final score of **9.8** out of 10. It is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
 
 RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
 
@@ -60,7 +60,7 @@ At $499 USD/year, Wise Agent is one of the best values in real estate software. 
 |  | RealtyJuggler | Wise Agent |
 | --- | --- | --- |
 | Typical plan | **RealtyJuggler $179 USD/year** ✓ | CRM $499 USD/year |
-| Cost per feature point | **$20.58 USD** ✓ | $62.18 USD |
+| Cost per feature point | **$20.48 USD** ✓ | $62.18 USD |
 | All plans | RealtyJuggler: $179 USD/year *(typical)* | CRM: $499 USD/year *(typical)*<br>CRM + WiseSocial: $699 USD/year<br>Enterprise: |
 | Add-ons | None listed | Additional team members (batch of 5) ($20 USD)<br>Additional login with permissions ($20 USD per login)<br>Lead Enhancement (unlimited credits) ($5 USD)<br>WiseText SMS (1,000 credits) ($11 USD)<br>Additional landing page ($5 USD per page)<br>WiseSocial account ($20 USD)<br>AI Bot texting assistant ($1.50 USD per conversation)<br>Built-in Power Dialer by WAVV () |
 
@@ -75,12 +75,12 @@ At $499 USD/year, Wise Agent is one of the best values in real estate software. 
 
 |  | RealtyJuggler | Wise Agent |
 | --- | ---: | ---: |
-| **Average rating, all sites** | **4.74★** ✓ | 4.39★ |
-| Ratings tallied | 149 | 120 |
-| G2 | **4.9★ (35)** ✓ | 4.0★ (14) |
-| Capterra | 4.3★ (34) | — |
+| **Average rating, all sites** | **4.75★** ✓ | 4.39★ |
+| Ratings tallied | 159 | 120 |
+| G2 | **4.9★ (50)** ✓ | 4.0★ (14) |
+| Capterra | 4.3★ (32) | — |
 | Trustpilot | 4.0★ (4) | — |
-| BBB | 5.0★ (26) | — |
+| BBB | 5.0★ (23) | — |
 | Google Business Profile | **4.9★ (50)** ✓ | 4.8★ (50) |
 | Software Advice | — | 4.3★ (50) |
 | Yelp | — | 2.3★ (6) |
@@ -98,7 +98,7 @@ At $499 USD/year, Wise Agent is one of the best values in real estate software. 
 
 ## Features
 
-RealtyJuggler earns **103.5** and Wise Agent **95.5** of 119 checklist points. They differ on **43** features: RealtyJuggler is ahead on 27, Wise Agent on 16.
+RealtyJuggler earns **104** and Wise Agent **95.5** of 120 checklist points. They differ on **42** features: RealtyJuggler is ahead on 27, Wise Agent on 15.
 
 |  | RealtyJuggler | Wise Agent |
 | --- | ---: | ---: |
@@ -119,7 +119,7 @@ RealtyJuggler earns **103.5** and Wise Agent **95.5** of 119 checklist points. T
 | MLS *(2 differ)* | 1/3 | **2/3** ✓ |
 | Sync *(1 differ)* | 2/3 | **2.5/3** ✓ |
 | Mobile *(same)* | 2/2 | 2/2 |
-| Team *(2 differ)* | 4/6 | **5.5/6** ✓ |
+| Team *(1 differ)* | 4.5/6 | **5.5/6** ✓ |
 | Infrastructure *(3 differ)* | **3/3** ✓ | 0.5/3 |
 | Content *(3 differ)* | 5.5/7 | **6/7** ✓ |
 | Calculator *(3 differ)* | **5/5** ✓ | 2/5 |
@@ -261,10 +261,9 @@ RealtyJuggler earns **103.5** and Wise Agent **95.5** of 119 checklist points. T
 
 |  | RealtyJuggler | Wise Agent |
 | --- | :---: | :---: |
-| Limit permissions for some team members | ◐ | ✓ |
 | Record-Level Permissions | ✕ | ✓ |
 
-4 other features are the same in both.
+5 other features are the same in both.
 
 #### Infrastructure
 
@@ -313,7 +312,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Wise Agent |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. | Wise Agent, LLC |
+| Company | RealOrganized, Inc. (privately owned) | Wise Agent, LLC |
 | Location | Fort Collins, Colorado, United States | Fountain Hills, Arizona, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [wiseagent.com](https://wiseagent.com) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Wise Agent report](../reports/wise-agent.md) |
@@ -330,7 +329,7 @@ RealtyJuggler: its typical plan costs $179 USD/year, against $499 USD for Wise A
 
 ### Which has more features, RealtyJuggler or Wise Agent?
 
-RealtyJuggler, with 103.5 of 119 points on our feature checklist against 95.5 for Wise Agent.
+RealtyJuggler, with 104 of 120 points on our feature checklist against 95.5 for Wise Agent.
 
 ### Do RealtyJuggler and Wise Agent have free trials?
 
@@ -343,10 +342,10 @@ RealtyJuggler is the better fit for offices; Wise Agent is the better fit for hi
 ## Related comparisons
 
 - [RealtyJuggler vs Apptivo](apptivo-vs-realtyjuggler.md)
+- [RealtyJuggler vs CarrotCRM](carrotcrm-vs-realtyjuggler.md)
+- [RealtyJuggler vs REI BlackBook](realtyjuggler-vs-rei-blackbook.md)
+- [RealtyJuggler vs REsimpli](realtyjuggler-vs-resimpli.md)
 - [RealtyJuggler vs CloseCRM](closecrm-vs-realtyjuggler.md)
 - [RealtyJuggler vs Cloze](cloze-vs-realtyjuggler.md)
 - [RealtyJuggler vs IXACT Contact](ixact-contact-vs-realtyjuggler.md)
 - [RealtyJuggler vs Pipedrive](pipedrive-vs-realtyjuggler.md)
-- [RealtyJuggler vs AgentLocator](agentlocator-vs-realtyjuggler.md)
-- [RealtyJuggler vs Follow Up Boss](follow-up-boss-vs-realtyjuggler.md)
-- [RealtyJuggler vs Insightly](insightly-vs-realtyjuggler.md)

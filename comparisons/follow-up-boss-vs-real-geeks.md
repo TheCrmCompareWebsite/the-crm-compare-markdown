@@ -7,13 +7,13 @@ crms:
 scores:
   - 6.5
   - 5.6
-date_modified: "2026-11-15"
+date_modified: "2026-12-16"
 website_page: "https://realestatecrmcompare.com/compare/follow-up-boss-vs-real-geeks"
 ---
 
 # Follow Up Boss vs Real Geeks
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/follow-up-boss-vs-real-geeks)*
+*Based on reports updated December 16, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/follow-up-boss-vs-real-geeks)*
 
 **Follow Up Boss** scores 6.5 to 5.6 and wins 3 of the 6 categories; Real Geeks wins reviews, support and governance.
 
@@ -21,13 +21,13 @@ website_page: "https://realestatecrmcompare.com/compare/follow-up-boss-vs-real-g
 
 ### Follow Up Boss
 
-Follow Up Boss is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
+Follow Up Boss earns a final score of **6.5 out of 10**. It is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
 
 Its strengths are speed and order. It is easy to learn, routes each new lead to the right person quickly, keeps follow-up from slipping, and comes with flexible monthly terms and generous written support. Its weaknesses lie outside that focus: it does less to keep past clients close and earn referrals, offers little help with marketing by mail or the steps between contract and closing, charges a single user extra for several useful tools, its phone apps draw steady bug complaints, and an agent who leaves takes only part of each client's history.
 
-The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program onto this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
+The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program into this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
 
-For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients into it.
+For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients to it.
 
 [Read the full Follow Up Boss report](../reports/follow-up-boss.md)
 
@@ -50,7 +50,7 @@ As a CRM alone, RealGeeks is poor value, priced near the top of the market for a
 |  | Follow Up Boss | Real Geeks |
 | --- | ---: | ---: |
 | **Overall score** | **6.5/10** ✓ | 5.6/10 |
-| Features | **6.7/10** ✓ | 6.3/10 |
+| Features | **6.6/10** ✓ | 6.3/10 |
 | Reviews | 6/10 | **7/10** ✓ |
 | Value | **6.9/10** ✓ | 3/10 |
 | Terms of Service | **9/10** ✓ | 3.5/10 |
@@ -62,7 +62,7 @@ As a CRM alone, RealGeeks is poor value, priced near the top of the market for a
 |  | Follow Up Boss | Real Geeks |
 | --- | --- | --- |
 | Typical plan | **Grow $696 USD/year** ✓ | Real Geeks Platform $3,990 USD/year |
-| Cost per feature point | **$104.18 USD** ✓ | $637.33 USD |
+| Cost per feature point | **$105.06 USD** ✓ | $637.33 USD |
 | All plans | Grow: $696 USD/year *(typical)*<br>Pro: $4,992 USD/year<br>Platform: $9,996 USD/year | Real Geeks Platform: $3,990 USD/year *(typical)* |
 | Add-ons | FUB Calling (Grow plan) ($39 USD per user ($33 USD billed annually)) | Platform setup fee ($500.00 USD)<br>Additional user (3rd to 10th; $10 USD for 11th to 40th, less beyond) ($25.00 USD per user)<br>IDX feed (per MLS board, 1 to 3 boards) ($10.00 USD per board)<br>Social Lead Package (12-month term) ($299.00 USD)<br>Search Lead Package (12-month term) ($599.00 USD)<br>Seller Lead Package (12-month term) ($599.00 USD)<br>Geek AI Text (included with any lead package) ($49.00 USD)<br>Domain transfer ($50.00 USD) |
 
@@ -102,7 +102,7 @@ As a CRM alone, RealGeeks is poor value, priced near the top of the market for a
 
 ## Features
 
-Follow Up Boss earns **79.5** and Real Geeks **74.5** of 119 checklist points. They differ on **60** features: Follow Up Boss is ahead on 38, Real Geeks on 22.
+Follow Up Boss earns **79.5** and Real Geeks **74.5** of 120 checklist points. They differ on **60** features: Follow Up Boss is ahead on 38, Real Geeks on 22.
 
 |  | Follow Up Boss | Real Geeks |
 | --- | ---: | ---: |
@@ -123,7 +123,7 @@ Follow Up Boss earns **79.5** and Real Geeks **74.5** of 119 checklist points. T
 | MLS *(3 differ)* | 1/3 | **2.5/3** ✓ |
 | Sync *(1 differ)* | **2/3** ✓ | 1.5/3 |
 | Mobile *(same)* | 1/2 | 1/2 |
-| Team *(2 differ)* | 5.5/6 | 5.5/6 |
+| Team *(2 differ)* | 5.5/7 | **5.5/6** ✓ |
 | Infrastructure *(1 differ)* | **1.5/3** ✓ | 1/3 |
 | Content *(6 differ)* | 1.5/7 | **5/7** ✓ |
 | Calculator *(3 differ)* | 0.5/5 | **1/5** ✓ |
@@ -284,7 +284,7 @@ Follow Up Boss earns **79.5** and Real Geeks **74.5** of 119 checklist points. T
 | Limit assistant’s access to certain sections of the database | ◐ | ✓ |
 | Record-Level Permissions | ✓ | ◐ |
 
-4 other features are the same in both.
+5 other features are the same in both.
 
 #### Infrastructure
 
@@ -363,7 +363,7 @@ Follow Up Boss: its typical plan (Grow) costs $696 USD/year, against $3,990 USD 
 
 ### Which has more features, Follow Up Boss or Real Geeks?
 
-Follow Up Boss, with 79.5 of 119 points on our feature checklist against 74.5 for Real Geeks.
+Follow Up Boss, with 79.5 of 120 points on our feature checklist against 74.5 for Real Geeks.
 
 ### Do Follow Up Boss and Real Geeks have free trials?
 
@@ -378,8 +378,8 @@ Follow Up Boss is the better fit for agents with an assistant. The full reports:
 - [Follow Up Boss vs RealtyJuggler](follow-up-boss-vs-realtyjuggler.md)
 - [Follow Up Boss vs Wise Agent](follow-up-boss-vs-wise-agent.md)
 - [Follow Up Boss vs Apptivo](apptivo-vs-follow-up-boss.md)
+- [Follow Up Boss vs CarrotCRM](carrotcrm-vs-follow-up-boss.md)
+- [Follow Up Boss vs REI BlackBook](follow-up-boss-vs-rei-blackbook.md)
+- [Follow Up Boss vs REsimpli](follow-up-boss-vs-resimpli.md)
 - [Follow Up Boss vs CloseCRM](closecrm-vs-follow-up-boss.md)
 - [Follow Up Boss vs Cloze](cloze-vs-follow-up-boss.md)
-- [Follow Up Boss vs IXACT Contact](follow-up-boss-vs-ixact-contact.md)
-- [Follow Up Boss vs Pipedrive](follow-up-boss-vs-pipedrive.md)
-- [Follow Up Boss vs AgentLocator](agentlocator-vs-follow-up-boss.md)

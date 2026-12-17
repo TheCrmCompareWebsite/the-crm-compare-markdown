@@ -7,13 +7,13 @@ crms:
 scores:
   - 6.6
   - 6.5
-date_modified: "2026-11-15"
+date_modified: "2026-12-16"
 website_page: "https://realestatecrmcompare.com/compare/follow-up-boss-vs-pipedrive"
 ---
 
 # Pipedrive vs Follow Up Boss
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/follow-up-boss-vs-pipedrive)*
+*Based on reports updated December 16, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/follow-up-boss-vs-pipedrive)*
 
 **Pipedrive** scores 6.6 to 6.5 and wins 2 of the 6 categories; Follow Up Boss wins features, reviews, terms of service and support.
 
@@ -33,13 +33,13 @@ At its modest price, Pipedrive is a good value as a general sales tool. It suits
 
 ### Follow Up Boss
 
-Follow Up Boss is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
+Follow Up Boss earns a final score of **6.5 out of 10**. It is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
 
 Its strengths are speed and order. It is easy to learn, routes each new lead to the right person quickly, keeps follow-up from slipping, and comes with flexible monthly terms and generous written support. Its weaknesses lie outside that focus: it does less to keep past clients close and earn referrals, offers little help with marketing by mail or the steps between contract and closing, charges a single user extra for several useful tools, its phone apps draw steady bug complaints, and an agent who leaves takes only part of each client's history.
 
-The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program onto this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
+The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program into this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
 
-For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients into it.
+For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients to it.
 
 [Read the full Follow Up Boss report](../reports/follow-up-boss.md)
 
@@ -48,7 +48,7 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 |  | Pipedrive | Follow Up Boss |
 | --- | ---: | ---: |
 | **Overall score** | **6.6/10** ✓ | 6.5/10 |
-| Features | 5.2/10 | **6.7/10** ✓ |
+| Features | 5.2/10 | **6.6/10** ✓ |
 | Reviews | 5/10 | **6/10** ✓ |
 | Value | **7.2/10** ✓ | 6.9/10 |
 | Terms of Service | 8/10 | **9/10** ✓ |
@@ -60,7 +60,7 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 |  | Pipedrive | Follow Up Boss |
 | --- | --- | --- |
 | Typical plan | **Growth $468 USD/year** ✓ | Grow $696 USD/year |
-| Cost per feature point | **$89.83 USD** ✓ | $104.18 USD |
+| Cost per feature point | **$89.83 USD** ✓ | $105.06 USD |
 | All plans | Lite: $168 USD/year<br>Growth: $468 USD/year *(typical)*<br>Premium: $708 USD/year<br>Ultimate: $948 USD/year | Grow: $696 USD/year *(typical)*<br>Pro: $4,992 USD/year<br>Platform: $9,996 USD/year |
 | Add-ons | LeadBooster (web forms, chatbot, Prospector) ($32.50 USD)<br>Smart Docs (documents and e-signatures) ($32.50 USD)<br>Projects ($16 USD)<br>Campaigns (email marketing) ($13.33 USD)<br>Web Visitors ($41 USD) | FUB Calling (Grow plan) ($39 USD per user ($33 USD billed annually)) |
 
@@ -102,7 +102,7 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 
 ## Features
 
-Pipedrive earns **62** and Follow Up Boss **79.5** of 119 checklist points. They differ on **48** features: Pipedrive is ahead on 12, Follow Up Boss on 36.
+Pipedrive earns **62** and Follow Up Boss **79.5** of 120 checklist points. They differ on **48** features: Pipedrive is ahead on 12, Follow Up Boss on 36.
 
 |  | Pipedrive | Follow Up Boss |
 | --- | ---: | ---: |
@@ -123,7 +123,7 @@ Pipedrive earns **62** and Follow Up Boss **79.5** of 119 checklist points. They
 | MLS *(2 differ)* | 0/3 | **1/3** ✓ |
 | Sync *(1 differ)* | **3/3** ✓ | 2/3 |
 | Mobile *(1 differ)* | **1.5/2** ✓ | 1/2 |
-| Team *(1 differ)* | 5/6 | **5.5/6** ✓ |
+| Team *(1 differ)* | **5/6** ✓ | 5.5/7 |
 | Infrastructure *(2 differ)* | **2.5/3** ✓ | 1.5/3 |
 | Content *(3 differ)* | 1.5/7 | 1.5/7 |
 | Calculator *(1 differ)* | 0/5 | **0.5/5** ✓ |
@@ -346,7 +346,7 @@ Pipedrive: its typical plan (Growth) costs $468 USD/year, against $696 USD for F
 
 ### Which has more features, Pipedrive or Follow Up Boss?
 
-Follow Up Boss, with 79.5 of 119 points on our feature checklist against 62 for Pipedrive.
+Follow Up Boss, with 79.5 of 120 points on our feature checklist against 62 for Pipedrive.
 
 ### Do Pipedrive and Follow Up Boss have free trials?
 
@@ -361,8 +361,8 @@ Follow Up Boss is the better fit for agents with an assistant, high-volume teams
 - [Pipedrive vs RealtyJuggler](pipedrive-vs-realtyjuggler.md)
 - [Pipedrive vs Wise Agent](pipedrive-vs-wise-agent.md)
 - [Pipedrive vs CloseCRM](closecrm-vs-pipedrive.md)
-- [Pipedrive vs Insightly](insightly-vs-pipedrive.md)
 - [Pipedrive vs Zoho CRM](pipedrive-vs-zoho-crm.md)
+- [Pipedrive vs Insightly](insightly-vs-pipedrive.md)
 - [Pipedrive vs Realvolve](pipedrive-vs-realvolve.md)
 - [Pipedrive vs HubSpot Sales Hub](hubspot-sales-hub-vs-pipedrive.md)
 - [Pipedrive vs Lofty](lofty-vs-pipedrive.md)

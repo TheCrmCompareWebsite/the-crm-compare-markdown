@@ -98,7 +98,7 @@ As a value, iHomefinder is a poor buy for a solo agent who mainly wants a CRM. I
 
 ## Features
 
-AgentLocator earns **67** and iHomefinder **48.5** of 119 checklist points. They differ on **45** features: AgentLocator is ahead on 36, iHomefinder on 9.
+AgentLocator earns **67** and iHomefinder **48.5** of 120 checklist points. They differ on **45** features: AgentLocator is ahead on 36, iHomefinder on 9.
 
 |  | AgentLocator | iHomefinder |
 | --- | ---: | ---: |
@@ -344,7 +344,7 @@ AgentLocator: its typical plan (Grow 12) costs $1,680 USD/year, against $4,309 U
 
 ### Which has more features, AgentLocator or iHomefinder?
 
-AgentLocator, with 67 of 119 points on our feature checklist against 48.5 for iHomefinder.
+AgentLocator, with 67 of 120 points on our feature checklist against 48.5 for iHomefinder.
 
 ### Do AgentLocator and iHomefinder have free trials?
 

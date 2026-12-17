@@ -103,7 +103,7 @@ As a value proposition, it sits in the middle: the price is fair for a polished 
 
 ## Features
 
-RethinkCRM earns **62** and monday CRM **59.5** of 119 checklist points. They differ on **53** features: RethinkCRM is ahead on 28, monday CRM on 25.
+RethinkCRM earns **62** and monday CRM **59.5** of 120 checklist points. They differ on **53** features: RethinkCRM is ahead on 28, monday CRM on 25.
 
 |  | RethinkCRM | monday CRM |
 | --- | ---: | ---: |
@@ -342,7 +342,7 @@ monday CRM: its typical plan (Pro) costs $1,008 USD/year, against $1,548 USD for
 
 ### Which has more features, RethinkCRM or monday CRM?
 
-RethinkCRM, with 62 of 119 points on our feature checklist against 59.5 for monday CRM.
+RethinkCRM, with 62 of 120 points on our feature checklist against 59.5 for monday CRM.
 
 ### Do RethinkCRM and monday CRM have free trials?
 
@@ -357,8 +357,8 @@ RethinkCRM is the better fit for average agents, agents with an assistant and of
 - [RethinkCRM vs RealtyJuggler](realtyjuggler-vs-rethinkcrm.md)
 - [RethinkCRM vs Wise Agent](rethinkcrm-vs-wise-agent.md)
 - [RethinkCRM vs IXACT Contact](ixact-contact-vs-rethinkcrm.md)
-- [RethinkCRM vs Realvolve](realvolve-vs-rethinkcrm.md)
 - [RethinkCRM vs Zoho CRM](rethinkcrm-vs-zoho-crm.md)
+- [RethinkCRM vs Realvolve](realvolve-vs-rethinkcrm.md)
 - [RethinkCRM vs Brivity](brivity-vs-rethinkcrm.md)
 - [RethinkCRM vs Lofty](lofty-vs-rethinkcrm.md)
 - [RethinkCRM vs Top Producer](rethinkcrm-vs-top-producer.md)

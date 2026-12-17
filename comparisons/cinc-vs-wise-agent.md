@@ -102,7 +102,7 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 ## Features
 
-Wise Agent earns **95.5** and CINC **69.5** of 119 checklist points. They differ on **55** features: Wise Agent is ahead on 45, CINC on 10.
+Wise Agent earns **95.5** and CINC **69.5** of 120 checklist points. They differ on **55** features: Wise Agent is ahead on 45, CINC on 10.
 
 |  | Wise Agent | CINC |
 | --- | ---: | ---: |
@@ -349,7 +349,7 @@ Wise Agent: its typical plan (CRM) costs $499 USD/year, against $11,988 USD for 
 
 ### Which has more features, Wise Agent or CINC?
 
-Wise Agent, with 95.5 of 119 points on our feature checklist against 69.5 for CINC.
+Wise Agent, with 95.5 of 120 points on our feature checklist against 69.5 for CINC.
 
 ### Do Wise Agent and CINC have free trials?
 
@@ -363,9 +363,9 @@ Wise Agent is the better fit for new agents, average agents and agents with an a
 
 - [Wise Agent vs RealtyJuggler](realtyjuggler-vs-wise-agent.md)
 - [Wise Agent vs Apptivo](apptivo-vs-wise-agent.md)
+- [Wise Agent vs CarrotCRM](carrotcrm-vs-wise-agent.md)
+- [Wise Agent vs REI BlackBook](rei-blackbook-vs-wise-agent.md)
+- [Wise Agent vs REsimpli](resimpli-vs-wise-agent.md)
 - [Wise Agent vs CloseCRM](closecrm-vs-wise-agent.md)
 - [Wise Agent vs Cloze](cloze-vs-wise-agent.md)
 - [Wise Agent vs IXACT Contact](ixact-contact-vs-wise-agent.md)
-- [Wise Agent vs Pipedrive](pipedrive-vs-wise-agent.md)
-- [Wise Agent vs Follow Up Boss](follow-up-boss-vs-wise-agent.md)
-- [Wise Agent vs Insightly](insightly-vs-wise-agent.md)

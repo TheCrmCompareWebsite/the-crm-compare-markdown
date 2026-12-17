@@ -99,7 +99,7 @@ For the customer it targets, Brivity is a reasonable purchase: a team that will 
 
 ## Features
 
-Wise Agent earns **95.5** and Brivity **72.5** of 119 checklist points. They differ on **58** features: Wise Agent is ahead on 43, Brivity on 15.
+Wise Agent earns **95.5** and Brivity **72.5** of 120 checklist points. They differ on **58** features: Wise Agent is ahead on 43, Brivity on 15.
 
 |  | Wise Agent | Brivity |
 | --- | ---: | ---: |
@@ -341,7 +341,7 @@ Wise Agent: its typical plan (CRM) costs $499 USD/year, against $3,588 USD for B
 
 ### Which has more features, Wise Agent or Brivity?
 
-Wise Agent, with 95.5 of 119 points on our feature checklist against 72.5 for Brivity.
+Wise Agent, with 95.5 of 120 points on our feature checklist against 72.5 for Brivity.
 
 ### Do Wise Agent and Brivity have free trials?
 
@@ -355,9 +355,9 @@ Wise Agent is the better fit for new agents, average agents and agents with an a
 
 - [Wise Agent vs RealtyJuggler](realtyjuggler-vs-wise-agent.md)
 - [Wise Agent vs Apptivo](apptivo-vs-wise-agent.md)
+- [Wise Agent vs CarrotCRM](carrotcrm-vs-wise-agent.md)
+- [Wise Agent vs REI BlackBook](rei-blackbook-vs-wise-agent.md)
+- [Wise Agent vs REsimpli](resimpli-vs-wise-agent.md)
 - [Wise Agent vs CloseCRM](closecrm-vs-wise-agent.md)
 - [Wise Agent vs Cloze](cloze-vs-wise-agent.md)
 - [Wise Agent vs IXACT Contact](ixact-contact-vs-wise-agent.md)
-- [Wise Agent vs Pipedrive](pipedrive-vs-wise-agent.md)
-- [Wise Agent vs Follow Up Boss](follow-up-boss-vs-wise-agent.md)
-- [Wise Agent vs Insightly](insightly-vs-wise-agent.md)

@@ -102,7 +102,7 @@ As a value proposition, Market Leader falls short. It can make sense for a team 
 
 ## Features
 
-Brivity earns **72.5** and Market Leader **51** of 119 checklist points. They differ on **63** features: Brivity is ahead on 45, Market Leader on 18.
+Brivity earns **72.5** and Market Leader **51** of 120 checklist points. They differ on **63** features: Brivity is ahead on 45, Market Leader on 18.
 
 |  | Brivity | Market Leader |
 | --- | ---: | ---: |
@@ -357,7 +357,7 @@ Market Leader: its typical plan (Market Leader Professional) costs $2,268 USD/ye
 
 ### Which has more features, Brivity or Market Leader?
 
-Brivity, with 72.5 of 119 points on our feature checklist against 51 for Market Leader.
+Brivity, with 72.5 of 120 points on our feature checklist against 51 for Market Leader.
 
 ### Do Brivity and Market Leader have free trials?
 

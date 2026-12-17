@@ -3,8 +3,8 @@ title: "monday CRM report"
 crm: "monday CRM"
 slug: "monday-crm"
 score: 5.2
-rank: 24
-of: 34
+rank: 28
+of: 40
 features: 5
 reviews: 2
 value: 5.5
@@ -32,11 +32,11 @@ website_page: "https://realestatecrmcompare.com/reviews/monday-crm"
 | Location | Tel Aviv, Israel |
 | Website | [monday.com/crm](https://monday.com/crm) |
 | Price | $1,008 USD/year (Pro plan, three-seat minimum) |
-| Final Score | **5.2/10** (#24 of 34 CRMs) |
+| Final Score | **5.2/10** (#28 of 40 CRMs) |
 | Best For | None: a generic sales CRM, not built for real estate |
 | Type | General business CRM |
 | Free trial | 14-day free trial (card not required) |
-| Features | 59.5 of 119 checklist points |
+| Features | 59.5 of 120 checklist points |
 | Ratings tallied | 457 |
 
 ## Introduction
@@ -586,7 +586,7 @@ As a value proposition, it sits in the middle: the price is fair for a polished 
 - **[RealtyJuggler](realtyjuggler.md)** *(our score: 9.8/10)*: A real estate CRM sold as a single $179 USD/year plan and built for new and individual agents, agents with an assistant, and small offices. Unlike monday CRM, it is ready for real estate work from day one, with top scores for reviews, terms, support, and privacy at a fraction of the price.
 - **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: A long-established real estate CRM whose $499 USD/year plan suits new and experienced solo agents, agents with an assistant, and high-volume teams. It provides the real estate tools Monday CRM lacks, backed by far stronger customer reviews and support.
 - **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: A Zillow-owned real estate CRM built around working new leads, aimed at agents with an assistant and high-volume teams, priced at $696 USD/year. Its support and reviews are much better than monday CRM's, though privacy terms that allow sharing customer data pull its governance score down to 1.5.
-- **[Zoho CRM](zoho-crm.md)** *(our score: 6.3/10)*: Another general-purpose business CRM from the privately held Zoho Corporation, whose Professional plan costs $276 USD/year for one user. Like monday CRM, it needs customization for real estate work and receives similarly weak reviews, but it costs a single agent far less and scores much higher for value.
+- **[Zoho CRM](zoho-crm.md)** *(our score: 6.6/10)*: Another general-purpose business CRM from the privately held Zoho Corporation, whose Professional plan costs $276 USD/year for one user. Like monday CRM, it needs customization for real estate work and receives similarly weak reviews, but it costs a single agent far less and scores much higher for value.
 - **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A real estate CRM for agents, assistants, and high-volume teams, with a Professional plan priced at $790 USD/year. It is designed for real estate rather than adapted to it, and it costs a single agent less than monday CRM, with friendlier contract terms, though its customer reviews are also weak.
 - **[Brivity](brivity.md)** *(our score: 6.2/10)*: A real estate platform from PLACE whose $3,588 USD/year Growth plan is designed for high-volume teams. It costs far more than monday CRM but offers real estate tools, top-rated support, and a much stronger company score.
 - **[Real Geeks](real-geeks.md)** *(our score: 5.6/10)*: A lead-generation platform from Fidelity National Financial that pairs an IDX website with a real estate CRM, priced at $3,990 USD/year and ideal for high-volume teams. It suits teams that buy and work with online leads far better than monday CRM, but it costs about four times as much, and its privacy terms allow it to share website leads with partners.
@@ -609,8 +609,8 @@ As a value proposition, it sits in the middle: the price is fair for a polished 
 
 - [monday CRM vs RealtyJuggler](../comparisons/monday-crm-vs-realtyjuggler.md)
 - [monday CRM vs Wise Agent](../comparisons/monday-crm-vs-wise-agent.md)
-- [monday CRM vs Follow Up Boss](../comparisons/follow-up-boss-vs-monday-crm.md)
 - [monday CRM vs Zoho CRM](../comparisons/monday-crm-vs-zoho-crm.md)
+- [monday CRM vs Follow Up Boss](../comparisons/follow-up-boss-vs-monday-crm.md)
 - [monday CRM vs Realvolve](../comparisons/monday-crm-vs-realvolve.md)
 - [monday CRM vs Brivity](../comparisons/brivity-vs-monday-crm.md)
 - [monday CRM vs Real Geeks](../comparisons/monday-crm-vs-real-geeks.md)
@@ -622,7 +622,7 @@ As a value proposition, it sits in the middle: the price is fair for a polished 
 
 ### How much does monday CRM cost?
 
-monday CRM's typical plan, Pro, costs $1,008 USD/year, less than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $432 USD/year (Basic) to $1,008 USD/year (Pro). Add-ons such as Additional AI credits and Smart Call connected minutes cost extra.
+monday CRM's typical plan, Pro, costs $1,008 USD/year, less than the median of $1,368 USD/year across the 40 CRMs we scored. Its plans run from $432 USD/year (Basic) to $1,008 USD/year (Pro). Add-ons such as Additional AI credits and Smart Call connected minutes cost extra.
 
 ### Does monday CRM have a free trial?
 
@@ -634,7 +634,7 @@ monday CRM is a general business CRM, not one built for real estate, so an agent
 
 ### Is monday CRM a good CRM for real estate agents?
 
-monday CRM scores 5.2 out of 10, #24 of the 34 CRMs we scored. Its best category is support (6.5) and its weakest is reviews (2). Monday CRM is a generic sales CRM built for businesses in every industry, and it is not an ideal fit for any kind of real estate buyer.
+monday CRM scores 5.2 out of 10, #28 of the 40 CRMs we scored. Its best category is support (6.5) and its weakest is reviews (2). Monday CRM is a generic sales CRM built for businesses in every industry, and it is not an ideal fit for any kind of real estate buyer.
 
 ### What do customers say about monday CRM?
 

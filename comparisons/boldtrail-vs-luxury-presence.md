@@ -101,7 +101,7 @@ For an individual agent, an agent with an assistant, or a small team, BoldTrail 
 
 ## Features
 
-Luxury Presence earns **41.5** and BoldTrail **79.5** of 119 checklist points. They differ on **69** features: Luxury Presence is ahead on 7, BoldTrail on 62.
+Luxury Presence earns **41.5** and BoldTrail **79.5** of 120 checklist points. They differ on **69** features: Luxury Presence is ahead on 7, BoldTrail on 62.
 
 |  | Luxury Presence | BoldTrail |
 | --- | ---: | ---: |
@@ -374,7 +374,7 @@ BoldTrail: its typical plan (Base) costs $5,988 USD/year, against $7,140 USD for
 
 ### Which has more features, Luxury Presence or BoldTrail?
 
-BoldTrail, with 79.5 of 119 points on our feature checklist against 41.5 for Luxury Presence.
+BoldTrail, with 79.5 of 120 points on our feature checklist against 41.5 for Luxury Presence.
 
 ### Do Luxury Presence and BoldTrail have free trials?
 

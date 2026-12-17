@@ -104,7 +104,7 @@ As a value proposition, it sits in the middle: the price is fair for a polished 
 
 ## Features
 
-HubSpot Sales Hub earns **70.5** and monday CRM **59.5** of 119 checklist points. They differ on **36** features: HubSpot Sales Hub is ahead on 26, monday CRM on 10.
+HubSpot Sales Hub earns **70.5** and monday CRM **59.5** of 120 checklist points. They differ on **36** features: HubSpot Sales Hub is ahead on 26, monday CRM on 10.
 
 |  | HubSpot Sales Hub | monday CRM |
 | --- | ---: | ---: |
@@ -334,7 +334,7 @@ monday CRM: its typical plan (Pro) costs $1,008 USD/year, against $1,080 USD for
 
 ### Which has more features, HubSpot Sales Hub or monday CRM?
 
-HubSpot Sales Hub, with 70.5 of 119 points on our feature checklist against 59.5 for monday CRM.
+HubSpot Sales Hub, with 70.5 of 120 points on our feature checklist against 59.5 for monday CRM.
 
 ### Do HubSpot Sales Hub and monday CRM have free trials?
 
@@ -343,10 +343,10 @@ HubSpot Sales Hub has a 14-day free trial (no credit card needed); monday CRM ha
 ## Related comparisons
 
 - [HubSpot Sales Hub vs RealtyJuggler](hubspot-sales-hub-vs-realtyjuggler.md)
+- [HubSpot Sales Hub vs CarrotCRM](carrotcrm-vs-hubspot-sales-hub.md)
+- [HubSpot Sales Hub vs REI BlackBook](hubspot-sales-hub-vs-rei-blackbook.md)
+- [HubSpot Sales Hub vs REsimpli](hubspot-sales-hub-vs-resimpli.md)
 - [HubSpot Sales Hub vs CloseCRM](closecrm-vs-hubspot-sales-hub.md)
 - [HubSpot Sales Hub vs Pipedrive](hubspot-sales-hub-vs-pipedrive.md)
-- [HubSpot Sales Hub vs Follow Up Boss](follow-up-boss-vs-hubspot-sales-hub.md)
-- [HubSpot Sales Hub vs Insightly](hubspot-sales-hub-vs-insightly.md)
-- [HubSpot Sales Hub vs Realvolve](hubspot-sales-hub-vs-realvolve.md)
 - [HubSpot Sales Hub vs Zoho CRM](hubspot-sales-hub-vs-zoho-crm.md)
-- [HubSpot Sales Hub vs Brivity](brivity-vs-hubspot-sales-hub.md)
+- [HubSpot Sales Hub vs Follow Up Boss](follow-up-boss-vs-hubspot-sales-hub.md)

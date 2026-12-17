@@ -3,8 +3,8 @@ title: "IXACT Contact report"
 crm: "IXACT Contact"
 slug: "ixact-contact"
 score: 6.7
-rank: 6
-of: 34
+rank: 9
+of: 40
 features: 7
 reviews: 5
 value: 7.5
@@ -32,11 +32,11 @@ website_page: "https://realestatecrmcompare.com/reviews/ixact-contact"
 | Location | Frisco, Texas, United States |
 | Website | [ixactcontact.com](https://www.ixactcontact.com) |
 | Price | $561 USD/year (IXACT Contact, billed annually) |
-| Final Score | **6.7/10** (#6 of 34 CRMs) |
+| Final Score | **6.7/10** (#9 of 40 CRMs) |
 | Best For | Average agent; Agent with an assistant; High-volume team |
 | Type | Built for real estate |
 | Free trial | 14-day free trial (card required) |
-| Features | 83.5 of 119 checklist points |
+| Features | 83.5 of 120 checklist points |
 | Ratings tallied | 183 |
 
 ## Introduction
@@ -619,7 +619,7 @@ Taken as a whole, IXACT is good value for the agents it was built for: a referra
 
 ### How much does IXACT Contact cost?
 
-IXACT Contact's typical plan costs $561 USD/year, less than the median of $1,134 USD/year across the 34 CRMs we scored. Add-ons such as IDX Broker Core (listings on the agent website), IDX setup and Website domain registration cost extra.
+IXACT Contact's typical plan costs $561 USD/year, less than the median of $1,368 USD/year across the 40 CRMs we scored. Add-ons such as IDX Broker Core (listings on the agent website), IDX setup and Website domain registration cost extra.
 
 ### Does IXACT Contact have a free trial?
 
@@ -631,7 +631,7 @@ IXACT Contact is built for real estate. We rate it ideal for average agents, age
 
 ### Is IXACT Contact a good CRM for real estate agents?
 
-IXACT Contact scores 6.7 out of 10, #6 of the 34 CRMs we scored. Its best category is support (9) and its weakest is terms of service (5). IXACT Contact is a real estate CRM built for solo agents as well as agents in teams.
+IXACT Contact scores 6.7 out of 10, #9 of the 40 CRMs we scored. Its best category is support (9) and its weakest is terms of service (5). IXACT Contact is a real estate CRM built for solo agents as well as agents in teams.
 
 ### What do customers say about IXACT Contact?
 

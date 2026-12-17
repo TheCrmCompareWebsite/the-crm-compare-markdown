@@ -7,13 +7,13 @@ crms:
 scores:
   - 9.8
   - 6.4
-date_modified: "2026-12-07"
+date_modified: "2026-12-10"
 website_page: "https://realestatecrmcompare.com/compare/realoffice360-vs-realtyjuggler"
 ---
 
 # RealtyJuggler vs RealOffice360
 
-*Based on reports updated December 7, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/realoffice360-vs-realtyjuggler)*
+*Based on reports updated December 10, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/realoffice360-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 6.4 and wins 6 of the 6 categories.
 
@@ -21,7 +21,7 @@ website_page: "https://realestatecrmcompare.com/compare/realoffice360-vs-realtyj
 
 ### RealtyJuggler
 
-RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+RealtyJuggler earns a final score of **9.8** out of 10. It is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
 
 RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
 
@@ -62,7 +62,7 @@ For a solo agent on a tight budget who values ease of use over automation, RealO
 |  | RealtyJuggler | RealOffice360 |
 | --- | --- | --- |
 | Typical plan | **RealtyJuggler $179 USD/year** ✓ | Premium Solo $300 USD/year |
-| Cost per feature point | **$20.58 USD** ✓ | $76.77 USD |
+| Cost per feature point | **$20.48 USD** ✓ | $76.77 USD |
 | All plans | RealtyJuggler: $179 USD/year *(typical)* | Essentials Solo: $144 USD/year<br>Premium Solo: $300 USD/year *(typical)*<br>Premium Team: $600 USD/year<br>Brokerage All-Inclusive: $1,200 USD/year |
 | Add-ons | None listed | Additional team user ($30 USD)<br>Brokerage setup fee ($199 USD) |
 
@@ -77,12 +77,12 @@ For a solo agent on a tight budget who values ease of use over automation, RealO
 
 |  | RealtyJuggler | RealOffice360 |
 | --- | ---: | ---: |
-| **Average rating, all sites** | **4.74★** ✓ | 4.60★ |
-| Ratings tallied | 149 | 112 |
-| G2 | 4.9★ (35) | — |
-| Capterra | 4.3★ (34) | **4.8★ (50)** ✓ |
+| **Average rating, all sites** | **4.75★** ✓ | 4.60★ |
+| Ratings tallied | 159 | 112 |
+| G2 | 4.9★ (50) | — |
+| Capterra | 4.3★ (32) | **4.8★ (50)** ✓ |
 | Trustpilot | 4.0★ (4) | — |
-| BBB | 5.0★ (26) | — |
+| BBB | 5.0★ (23) | — |
 | Google Business Profile | 4.9★ (50) | 4.9★ (50) |
 | Apple App Store | — | 2.3★ (10) |
 | Google Play | — | 3.0★ (2) |
@@ -100,7 +100,7 @@ For a solo agent on a tight budget who values ease of use over automation, RealO
 
 ## Features
 
-RealtyJuggler earns **103.5** and RealOffice360 **46.5** of 119 checklist points. They differ on **73** features: RealtyJuggler is ahead on 68, RealOffice360 on 5.
+RealtyJuggler earns **104** and RealOffice360 **46.5** of 120 checklist points. They differ on **74** features: RealtyJuggler is ahead on 69, RealOffice360 on 5.
 
 |  | RealtyJuggler | RealOffice360 |
 | --- | ---: | ---: |
@@ -121,7 +121,7 @@ RealtyJuggler earns **103.5** and RealOffice360 **46.5** of 119 checklist points
 | MLS *(same)* | 1/3 | 1/3 |
 | Sync *(2 differ)* | 2/3 | 2/3 |
 | Mobile *(1 differ)* | **2/2** ✓ | 1/2 |
-| Team *(3 differ)* | **4/6** ✓ | 2/6 |
+| Team *(4 differ)* | **4.5/6** ✓ | 2/6 |
 | Infrastructure *(3 differ)* | **3/3** ✓ | 0/3 |
 | Content *(5 differ)* | **5.5/7** ✓ | 0.5/7 |
 | Calculator *(4 differ)* | **5/5** ✓ | 1/5 |
@@ -290,10 +290,11 @@ RealtyJuggler earns **103.5** and RealOffice360 **46.5** of 119 checklist points
 |  | RealtyJuggler | RealOffice360 |
 | --- | :---: | :---: |
 | Limit assistant’s access to certain sections of the database | ✓ | ✕ |
+| Limit permissions for some team members | ✓ | ◐ |
 | Office assistant/broker can supervise agents’ accounts, but agents can see only their own data | ✓ | ◐ |
 | Outside Vendor Database Access | ◐ | ✕ |
 
-3 other features are the same in both.
+2 other features are the same in both.
 
 #### Infrastructure
 
@@ -341,7 +342,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | RealOffice360 |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. | RO360 Software Inc. (Calgary, Alberta, Canada) |
+| Company | RealOrganized, Inc. (privately owned) | RO360 Software Inc. (Calgary, Alberta, Canada) |
 | Location | Fort Collins, Colorado, United States | Calgary, Alberta, Canada |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [realoffice360.com](https://realoffice360.com) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [RealOffice360 report](../reports/realoffice360.md) |
@@ -358,7 +359,7 @@ RealtyJuggler: its typical plan costs $179 USD/year, against $300 USD for RealOf
 
 ### Which has more features, RealtyJuggler or RealOffice360?
 
-RealtyJuggler, with 103.5 of 119 points on our feature checklist against 46.5 for RealOffice360.
+RealtyJuggler, with 104 of 120 points on our feature checklist against 46.5 for RealOffice360.
 
 ### Do RealtyJuggler and RealOffice360 have free trials?
 
@@ -372,9 +373,9 @@ RealtyJuggler is the better fit for agents with an assistant and offices. The fu
 
 - [RealtyJuggler vs Wise Agent](realtyjuggler-vs-wise-agent.md)
 - [RealtyJuggler vs Apptivo](apptivo-vs-realtyjuggler.md)
+- [RealtyJuggler vs CarrotCRM](carrotcrm-vs-realtyjuggler.md)
+- [RealtyJuggler vs REI BlackBook](realtyjuggler-vs-rei-blackbook.md)
+- [RealtyJuggler vs REsimpli](realtyjuggler-vs-resimpli.md)
 - [RealtyJuggler vs CloseCRM](closecrm-vs-realtyjuggler.md)
 - [RealtyJuggler vs Cloze](cloze-vs-realtyjuggler.md)
 - [RealtyJuggler vs IXACT Contact](ixact-contact-vs-realtyjuggler.md)
-- [RealtyJuggler vs Pipedrive](pipedrive-vs-realtyjuggler.md)
-- [RealtyJuggler vs AgentLocator](agentlocator-vs-realtyjuggler.md)
-- [RealtyJuggler vs Follow Up Boss](follow-up-boss-vs-realtyjuggler.md)

@@ -3,8 +3,8 @@ title: "AgentLocator report"
 crm: "AgentLocator"
 slug: "agentlocator"
 score: 6.5
-rank: 8
-of: 34
+rank: 12
+of: 40
 features: 5.6
 reviews: 8
 value: 4.6
@@ -32,11 +32,11 @@ website_page: "https://realestatecrmcompare.com/reviews/agentlocator"
 | Location | Oakville, Ontario, Canada |
 | Website | [agentlocator.ca](https://www.agentlocator.ca/) |
 | Price | US$1,680 USD/year (Grow 12, billed annually; CA$2,388 USD) |
-| Final Score | **6.5/10** (#8 of 34 CRMs) |
+| Final Score | **6.5/10** (#12 of 40 CRMs) |
 | Best For | Ideal for a Canadian agent with an assistant, a high-volume Canadian team, and a Canadian real estate office |
 | Type | Built for real estate |
 | Free trial | No free trial |
-| Features | 67 of 119 checklist points |
+| Features | 67 of 120 checklist points |
 | Ratings tallied | 117 |
 
 ## Introduction
@@ -608,7 +608,7 @@ As a CRM alone, AgentLocator is expensive for what it offers. Its value depends 
 
 ### How much does AgentLocator cost?
 
-AgentLocator's typical plan, Grow 12, costs $1,680 USD/year, more than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $1,402 USD/year (Mortgage Agents) to $2,524 USD/year (Level Up). Add-ons such as Setup fee (Grow 12, annual billing), Additional user beyond those included and Mass email beyond 10,000 a month (per 1,000) cost extra.
+AgentLocator's typical plan, Grow 12, costs $1,680 USD/year, more than the median of $1,368 USD/year across the 40 CRMs we scored. Its plans run from $1,402 USD/year (Mortgage Agents) to $2,524 USD/year (Level Up). Add-ons such as Setup fee (Grow 12, annual billing), Additional user beyond those included and Mass email beyond 10,000 a month (per 1,000) cost extra.
 
 ### Does AgentLocator have a free trial?
 
@@ -620,7 +620,7 @@ AgentLocator is built for real estate. We rate it ideal for agents with an assis
 
 ### Is AgentLocator a good CRM for real estate agents?
 
-AgentLocator scores 6.5 out of 10, #8 of the 34 CRMs we scored. Its best category is support (9) and its weakest is terms of service (3.5). AgentLocator earns a final score of 6.5 out of 10.
+AgentLocator scores 6.5 out of 10, #12 of the 40 CRMs we scored. Its best category is support (9) and its weakest is terms of service (3.5). AgentLocator earns a final score of 6.5 out of 10.
 
 ### What do customers say about AgentLocator?
 

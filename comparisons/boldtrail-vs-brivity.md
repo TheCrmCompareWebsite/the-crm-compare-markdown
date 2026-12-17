@@ -100,7 +100,7 @@ For an individual agent, an agent with an assistant, or a small team, BoldTrail 
 
 ## Features
 
-Brivity earns **72.5** and BoldTrail **79.5** of 119 checklist points. They differ on **54** features: Brivity is ahead on 23, BoldTrail on 31.
+Brivity earns **72.5** and BoldTrail **79.5** of 120 checklist points. They differ on **54** features: Brivity is ahead on 23, BoldTrail on 31.
 
 |  | Brivity | BoldTrail |
 | --- | ---: | ---: |
@@ -343,7 +343,7 @@ Brivity: its typical plan (Growth (Solo Agent)) costs $3,588 USD/year, against $
 
 ### Which has more features, Brivity or BoldTrail?
 
-BoldTrail, with 79.5 of 119 points on our feature checklist against 72.5 for Brivity.
+BoldTrail, with 79.5 of 120 points on our feature checklist against 72.5 for Brivity.
 
 ### Do Brivity and BoldTrail have free trials?
 

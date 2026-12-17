@@ -99,7 +99,7 @@ Grove is a fair value for a solo agent focused on past clients and referrals who
 
 ## Features
 
-Referral Maker CRM earns **30.5** and Grove **37** of 119 checklist points. They differ on **46** features: Referral Maker CRM is ahead on 20, Grove on 26.
+Referral Maker CRM earns **30.5** and Grove **37** of 120 checklist points. They differ on **46** features: Referral Maker CRM is ahead on 20, Grove on 26.
 
 |  | Referral Maker CRM | Grove |
 | --- | ---: | ---: |
@@ -330,7 +330,7 @@ Referral Maker CRM: its typical plan costs $468 USD/year, against $600 USD for G
 
 ### Which has more features, Referral Maker CRM or Grove?
 
-Grove, with 37 of 119 points on our feature checklist against 30.5 for Referral Maker CRM.
+Grove, with 37 of 120 points on our feature checklist against 30.5 for Referral Maker CRM.
 
 ### Do Referral Maker CRM and Grove have free trials?
 

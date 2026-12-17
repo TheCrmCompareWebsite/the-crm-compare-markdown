@@ -104,7 +104,7 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 ## Features
 
-Market Leader earns **51** and CINC **69.5** of 119 checklist points. They differ on **56** features: Market Leader is ahead on 18, CINC on 38.
+Market Leader earns **51** and CINC **69.5** of 120 checklist points. They differ on **56** features: Market Leader is ahead on 18, CINC on 38.
 
 |  | Market Leader | CINC |
 | --- | ---: | ---: |
@@ -353,7 +353,7 @@ Market Leader: its typical plan (Market Leader Professional) costs $2,268 USD/ye
 
 ### Which has more features, Market Leader or CINC?
 
-CINC, with 69.5 of 119 points on our feature checklist against 51 for Market Leader.
+CINC, with 69.5 of 120 points on our feature checklist against 51 for Market Leader.
 
 ### Do Market Leader and CINC have free trials?
 

@@ -103,7 +103,7 @@ At its price, Top Producer is below average in value, and familiarity determines
 
 ## Features
 
-Lofty earns **102** and Top Producer **68.5** of 119 checklist points. They differ on **57** features: Lofty is ahead on 47, Top Producer on 10.
+Lofty earns **102** and Top Producer **68.5** of 120 checklist points. They differ on **57** features: Lofty is ahead on 47, Top Producer on 10.
 
 |  | Lofty | Top Producer |
 | --- | ---: | ---: |
@@ -365,7 +365,7 @@ Top Producer: its typical plan (Pro) costs $2,148 USD/year, against $3,588 USD f
 
 ### Which has more features, Lofty or Top Producer?
 
-Lofty, with 102 of 119 points on our feature checklist against 68.5 for Top Producer.
+Lofty, with 102 of 120 points on our feature checklist against 68.5 for Top Producer.
 
 ### Do Lofty and Top Producer have free trials?
 
@@ -383,5 +383,5 @@ Lofty is the better fit for offices and franchises; Top Producer is the better f
 - [Lofty vs Cloze](cloze-vs-lofty.md)
 - [Lofty vs IXACT Contact](ixact-contact-vs-lofty.md)
 - [Lofty vs Pipedrive](lofty-vs-pipedrive.md)
+- [Lofty vs Zoho CRM](lofty-vs-zoho-crm.md)
 - [Lofty vs AgentLocator](agentlocator-vs-lofty.md)
-- [Lofty vs Follow Up Boss](follow-up-boss-vs-lofty.md)

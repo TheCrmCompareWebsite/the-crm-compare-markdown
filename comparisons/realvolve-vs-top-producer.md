@@ -100,7 +100,7 @@ At its price, Top Producer is below average in value, and familiarity determines
 
 ## Features
 
-Realvolve earns **74.5** and Top Producer **68.5** of 119 checklist points. They differ on **57** features: Realvolve is ahead on 30, Top Producer on 27.
+Realvolve earns **74.5** and Top Producer **68.5** of 120 checklist points. They differ on **57** features: Realvolve is ahead on 30, Top Producer on 27.
 
 |  | Realvolve | Top Producer |
 | --- | ---: | ---: |
@@ -355,7 +355,7 @@ Realvolve: its typical plan (Professional) costs $790 USD/year, against $2,148 U
 
 ### Which has more features, Realvolve or Top Producer?
 
-Realvolve, with 74.5 of 119 points on our feature checklist against 68.5 for Top Producer.
+Realvolve, with 74.5 of 120 points on our feature checklist against 68.5 for Top Producer.
 
 ### Do Realvolve and Top Producer have free trials?
 
@@ -373,5 +373,5 @@ Top Producer is the better fit for average agents. The full reports: [Realvolve]
 - [Realvolve vs CloseCRM](closecrm-vs-realvolve.md)
 - [Realvolve vs IXACT Contact](ixact-contact-vs-realvolve.md)
 - [Realvolve vs Pipedrive](pipedrive-vs-realvolve.md)
+- [Realvolve vs Zoho CRM](realvolve-vs-zoho-crm.md)
 - [Realvolve vs Follow Up Boss](follow-up-boss-vs-realvolve.md)
-- [Realvolve vs Referral Maker CRM](realvolve-vs-referral-maker-crm.md)

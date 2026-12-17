@@ -102,7 +102,7 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 ## Features
 
-REW (Real Estate Webmasters) earns **46** and Lofty **102** of 119 checklist points. They differ on **72** features: REW (Real Estate Webmasters) is ahead on 3, Lofty on 69.
+REW (Real Estate Webmasters) earns **46** and Lofty **102** of 120 checklist points. They differ on **72** features: REW (Real Estate Webmasters) is ahead on 3, Lofty on 69.
 
 |  | REW (Real Estate Webmasters) | Lofty |
 | --- | ---: | ---: |
@@ -390,7 +390,7 @@ Lofty: its typical plan (Lofty Agent) costs $3,588 USD/year, against $4,200 USD 
 
 ### Which has more features, REW (Real Estate Webmasters) or Lofty?
 
-Lofty, with 102 of 119 points on our feature checklist against 46 for REW (Real Estate Webmasters).
+Lofty, with 102 of 120 points on our feature checklist against 46 for REW (Real Estate Webmasters).
 
 ### Do REW (Real Estate Webmasters) and Lofty have free trials?
 
@@ -409,4 +409,4 @@ REW (Real Estate Webmasters) is the better fit for agents with an assistant and 
 - [REW (Real Estate Webmasters) vs Real Geeks](real-geeks-vs-rew-real-estate-webmasters.md)
 - [REW (Real Estate Webmasters) vs iHomefinder](ihomefinder-vs-rew-real-estate-webmasters.md)
 - [REW (Real Estate Webmasters) vs Luxury Presence](luxury-presence-vs-rew-real-estate-webmasters.md)
-- [REW (Real Estate Webmasters) vs PropertyBase Salesforce Edition](propertybase-salesforce-edition-vs-rew-real-estate-webmasters.md)
+- [REW (Real Estate Webmasters) vs KW Command](kw-command-vs-rew-real-estate-webmasters.md)

@@ -7,13 +7,13 @@ crms:
 scores:
   - 9.8
   - 6.9
-date_modified: "2026-11-15"
+date_modified: "2026-12-10"
 website_page: "https://realestatecrmcompare.com/compare/closecrm-vs-realtyjuggler"
 ---
 
 # RealtyJuggler vs CloseCRM
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/closecrm-vs-realtyjuggler)*
+*Based on reports updated December 10, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/closecrm-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 6.9 and wins 5 of the 6 categories.
 
@@ -21,7 +21,7 @@ website_page: "https://realestatecrmcompare.com/compare/closecrm-vs-realtyjuggle
 
 ### RealtyJuggler
 
-RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+RealtyJuggler earns a final score of **9.8** out of 10. It is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
 
 RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
 
@@ -60,7 +60,7 @@ For a sales team that lives on the phone, Close offers reasonable value. An agen
 |  | RealtyJuggler | CloseCRM |
 | --- | --- | --- |
 | Typical plan | **RealtyJuggler $179 USD/year** ✓ | Growth $1,188 USD/year |
-| Cost per feature point | **$20.58 USD** ✓ | $254.72 USD |
+| Cost per feature point | **$20.48 USD** ✓ | $254.72 USD |
 | All plans | RealtyJuggler: $179 USD/year *(typical)* | Solo: $108 USD/year<br>Essentials: $420 USD/year<br>Growth: $1,188 USD/year *(typical)*<br>Scale: $1,668 USD/year |
 | Add-ons | None listed | Call Assistant (call transcripts and summaries) ($50 USD per organization, plus $0.02 USD per transcribed minute)<br>Additional organization (one included with Growth and Scale) ($50 USD per organization)<br>AI credit packs ($20 USD and up)<br>Premium Support (priority email queue and screen-share sessions) ($750 USD/month minimum (15% of the monthly subscription))<br>Onboarding and implementation ()<br>Complex data migration (simple migrations are free) () |
 
@@ -75,12 +75,12 @@ For a sales team that lives on the phone, Close offers reasonable value. An agen
 
 |  | RealtyJuggler | CloseCRM |
 | --- | ---: | ---: |
-| **Average rating, all sites** | **4.74★** ✓ | 4.05★ |
-| Ratings tallied | 149 | 238 |
-| G2 | 4.9★ (35) | **4.9★ (50)** ✓ |
-| Capterra | 4.3★ (34) | **4.4★ (50)** ✓ |
+| **Average rating, all sites** | **4.75★** ✓ | 4.05★ |
+| Ratings tallied | 159 | 238 |
+| G2 | 4.9★ (50) | **4.9★ (50)** ✓ |
+| Capterra | 4.3★ (32) | **4.4★ (50)** ✓ |
 | Trustpilot | 4.0★ (4) | **4.8★ (50)** ✓ |
-| BBB | 5.0★ (26) | — |
+| BBB | 5.0★ (23) | — |
 | Google Business Profile | 4.9★ (50) | — |
 | TrustRadius | — | 4.8★ (8) |
 | SourceForge | — | 4.9★ (12) |
@@ -101,7 +101,7 @@ For a sales team that lives on the phone, Close offers reasonable value. An agen
 
 ## Features
 
-RealtyJuggler earns **103.5** and CloseCRM **55.5** of 119 checklist points. They differ on **84** features: RealtyJuggler is ahead on 71, CloseCRM on 13.
+RealtyJuggler earns **104** and CloseCRM **55.5** of 120 checklist points. They differ on **83** features: RealtyJuggler is ahead on 71, CloseCRM on 12.
 
 |  | RealtyJuggler | CloseCRM |
 | --- | ---: | ---: |
@@ -122,7 +122,7 @@ RealtyJuggler earns **103.5** and CloseCRM **55.5** of 119 checklist points. The
 | MLS *(1 differ)* | **1/3** ✓ | 0/3 |
 | Sync *(3 differ)* | **2/3** ✓ | 1.5/3 |
 | Mobile *(1 differ)* | **2/2** ✓ | 1/2 |
-| Team *(4 differ)* | **4/6** ✓ | 3.5/6 |
+| Team *(3 differ)* | **4.5/6** ✓ | 3.5/6 |
 | Infrastructure *(2 differ)* | **3/3** ✓ | 1.5/3 |
 | Content *(6 differ)* | **5.5/7** ✓ | 1/7 |
 | Calculator *(5 differ)* | **5/5** ✓ | 0/5 |
@@ -308,11 +308,10 @@ RealtyJuggler earns **103.5** and CloseCRM **55.5** of 119 checklist points. The
 |  | RealtyJuggler | CloseCRM |
 | --- | :---: | :---: |
 | Limit assistant’s access to certain sections of the database | ✓ | ✕ |
-| Limit permissions for some team members | ◐ | ✓ |
 | Office assistant/broker can supervise agents’ accounts, but agents can see only their own data | ✓ | ◐ |
 | Record-Level Permissions | ✕ | ◐ |
 
-2 other features are the same in both.
+3 other features are the same in both.
 
 #### Infrastructure
 
@@ -367,7 +366,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | CloseCRM |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. | Elastic Inc, doing business as Close |
+| Company | RealOrganized, Inc. (privately owned) | Elastic Inc, doing business as Close |
 | Location | Fort Collins, Colorado, United States | Austin, Texas, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [close.com](https://www.close.com) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [CloseCRM report](../reports/closecrm.md) |
@@ -384,7 +383,7 @@ RealtyJuggler: its typical plan costs $179 USD/year, against $1,188 USD for Clos
 
 ### Which has more features, RealtyJuggler or CloseCRM?
 
-RealtyJuggler, with 103.5 of 119 points on our feature checklist against 55.5 for CloseCRM.
+RealtyJuggler, with 104 of 120 points on our feature checklist against 55.5 for CloseCRM.
 
 ### Do RealtyJuggler and CloseCRM have free trials?
 
@@ -398,9 +397,9 @@ RealtyJuggler is the better fit for new agents, average agents, agents with an a
 
 - [RealtyJuggler vs Wise Agent](realtyjuggler-vs-wise-agent.md)
 - [RealtyJuggler vs Apptivo](apptivo-vs-realtyjuggler.md)
+- [RealtyJuggler vs CarrotCRM](carrotcrm-vs-realtyjuggler.md)
+- [RealtyJuggler vs REI BlackBook](realtyjuggler-vs-rei-blackbook.md)
+- [RealtyJuggler vs REsimpli](realtyjuggler-vs-resimpli.md)
 - [RealtyJuggler vs Cloze](cloze-vs-realtyjuggler.md)
 - [RealtyJuggler vs IXACT Contact](ixact-contact-vs-realtyjuggler.md)
 - [RealtyJuggler vs Pipedrive](pipedrive-vs-realtyjuggler.md)
-- [RealtyJuggler vs AgentLocator](agentlocator-vs-realtyjuggler.md)
-- [RealtyJuggler vs Follow Up Boss](follow-up-boss-vs-realtyjuggler.md)
-- [RealtyJuggler vs Insightly](insightly-vs-realtyjuggler.md)

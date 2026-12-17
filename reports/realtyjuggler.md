@@ -4,7 +4,7 @@ crm: "RealtyJuggler"
 slug: "realtyjuggler"
 score: 9.8
 rank: 1
-of: 34
+of: 40
 features: 8.7
 reviews: 10
 value: 10
@@ -15,48 +15,48 @@ type: "real estate"
 typical_plan_annual: 179
 free_trial_days: 90
 date_published: "2026-10-20"
-date_modified: "2026-11-15"
+date_modified: "2026-12-10"
 website_page: "https://realestatecrmcompare.com/reviews/realtyjuggler"
 ---
 
 # RealtyJuggler Report
 
-*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://realestatecrmcompare.com/reviews/realtyjuggler)*
+*Updated December 10, 2026 · [Read this report on Real Estate CRM Compare](https://realestatecrmcompare.com/reviews/realtyjuggler)*
 
 ## Summary
 
 |  |  |
 | ---: | --- |
 | Product | RealtyJuggler |
-| Company | RealOrganized, Inc. |
+| Company | RealOrganized, Inc. (privately owned) |
 | Location | Fort Collins, Colorado, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) |
 | Price | $179 USD/year (RealtyJuggler, the only plan) |
-| Final Score | **9.8/10** (#1 of 34 CRMs) |
+| Final Score | **9.8/10** (#1 of 40 CRMs) |
 | Best For | New agents, individual agents, agents with an assistant, real estate offices |
 | Type | Built for real estate |
 | Free trial | 90-day free trial (card not required) |
-| Features | 103.5 of 119 checklist points |
-| Ratings tallied | 149 |
+| Features | 104 of 120 checklist points |
+| Ratings tallied | 159 |
 
 ## Introduction
 
 RealtyJuggler is a CRM built specifically for real estate agents. RealOrganized, Inc., its maker, markets it to new agents, individual experienced agents, and teams. It can also be used by a broker for an entire office of agents.
 
-RealOrganized is a small, privately held company based in Fort Collins, Colorado. It began in 2003, when software engineer Scott Schmitz, who had worked at Apple and AOL, joined forces with Davette Everly, a top-producing agent near Washington, D.C., who wanted simpler agent software. The product went on sale the following year. More than two decades later, Schmitz remains president and directs development, working with a small staff, most of whom have been with the organization for over 10 years. In September 2026, he published “Real Estate CRM Secrets,” a book that shows first-year agents how to build a business around a CRM. A sequel, “Real Estate CRM Mastery,” is scheduled for release in the first quarter of 2027 and is geared toward more experienced agents. Both books aim to explain how a real estate CRM can boost business and make an agent more productive. Most agents use only a fraction of the functionality available in their CRM.
+RealOrganized is a small, privately held company based in Fort Collins, Colorado. It was founded in 2003, when software engineer Scott Schmitz, formerly of Apple and AOL, partnered with Davette Everly, a top-producing agent near Washington, D.C., who was looking for simpler agent software. The product went on sale the following year. More than two decades later, Schmitz remains president and leads development with a small staff, most of whom have been with the organization for more than 10 years. In September 2026, he published “[Real Estate CRM Secrets](https://realestatecrmsecrets.com),” a book that shows first-year agents how to build a business around a CRM. A sequel, “[Real Estate CRM Mastery](https://realestatecrmmastery.com),” is scheduled for release in the first quarter of 2027 and is aimed at more experienced agents. Both books explain how a real estate CRM can boost business and improve productivity. Most agents use only a fraction of their CRM’s available functionality.
 
-RealtyJuggler COM focuses on an easy-to-use product, with personalized support and training, all at an affordable price. The product is offered at a single pricing tier that includes onboarding, coaching, and live phone support.
+RealtyJuggler offers an easy-to-use product with personalized support and training at an affordable price. The product is available in a single pricing tier that includes onboarding, coaching, and live phone support.
 
 ## Pros and Cons
 
 **Pros**
 
 - A free trial of 60 days or longer (90 days) *(Terms of Service)*
-- Broad feature set: 103.5 of 119 checklist points *(Features)*
-- Strong value: about $21 USD/year per feature point *(Value)*
-- Persistent reports of fast, knowledgeable support that resolved the issue (19 reviews across four sources) *(Reviews)*
-- Repeated praise for the product's ease of use (67 reviewers, against 6 complaints) *(Reviews)*
-- More than 80% of the reviews in the ratings table are 4 or 5 stars (141 of 149, or 94.6%) *(Reviews)*
+- Broad feature set: 104 of 119 checklist points *(Features)*
+- Strong value: about $20 USD/year per feature point *(Value)*
+- Persistent reports of fast, knowledgeable support that resolved the issue (24 reviews across four sources) *(Reviews)*
+- Repeated praise for the product's ease of use (77 reviewers, against 5 complaints) *(Reviews)*
+- More than 80% of the reviews in the ratings table are 4 or 5 stars (151 of 159, or 95.0%) *(Reviews)*
 
 **Cons**
 
@@ -96,7 +96,7 @@ RealtyJuggler is best suited for new agents, individual agents working independe
 
 A new agent gets an affordable system to carry them through a lean first year, a long free trial to learn it, and a real person to call for setup, coaching, and help along the way. The tools for meeting new people and following up with them are ready to use, along with a large stock of ready-made content, including eCards, Letters, and flyers, so there is little to build before getting to work.
 
-An experienced agent working alone gets nearly everything needed to run a business built on past clients and referrals while still gathering and incubating new leads. Leads from websites and portals arrive without retyping, and the system maintains a steady rhythm of staying in touch with a sphere of influence on schedule. The affordable price makes this CRM a great fit for a part-time or semi-retired agent. Don’t be fooled by the low price into thinking the product lacks features. Its feature set is quite competitive with CRMs costing many times its price.
+An experienced agent working alone gets nearly everything needed to run a business built on past clients and referrals, while still gathering and incubating new leads. Leads from websites and portals arrive without retyping, and the system maintains a steady rhythm of staying in touch with a sphere of influence on schedule. The affordable price makes this CRM a great fit for a part-time or semi-retired agent. Don’t be fooled by the low price into thinking the product lacks features. Its feature set is quite competitive with CRMs costing many times its price.
 
 An agent can share their database with an assistant or an entire team. Features include assigning tasks, tracking progress, and delegating routine work such as mailings, follow-ups, and keeping deals on track. A change log and the option to restore deleted or altered records help protect the agent's business while the assistant works in the database.
 
@@ -117,9 +117,9 @@ One issue reviewers have noted is the simple user interface, which can look date
 
 **Score: 8.7/10**
 
-RealtyJuggler includes nearly all standard real estate features in its single plan.
+RealtyJuggler earns a feature score of **8.7**, with nearly all standard real estate features included in its single plan.
 
-RealtyJuggler offers a well-balanced set of features, including a fully featured transaction manager, client service reports, robust print and email marketing, and financial tools for tracking income, expenses, goals, and projected closings. Team controls are unusually detailed for the price, and leads from portals and websites flow in without re-entry, thanks to both email parsing and customized CSV importers. The weaknesses lie in automation and in limits on the total number of records the CRM can handle. These matter little to a solo agent working a sphere of influence or even a small team. For a high-volume team, these limitations will make the CRM less appealing.
+RealtyJuggler offers a well-balanced set of features, including a comprehensive transaction manager, client service reports, robust print and email marketing, and financial tools for tracking income, expenses, goals, and projected closings. Team controls are unusually detailed for the price, and leads from portals and websites flow in without re-entry, thanks to both email parsing and custom CSV importers. The weaknesses are automation and limits on the total number of records the CRM can handle. These matter little to a solo agent working a sphere of influence or even a small team. For a high-volume team, these limitations will make the CRM less appealing.
 
 A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ missing.
 
@@ -163,7 +163,7 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 | Basic Calendar | ✓ 1 | Calendar with day, week, month and year views. ([source](https://www.realtyjuggler.com/manuals/RealtyJuggler_Manual.pdf)) |
 | Recurring Appointments | ✓ 1 | Repeating appointments that stop on a date or after a set number of times. ([source](https://www.realtyjuggler.com/manuals/RealtyJuggler_Manual.pdf)) |
 | Shared Team Calendars | ✓ 1 | In small-team sharing, partners and assistants work from one shared database and calendar; appointments can be tagged with team members, and Google Sync adds them as attendees. ([source](https://www.realtyjuggler.com/Docs)) |
-| Online Appointment Scheduling | ✕ 0 |  |
+| Online Appointment Scheduling | ✕ 0 | No built-in client self-booking; the vendor recommends a third-party scheduling service connected through Google Calendar. ([source](https://www.realtyjuggler.com/EmailFeed)) |
 
 ### Tasks (7 of 9 points)
 
@@ -218,7 +218,7 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 | Notifications of new leads | ✓ 1 | Text and email alert for each new lead. ([source](https://www.realtyjuggler.com/SMS)) |
 | Opened/Read status of text messages | ✓ 1 | Vendor states it tracks whether a text has been read. ([source](https://www.realtyjuggler.com/SMS)) |
 | Bulk texting | ✕ 0 | Bulk texting is left out on purpose because it needs each recipient's prior written permission; the vendor points to outside services. ([source](https://www.realtyjuggler.com/FAQ)) |
-| Multi-Party Group Chat | ✕ 0 |  |
+| Multi-Party Group Chat | ✕ 0 | No multi-party group chat; text conversations are with one person at a time. ([source](https://www.realtyjuggler.com/SMS)) |
 
 ### Phone (1 of 1 points)
 
@@ -297,7 +297,7 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 | --- | ---: | --- |
 | High Fidelity Two-Way Contact sync | ✓ 1 | Two-way Google Contacts sync; Apple devices through Google. ([source](https://www.realtyjuggler.com/Mobile)) |
 | High Fidelity Two-Way Calendar sync | ✓ 1 | Two-way Google Calendar sync. ([source](https://www.realtyjuggler.com/Mobile)) |
-| High Fidelity Two-Way Mail sync | ✕ 0 |  |
+| High Fidelity Two-Way Mail sync | ✕ 0 | No two-way mail sync; Gmail can be searched from a contact or deal record, and replies go to the member's own inbox. ([source](https://www.realtyjuggler.com/Mobile)) |
 
 ### Mobile (2 of 2 points)
 
@@ -306,13 +306,13 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 | Open house registration form | ✓ 1 | iPad open-house sign-in that creates showing entries. ([source](https://www.realtyjuggler.com/Mobile)) |
 | Web App or Native App installable on the home screen | ✓ 1 | Installable web app with a home-screen icon. ([source](https://www.realtyjuggler.com/Mobile)) |
 
-### Team (4 of 6 points)
+### Team (4.5 of 6 points)
 
 | Feature | Points | Notes |
 | --- | ---: | --- |
 | Shared database | ✓ 1 | Shared database for up to 8 people, each with a membership. ([source](https://www.realtyjuggler.com/Sharing)) |
 | Limit assistant’s access to certain sections of the database | ✓ 1 | Owner can hide sections such as income and expenses from an assistant. ([source](https://www.realtyjuggler.com/Sharing)) |
-| Limit permissions for some team members | ◐ 0.5 | Team members can be limited to read-only access or blocked from deleting records; no way to block exports is documented. ([source](https://www.realtyjuggler.com/Sharing)) |
+| Limit permissions for some team members | ✓ 1 | Team members can be limited to read-only access or blocked from deleting or exporting records, and sections such as income and expenses can be hidden. ([source](https://www.realtyjuggler.com/Sharing)) |
 | Office assistant/broker can supervise agents’ accounts, but agents can see only their own data | ✓ 1 | Office mode: agents see only their own data; broker and office assistant see all. ([source](https://www.realtyjuggler.com/Sharing)) |
 | Record-Level Permissions | ✕ 0 |  |
 | Outside Vendor Database Access | ◐ 0.5 | A read-only web link to one deal's summary can be sent to a client, loan officer or other party and turned off at any time; outside parties cannot edit records or add notes. ([source](https://www.realtyjuggler.com/Sharing)) |
@@ -354,9 +354,9 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 | Continuing-education tracking | ✓ 1 | Tracks credits earned and credits still needed to renew a license. ([source](https://www.realtyjuggler.com/)) |
 | Property management (rentals) | ✓ 1 | Rental management with rents, expenses, admin fees and tenant work orders. ([source](https://www.realtyjuggler.com/Integrations)) |
 
-Several features receive half credit because they are incomplete. Every lead that arrives through the Email Feed automatically receives a call task. However, drip sequences and task plans must be started manually. Leads are not automatically assigned to team members, so for broker configurations, the broker must assign leads to individual agents by transferring them rather than through automation. Email open tracking can determine whether someone opened an email and when, but not which links were clicked. RealtyJuggler does not offer an integrated IDX website, but can connect with third-party websites through email lead parsing.
+Several features receive half credit because they are incomplete. Every lead that arrives through the Email Feed automatically triggers a call task. However, drip sequences and task plans must be started manually. Leads are not automatically assigned to team members. In broker configurations, the broker must assign leads to individual agents by transferring them rather than through automation. Email open tracking can determine whether an email was opened and when, but not which links were clicked. RealtyJuggler does not offer an integrated IDX website but can connect to third-party websites via email lead parsing.
 
-An assistant can be restricted to read-only or no-delete access and excluded from income and expense records. Tasks can be assigned to team members using categories. A client or loan officer can receive a read-only web link to a deal's summary but cannot edit it or add notes. An office shares mail forms by sending copies rather than through a single shared library. While the CRM offers individualized reporting, there are no reporting features that compare or rank team members' activity.
+An assistant can be restricted to read-only access, blocked from deleting or exporting records, and excluded from income and expense records. Tasks can be assigned to team members using categories. A client or loan officer can receive a read-only web link to a deal summary but cannot edit it or add notes. An office shares mail forms by sending copies rather than using a single shared library. While the CRM offers individualized reporting, it lacks features to compare or rank team members' activity.
 
 Two features outside the standard list stand out. The continuing-education module tracks the continuing education classes an agent needs to take to renew their license, and the rental module tracks tenants, rents, expenses, and work orders for agents who also manage rental properties.
 
@@ -366,12 +366,12 @@ Some limits are deliberate. Bulk texting is excluded because it requires each re
 
 > **How the score was calculated:** Points on the feature checklist:
 >
-> - Full features: 98 × 1 = 98
-> - Partial features: 7 × 0.5 = 3.5
+> - Full features: 99 × 1 = 99
+> - Partial features: 6 × 0.5 = 3
 > - Niche group: 2 (up to 7)
-> - Total: 103.5 of 119 points
+> - Total: 104 of 119 points
 >
-> 103.5 ÷ 119 × 10 = **8.7**
+> 104 ÷ 119 × 10 = **8.7**
 
 ## Price
 
@@ -385,7 +385,7 @@ RealtyJuggler offers a single plan sold as an annual membership, with a typical 
 
 Because onboarding, training, and phone support are free, the typical first-year cost is also $179 USD. Text messaging and call capture run through the member's Twilio account, which Twilio bills by usage.
 
-This review compares CRMs by single-user pricing. RealtyJuggler is licensed per member, so an assistant needs a second membership at $179 USD/year, and a team of 10 pays $1,790 USD/year on the same plan. The vendor offers no team or volume discounts; a referral link gives both members two extra months.
+This review compares CRMs based on single-user pricing. RealtyJuggler is licensed per member, so an assistant requires a second membership at $179 USD/year, and a team of 10 pays $1,790 USD/year for the same plan. The vendor offers no team or volume discounts; a referral link provides both members with two extra months.
 
 > **How we calculated the price:** RealtyJuggler offers one plan, so it is the standard plan. The vendor lists the $179 USD annual price on its [pricing page](https://www.realtyjuggler.com/Pricing); we calculated the monthly figure by dividing it by 12, since there is no monthly billing. The membership is paid annually, but you can cancel at any time and receive a refund for the unused portion, so paying annually does not commit you to the full term.
 
@@ -393,63 +393,63 @@ This review compares CRMs by single-user pricing. RealtyJuggler is licensed per 
 
 **Score: 10/10**
 
-**149 ratings** across 5 sources: 95% are four or five stars.
+RealtyJuggler earns a review score of **10.0**.
+
+We studied 159 reviews from G2, Capterra, Trustpilot, the BBB, and Google Business Profile, and the picture is consistently positive: 151 of them give four or five stars, and the same themes recur across all sources. The software is easy to learn, live phone support answers quickly and resolves issues, and the price is low for what it does. Criticism is mild and centers on the program's look and a few missing integrations with other software, not on how the company treats its customers.
+
+Ease of use is the most common praise, cited by 77 reviewers across four sources, and many credit the one-on-one training sessions and short video tutorials with helping them get comfortable quickly. Support is close behind, praised by 57 reviewers who describe reaching a person on the phone and having the problem solved on the same call; one member wrote that the "support is prompt, kind, patient, knowledgeable" ([BBB, Dec 2024](https://www.bbb.org/us/co/fort-collins/profile/computer-software/realtyjuggler-real-estate-software-0805-46010306/customer-reviews)).
+
+Price is the third theme, singled out by 62 reviewers; one reviewer summed it up as "RealtyJuggler is the Best Bang for the Buck!" ([Google Business Profile, May 2026](https://www.google.com/maps/place/?q=place_id:ChIJly6BLOmxbocR8tBwMIhZRP0)). Its marketing, deal-tracking, and syncing tools also receive repeated praise.
+
+**159 ratings** across 5 sources: 95% are four or five stars.
 
 | Stars | Ratings | Share |
 | --- | ---: | ---: |
-| 5★ | 122 | 82% |
-| 4★ | 19 | 13% |
+| 5★ | 131 | 82% |
+| 4★ | 20 | 13% |
 | 3★ | 6 | 4% |
 | 2★ | 1 | 1% |
 | 1★ | 1 | 1% |
 
+The most common complaint concerns appearance. Nineteen reviewers, most of whom are otherwise satisfied, say the screens look old-fashioned; one notes that "the user interface looks a bit dated" ([G2, Oct 2026](https://www.g2.com/products/realtyjuggler/reviews)). Smaller themes reflect the limitations described in the Features section, mainly limited connections to other software and a cap on the number of records per account.
+
+A few reviewers, including two from late 2026, say the program is difficult to navigate without training. However, they are greatly outnumbered by reviewers who praise its ease of use. No recurring issues with billing, cancellations, or support were reported.
+
 | Source | 5★ | 4★ | 3★ | 2★ | 1★ | Total |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [G2](https://www.g2.com/products/realtyjuggler/reviews) | 30 | 5 | 0 | 0 | 0 | **35** |
-| [Capterra](https://www.capterra.com/p/152177/RealtyJuggler/reviews/) | 19 | 8 | 6 | 1 | 0 | **34** |
+| [G2](https://www.g2.com/products/realtyjuggler/reviews) | 44 | 6 | 0 | 0 | 0 | **50** |
+| [Capterra](https://www.capterra.com/p/152177/RealtyJuggler/reviews/) | 17 | 8 | 6 | 1 | 0 | **32** |
 | [Trustpilot](https://www.trustpilot.com/review/www.realtyjuggler.com) | 3 | 0 | 0 | 0 | 1 | **4** |
-| [BBB](https://www.bbb.org/us/co/fort-collins/profile/computer-software/realtyjuggler-real-estate-software-0805-46010306/customer-reviews) | 25 | 1 | 0 | 0 | 0 | **26** |
+| [BBB](https://www.bbb.org/us/co/fort-collins/profile/computer-software/realtyjuggler-real-estate-software-0805-46010306/customer-reviews) | 22 | 1 | 0 | 0 | 0 | **23** |
 | [Google Business Profile](https://www.google.com/maps/place/?q=place_id:ChIJly6BLOmxbocR8tBwMIhZRP0) | 45 | 5 | 0 | 0 | 0 | **50** |
-| All Sources | 122 | 19 | 6 | 1 | 1 | **149** |
+| All Sources | 131 | 20 | 6 | 1 | 1 | **159** |
 
-We studied every review on G2 (35), Capterra (34 of 35), Trustpilot (4 of 5), and the BBB (26), collected through November 5, 2026. RealtyJuggler's Google Business Profile has 767 reviews, so we used only the 50 most recent; because Google shows only relative dates such as "2 months ago," the dates are approximate. Capterra, Software Advice, and GetApp share one pool of reviews, counted once. G2's half-star ratings were rounded up to the next whole star. The BBB and Google Business Profile reviews rate the company rather than the CRM alone, though the company sells only this product, and the BBB lists no complaints. Two entries were left out: a Capterra review written by a RealtyJuggler employee and a Trustpilot review that appears to come from the vendor. Four people reviewed on two sites each, and each is counted once in the patterns. Signs of solicited reviews are strong on G2: 32 of its 35 reviews were invited by G2 or the seller, and 18 of the 19 posted between October 2 and November 4, 2026 came from seller or in-app invitations, most of them marked as incentivized, a burst in a short period. The two Capterra reviews from November 2026 were also vendor-invited with a small incentive, and both G2 reviews were repeats by the same people. Reddit had only one older thread that mentions RealtyJuggler, with no user reviews.
+We studied every review on Capterra (32 of 33), Trustpilot (4 of 5), and the BBB (23), collected through December 10, 2026. G2 has 72 reviews, and RealtyJuggler's Google Business Profile has 767, so we used only the 50 most recent from each; G2's run from October 15 to December 10, 2026, and because Google shows only relative dates such as "2 months ago," its dates are approximate. Capterra, Software Advice, and GetApp share one pool of reviews, counted once. Capterra's total of 71 also includes 38 reviews that were originally submitted on G2; those are counted once, under G2. G2's half-star ratings were rounded up to the next whole star. The BBB and Google Business Profile reviews rate the company rather than the CRM alone, though the company sells only this product, and the BBB lists no complaints. The BBB shows only the past three years of reviews, so three from November 2023 that were studied earlier are no longer shown and were left out. Two other entries were left out: a Capterra review written by a RealtyJuggler employee and a Trustpilot review that appears to come from the vendor. One person reviewed on two sites and is counted once in the patterns. Signs of solicited reviews are strong on G2: 47 of the 50 reviews studied were invited by G2 or the seller, most of them marked as incentivized, and 56 of G2's 72 reviews were posted between October 2 and December 10, 2026, a burst in a short period. Reddit has only one older thread mentioning RealtyJuggler, with no user reviews.
 
-Ratings have remained high for years; the change in late 2026 was the volume of reviews. The company's invitation campaign generated 19 new G2 reviews in five weeks—more than the total from all previous years combined. Like uninvited reviews on Google and the BBB, the invited reviews praise ease of use, price, and support while criticizing the dated look. They reinforce the existing picture rather than change it, and they explain why G2 now has so many recent reviews.
+Ratings have remained high for years; the late-2026 change was in review volume. The company's invitation campaign has generated 53 G2 reviews in ten weeks—more than three times the total from all previous years combined. Like uninvited reviews on Google and the BBB, the invited reviews praise ease of use, price, and support while criticizing the dated look. They reinforce the existing picture rather than change it, and they explain why G2 now has so many recent reviews.
 
 > **How the score was calculated:** Starts at 7, then:
 >
-> - +1: Persistent reports of fast, knowledgeable support that resolved the issue (19 reviews across four sources)
-> - +1: Repeated praise for the product's ease of use (67 reviewers, against 6 complaints)
-> - +1: More than 80% of the reviews in the ratings table are 4 or 5 stars (141 of 149, or 94.6%)
+> - +1: Persistent reports of fast, knowledgeable support that resolved the issue (24 reviews across four sources)
+> - +1: Repeated praise for the product's ease of use (77 reviewers, against 5 complaints)
+> - +1: More than 80% of the reviews in the ratings table are 4 or 5 stars (151 of 159, or 95.0%)
 >
 > 7 + 3 = **10**
-
-### Positive
-
-Ease of use is the most common praise, cited by 67 reviewers across four sources, and many credit the one-on-one training sessions and short video tutorials with helping them get comfortable quickly. Support is close behind, praised by 50 reviewers who describe reaching a person on the phone and having the problem solved on the same call; one member wrote that the "support is prompt, kind, patient, knowledgeable" ([BBB, Dec 2024](https://www.bbb.org/us/co/fort-collins/profile/computer-software/realtyjuggler-real-estate-software-0805-46010306/customer-reviews)).
-
-Price is the third theme, singled out by 55 reviewers; one reviewer summed it up as "RealtyJuggler is the Best Bang for the Buck!" ([Google Business Profile, May 2026](https://www.google.com/maps/place/?q=place_id:ChIJly6BLOmxbocR8tBwMIhZRP0)). Its marketing, deal-tracking, and syncing tools also receive repeated praise.
-
-### Negative
-
-The most common complaint is about appearance. Twenty-five reviewers, most of whom are otherwise satisfied, say the screens look old-fashioned; one noted that "the user interface looks a bit dated" ([G2, Oct 2026](https://www.g2.com/products/realtyjuggler/reviews)). Smaller themes reflect the limitations described in the Features section, mainly the limited connections to other software and the cap on the number of records an account can hold.
-
-A few reviewers, including one from November 2026, say the program is difficult to navigate without training. However, they are greatly outnumbered by reviewers who praise its ease of use. No recurring issues with billing, cancellations, or support were reported.
 
 ## Value
 
 **Score: 10/10**
 
-RealtyJuggler costs $179 USD/year, and its normalized feature score is 8.7, so each feature point costs about $20.58 USD. A price at the bottom of the real estate CRM market, paired with a broad feature set, makes each feature point very affordable and pushes the score to the top of the scale.
+RealtyJuggler earns a value score of **10.0 out of 10**. RealtyJuggler costs $179 USD/year, and its normalized feature score is 8.7, so each feature point costs about $20.48 USD. A price at the bottom of the real estate CRM market, paired with a broad feature set, makes each feature point very affordable and pushes the score to the top of the scale.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
 > - Typical plan: $179 USD/year
-> - Feature score: 8.697
-> - Cost per point: $179 USD ÷ 8.697 = $20.58 USD
-> - Value formula: 17 − 5 × log₁₀(20.58) = 10.43
+> - Feature score: 8.739
+> - Cost per point: $179 USD ÷ 8.739 = $20.48 USD
+> - Value formula: 17 − 5 × log₁₀(20.48) = 10.44
 >
-> 10.43 is above the top of the scale, so **10**
+> 10.44 is above the top of the scale, so **10**
 
 Value 10 against reviews 10: a best buy (good value and well reviewed).
 
@@ -457,13 +457,13 @@ Value 10 against reviews 10: a best buy (good value and well reviewed).
 
 **Score: 10/10**
 
-RealtyJuggler's written terms favor the customer at nearly every point. The [pricing page](https://www.realtyjuggler.com/Pricing) offers a 90-day free trial with no credit card required, and the trial does not automatically convert to a paid membership. Under the [Terms & Conditions](https://www.realtyjuggler.com/Terms), "The free trial will expire after 90 days," and it becomes a membership only when the member clicks Buy Now.
+RealtyJuggler earns a Terms of Service score of **10.0** because its terms favor the customer at nearly every point. The [pricing page](https://www.realtyjuggler.com/Pricing) offers a 90-day free trial with no credit card required, and the trial does not automatically convert to a paid membership. Under the [Terms & Conditions](https://www.realtyjuggler.com/Terms), "The free trial will expire after 90 days," and it becomes a membership only when the member clicks Buy Now.
 
-The only option is a 12-month membership, billed annually, but paying for a full year doesn’t lock you in. Either party can cancel at any time. The Terms promise a prorated refund for the unused membership upon request, and, as noted on the [security page, memberships don’t renew automatically](https://www.realtyjuggler.com/Security). If a membership isn’t paid, it expires but remains readable for at least 60 days. Existing members are also protected from price increases: their rate will never exceed the amount they first paid. New members have paid $179 USD since January 2019.
+The only option is a 12-month membership billed annually, but paying for a full year doesn’t lock you in. Either party can cancel at any time. The Terms promise a prorated refund for the unused portion of the membership upon request, and, as noted on the [security page, memberships don’t renew automatically](https://www.realtyjuggler.com/Security). If a membership isn’t paid, it expires but remains readable for at least 60 days. Existing members are also protected from price increases: their rate will never exceed their original price. New members have paid $179 USD since January 2019.
 
 The terms also strike a balance between the two sides. The company may cancel a membership at any time with written notice, and the member has the same right. Either way, the member receives a prorated refund, so the company cannot close an account and keep the unused fee. Two clauses favor the company, as they do in most software agreements: it may change the Terms by posting a new version, with continued use counting as acceptance; and any claim must be brought within one year, while the company's liability is capped at the amount the member paid.
 
-Disputes are governed by Colorado law and are heard in Larimer County courts. Arbitration through the BBB applies only if the member agrees to it in writing.
+Colorado law governs disputes, which are heard in the Larimer County courts. Arbitration through the BBB applies only if the member agrees in writing.
 
 > **How the score was calculated:** Starts at 7, then:
 >
@@ -481,11 +481,11 @@ Disputes are governed by Colorado law and are heard in Larimer County courts. Ar
 
 **Score: 10/10**
 
-With RealtyJuggler, phone support, onboarding, training, and data import are included with the membership.
+RealtyJuggler earns a support score of **10.0**: phone support, onboarding, training, and data import are included with the membership.
 
-Phone technical support is available from 9 a.m. to 5 p.m. Mountain Time on weekdays, with callbacks for voicemail. It is open to free-trial users as well as paying members. The number appears in the header of the home page. According to the [About page](https://www.realtyjuggler.com/AboutUs), staff at the company's office in the USA handle all technical support, and reviewers consistently say they reach someone who can fix the problem.
+Phone technical support is available from 9 a.m. to 5 p.m. Mountain Time on weekdays, with callbacks for voicemail. It is open to free-trial users and paying members. The number appears in the home page header. According to the [About page](https://www.realtyjuggler.com/AboutUs), staff at the company's USA office handle all technical support, and reviewers consistently say they reach someone who can fix the problem.
 
-Onboarding is free and goes beyond a welcome call. The [support page](https://www.realtyjuggler.com/Support) lists setting up the member's letterhead and portrait, importing contacts and prospects, syncing smartphones, and customized one-on-one training for the member and an assistant. If an existing database is in an unusual format, staff will build a custom importer for it at no charge, as the [FAQ](https://www.realtyjuggler.com/FAQ) explains.
+Onboarding is free and goes beyond a welcome call. The [support page](https://www.realtyjuggler.com/Support) covers setting up the member's letterhead and portrait, importing contacts and prospects, syncing smartphones, and providing customized one-on-one training for the member and an assistant. If an existing database is in an unusual format, staff will build a custom importer at no charge, as the [FAQ](https://www.realtyjuggler.com/FAQ) explains.
 
 For self-help, the [manuals and tutorials page](https://www.realtyjuggler.com/Docs) offers a main manual of more than 14,000 words, six topic manuals, a comprehensive FAQ, and about 72 captioned video tutorials in both Spanish and English. Email deliverability receives specific attention: one staff member's role includes helping members with it, and two tutorials cover the subject.
 
@@ -496,7 +496,7 @@ For self-help, the [manuals and tutorials page](https://www.realtyjuggler.com/Do
 > - +1: Free one-on-one training
 > - +0.5: Email deliverability assistance
 > - +1: Free help importing data
-> - +1: Free help creating custom data importers
+> - +1: Free help creating custom file importers
 >
 > 7 + 5.5 = 12.5, above the top of the scale, so **10**
 
@@ -504,19 +504,19 @@ For self-help, the [manuals and tutorials page](https://www.realtyjuggler.com/Do
 
 **Score: 9.8/10**
 
-RealtyJuggler's governance score is the average of its company score and its privacy policy score.
+RealtyJuggler earns a governance score of **9.8**, the average of its company score (9.5) and its privacy policy score (10.0).
 
 ### Company
 
 **Score: 9.5/10**
 
-RealOrganized, Inc. is a small, privately owned software company with a long record and a clear public profile.
+RealtyJuggler's company score is **9.5**. RealOrganized, Inc. is a small, privately owned software company with a long record and a clear public profile.
 
 The company was founded in 2003 and released RealtyJuggler in September 2004. It is based at 149 W Harvard Street in Fort Collins, Colorado, an address that matches its [BBB profile](https://www.bbb.org/us/co/fort-collins/profile/computer-software/realtyjuggler-real-estate-software-0805-46010306) and [Google Business Profile](https://www.google.com/maps/place/?q=place_id:ChIJly6BLOmxbocR8tBwMIhZRP0). The [About page](https://www.realtyjuggler.com/AboutUs) lists the founders and staff: co-founder Scott Schmitz is president and still leads engineering. The core team has been in place for over 10 years, with one addition in 2025. [LinkedIn](https://www.linkedin.com/company/realorganized-inc-) lists 11 to 50 employees, and [Crunchbase](https://www.crunchbase.com/organization/realtyjuggler-real-estate-software) shows no outside funding.
 
-RealOrganized sells only RealtyJuggler, and none of its staff are real estate agents. Two ties to the broader CRM market are worth noting. In September 2026, Schmitz published “Real Estate CRM Secrets,” a book for new agents that the [company's announcement](https://www.realtyjuggler.com/site/press/SecretsBook) presents as a companion to RealtyJuggler. The About page also states that a sequel for experienced agents, “Real Estate CRM Mastery,” will be available in 2027. The company has conflicts of interest and sells only RealtyJuggler.
+RealOrganized sells only RealtyJuggler, and none of its staff are real estate agents. Two ties to the broader CRM market are worth noting. In September 2026, Schmitz published “Real Estate CRM Secrets,” a book for new agents that the [company's announcement](https://www.realtyjuggler.com/site/press/SecretsBook) presents as a companion to RealtyJuggler. The announcement also states that a sequel for experienced agents, “Real Estate CRM Mastery,” will be available in early 2027. The company has no conflicts of interest and sells only RealtyJuggler.
 
-The BBB rates the company A+, and it has been an accredited business since December 2006, with no complaints on file. Searches of the BBB in the United States and Canada turn up no other profile for the company or the product. The realtyjuggler.com domain was registered in May 2003. The site's copyright notice runs through 2026, and the latest news item is from September 2026. News since early 2025 has centered on training programs, new integration partners, and the book; the most recent upgrade notice dates from January 2025.
+The BBB rates the company A+ and has been accredited since December 2006, with no complaints on file. Searches of the BBB in the United States and Canada yield no other profiles for the company or the product. The realtyjuggler.com domain was registered in May 2003. The site's copyright notice runs through 2026, and the latest news item is from September 2026. Since early 2025, news has centered on training programs, new integration partners, and the book; the most recent upgrade notice dates to January 2025.
 
 > **How the company score was calculated:** Starts at 7, then:
 >
@@ -531,17 +531,17 @@ The BBB rates the company A+, and it has been an accredited business since Decem
 
 **Score: 10/10**
 
-RealtyJuggler's privacy policy treats an agent's contacts as private information, prohibits selling or reusing them, and allows the agent to export the data at any time.
+RealtyJuggler's privacy policy score is **10.0**: the policy treats an agent's contacts as private information, prohibits selling or reusing them, and allows the agent to export the data at any time.
 
 The [Privacy Policy](https://www.realtyjuggler.com/Privacy) states plainly, "We will not sell or rent Member Private Information or Member Account Information," and clarifies that the vendor acts only as a processor of that information, using it to provide the service. AI features are similarly constrained: "Insights derived from one Member's data are never used to train, inform, or improve outputs" for other members, and nothing is pooled across accounts.
 
 The protections are built to last. Any change that expands the use or sharing of a member's data, or weakens a protection, requires that member's opt-in consent. The policy would bind a buyer of the company, a commitment the [Terms & Conditions](https://www.realtyjuggler.com/Terms) repeat.
 
-After a membership ends, the account remains readable for at least 60 days, and its contacts and prospects can still be exported as CSV files. On request, the vendor permanently deletes the data. RealtyJuggler does not build or host agents' websites; leads that arrive from an agent's own site become part of the agent's contacts and fall under the same policy.
+After a membership ends, the account remains readable for at least 60 days, and its contacts and prospects can still be exported as CSV files. Upon request, the vendor permanently deletes the data. RealtyJuggler does not build or host agents' websites; leads from an agent's own site are added to the agent's contacts and are subject to the same policy.
 
 The Privacy Policy's section on changes contains two versions of the same paragraph. The first requires a member's opt-in consent only before broader use applies to data already collected, leaving room to apply new terms to data added later; the second, fuller version requires consent whether the data was collected before or after the change and also covers changes that weaken a protection. The fuller version is clearly the intended rule, and the company should remove the older paragraph so that members know which one governs.
 
-The policy's list of sharing purposes opens by stating that both account information and members' private information are used for every purpose on the list, including sales support and announcements of new features and services. The Data Controllership section that follows limits the use of members' private information to providing the service, keeping it secure, and meeting legal requirements, and assigns the other purposes to account information only. The later section states the intended rule, but the opening sentence of the list should be narrowed to match it.
+The policy's list of sharing purposes opens by stating that both account information and members' private information are used for every purpose on the list, including sales support and announcements of new features and services. The Data Controllership section that follows limits the use of members' private information to providing the service, keeping it secure, and meeting legal requirements, and assigns the other purposes to account information only. The latter section states the intended rule, but the opening sentence of the list should be narrowed to match it.
 
 > **How the privacy policy score was calculated:** Starts at 7, then:
 >
@@ -556,7 +556,7 @@ The policy's list of sharing purposes opens by stating that both account informa
 
 ## Conclusion
 
-RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+RealtyJuggler earns a final score of **9.8** out of 10. It is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
 
 RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
 
@@ -567,20 +567,21 @@ With setup, training, and support included in a low annual fee, RealtyJuggler is
 ## Alternatives
 
 - **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: A real estate CRM run by its founders since 2002, priced at $499 USD/year, with round-the-clock phone, chat, and email support, plus free onboarding and training. It most closely matches RealtyJuggler in approach and service and is built for high-volume teams, with paid add-ons for texting, dialing, and AI at nearly three times the base price.
-- **[IXACT Contact](ixact-contact.md)** *(our score: 6.7/10)*: A sphere-focused real estate CRM from Elm Street Technology, priced at $561 USD/year, best suited for average agents and those with an assistant. It offers ready-made marketing campaigns and monthly billing, but it costs about three times as much, and its reviews fell sharply from 2023 to 2025 before recovering in 2026.
+- **[IXACT Contact](ixact-contact.md)** *(our score: 6.7/10)*: A sphere-focused real estate CRM from Elm Street Technology, priced at $561 USD/year, best suited for average agents, agents with an assistant, and high-volume teams. It offers ready-made marketing campaigns and monthly billing, but it costs about three times as much, and its reviews fell sharply from 2023 to 2025 before recovering in 2026.
 - **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: Zillow's lead-focused CRM, priced at $696 USD/year on its Grow plan, built for high-volume teams and agents with an assistant. It is the stronger choice for teams that route purchased leads, where RealtyJuggler falls short, but its governance score is low because of how Zillow's terms handle client data.
 - **[Referral Maker CRM](referral-maker-crm.md)** *(our score: 6.4/10)*: Buffini & Company's referral-focused CRM, priced at $468 USD/year, is built around Buffini's coaching system for agents who work their sphere. It appeals most to agents already in Buffini coaching, though its feature score is far lower, and the company has announced a move to a new platform with BoldTrail.
-- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A workflow-centered CRM from Colorado, priced at $790 USD/year on its Professional plan, built for agents with an assistant and high-volume teams. It offers more automation and a built-in AI assistant than RealtyJuggler, but at more than four times the price and with no phone support.
-- **[Grove](grove.md)** *(our score: 6.2/10)*: A new, sphere-focused CRM launched in November 2026 by Elm Street Technology, the owner of IXACT Contact, at $600 USD/year. It is simple and aimed at the average solo agent, but its feature set is limited, and it has no customer reviews or track record yet.
+- **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A workflow-focused CRM from Colorado, priced at $790 USD/year for its Professional plan. It's designed for agents with an assistant and high-volume teams. Compared with Realtyjuggler, it offers more automation and a built-in AI assistant, but costs more than four times as much and has no phone support.
+- **[Grove](grove.md)** *(our score: 6.2/10)*: Launched in November 2026 by Elm Street Technology, the owner of IXACT Contact, Grove is a new CRM focused on sphere marketing and costs $600 USD/year. It’s simple and designed for the average solo agent, but its features are limited, and it has no customer reviews or track record yet.
 - **[Top Producer](top-producer.md)** *(our score: 4.8/10)*: One of the oldest real estate CRMs, now owned by Constellation, costs $2,148 USD/year on its Pro plan and is built for experienced solo agents, agents with an assistant, and high-volume teams. It includes branded market reports and listing alerts, but it requires a 12-month contract, offers no free trial or phone support, and costs about twelve times as much.
 - **[BoldTrail](boldtrail.md)** *(our score: 4.5/10)*: On Inside Real Estate's platform, formerly kvCORE, it is sold primarily to brokerages and franchises at about $5,988 USD/year for a single seat. It serves large offices and franchises that RealtyJuggler does not, but its reviews and contract terms score far lower, and it costs more than thirty times as much.
-- **[Market Leader](market-leader.md)** *(our score: 4.4/10)*: A lead-generation CRM owned by Constellation Software, the owner of Top Producer, priced at $2,268 USD/year on its Professional plan and built for agents with an assistant and high-volume teams. It offers the purchased-lead flow RealtyJuggler lacks, but its reviews and contract terms score far lower, and it costs more than twelve times as much.
+- **[Market Leader](market-leader.md)** *(our score: 4.4/10)*: A lead-generation CRM owned by Constellation Software, which also owns Top Producer. Its Professional plan costs $2,268 USD/year and is designed for agents with an assistant and high-volume teams. It offers the purchased-lead flow that RealtyJuggler lacks, but scores much lower for reviews and contract terms, and costs more than twelve times as much.
 
 ## Timeline
 
+- **December 10, 2026** · Our report: Reviews refreshed with 37 new G2 reviews, and every other review site re-checked; features re-checked against the vendor's current pages, with one raised to full credit and three confirmed as not offered; court records searched; pricing, terms of service, privacy policy, support, and company news re-checked; report rescored under the revised methodology.
 - **November 15, 2026** · Our report: Updating paragraphs for easy reading.
-- **November 9, 2026** · Our report: Rebuilt under the revised methodology: fit and alternatives updated, review sample rescored without re-collecting reviews, and pricing, terms, privacy policy, and company news re-checked.
-- **November 5, 2026** · Our report: Reviews refreshed with 14 new reviews from G2, Capterra, and Trustpilot, and every other review site re-checked; features re-checked under revised scoring notes; terms of service, privacy policy, pricing, support, and company news re-checked; report rescored under the revised methodology.
+- **November 9, 2026** · Our report: Rebuilt using the revised methodology. Fit and alternatives were updated, the review sample was rescored without collecting new reviews, and pricing, terms, privacy policy, and company news were re-checked.
+- **November 5, 2026** · Our report: Refreshed reviews with 14 new entries from G2, Capterra, and Trustpilot, and re-checked all other review sites. Re-checked features against the revised scoring notes, along with the terms of service, privacy policy, pricing, support, and company news. Rescored the report using the revised methodology.
 - **November 3, 2026** · Our report: Rescored under the revised methodology: terms of service and privacy policy re-read and rescored, review score recalculated, special features re-checked against the vendor's documentation, and pricing, company leadership, and news re-checked.
 - **October 31, 2026** · Our report: Rebuilt under the revised methodology: feature list converted, every partial or missing feature re-checked, company replies and reviewer details recorded for every review studied, terms of service and privacy rescored, assistant and team pricing added, and BBB and company details re-checked.
 - **October 21, 2026** · Our report: Features rescored under a revised feature list, with 28 new features researched and 5 rechecked; value and final scores recalculated.
@@ -602,7 +603,7 @@ With setup, training, and support included in a low annual fee, RealtyJuggler is
 
 ### How much does RealtyJuggler cost?
 
-RealtyJuggler's typical plan costs $179 USD/year, less than the median of $1,134 USD/year across the 34 CRMs we scored.
+RealtyJuggler's typical plan costs $179 USD/year, less than the median of $1,368 USD/year across the 40 CRMs we scored.
 
 ### Does RealtyJuggler have a free trial?
 
@@ -614,11 +615,11 @@ RealtyJuggler is built for real estate. We rate it ideal for new agents, average
 
 ### Is RealtyJuggler a good CRM for real estate agents?
 
-RealtyJuggler scores 9.8 out of 10, #1 of the 34 CRMs we scored. Its best category is reviews (10) and its weakest is features (8.7). RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant.
+RealtyJuggler scores 9.8 out of 10, #1 of the 40 CRMs we scored. Its best category is reviews (10) and its weakest is features (8.7). RealtyJuggler earns a final score of 9.8 out of 10.
 
 ### What do customers say about RealtyJuggler?
 
-Across 149 ratings on 5 review sites, RealtyJuggler averages 4.7 stars, and 95% of ratings are four or five stars. Reviewers consistently praise ease of use, live phone support and price; the main complaint is the dated look.
+Across 159 ratings on 5 review sites, RealtyJuggler averages 4.8 stars, and 95% of ratings are four or five stars. Reviewers consistently praise ease of use, live phone support and price; the main complaint is the dated look.
 
 ### Does RealtyJuggler have a mobile app?
 
@@ -638,7 +639,7 @@ Yes. CSV/Excel import, with guides for many CRMs.
 
 ### Who makes RealtyJuggler?
 
-RealOrganized, Inc., based in Fort Collins, Colorado, United States.
+RealOrganized, Inc. (privately owned), based in Fort Collins, Colorado, United States.
 
 ### What are the best alternatives to RealtyJuggler?
 
@@ -646,10 +647,9 @@ The alternatives our report compares it with: [Wise Agent](../reports/wise-agent
 
 ## Sources
 
-- Vendor: [Home](https://www.realtyjuggler.com/) · [Pricing](https://www.realtyjuggler.com/Pricing) · [Support](https://www.realtyjuggler.com/Support) · [About Us](https://www.realtyjuggler.com/AboutUs) · [Contact Us](https://www.realtyjuggler.com/ContactUs) · [News](https://www.realtyjuggler.com/News) · [FAQ](https://www.realtyjuggler.com/FAQ) · [Manuals and video tutorials](https://www.realtyjuggler.com/Docs) · [Main manual](https://www.realtyjuggler.com/manuals/RealtyJuggler_Manual.pdf) · [Tasks manual](https://www.realtyjuggler.com/manuals/RealtyJuggler_Tasks.pdf) · [Mail manual](https://www.realtyjuggler.com/manuals/RealtyJuggler_Mail.pdf) · [Sync manual](https://www.realtyjuggler.com/manuals/RealtyJuggler_Sync.pdf) · [Goals manual](https://www.realtyjuggler.com/manuals/Goals.pdf) · [Commissions and Referrals manual](https://www.realtyjuggler.com/manuals/Commissions_and_Referrals.pdf) · [Sharing](https://www.realtyjuggler.com/Sharing) · [SMS](https://www.realtyjuggler.com/SMS) · [Phone](https://www.realtyjuggler.com/Phone) · [Email Feed](https://www.realtyjuggler.com/EmailFeed) · [Email Tracking](https://www.realtyjuggler.com/EmailTracking) · [Engagement](https://www.realtyjuggler.com/Engagement) · [Call Capture](https://www.realtyjuggler.com/CallCapture) · [Mobile](https://www.realtyjuggler.com/Mobile) · [Letters](https://www.realtyjuggler.com/Letters) · [Calculators](https://www.realtyjuggler.com/Calculators) · [Import](https://www.realtyjuggler.com/Import) · [Integrations](https://www.realtyjuggler.com/Integrations) · [Partners](https://www.realtyjuggler.com/Partners) · [Security](https://www.realtyjuggler.com/Security) · [Terms & Conditions](https://www.realtyjuggler.com/Terms) · [Privacy Policy](https://www.realtyjuggler.com/Privacy) · [Book announcement (2026)](https://www.realtyjuggler.com/site/press/SecretsBook) · [Price change release (2018)](https://www.realtyjuggler.com/site/press/Desktop_Upgrade32) · [MMS release (2018)](https://www.realtyjuggler.com/site/press/Desktop_Upgrade29)
+- Vendor: [Home](https://www.realtyjuggler.com/) · [Pricing](https://www.realtyjuggler.com/Pricing) · [Support](https://www.realtyjuggler.com/Support) · [About Us](https://www.realtyjuggler.com/AboutUs) · [Contact Us](https://www.realtyjuggler.com/ContactUs) · [News](https://www.realtyjuggler.com/News) · [FAQ](https://www.realtyjuggler.com/FAQ) · [Manuals and video tutorials](https://www.realtyjuggler.com/Docs) · [Main manual](https://www.realtyjuggler.com/manuals/RealtyJuggler_Manual.pdf) · [Tasks manual](https://www.realtyjuggler.com/manuals/RealtyJuggler_Tasks.pdf) · [Mail manual](https://www.realtyjuggler.com/manuals/RealtyJuggler_Mail.pdf) · [Sync manual](https://www.realtyjuggler.com/manuals/RealtyJuggler_Sync.pdf) · [Goals manual](https://www.realtyjuggler.com/manuals/Goals.pdf) · [Commissions and Referrals manual](https://www.realtyjuggler.com/manuals/Commissions_and_Referrals.pdf) · [Sharing](https://www.realtyjuggler.com/Sharing) · [SMS](https://www.realtyjuggler.com/SMS) · [Phone](https://www.realtyjuggler.com/Phone) · [Email Feed](https://www.realtyjuggler.com/EmailFeed) · [Email Tracking](https://www.realtyjuggler.com/EmailTracking) · [Engagement](https://www.realtyjuggler.com/Engagement) · [Call Capture](https://www.realtyjuggler.com/CallCapture) · [Mobile](https://www.realtyjuggler.com/Mobile) · [Letters](https://www.realtyjuggler.com/Letters) · [Calculators](https://www.realtyjuggler.com/Calculators) · [Import](https://www.realtyjuggler.com/Import) · [Integrations](https://www.realtyjuggler.com/Integrations) · [Partners](https://www.realtyjuggler.com/Partners) · [Security](https://www.realtyjuggler.com/Security) · [Terms & Conditions](https://www.realtyjuggler.com/Terms) · [Privacy Policy](https://www.realtyjuggler.com/Privacy) · [Book announcement (2026)](https://www.realtyjuggler.com/site/press/SecretsBook) · [Price change release (2018)](https://www.realtyjuggler.com/site/press/Desktop_Upgrade32) · [MMS release (2018)](https://www.realtyjuggler.com/site/press/Desktop_Upgrade29) · [Real Estate CRM Secrets (book site)](https://realestatecrmsecrets.com) · [Real Estate CRM Mastery (book site)](https://realestatecrmmastery.com)
 - Review sites: [G2 reviews](https://www.g2.com/products/realtyjuggler/reviews) · [Capterra reviews](https://www.capterra.com/p/152177/RealtyJuggler/reviews/) · [Software Advice](https://www.softwareadvice.com/crm/realtyjuggler-profile) (same reviews as Capterra) · [GetApp](https://www.getapp.com) (same reviews as Capterra) · [Trustpilot](https://www.trustpilot.com/review/www.realtyjuggler.com) · [Google Business Profile](https://www.google.com/maps/place/?q=place_id:ChIJly6BLOmxbocR8tBwMIhZRP0)
 - BBB: [Profile](https://www.bbb.org/us/co/fort-collins/profile/computer-software/realtyjuggler-real-estate-software-0805-46010306) · [Reviews](https://www.bbb.org/us/co/fort-collins/profile/computer-software/realtyjuggler-real-estate-software-0805-46010306/customer-reviews) · [Complaints](https://www.bbb.org/us/co/fort-collins/profile/computer-software/realtyjuggler-real-estate-software-0805-46010306/complaints)
 - Company: [LinkedIn](https://www.linkedin.com/company/realorganized-inc-) · [Crunchbase](https://www.crunchbase.com/organization/realtyjuggler-real-estate-software) · [YouTube](https://www.youtube.com/user/RealtyJuggler) · [Domain record (who.is)](https://who.is/whois/realtyjuggler.com)
-- Searched, nothing found: [TrustRadius](https://www.trustradius.com) · [Yelp](https://www.yelp.com) · [SourceForge](https://sourceforge.net/software/product/RealtyJuggler/) (listing, no reviews) · [Gartner Peer Insights](https://www.gartner.com/peer-insights/home) · [Software Finder](https://softwarefinder.com/crm/realtyjuggler) (listing, no reviews) · Apple App Store and Google Play (no app) · [PissedConsumer](https://www.pissedconsumer.com) · [PitchBook](https://pitchbook.com) · [Forbes Advisor](https://www.forbes.com/advisor/business/software/best-real-estate-crm/) · [TheClose](https://theclose.com/best-real-estate-crm/) · [TechRadar](https://www.techradar.com/best/the-best-crm-for-real-estate) · [FitSmallBusiness](https://fitsmallbusiness.com) · [Zapier](https://zapier.com/blog/crm-for-real-estate/)
-- Not searched: [Reddit](https://www.reddit.com), including [r/realtors](https://www.reddit.com/r/realtors/) and [r/RealEstateTechnology](https://www.reddit.com/r/RealEstateTechnology/) (the site cannot be opened in the browser used for this research; one thread was read from a saved copy, listed below)
-- Not cited: [Facebook](https://www.facebook.com/realtyjuggler) · [Glassdoor](https://www.glassdoor.com/Search/results.htm?keyword=RealOrganized) · [Real Estate Bees](https://realestatebees.com/software/realtyjuggler/) · [Hooquest](https://hooquest.com/crm/realtyjuggler/) · [Real Estate Skills](https://www.realestateskills.com/blog/realtyjuggler) · [FindMyCRM](https://www.findmycrm.com/crm-directories/realtyjuggler-review) · [HousingWire](https://www.housingwire.com/articles/realtyjuggler-google-work-all-time-really/) · [Inman](https://www.inman.com/2012/09/07/crm-nontechnical-real-estate-pro/) · [AlternativeTo](https://alternativeto.net/software/realtyjuggler-real-estate-software/) · [Reddit, r/realtors thread](https://www.reddit.com/r/realtors/comments/144g3m9/shopping_for_crm/) · [RealtyJuggler CRM comparison pages](https://www.realtyjuggler.com/Reviews)
+- Searched, nothing found: [TrustRadius](https://www.trustradius.com) · [Yelp](https://www.yelp.com) · [SourceForge](https://sourceforge.net/software/product/RealtyJuggler/) (listing, no reviews) · [Gartner Peer Insights](https://www.gartner.com/peer-insights/home) · [Software Finder](https://softwarefinder.com/crm/realtyjuggler) (listing, no reviews) · Apple App Store and Google Play (no app) · [PissedConsumer](https://www.pissedconsumer.com) · [PitchBook](https://pitchbook.com) · [Forbes Advisor](https://www.forbes.com/advisor/business/software/best-real-estate-crm/) · [TheClose](https://theclose.com/best-real-estate-crm/) · [TechRadar](https://www.techradar.com/best/the-best-crm-for-real-estate) · [FitSmallBusiness](https://fitsmallbusiness.com) · [Zapier](https://zapier.com/blog/crm-for-real-estate/) · [CourtListener](https://www.courtlistener.com) (court records) · [Reddit](https://www.reddit.com) and [r/RealEstateTechnology](https://www.reddit.com/r/RealEstateTechnology/) (nothing beyond the one r/realtors thread listed under Not cited)
+- Not cited: [Facebook](https://www.facebook.com/realtyjuggler) · [Glassdoor](https://www.glassdoor.com/Search/results.htm?keyword=RealOrganized) · [Real Estate Bees](https://realestatebees.com/software/realtyjuggler/) · [Hooquest](https://hooquest.com/crm/realtyjuggler/) · [Real Estate Skills](https://www.realestateskills.com/blog/realtyjuggler) · [FindMyCRM](https://www.findmycrm.com/crm-directories/realtyjuggler-review) · [HousingWire](https://www.housingwire.com/articles/realtyjuggler-google-work-all-time-really/) · [Inman](https://www.inman.com/2012/09/07/crm-nontechnical-real-estate-pro/) · [AlternativeTo](https://alternativeto.net/software/realtyjuggler-real-estate-software/) · [r/realtors](https://www.reddit.com/r/realtors/) [Shopping for CRM thread](https://www.reddit.com/r/realtors/comments/144g3m9/shopping_for_crm/) (2023, read from a saved copy) · [RealtyJuggler CRM comparison pages](https://www.realtyjuggler.com/Reviews)

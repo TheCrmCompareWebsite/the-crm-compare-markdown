@@ -7,13 +7,13 @@ crms:
 scores:
   - 9.8
   - 5.1
-date_modified: "2026-11-15"
+date_modified: "2026-12-10"
 website_page: "https://realestatecrmcompare.com/compare/lone-wolf-relationships-vs-realtyjuggler"
 ---
 
 # RealtyJuggler vs Lone Wolf Relationships
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/lone-wolf-relationships-vs-realtyjuggler)*
+*Based on reports updated December 10, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/lone-wolf-relationships-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 5.1 and wins 6 of the 6 categories.
 
@@ -21,7 +21,7 @@ website_page: "https://realestatecrmcompare.com/compare/lone-wolf-relationships-
 
 ### RealtyJuggler
 
-RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+RealtyJuggler earns a final score of **9.8** out of 10. It is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
 
 RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
 
@@ -60,7 +60,7 @@ For an office or franchise already committed to Lone Wolf, Relationships is a re
 |  | RealtyJuggler | Lone Wolf Relationships |
 | --- | --- | --- |
 | Typical plan | **RealtyJuggler $179 USD/year** ✓ | Relationships $399 USD/year |
-| Cost per feature point | **$20.58 USD** ✓ | $158.27 USD |
+| Cost per feature point | **$20.48 USD** ✓ | $158.27 USD |
 | All plans | RealtyJuggler: $179 USD/year *(typical)* | Relationships: $399 USD/year *(typical)* |
 | Add-ons | None listed | EZ Texting (texting add-on) () |
 
@@ -75,12 +75,12 @@ For an office or franchise already committed to Lone Wolf, Relationships is a re
 
 |  | RealtyJuggler | Lone Wolf Relationships |
 | --- | ---: | ---: |
-| **Average rating, all sites** | **4.74★** ✓ | 2.23★ |
-| Ratings tallied | 149 | 79 |
-| G2 | 4.9★ (35) | — |
-| Capterra | 4.3★ (34) | — |
+| **Average rating, all sites** | **4.75★** ✓ | 2.23★ |
+| Ratings tallied | 159 | 79 |
+| G2 | 4.9★ (50) | — |
+| Capterra | 4.3★ (32) | — |
 | Trustpilot | 4.0★ (4) | — |
-| BBB | **5.0★ (26)** ✓ | 1.2★ (28) |
+| BBB | **5.0★ (23)** ✓ | 1.2★ (28) |
 | Google Business Profile | **4.9★ (50)** ✓ | 2.8★ (50) |
 | SourceForge | — | 1.0★ (1) |
 
@@ -97,7 +97,7 @@ For an office or franchise already committed to Lone Wolf, Relationships is a re
 
 ## Features
 
-RealtyJuggler earns **103.5** and Lone Wolf Relationships **30** of 119 checklist points. They differ on **91** features: RealtyJuggler is ahead on 86, Lone Wolf Relationships on 5.
+RealtyJuggler earns **104** and Lone Wolf Relationships **30** of 120 checklist points. They differ on **91** features: RealtyJuggler is ahead on 86, Lone Wolf Relationships on 5.
 
 |  | RealtyJuggler | Lone Wolf Relationships |
 | --- | ---: | ---: |
@@ -118,7 +118,7 @@ RealtyJuggler earns **103.5** and Lone Wolf Relationships **30** of 119 checklis
 | MLS *(1 differ)* | **1/3** ✓ | 0/3 |
 | Sync *(1 differ)* | 2/3 | **3/3** ✓ |
 | Mobile *(2 differ)* | **2/2** ✓ | 0/2 |
-| Team *(5 differ)* | **4/6** ✓ | 0/6 |
+| Team *(5 differ)* | **4.5/6** ✓ | 0/6 |
 | Infrastructure *(2 differ)* | **3/3** ✓ | 1/3 |
 | Content *(6 differ)* | **5.5/7** ✓ | 0/7 |
 | Calculator *(5 differ)* | **5/5** ✓ | 0/5 |
@@ -312,7 +312,7 @@ RealtyJuggler earns **103.5** and Lone Wolf Relationships **30** of 119 checklis
 | --- | :---: | :---: |
 | Shared database | ✓ | ✕ |
 | Limit assistant’s access to certain sections of the database | ✓ | ✕ |
-| Limit permissions for some team members | ◐ | ✕ |
+| Limit permissions for some team members | ✓ | ✕ |
 | Office assistant/broker can supervise agents’ accounts, but agents can see only their own data | ✓ | ✕ |
 | Outside Vendor Database Access | ◐ | ✕ |
 
@@ -364,7 +364,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Lone Wolf Relationships |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. | Lone Wolf Real Estate Technologies, Inc. |
+| Company | RealOrganized, Inc. (privately owned) | Lone Wolf Real Estate Technologies, Inc. |
 | Location | Fort Collins, Colorado, United States | Dallas, Texas, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [lwolf.com/products/relationships](https://www.lwolf.com/products/relationships) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Lone Wolf Relationships report](../reports/lone-wolf-relationships.md) |
@@ -381,7 +381,7 @@ RealtyJuggler: its typical plan costs $179 USD/year, against $399 USD for Lone W
 
 ### Which has more features, RealtyJuggler or Lone Wolf Relationships?
 
-RealtyJuggler, with 103.5 of 119 points on our feature checklist against 30 for Lone Wolf Relationships.
+RealtyJuggler, with 104 of 120 points on our feature checklist against 30 for Lone Wolf Relationships.
 
 ### Do RealtyJuggler and Lone Wolf Relationships have free trials?
 
@@ -395,9 +395,9 @@ RealtyJuggler is the better fit for new agents, average agents and agents with a
 
 - [RealtyJuggler vs Wise Agent](realtyjuggler-vs-wise-agent.md)
 - [RealtyJuggler vs Apptivo](apptivo-vs-realtyjuggler.md)
+- [RealtyJuggler vs CarrotCRM](carrotcrm-vs-realtyjuggler.md)
+- [RealtyJuggler vs REI BlackBook](realtyjuggler-vs-rei-blackbook.md)
+- [RealtyJuggler vs REsimpli](realtyjuggler-vs-resimpli.md)
 - [RealtyJuggler vs CloseCRM](closecrm-vs-realtyjuggler.md)
 - [RealtyJuggler vs Cloze](cloze-vs-realtyjuggler.md)
 - [RealtyJuggler vs IXACT Contact](ixact-contact-vs-realtyjuggler.md)
-- [RealtyJuggler vs Pipedrive](pipedrive-vs-realtyjuggler.md)
-- [RealtyJuggler vs AgentLocator](agentlocator-vs-realtyjuggler.md)
-- [RealtyJuggler vs Follow Up Boss](follow-up-boss-vs-realtyjuggler.md)

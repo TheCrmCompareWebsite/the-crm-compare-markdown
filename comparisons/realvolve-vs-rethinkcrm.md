@@ -95,7 +95,7 @@ Judged on features for the price, Rethink is below average in value. It makes mo
 
 ## Features
 
-Realvolve earns **74.5** and RethinkCRM **62** of 119 checklist points. They differ on **51** features: Realvolve is ahead on 34, RethinkCRM on 17.
+Realvolve earns **74.5** and RethinkCRM **62** of 120 checklist points. They differ on **51** features: Realvolve is ahead on 34, RethinkCRM on 17.
 
 |  | Realvolve | RethinkCRM |
 | --- | ---: | ---: |
@@ -341,7 +341,7 @@ Realvolve: its typical plan (Professional) costs $790 USD/year, against $1,548 U
 
 ### Which has more features, Realvolve or RethinkCRM?
 
-Realvolve, with 74.5 of 119 points on our feature checklist against 62 for RethinkCRM.
+Realvolve, with 74.5 of 120 points on our feature checklist against 62 for RethinkCRM.
 
 ### Do Realvolve and RethinkCRM have free trials?
 
@@ -359,5 +359,5 @@ Realvolve is the better fit for high-volume teams; RethinkCRM is the better fit 
 - [Realvolve vs CloseCRM](closecrm-vs-realvolve.md)
 - [Realvolve vs IXACT Contact](ixact-contact-vs-realvolve.md)
 - [Realvolve vs Pipedrive](pipedrive-vs-realvolve.md)
+- [Realvolve vs Zoho CRM](realvolve-vs-zoho-crm.md)
 - [Realvolve vs Follow Up Boss](follow-up-boss-vs-realvolve.md)
-- [Realvolve vs Referral Maker CRM](realvolve-vs-referral-maker-crm.md)

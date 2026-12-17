@@ -102,7 +102,7 @@ At its modest price, Pipedrive is a good value as a general sales tool. It suits
 
 ## Features
 
-CloseCRM earns **55.5** and Pipedrive **62** of 119 checklist points. They differ on **47** features: CloseCRM is ahead on 15, Pipedrive on 32.
+CloseCRM earns **55.5** and Pipedrive **62** of 120 checklist points. They differ on **47** features: CloseCRM is ahead on 15, Pipedrive on 32.
 
 |  | CloseCRM | Pipedrive |
 | --- | ---: | ---: |
@@ -338,7 +338,7 @@ Pipedrive: its typical plan (Growth) costs $468 USD/year, against $1,188 USD for
 
 ### Which has more features, CloseCRM or Pipedrive?
 
-Pipedrive, with 62 of 119 points on our feature checklist against 55.5 for CloseCRM.
+Pipedrive, with 62 of 120 points on our feature checklist against 55.5 for CloseCRM.
 
 ### Do CloseCRM and Pipedrive have free trials?
 
@@ -348,9 +348,9 @@ CloseCRM has a 14-day free trial (no credit card needed); Pipedrive has a 14-day
 
 - [CloseCRM vs RealtyJuggler](closecrm-vs-realtyjuggler.md)
 - [CloseCRM vs Wise Agent](closecrm-vs-wise-agent.md)
+- [CloseCRM vs CarrotCRM](carrotcrm-vs-closecrm.md)
+- [CloseCRM vs REI BlackBook](closecrm-vs-rei-blackbook.md)
+- [CloseCRM vs REsimpli](closecrm-vs-resimpli.md)
+- [CloseCRM vs Zoho CRM](closecrm-vs-zoho-crm.md)
 - [CloseCRM vs Follow Up Boss](closecrm-vs-follow-up-boss.md)
 - [CloseCRM vs Insightly](closecrm-vs-insightly.md)
-- [CloseCRM vs Realvolve](closecrm-vs-realvolve.md)
-- [CloseCRM vs Zoho CRM](closecrm-vs-zoho-crm.md)
-- [CloseCRM vs Brivity](brivity-vs-closecrm.md)
-- [CloseCRM vs HubSpot Sales Hub](closecrm-vs-hubspot-sales-hub.md)

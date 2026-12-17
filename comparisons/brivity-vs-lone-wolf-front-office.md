@@ -97,7 +97,7 @@ At about $4,188 USD/year, Front Office is poor value as a CRM alone, though a br
 
 ## Features
 
-Brivity earns **72.5** and Lone Wolf Front Office **60.5** of 119 checklist points. They differ on **59** features: Brivity is ahead on 38, Lone Wolf Front Office on 21.
+Brivity earns **72.5** and Lone Wolf Front Office **60.5** of 120 checklist points. They differ on **59** features: Brivity is ahead on 38, Lone Wolf Front Office on 21.
 
 |  | Brivity | Lone Wolf Front Office |
 | --- | ---: | ---: |
@@ -351,7 +351,7 @@ Brivity: its typical plan (Growth (Solo Agent)) costs $3,588 USD/year, against $
 
 ### Which has more features, Brivity or Lone Wolf Front Office?
 
-Brivity, with 72.5 of 119 points on our feature checklist against 60.5 for Lone Wolf Front Office.
+Brivity, with 72.5 of 120 points on our feature checklist against 60.5 for Lone Wolf Front Office.
 
 ### Do Brivity and Lone Wolf Front Office have free trials?
 

@@ -3,8 +3,8 @@ title: "BoldTrail report"
 crm: "BoldTrail"
 slug: "boldtrail"
 score: 4.5
-rank: 30
-of: 34
+rank: 35
+of: 40
 features: 6.7
 reviews: 1
 value: 2.2
@@ -32,11 +32,11 @@ website_page: "https://realestatecrmcompare.com/reviews/boldtrail"
 | Location | Murray, Utah, United States |
 | Website | [boldtrail.com](https://boldtrail.com) |
 | Price | $5,988 USD/year (Base, one seat) |
-| Final Score | **4.5/10** (#30 of 34 CRMs) |
+| Final Score | **4.5/10** (#35 of 40 CRMs) |
 | Best For | Franchise; Real estate office |
 | Type | Built for real estate |
 | Free trial | No free trial |
-| Features | 79.5 of 119 checklist points |
+| Features | 79.5 of 120 checklist points |
 | Ratings tallied | 366 |
 
 ## Introduction
@@ -631,7 +631,7 @@ For an individual agent, an agent with an assistant, or a small team, BoldTrail 
 
 ### How much does BoldTrail cost?
 
-BoldTrail's typical plan, Base, costs $5,988 USD/year, more than the median of $1,134 USD/year across the 34 CRMs we scored. Add-ons such as Implementation (setup) fee, 1-on-1 Breakthrough coaching session and Streams (AI mobile app and assistant) cost extra.
+BoldTrail's typical plan, Base, costs $5,988 USD/year, more than the median of $1,368 USD/year across the 40 CRMs we scored. Add-ons such as Implementation (setup) fee, 1-on-1 Breakthrough coaching session and Streams (AI mobile app and assistant) cost extra.
 
 ### Does BoldTrail have a free trial?
 
@@ -643,7 +643,7 @@ BoldTrail is built for real estate. We rate it ideal for offices and franchises.
 
 ### Is BoldTrail a good CRM for real estate agents?
 
-BoldTrail scores 4.5 out of 10, #30 of the 34 CRMs we scored. Its best category is support (8.5) and its weakest is reviews (1). BoldTrail is real estate software built first for franchise brands and also for real estate offices that license it for all of their agents.
+BoldTrail scores 4.5 out of 10, #35 of the 40 CRMs we scored. Its best category is support (8.5) and its weakest is reviews (1). BoldTrail is real estate software built first for franchise brands and also for real estate offices that license it for all of their agents.
 
 ### What do customers say about BoldTrail?
 

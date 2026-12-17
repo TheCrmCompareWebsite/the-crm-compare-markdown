@@ -102,7 +102,7 @@ On value, it sits in the middle: the price is fair for the software, but an agen
 
 ## Features
 
-Brivity earns **72.5** and HubSpot Sales Hub **70.5** of 119 checklist points. They differ on **65** features: Brivity is ahead on 35, HubSpot Sales Hub on 30.
+Brivity earns **72.5** and HubSpot Sales Hub **70.5** of 120 checklist points. They differ on **65** features: Brivity is ahead on 35, HubSpot Sales Hub on 30.
 
 |  | Brivity | HubSpot Sales Hub |
 | --- | ---: | ---: |
@@ -376,7 +376,7 @@ HubSpot Sales Hub: its typical plan (Sales Hub Professional) costs $1,080 USD/ye
 
 ### Which has more features, Brivity or HubSpot Sales Hub?
 
-Brivity, with 72.5 of 119 points on our feature checklist against 70.5 for HubSpot Sales Hub.
+Brivity, with 72.5 of 120 points on our feature checklist against 70.5 for HubSpot Sales Hub.
 
 ### Do Brivity and HubSpot Sales Hub have free trials?
 

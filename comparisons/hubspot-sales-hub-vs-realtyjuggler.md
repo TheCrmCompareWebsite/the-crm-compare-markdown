@@ -7,13 +7,13 @@ crms:
 scores:
   - 9.8
   - 5.4
-date_modified: "2026-11-15"
+date_modified: "2026-12-10"
 website_page: "https://realestatecrmcompare.com/compare/hubspot-sales-hub-vs-realtyjuggler"
 ---
 
 # RealtyJuggler vs HubSpot Sales Hub
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/hubspot-sales-hub-vs-realtyjuggler)*
+*Based on reports updated December 10, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/hubspot-sales-hub-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 5.4 and wins 6 of the 6 categories.
 
@@ -21,7 +21,7 @@ website_page: "https://realestatecrmcompare.com/compare/hubspot-sales-hub-vs-rea
 
 ### RealtyJuggler
 
-RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+RealtyJuggler earns a final score of **9.8** out of 10. It is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
 
 RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
 
@@ -60,7 +60,7 @@ On value, it sits in the middle: the price is fair for the software, but an agen
 |  | RealtyJuggler | HubSpot Sales Hub |
 | --- | --- | --- |
 | Typical plan | **RealtyJuggler $179 USD/year** ✓ | Sales Hub Professional $1,080 USD/year |
-| Cost per feature point | **$20.58 USD** ✓ | $182.30 USD |
+| Cost per feature point | **$20.48 USD** ✓ | $182.30 USD |
 | All plans | RealtyJuggler: $179 USD/year *(typical)* | Sales Hub Free: $0 USD/year<br>Sales Hub Starter: $84 USD/year<br>Sales Hub Professional: $1,080 USD/year *(typical)*<br>Sales Hub Enterprise: $1,800 USD/year |
 | Add-ons | None listed | Professional Onboarding (required with Professional) ($1,500 USD)<br>Enterprise Onboarding (required with Enterprise) ($3,500 USD)<br>Additional Sales Seat (Professional) ($100 USD ($90 USD billed annually))<br>Core Seat (Professional, without full sales tools) ($50 USD)<br>HubSpot Credits pack (1,000 credits) ($10 USD)<br>Revenue Hub Professional seat (quotes) ($95 USD)<br>Marketing Hub Professional (3 seats; needed for text messaging) ($890 USD ($800 USD billed annually)) |
 
@@ -75,12 +75,12 @@ On value, it sits in the middle: the price is fair for the software, but an agen
 
 |  | RealtyJuggler | HubSpot Sales Hub |
 | --- | ---: | ---: |
-| **Average rating, all sites** | **4.74★** ✓ | 3.09★ |
-| Ratings tallied | 149 | 471 |
-| G2 | **4.9★ (35)** ✓ | 4.6★ (50) |
-| Capterra | 4.3★ (34) | **4.4★ (50)** ✓ |
+| **Average rating, all sites** | **4.75★** ✓ | 3.09★ |
+| Ratings tallied | 159 | 471 |
+| G2 | **4.9★ (50)** ✓ | 4.6★ (50) |
+| Capterra | 4.3★ (32) | **4.4★ (50)** ✓ |
 | Trustpilot | **4.0★ (4)** ✓ | 1.2★ (50) |
-| BBB | **5.0★ (26)** ✓ | 1.0★ (50) |
+| BBB | **5.0★ (23)** ✓ | 1.0★ (50) |
 | Google Business Profile | **4.9★ (50)** ✓ | 1.8★ (46) |
 | Apple App Store | — | 2.6★ (50) |
 | Gartner Peer Insights | — | 4.3★ (50) |
@@ -102,7 +102,7 @@ On value, it sits in the middle: the price is fair for the software, but an agen
 
 ## Features
 
-RealtyJuggler earns **103.5** and HubSpot Sales Hub **70.5** of 119 checklist points. They differ on **73** features: RealtyJuggler is ahead on 58, HubSpot Sales Hub on 15.
+RealtyJuggler earns **104** and HubSpot Sales Hub **70.5** of 120 checklist points. They differ on **72** features: RealtyJuggler is ahead on 58, HubSpot Sales Hub on 14.
 
 |  | RealtyJuggler | HubSpot Sales Hub |
 | --- | ---: | ---: |
@@ -123,7 +123,7 @@ RealtyJuggler earns **103.5** and HubSpot Sales Hub **70.5** of 119 checklist po
 | MLS *(1 differ)* | **1/3** ✓ | 0.5/3 |
 | Sync *(2 differ)* | 2/3 | **2.5/3** ✓ |
 | Mobile *(1 differ)* | **2/2** ✓ | 1/2 |
-| Team *(4 differ)* | 4/6 | **5/6** ✓ |
+| Team *(3 differ)* | 4.5/6 | **5/6** ✓ |
 | Infrastructure *(same)* | 3/3 | 3/3 |
 | Content *(6 differ)* | **5.5/7** ✓ | 1/7 |
 | Calculator *(5 differ)* | **5/5** ✓ | 0/5 |
@@ -304,11 +304,10 @@ RealtyJuggler earns **103.5** and HubSpot Sales Hub **70.5** of 119 checklist po
 |  | RealtyJuggler | HubSpot Sales Hub |
 | --- | :---: | :---: |
 | Limit assistant’s access to certain sections of the database | ✓ | ◐ |
-| Limit permissions for some team members | ◐ | ✓ |
 | Record-Level Permissions | ✕ | ◐ |
 | Outside Vendor Database Access | ◐ | ✓ |
 
-2 other features are the same in both.
+3 other features are the same in both.
 
 #### Content
 
@@ -356,7 +355,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | HubSpot Sales Hub |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. | HubSpot, Inc. (NYSE: HUBS) |
+| Company | RealOrganized, Inc. (privately owned) | HubSpot, Inc. (NYSE: HUBS) |
 | Location | Fort Collins, Colorado, United States | Cambridge, Massachusetts, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [hubspot.com](https://www.hubspot.com/products/sales) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [HubSpot Sales Hub report](../reports/hubspot-sales-hub.md) |
@@ -373,7 +372,7 @@ RealtyJuggler: its typical plan costs $179 USD/year, against $1,080 USD for HubS
 
 ### Which has more features, RealtyJuggler or HubSpot Sales Hub?
 
-RealtyJuggler, with 103.5 of 119 points on our feature checklist against 70.5 for HubSpot Sales Hub.
+RealtyJuggler, with 104 of 120 points on our feature checklist against 70.5 for HubSpot Sales Hub.
 
 ### Do RealtyJuggler and HubSpot Sales Hub have free trials?
 
@@ -387,9 +386,9 @@ RealtyJuggler is the better fit for new agents, average agents, agents with an a
 
 - [RealtyJuggler vs Wise Agent](realtyjuggler-vs-wise-agent.md)
 - [RealtyJuggler vs Apptivo](apptivo-vs-realtyjuggler.md)
+- [RealtyJuggler vs CarrotCRM](carrotcrm-vs-realtyjuggler.md)
+- [RealtyJuggler vs REI BlackBook](realtyjuggler-vs-rei-blackbook.md)
+- [RealtyJuggler vs REsimpli](realtyjuggler-vs-resimpli.md)
 - [RealtyJuggler vs CloseCRM](closecrm-vs-realtyjuggler.md)
 - [RealtyJuggler vs Cloze](cloze-vs-realtyjuggler.md)
 - [RealtyJuggler vs IXACT Contact](ixact-contact-vs-realtyjuggler.md)
-- [RealtyJuggler vs Pipedrive](pipedrive-vs-realtyjuggler.md)
-- [RealtyJuggler vs AgentLocator](agentlocator-vs-realtyjuggler.md)
-- [RealtyJuggler vs Follow Up Boss](follow-up-boss-vs-realtyjuggler.md)

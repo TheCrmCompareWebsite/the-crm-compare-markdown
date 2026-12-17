@@ -7,13 +7,13 @@ crms:
 scores:
   - 9.8
   - 6.6
-date_modified: "2026-11-15"
+date_modified: "2026-12-10"
 website_page: "https://realestatecrmcompare.com/compare/pipedrive-vs-realtyjuggler"
 ---
 
 # RealtyJuggler vs Pipedrive
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/pipedrive-vs-realtyjuggler)*
+*Based on reports updated December 10, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/pipedrive-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 6.6 and wins 6 of the 6 categories.
 
@@ -21,7 +21,7 @@ website_page: "https://realestatecrmcompare.com/compare/pipedrive-vs-realtyjuggl
 
 ### RealtyJuggler
 
-RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+RealtyJuggler earns a final score of **9.8** out of 10. It is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
 
 RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
 
@@ -60,7 +60,7 @@ At its modest price, Pipedrive is a good value as a general sales tool. It suits
 |  | RealtyJuggler | Pipedrive |
 | --- | --- | --- |
 | Typical plan | **RealtyJuggler $179 USD/year** ✓ | Growth $468 USD/year |
-| Cost per feature point | **$20.58 USD** ✓ | $89.83 USD |
+| Cost per feature point | **$20.48 USD** ✓ | $89.83 USD |
 | All plans | RealtyJuggler: $179 USD/year *(typical)* | Lite: $168 USD/year<br>Growth: $468 USD/year *(typical)*<br>Premium: $708 USD/year<br>Ultimate: $948 USD/year |
 | Add-ons | None listed | LeadBooster (web forms, chatbot, Prospector) ($32.50 USD)<br>Smart Docs (documents and e-signatures) ($32.50 USD)<br>Projects ($16 USD)<br>Campaigns (email marketing) ($13.33 USD)<br>Web Visitors ($41 USD) |
 
@@ -75,12 +75,12 @@ At its modest price, Pipedrive is a good value as a general sales tool. It suits
 
 |  | RealtyJuggler | Pipedrive |
 | --- | ---: | ---: |
-| **Average rating, all sites** | **4.74★** ✓ | 4.21★ |
-| Ratings tallied | 149 | 459 |
-| G2 | **4.9★ (35)** ✓ | 4.5★ (50) |
-| Capterra | **4.3★ (34)** ✓ | 4.2★ (50) |
+| **Average rating, all sites** | **4.75★** ✓ | 4.21★ |
+| Ratings tallied | 159 | 459 |
+| G2 | **4.9★ (50)** ✓ | 4.5★ (50) |
+| Capterra | **4.3★ (32)** ✓ | 4.2★ (50) |
 | Trustpilot | 4.0★ (4) | **4.2★ (50)** ✓ |
-| BBB | **5.0★ (26)** ✓ | 2.7★ (6) |
+| BBB | **5.0★ (23)** ✓ | 2.7★ (6) |
 | Google Business Profile | **4.9★ (50)** ✓ | 4.4★ (50) |
 | Apple App Store | — | 3.6★ (50) |
 | Gartner Peer Insights | — | 4.2★ (50) |
@@ -102,7 +102,7 @@ At its modest price, Pipedrive is a good value as a general sales tool. It suits
 
 ## Features
 
-RealtyJuggler earns **103.5** and Pipedrive **62** of 119 checklist points. They differ on **79** features: RealtyJuggler is ahead on 66, Pipedrive on 13.
+RealtyJuggler earns **104** and Pipedrive **62** of 120 checklist points. They differ on **78** features: RealtyJuggler is ahead on 66, Pipedrive on 12.
 
 |  | RealtyJuggler | Pipedrive |
 | --- | ---: | ---: |
@@ -123,7 +123,7 @@ RealtyJuggler earns **103.5** and Pipedrive **62** of 119 checklist points. They
 | MLS *(1 differ)* | **1/3** ✓ | 0/3 |
 | Sync *(1 differ)* | 2/3 | **3/3** ✓ |
 | Mobile *(1 differ)* | **2/2** ✓ | 1.5/2 |
-| Team *(3 differ)* | 4/6 | **5/6** ✓ |
+| Team *(2 differ)* | 4.5/6 | **5/6** ✓ |
 | Infrastructure *(1 differ)* | **3/3** ✓ | 2.5/3 |
 | Content *(6 differ)* | **5.5/7** ✓ | 1.5/7 |
 | Calculator *(5 differ)* | **5/5** ✓ | 0/5 |
@@ -310,10 +310,9 @@ RealtyJuggler earns **103.5** and Pipedrive **62** of 119 checklist points. They
 |  | RealtyJuggler | Pipedrive |
 | --- | :---: | :---: |
 | Limit assistant’s access to certain sections of the database | ✓ | ◐ |
-| Limit permissions for some team members | ◐ | ✓ |
 | Record-Level Permissions | ✕ | ✓ |
 
-3 other features are the same in both.
+4 other features are the same in both.
 
 #### Infrastructure
 
@@ -364,7 +363,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Pipedrive |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. | Pipedrive Inc. (majority owned by Vista Equity Partners) |
+| Company | RealOrganized, Inc. (privately owned) | Pipedrive Inc. (majority owned by Vista Equity Partners) |
 | Location | Fort Collins, Colorado, United States | New York, New York, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [pipedrive.com](https://www.pipedrive.com) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Pipedrive report](../reports/pipedrive.md) |
@@ -381,7 +380,7 @@ RealtyJuggler: its typical plan costs $179 USD/year, against $468 USD for Pipedr
 
 ### Which has more features, RealtyJuggler or Pipedrive?
 
-RealtyJuggler, with 103.5 of 119 points on our feature checklist against 62 for Pipedrive.
+RealtyJuggler, with 104 of 120 points on our feature checklist against 62 for Pipedrive.
 
 ### Do RealtyJuggler and Pipedrive have free trials?
 
@@ -395,9 +394,9 @@ RealtyJuggler is the better fit for new agents, average agents, agents with an a
 
 - [RealtyJuggler vs Wise Agent](realtyjuggler-vs-wise-agent.md)
 - [RealtyJuggler vs Apptivo](apptivo-vs-realtyjuggler.md)
+- [RealtyJuggler vs CarrotCRM](carrotcrm-vs-realtyjuggler.md)
+- [RealtyJuggler vs REI BlackBook](realtyjuggler-vs-rei-blackbook.md)
+- [RealtyJuggler vs REsimpli](realtyjuggler-vs-resimpli.md)
 - [RealtyJuggler vs CloseCRM](closecrm-vs-realtyjuggler.md)
 - [RealtyJuggler vs Cloze](cloze-vs-realtyjuggler.md)
 - [RealtyJuggler vs IXACT Contact](ixact-contact-vs-realtyjuggler.md)
-- [RealtyJuggler vs AgentLocator](agentlocator-vs-realtyjuggler.md)
-- [RealtyJuggler vs Follow Up Boss](follow-up-boss-vs-realtyjuggler.md)
-- [RealtyJuggler vs Insightly](insightly-vs-realtyjuggler.md)

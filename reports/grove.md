@@ -3,8 +3,8 @@ title: "Grove report"
 crm: "Grove"
 slug: "grove"
 score: 6.2
-rank: 16
-of: 34
+rank: 19
+of: 40
 features: 3.1
 reviews: 6
 value: 5.6
@@ -32,11 +32,11 @@ website_page: "https://realestatecrmcompare.com/reviews/grove"
 | Location | Frisco, Texas, United States |
 | Website | [getgrove.com](https://getgrove.com/) |
 | Price | $600 USD/year (Grove, billed annually) |
-| Final Score | **6.2/10** (#16 of 34 CRMs) |
+| Final Score | **6.2/10** (#19 of 40 CRMs) |
 | Best For | Average agent |
 | Type | Built for real estate |
 | Free trial | 15-day free trial (card required) |
-| Features | 37 of 119 checklist points |
+| Features | 37 of 120 checklist points |
 | Ratings tallied | 6 |
 
 ## Introduction
@@ -570,7 +570,7 @@ Grove is a fair value for a solo agent focused on past clients and referrals who
 
 ### How much does Grove cost?
 
-Grove's typical plan costs $600 USD/year, less than the median of $1,134 USD/year across the 34 CRMs we scored.
+Grove's typical plan costs $600 USD/year, less than the median of $1,368 USD/year across the 40 CRMs we scored.
 
 ### Does Grove have a free trial?
 
@@ -582,7 +582,7 @@ Grove is built for real estate. We rate it ideal for average agents.
 
 ### Is Grove a good CRM for real estate agents?
 
-Grove scores 6.2 out of 10, #16 of the 34 CRMs we scored. Its best category is terms of service (9) and its weakest is features (3.1). Grove is a real estate-specific CRM built for the experienced solo agent whose business comes from past clients and referrals.
+Grove scores 6.2 out of 10, #19 of the 40 CRMs we scored. Its best category is terms of service (9) and its weakest is features (3.1). Grove is a real estate-specific CRM built for the experienced solo agent whose business comes from past clients and referrals.
 
 ### What do customers say about Grove?
 

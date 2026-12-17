@@ -102,7 +102,7 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 ## Features
 
-BoldTrail earns **79.5** and CINC **69.5** of 119 checklist points. They differ on **45** features: BoldTrail is ahead on 32, CINC on 13.
+BoldTrail earns **79.5** and CINC **69.5** of 120 checklist points. They differ on **45** features: BoldTrail is ahead on 32, CINC on 13.
 
 |  | BoldTrail | CINC |
 | --- | ---: | ---: |
@@ -341,7 +341,7 @@ BoldTrail: its typical plan (Base) costs $5,988 USD/year, against $11,988 USD fo
 
 ### Which has more features, BoldTrail or CINC?
 
-BoldTrail, with 79.5 of 119 points on our feature checklist against 69.5 for CINC.
+BoldTrail, with 79.5 of 120 points on our feature checklist against 69.5 for CINC.
 
 ### Do BoldTrail and CINC have free trials?
 
@@ -357,7 +357,7 @@ BoldTrail is the better fit for offices and franchises; CINC is the better fit f
 - [BoldTrail vs Wise Agent](boldtrail-vs-wise-agent.md)
 - [BoldTrail vs Cloze](boldtrail-vs-cloze.md)
 - [BoldTrail vs IXACT Contact](boldtrail-vs-ixact-contact.md)
+- [BoldTrail vs Zoho CRM](boldtrail-vs-zoho-crm.md)
 - [BoldTrail vs AgentLocator](agentlocator-vs-boldtrail.md)
 - [BoldTrail vs Follow Up Boss](boldtrail-vs-follow-up-boss.md)
 - [BoldTrail vs Referral Maker CRM](boldtrail-vs-referral-maker-crm.md)
-- [BoldTrail vs Zoho CRM](boldtrail-vs-zoho-crm.md)

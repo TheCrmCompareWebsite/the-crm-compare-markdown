@@ -105,7 +105,7 @@ As a value proposition, it sits in the middle: the price is fair for a polished 
 
 ## Features
 
-Real Geeks earns **74.5** and monday CRM **59.5** of 119 checklist points. They differ on **60** features: Real Geeks is ahead on 39, monday CRM on 21.
+Real Geeks earns **74.5** and monday CRM **59.5** of 120 checklist points. They differ on **60** features: Real Geeks is ahead on 39, monday CRM on 21.
 
 |  | Real Geeks | monday CRM |
 | --- | ---: | ---: |
@@ -359,7 +359,7 @@ monday CRM: its typical plan (Pro) costs $1,008 USD/year, against $3,990 USD for
 
 ### Which has more features, Real Geeks or monday CRM?
 
-Real Geeks, with 74.5 of 119 points on our feature checklist against 59.5 for monday CRM.
+Real Geeks, with 74.5 of 120 points on our feature checklist against 59.5 for monday CRM.
 
 ### Do Real Geeks and monday CRM have free trials?
 
@@ -374,8 +374,8 @@ Real Geeks is the better fit for agents with an assistant, high-volume teams and
 - [Real Geeks vs RealtyJuggler](real-geeks-vs-realtyjuggler.md)
 - [Real Geeks vs Wise Agent](real-geeks-vs-wise-agent.md)
 - [Real Geeks vs IXACT Contact](ixact-contact-vs-real-geeks.md)
+- [Real Geeks vs Zoho CRM](real-geeks-vs-zoho-crm.md)
 - [Real Geeks vs AgentLocator](agentlocator-vs-real-geeks.md)
 - [Real Geeks vs Follow Up Boss](follow-up-boss-vs-real-geeks.md)
 - [Real Geeks vs Realvolve](real-geeks-vs-realvolve.md)
-- [Real Geeks vs Zoho CRM](real-geeks-vs-zoho-crm.md)
 - [Real Geeks vs Brivity](brivity-vs-real-geeks.md)

@@ -3,8 +3,8 @@ title: "TotalBrokerage report"
 crm: "TotalBrokerage"
 slug: "totalbrokerage"
 score: 6
-rank: 17
-of: 34
+rank: 20
+of: 40
 features: 5.3
 reviews: 10
 value: 4.4
@@ -32,11 +32,11 @@ website_page: "https://realestatecrmcompare.com/reviews/totalbrokerage"
 | Location | Boca Raton, Florida, United States |
 | Website | [totalbrokerage.com](https://www.totalbrokerage.com) |
 | Price | $1,800 USD/year (Full Platform) |
-| Final Score | **6/10** (#17 of 34 CRMs) |
+| Final Score | **6/10** (#20 of 40 CRMs) |
 | Best For | Real estate office |
 | Type | Built for real estate |
 | Free trial | No free trial |
-| Features | 63.5 of 119 checklist points |
+| Features | 63.5 of 120 checklist points |
 | Ratings tallied | 74 |
 
 ## Introduction
@@ -618,7 +618,7 @@ For an office that wants a single back-office system and is comfortable with the
 
 ### How much does TotalBrokerage cost?
 
-TotalBrokerage's typical plan, Full Platform, costs $1,800 USD/year, more than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $600 USD/year (Lite) to $12,000 USD/year (Enterprise). Add-ons such as Phone support, Bulk email and text messaging and Additional agent license cost extra.
+TotalBrokerage's typical plan, Full Platform, costs $1,800 USD/year, more than the median of $1,368 USD/year across the 40 CRMs we scored. Its plans run from $600 USD/year (Lite) to $12,000 USD/year (Enterprise). Add-ons such as Phone support, Bulk email and text messaging and Additional agent license cost extra.
 
 ### Does TotalBrokerage have a free trial?
 
@@ -630,7 +630,7 @@ TotalBrokerage is built for real estate. We rate it ideal for offices.
 
 ### Is TotalBrokerage a good CRM for real estate agents?
 
-TotalBrokerage scores 6 out of 10, #17 of the 34 CRMs we scored. Its best category is reviews (10) and its weakest is terms of service (2). TotalBrokerage earns an overall score of 6.0 out of 10.
+TotalBrokerage scores 6 out of 10, #20 of the 40 CRMs we scored. Its best category is reviews (10) and its weakest is terms of service (2). TotalBrokerage earns an overall score of 6.0 out of 10.
 
 ### What do customers say about TotalBrokerage?
 

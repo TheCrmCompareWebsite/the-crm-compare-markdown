@@ -7,13 +7,13 @@ crms:
 scores:
   - 9.8
   - 5
-date_modified: "2026-12-07"
+date_modified: "2026-12-10"
 website_page: "https://realestatecrmcompare.com/compare/luxury-presence-vs-realtyjuggler"
 ---
 
 # RealtyJuggler vs Luxury Presence
 
-*Based on reports updated December 7, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/luxury-presence-vs-realtyjuggler)*
+*Based on reports updated December 10, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/luxury-presence-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 5 and wins 6 of the 6 categories.
 
@@ -21,7 +21,7 @@ website_page: "https://realestatecrmcompare.com/compare/luxury-presence-vs-realt
 
 ### RealtyJuggler
 
-RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+RealtyJuggler earns a final score of **9.8** out of 10. It is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
 
 RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
 
@@ -60,7 +60,7 @@ Measured as a CRM, Luxury Presence is poor value. For a team or an established a
 |  | RealtyJuggler | Luxury Presence |
 | --- | --- | --- |
 | Typical plan | **RealtyJuggler $179 USD/year** ✓ | Brand $7,140 USD/year |
-| Cost per feature point | **$20.58 USD** ✓ | $2,047.37 USD |
+| Cost per feature point | **$20.48 USD** ✓ | $2,047.37 USD |
 | All plans | RealtyJuggler: $179 USD/year *(typical)* | Launch: $3,540 USD/year<br>Brand: $7,140 USD/year *(typical)*<br>Scale: $11,940 USD/year<br>All In: $29,940 USD/year<br>Presence Premier: |
 | Add-ons | None listed | Setup fee (Launch, Brand) ($2,500 USD)<br>Setup fee (Scale, All In) ($3,500 USD)<br>Social Media Management (Brand) ($350 USD)<br>Additional 500 contacts ($50 USD)<br>AI Lead Nurture (Launch, Brand) () |
 
@@ -75,12 +75,12 @@ Measured as a CRM, Luxury Presence is poor value. For a team or an established a
 
 |  | RealtyJuggler | Luxury Presence |
 | --- | ---: | ---: |
-| **Average rating, all sites** | **4.74★** ✓ | 4.13★ |
-| Ratings tallied | 149 | 131 |
-| G2 | **4.9★ (35)** ✓ | 4.7★ (50) |
-| Capterra | 4.3★ (34) | — |
+| **Average rating, all sites** | **4.75★** ✓ | 4.13★ |
+| Ratings tallied | 159 | 131 |
+| G2 | **4.9★ (50)** ✓ | 4.7★ (50) |
+| Capterra | 4.3★ (32) | — |
 | Trustpilot | **4.0★ (4)** ✓ | 2.1★ (13) |
-| BBB | **5.0★ (26)** ✓ | 1.7★ (10) |
+| BBB | **5.0★ (23)** ✓ | 1.7★ (10) |
 | Google Business Profile | **4.9★ (50)** ✓ | 4.7★ (50) |
 | Apple App Store | — | 4.3★ (6) |
 | Yelp | — | 1.0★ (2) |
@@ -98,7 +98,7 @@ Measured as a CRM, Luxury Presence is poor value. For a team or an established a
 
 ## Features
 
-RealtyJuggler earns **103.5** and Luxury Presence **41.5** of 119 checklist points. They differ on **91** features: RealtyJuggler is ahead on 83, Luxury Presence on 8.
+RealtyJuggler earns **104** and Luxury Presence **41.5** of 120 checklist points. They differ on **92** features: RealtyJuggler is ahead on 84, Luxury Presence on 8.
 
 |  | RealtyJuggler | Luxury Presence |
 | --- | ---: | ---: |
@@ -119,7 +119,7 @@ RealtyJuggler earns **103.5** and Luxury Presence **41.5** of 119 checklist poin
 | MLS *(2 differ)* | 1/3 | **3/3** ✓ |
 | Sync *(3 differ)* | 2/3 | 2/3 |
 | Mobile *(1 differ)* | **2/2** ✓ | 1/2 |
-| Team *(2 differ)* | 4/6 | 4/6 |
+| Team *(3 differ)* | **4.5/6** ✓ | 4/6 |
 | Infrastructure *(3 differ)* | **3/3** ✓ | 0.5/3 |
 | Content *(5 differ)* | **5.5/7** ✓ | 1/7 |
 | Calculator *(4 differ)* | **5/5** ✓ | 1/5 |
@@ -310,10 +310,11 @@ RealtyJuggler earns **103.5** and Luxury Presence **41.5** of 119 checklist poin
 
 |  | RealtyJuggler | Luxury Presence |
 | --- | :---: | :---: |
+| Limit permissions for some team members | ✓ | ◐ |
 | Record-Level Permissions | ✕ | ◐ |
 | Outside Vendor Database Access | ◐ | ✕ |
 
-4 other features are the same in both.
+3 other features are the same in both.
 
 #### Infrastructure
 
@@ -366,7 +367,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Luxury Presence |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. | Luxury Presence, Inc. |
+| Company | RealOrganized, Inc. (privately owned) | Luxury Presence, Inc. |
 | Location | Fort Collins, Colorado, United States | Austin, Texas, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [luxurypresence.com](https://www.luxurypresence.com/) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Luxury Presence report](../reports/luxury-presence.md) |
@@ -383,7 +384,7 @@ RealtyJuggler: its typical plan costs $179 USD/year, against $7,140 USD for Luxu
 
 ### Which has more features, RealtyJuggler or Luxury Presence?
 
-RealtyJuggler, with 103.5 of 119 points on our feature checklist against 41.5 for Luxury Presence.
+RealtyJuggler, with 104 of 120 points on our feature checklist against 41.5 for Luxury Presence.
 
 ### Do RealtyJuggler and Luxury Presence have free trials?
 
@@ -397,9 +398,9 @@ RealtyJuggler is the better fit for new agents, average agents and offices; Luxu
 
 - [RealtyJuggler vs Wise Agent](realtyjuggler-vs-wise-agent.md)
 - [RealtyJuggler vs Apptivo](apptivo-vs-realtyjuggler.md)
+- [RealtyJuggler vs CarrotCRM](carrotcrm-vs-realtyjuggler.md)
+- [RealtyJuggler vs REI BlackBook](realtyjuggler-vs-rei-blackbook.md)
+- [RealtyJuggler vs REsimpli](realtyjuggler-vs-resimpli.md)
 - [RealtyJuggler vs CloseCRM](closecrm-vs-realtyjuggler.md)
 - [RealtyJuggler vs Cloze](cloze-vs-realtyjuggler.md)
 - [RealtyJuggler vs IXACT Contact](ixact-contact-vs-realtyjuggler.md)
-- [RealtyJuggler vs Pipedrive](pipedrive-vs-realtyjuggler.md)
-- [RealtyJuggler vs AgentLocator](agentlocator-vs-realtyjuggler.md)
-- [RealtyJuggler vs Follow Up Boss](follow-up-boss-vs-realtyjuggler.md)

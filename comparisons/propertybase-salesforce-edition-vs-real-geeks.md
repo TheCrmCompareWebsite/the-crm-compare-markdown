@@ -102,7 +102,7 @@ At more than $10,000 USD/year for the smallest purchase, it is poor value for an
 
 ## Features
 
-Real Geeks earns **74.5** and PropertyBase Salesforce Edition **74** of 119 checklist points. They differ on **60** features: Real Geeks is ahead on 25, PropertyBase Salesforce Edition on 35.
+Real Geeks earns **74.5** and PropertyBase Salesforce Edition **74** of 120 checklist points. They differ on **60** features: Real Geeks is ahead on 25, PropertyBase Salesforce Edition on 35.
 
 |  | Real Geeks | PropertyBase Salesforce Edition |
 | --- | ---: | ---: |
@@ -370,7 +370,7 @@ Real Geeks: its typical plan (Real Geeks Platform) costs $3,990 USD/year, agains
 
 ### Which has more features, Real Geeks or PropertyBase Salesforce Edition?
 
-Real Geeks, with 74.5 of 119 points on our feature checklist against 74 for PropertyBase Salesforce Edition.
+Real Geeks, with 74.5 of 120 points on our feature checklist against 74 for PropertyBase Salesforce Edition.
 
 ### Do Real Geeks and PropertyBase Salesforce Edition have free trials?
 
@@ -385,8 +385,8 @@ Real Geeks is the better fit for agents with an assistant and high-volume teams;
 - [Real Geeks vs RealtyJuggler](real-geeks-vs-realtyjuggler.md)
 - [Real Geeks vs Wise Agent](real-geeks-vs-wise-agent.md)
 - [Real Geeks vs IXACT Contact](ixact-contact-vs-real-geeks.md)
+- [Real Geeks vs Zoho CRM](real-geeks-vs-zoho-crm.md)
 - [Real Geeks vs AgentLocator](agentlocator-vs-real-geeks.md)
 - [Real Geeks vs Follow Up Boss](follow-up-boss-vs-real-geeks.md)
 - [Real Geeks vs Realvolve](real-geeks-vs-realvolve.md)
-- [Real Geeks vs Zoho CRM](real-geeks-vs-zoho-crm.md)
 - [Real Geeks vs Brivity](brivity-vs-real-geeks.md)

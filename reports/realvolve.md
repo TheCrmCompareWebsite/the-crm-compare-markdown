@@ -3,8 +3,8 @@ title: "Realvolve report"
 crm: "Realvolve"
 slug: "realvolve"
 score: 6.3
-rank: 13
-of: 34
+rank: 17
+of: 40
 features: 6.3
 reviews: 3
 value: 6.5
@@ -32,11 +32,11 @@ website_page: "https://realestatecrmcompare.com/reviews/realvolve"
 | Location | Greenwood Village, Colorado, United States |
 | Website | [realvolve.com](https://www.realvolve.com/) |
 | Price | $790 USD/year (Professional, billed annually) |
-| Final Score | **6.3/10** (#13 of 34 CRMs) |
+| Final Score | **6.3/10** (#17 of 40 CRMs) |
 | Best For | Agent with an assistant; high-volume team |
 | Type | Built for real estate |
 | Free trial | 14-day free trial (card not required) |
-| Features | 74.5 of 119 checklist points |
+| Features | 74.5 of 120 checklist points |
 | Ratings tallied | 120 |
 
 ## Introduction
@@ -604,7 +604,7 @@ At a modest price for an above-average feature set, Realvolve is a good value fo
 
 ### How much does Realvolve cost?
 
-Realvolve's typical plan, Professional, costs $790 USD/year, less than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $490 USD/year (Essential) to $790 USD/year (Professional). Add-ons such as Smart Launch setup fee (Professional), Smart Launch setup fee (Essential) and Hands-on coaching cost extra.
+Realvolve's typical plan, Professional, costs $790 USD/year, less than the median of $1,368 USD/year across the 40 CRMs we scored. Its plans run from $490 USD/year (Essential) to $790 USD/year (Professional). Add-ons such as Smart Launch setup fee (Professional), Smart Launch setup fee (Essential) and Hands-on coaching cost extra.
 
 ### Does Realvolve have a free trial?
 
@@ -616,7 +616,7 @@ Realvolve is built for real estate. We rate it ideal for agents with an assistan
 
 ### Is Realvolve a good CRM for real estate agents?
 
-Realvolve scores 6.3 out of 10, #13 of the 34 CRMs we scored. Its best category is terms of service (8) and its weakest is reviews (3). Realvolve is a real estate specific CRM built for an unusual buyer: a detail-oriented agent willing to invest heavily in designing how every relationship and every deal should run, then letting the system carry it out.
+Realvolve scores 6.3 out of 10, #17 of the 40 CRMs we scored. Its best category is terms of service (8) and its weakest is reviews (3). Realvolve is a real estate specific CRM built for an unusual buyer: a detail-oriented agent willing to invest heavily in designing how every relationship and every deal should run, then letting the system carry it out.
 
 ### What do customers say about Realvolve?
 

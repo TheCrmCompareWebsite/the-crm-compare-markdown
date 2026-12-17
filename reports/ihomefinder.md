@@ -3,8 +3,8 @@ title: "iHomefinder report"
 crm: "iHomefinder"
 slug: "ihomefinder"
 score: 5.4
-rank: 23
-of: 34
+rank: 26
+of: 40
 features: 4.1
 reviews: 4
 value: 1.9
@@ -32,11 +32,11 @@ website_page: "https://realestatecrmcompare.com/reviews/ihomefinder"
 | Location | Eugene, Oregon, United States |
 | Website | [ihomefinder.com](https://www.ihomefinder.com/) |
 | Price | $4,309.20 USD/year (Lead Maximizer, billed annually) |
-| Final Score | **5.4/10** (#23 of 34 CRMs) |
+| Final Score | **5.4/10** (#26 of 40 CRMs) |
 | Best For | Average agent or agent with an assistant |
 | Type | Built for real estate |
 | Free trial | 30-day free trial (card requirement not stated) |
-| Features | 48.5 of 119 checklist points |
+| Features | 48.5 of 120 checklist points |
 | Ratings tallied | 113 |
 
 ## Introduction
@@ -614,7 +614,7 @@ As a value, iHomefinder is a poor buy for a solo agent who mainly wants a CRM. I
 
 ### How much does iHomefinder cost?
 
-iHomefinder's typical plan, Lead Maximizer, costs $4,309 USD/year, more than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $1,825 USD/year (Lead Essentials) to $6,469 USD/year (Growth Pro). Add-ons such as Setup fee, Lead Essentials, Setup fee, Lead Maximizer and Setup fee, Growth Pro cost extra.
+iHomefinder's typical plan, Lead Maximizer, costs $4,309 USD/year, more than the median of $1,368 USD/year across the 40 CRMs we scored. Its plans run from $1,825 USD/year (Lead Essentials) to $6,469 USD/year (Growth Pro). Add-ons such as Setup fee, Lead Essentials, Setup fee, Lead Maximizer and Setup fee, Growth Pro cost extra.
 
 ### Does iHomefinder have a free trial?
 
@@ -626,7 +626,7 @@ iHomefinder is built for real estate. We rate it ideal for average agents and ag
 
 ### Is iHomefinder a good CRM for real estate agents?
 
-iHomefinder scores 5.4 out of 10, #23 of the 34 CRMs we scored. Its best category is support (8.5) and its weakest is value (1.9). iHomefinder earns a final score of 5.4 out of 10.
+iHomefinder scores 5.4 out of 10, #26 of the 40 CRMs we scored. Its best category is support (8.5) and its weakest is value (1.9). iHomefinder earns a final score of 5.4 out of 10.
 
 ### What do customers say about iHomefinder?
 

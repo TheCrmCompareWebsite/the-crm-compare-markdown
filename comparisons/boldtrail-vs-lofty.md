@@ -101,7 +101,7 @@ For an individual agent, an agent with an assistant, or a small team, BoldTrail 
 
 ## Features
 
-Lofty earns **102** and BoldTrail **79.5** of 119 checklist points. They differ on **51** features: Lofty is ahead on 43, BoldTrail on 8.
+Lofty earns **102** and BoldTrail **79.5** of 120 checklist points. They differ on **51** features: Lofty is ahead on 43, BoldTrail on 8.
 
 |  | Lofty | BoldTrail |
 | --- | ---: | ---: |
@@ -348,7 +348,7 @@ Lofty: its typical plan (Lofty Agent) costs $3,588 USD/year, against $5,988 USD 
 
 ### Which has more features, Lofty or BoldTrail?
 
-Lofty, with 102 of 119 points on our feature checklist against 79.5 for BoldTrail.
+Lofty, with 102 of 120 points on our feature checklist against 79.5 for BoldTrail.
 
 ### Do Lofty and BoldTrail have free trials?
 
@@ -366,5 +366,5 @@ Lofty is the better fit for high-volume teams; BoldTrail is the better fit for o
 - [Lofty vs Cloze](cloze-vs-lofty.md)
 - [Lofty vs IXACT Contact](ixact-contact-vs-lofty.md)
 - [Lofty vs Pipedrive](lofty-vs-pipedrive.md)
+- [Lofty vs Zoho CRM](lofty-vs-zoho-crm.md)
 - [Lofty vs AgentLocator](agentlocator-vs-lofty.md)
-- [Lofty vs Follow Up Boss](follow-up-boss-vs-lofty.md)

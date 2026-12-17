@@ -3,8 +3,8 @@ title: "Lone Wolf Front Office report"
 crm: "Lone Wolf Front Office"
 slug: "lone-wolf-front-office"
 score: 4.3
-rank: 34
-of: 34
+rank: 40
+of: 40
 features: 5.1
 reviews: 2
 value: 2.4
@@ -32,11 +32,11 @@ website_page: "https://realestatecrmcompare.com/reviews/lone-wolf-front-office"
 | Location | Dallas, Texas, United States |
 | Website | [lwolf.com/engage/websites](https://www.lwolf.com/engage/websites) |
 | Price | $4,188 USD/year (Website + CRM) |
-| Final Score | **4.3/10** (#34 of 34 CRMs) |
+| Final Score | **4.3/10** (#40 of 40 CRMs) |
 | Best For | Real estate office |
 | Type | Built for real estate |
 | Free trial | No free trial |
-| Features | 60.5 of 119 checklist points |
+| Features | 60.5 of 120 checklist points |
 | Ratings tallied | 82 |
 
 ## Introduction
@@ -586,7 +586,7 @@ At about $4,188 USD/year, Front Office is poor value as a CRM alone, though a br
 
 ### How much does Lone Wolf Front Office cost?
 
-Lone Wolf Front Office's typical plan, Website + CRM, costs $4,188 USD/year, more than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $4,188 USD/year (Website + CRM) to $10,188 USD/year (Website + CRM + Leads + Text Concierge).
+Lone Wolf Front Office's typical plan, Website + CRM, costs $4,188 USD/year, more than the median of $1,368 USD/year across the 40 CRMs we scored. Its plans run from $4,188 USD/year (Website + CRM) to $10,188 USD/year (Website + CRM + Leads + Text Concierge).
 
 ### Does Lone Wolf Front Office have a free trial?
 
@@ -598,7 +598,7 @@ Lone Wolf Front Office is built for real estate. We rate it ideal for offices.
 
 ### Is Lone Wolf Front Office a good CRM for real estate agents?
 
-Lone Wolf Front Office scores 4.3 out of 10, #34 of the 34 CRMs we scored. Its best category is governance (7.5) and its weakest is terms of service (2). Lone Wolf Front Office is a real estate CRM and website platform built for independent brokerages, and the main reason a broker might hesitate is how difficult it is to leave once signed.
+Lone Wolf Front Office scores 4.3 out of 10, #40 of the 40 CRMs we scored. Its best category is governance (7.5) and its weakest is terms of service (2). Lone Wolf Front Office is a real estate CRM and website platform built for independent brokerages, and the main reason a broker might hesitate is how difficult it is to leave once signed.
 
 ### What do customers say about Lone Wolf Front Office?
 

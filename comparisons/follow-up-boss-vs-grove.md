@@ -7,13 +7,13 @@ crms:
 scores:
   - 6.5
   - 6.2
-date_modified: "2026-11-15"
+date_modified: "2026-12-16"
 website_page: "https://realestatecrmcompare.com/compare/follow-up-boss-vs-grove"
 ---
 
 # Follow Up Boss vs Grove
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/follow-up-boss-vs-grove)*
+*Based on reports updated December 16, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/follow-up-boss-vs-grove)*
 
 **Follow Up Boss** scores 6.5 to 6.2 and wins 3 of the 6 categories; Grove wins governance.
 
@@ -21,13 +21,13 @@ website_page: "https://realestatecrmcompare.com/compare/follow-up-boss-vs-grove"
 
 ### Follow Up Boss
 
-Follow Up Boss is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
+Follow Up Boss earns a final score of **6.5 out of 10**. It is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
 
 Its strengths are speed and order. It is easy to learn, routes each new lead to the right person quickly, keeps follow-up from slipping, and comes with flexible monthly terms and generous written support. Its weaknesses lie outside that focus: it does less to keep past clients close and earn referrals, offers little help with marketing by mail or the steps between contract and closing, charges a single user extra for several useful tools, its phone apps draw steady bug complaints, and an agent who leaves takes only part of each client's history.
 
-The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program onto this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
+The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program into this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
 
-For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients into it.
+For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients to it.
 
 [Read the full Follow Up Boss report](../reports/follow-up-boss.md)
 
@@ -48,7 +48,7 @@ Grove is a fair value for a solo agent focused on past clients and referrals who
 |  | Follow Up Boss | Grove |
 | --- | ---: | ---: |
 | **Overall score** | **6.5/10** ✓ | 6.2/10 |
-| Features | **6.7/10** ✓ | 3.1/10 |
+| Features | **6.6/10** ✓ | 3.1/10 |
 | Reviews | 6/10 | 6/10 |
 | Value | **6.9/10** ✓ | 5.6/10 |
 | Terms of Service | 9/10 | 9/10 |
@@ -60,7 +60,7 @@ Grove is a fair value for a solo agent focused on past clients and referrals who
 |  | Follow Up Boss | Grove |
 | --- | --- | --- |
 | Typical plan | Grow $696 USD/year | **Grove $600 USD/year** ✓ |
-| Cost per feature point | **$104.18 USD** ✓ | $192.97 USD |
+| Cost per feature point | **$105.06 USD** ✓ | $192.97 USD |
 | All plans | Grow: $696 USD/year *(typical)*<br>Pro: $4,992 USD/year<br>Platform: $9,996 USD/year | Grove: $600 USD/year *(typical)* |
 | Add-ons | FUB Calling (Grow plan) ($39 USD per user ($33 USD billed annually)) | None listed |
 
@@ -100,7 +100,7 @@ Grove is a fair value for a solo agent focused on past clients and referrals who
 
 ## Features
 
-Follow Up Boss earns **79.5** and Grove **37** of 119 checklist points. They differ on **69** features: Follow Up Boss is ahead on 61, Grove on 8.
+Follow Up Boss earns **79.5** and Grove **37** of 120 checklist points. They differ on **69** features: Follow Up Boss is ahead on 61, Grove on 8.
 
 |  | Follow Up Boss | Grove |
 | --- | ---: | ---: |
@@ -121,7 +121,7 @@ Follow Up Boss earns **79.5** and Grove **37** of 119 checklist points. They dif
 | MLS *(3 differ)* | 1/3 | 1/3 |
 | Sync *(2 differ)* | **2/3** ✓ | 0.5/3 |
 | Mobile *(1 differ)* | **1/2** ✓ | 0/2 |
-| Team *(6 differ)* | **5.5/6** ✓ | 0/6 |
+| Team *(6 differ)* | **5.5/7** ✓ | 0/6 |
 | Infrastructure *(2 differ)* | 1.5/3 | 1.5/3 |
 | Content *(4 differ)* | 1.5/7 | **2.5/7** ✓ |
 | Calculator *(1 differ)* | **0.5/5** ✓ | 0/5 |
@@ -309,6 +309,8 @@ Follow Up Boss earns **79.5** and Grove **37** of 119 checklist points. They dif
 | Record-Level Permissions | ✓ | ✕ |
 | Outside Vendor Database Access | ✓ | ✕ |
 
+1 other feature is the same in both.
+
 #### Infrastructure
 
 |  | Follow Up Boss | Grove |
@@ -374,7 +376,7 @@ Grove: its typical plan costs $600 USD/year, against $696 USD for Follow Up Boss
 
 ### Which has more features, Follow Up Boss or Grove?
 
-Follow Up Boss, with 79.5 of 119 points on our feature checklist against 37 for Grove.
+Follow Up Boss, with 79.5 of 120 points on our feature checklist against 37 for Grove.
 
 ### Do Follow Up Boss and Grove have free trials?
 
@@ -389,8 +391,8 @@ Follow Up Boss is the better fit for agents with an assistant, high-volume teams
 - [Follow Up Boss vs RealtyJuggler](follow-up-boss-vs-realtyjuggler.md)
 - [Follow Up Boss vs Wise Agent](follow-up-boss-vs-wise-agent.md)
 - [Follow Up Boss vs Apptivo](apptivo-vs-follow-up-boss.md)
+- [Follow Up Boss vs CarrotCRM](carrotcrm-vs-follow-up-boss.md)
+- [Follow Up Boss vs REI BlackBook](follow-up-boss-vs-rei-blackbook.md)
+- [Follow Up Boss vs REsimpli](follow-up-boss-vs-resimpli.md)
 - [Follow Up Boss vs CloseCRM](closecrm-vs-follow-up-boss.md)
 - [Follow Up Boss vs Cloze](cloze-vs-follow-up-boss.md)
-- [Follow Up Boss vs IXACT Contact](follow-up-boss-vs-ixact-contact.md)
-- [Follow Up Boss vs Pipedrive](follow-up-boss-vs-pipedrive.md)
-- [Follow Up Boss vs AgentLocator](agentlocator-vs-follow-up-boss.md)

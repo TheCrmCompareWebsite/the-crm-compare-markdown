@@ -101,7 +101,7 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 ## Features
 
-RethinkCRM earns **62** and Lofty **102** of 119 checklist points. They differ on **61** features: RethinkCRM is ahead on 8, Lofty on 53.
+RethinkCRM earns **62** and Lofty **102** of 120 checklist points. They differ on **61** features: RethinkCRM is ahead on 8, Lofty on 53.
 
 |  | RethinkCRM | Lofty |
 | --- | ---: | ---: |
@@ -360,7 +360,7 @@ RethinkCRM: its typical plan (Rethink) costs $1,548 USD/year, against $3,588 USD
 
 ### Which has more features, RethinkCRM or Lofty?
 
-Lofty, with 102 of 119 points on our feature checklist against 62 for RethinkCRM.
+Lofty, with 102 of 120 points on our feature checklist against 62 for RethinkCRM.
 
 ### Do RethinkCRM and Lofty have free trials?
 
@@ -375,8 +375,8 @@ RethinkCRM is the better fit for average agents, agents with an assistant and of
 - [RethinkCRM vs RealtyJuggler](realtyjuggler-vs-rethinkcrm.md)
 - [RethinkCRM vs Wise Agent](rethinkcrm-vs-wise-agent.md)
 - [RethinkCRM vs IXACT Contact](ixact-contact-vs-rethinkcrm.md)
-- [RethinkCRM vs Realvolve](realvolve-vs-rethinkcrm.md)
 - [RethinkCRM vs Zoho CRM](rethinkcrm-vs-zoho-crm.md)
+- [RethinkCRM vs Realvolve](realvolve-vs-rethinkcrm.md)
 - [RethinkCRM vs Brivity](brivity-vs-rethinkcrm.md)
 - [RethinkCRM vs monday CRM](monday-crm-vs-rethinkcrm.md)
 - [RethinkCRM vs Top Producer](rethinkcrm-vs-top-producer.md)

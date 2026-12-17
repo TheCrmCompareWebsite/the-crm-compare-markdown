@@ -7,13 +7,13 @@ crms:
 scores:
   - 9.8
   - 5.4
-date_modified: "2026-11-30"
+date_modified: "2026-12-10"
 website_page: "https://realestatecrmcompare.com/compare/ihomefinder-vs-realtyjuggler"
 ---
 
 # RealtyJuggler vs iHomefinder
 
-*Based on reports updated November 30, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/ihomefinder-vs-realtyjuggler)*
+*Based on reports updated December 10, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/ihomefinder-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 5.4 and wins 6 of the 6 categories.
 
@@ -21,7 +21,7 @@ website_page: "https://realestatecrmcompare.com/compare/ihomefinder-vs-realtyjug
 
 ### RealtyJuggler
 
-RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+RealtyJuggler earns a final score of **9.8** out of 10. It is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
 
 RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
 
@@ -60,7 +60,7 @@ As a value, iHomefinder is a poor buy for a solo agent who mainly wants a CRM. I
 |  | RealtyJuggler | iHomefinder |
 | --- | --- | --- |
 | Typical plan | **RealtyJuggler $179 USD/year** ✓ | Lead Maximizer $4,309 USD/year |
-| Cost per feature point | **$20.58 USD** ✓ | $1,057.31 USD |
+| Cost per feature point | **$20.48 USD** ✓ | $1,057.31 USD |
 | All plans | RealtyJuggler: $179 USD/year *(typical)* | Lead Essentials: $1,825 USD/year<br>Lead Maximizer: $4,309 USD/year *(typical)*<br>Growth Pro: $6,469 USD/year |
 | Add-ons | None listed | Setup fee, Lead Essentials ($250 USD)<br>Setup fee, Lead Maximizer ($750 USD)<br>Setup fee, Growth Pro ($750 USD)<br>Hosted website (Lead Essentials) ($50 USD)<br>Seller Leads, 50 a month (Lead Maximizer, Growth Pro) ($50 USD)<br>Agent 2 (Lead Essentials) ($30 USD)<br>Agents 8-40 (Lead Maximizer), per agent ($25 USD)<br>Extra MLS feed (Lead Essentials) ($25 USD)<br>Extra MLS feed (Lead Maximizer) ($50 USD) |
 
@@ -75,12 +75,12 @@ As a value, iHomefinder is a poor buy for a solo agent who mainly wants a CRM. I
 
 |  | RealtyJuggler | iHomefinder |
 | --- | ---: | ---: |
-| **Average rating, all sites** | **4.74★** ✓ | 3.12★ |
-| Ratings tallied | 149 | 113 |
-| G2 | 4.9★ (35) | — |
-| Capterra | **4.3★ (34)** ✓ | 4.2★ (40) |
+| **Average rating, all sites** | **4.75★** ✓ | 3.12★ |
+| Ratings tallied | 159 | 113 |
+| G2 | 4.9★ (50) | — |
+| Capterra | **4.3★ (32)** ✓ | 4.2★ (40) |
 | Trustpilot | 4.0★ (4) | — |
-| BBB | **5.0★ (26)** ✓ | 1.2★ (6) |
+| BBB | **5.0★ (23)** ✓ | 1.2★ (6) |
 | Google Business Profile | **4.9★ (50)** ✓ | 3.3★ (3) |
 | Apple App Store | — | 2.4★ (10) |
 | Google Play | — | 1.0★ (3) |
@@ -100,7 +100,7 @@ As a value, iHomefinder is a poor buy for a solo agent who mainly wants a CRM. I
 
 ## Features
 
-RealtyJuggler earns **103.5** and iHomefinder **48.5** of 119 checklist points. They differ on **82** features: RealtyJuggler is ahead on 72, iHomefinder on 10.
+RealtyJuggler earns **104** and iHomefinder **48.5** of 120 checklist points. They differ on **82** features: RealtyJuggler is ahead on 72, iHomefinder on 10.
 
 |  | RealtyJuggler | iHomefinder |
 | --- | ---: | ---: |
@@ -121,7 +121,7 @@ RealtyJuggler earns **103.5** and iHomefinder **48.5** of 119 checklist points. 
 | MLS *(3 differ)* | 1/3 | **1.5/3** ✓ |
 | Sync *(3 differ)* | **2/3** ✓ | 1/3 |
 | Mobile *(1 differ)* | **2/2** ✓ | 1/2 |
-| Team *(3 differ)* | **4/6** ✓ | 2/6 |
+| Team *(3 differ)* | **4.5/6** ✓ | 2/6 |
 | Infrastructure *(2 differ)* | **3/3** ✓ | 1/3 |
 | Content *(7 differ)* | **5.5/7** ✓ | 0.5/7 |
 | Calculator *(5 differ)* | **5/5** ✓ | 0/5 |
@@ -305,7 +305,7 @@ RealtyJuggler earns **103.5** and iHomefinder **48.5** of 119 checklist points. 
 |  | RealtyJuggler | iHomefinder |
 | --- | :---: | :---: |
 | Limit assistant’s access to certain sections of the database | ✓ | ✕ |
-| Limit permissions for some team members | ◐ | ✕ |
+| Limit permissions for some team members | ✓ | ✕ |
 | Outside Vendor Database Access | ◐ | ✕ |
 
 3 other features are the same in both.
@@ -362,7 +362,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | iHomefinder |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. | iHomefinder, Inc., part of FRONTSTEPS |
+| Company | RealOrganized, Inc. (privately owned) | iHomefinder, Inc., part of FRONTSTEPS |
 | Location | Fort Collins, Colorado, United States | Eugene, Oregon, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [ihomefinder.com](https://www.ihomefinder.com/) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [iHomefinder report](../reports/ihomefinder.md) |
@@ -379,7 +379,7 @@ RealtyJuggler: its typical plan costs $179 USD/year, against $4,309 USD for iHom
 
 ### Which has more features, RealtyJuggler or iHomefinder?
 
-RealtyJuggler, with 103.5 of 119 points on our feature checklist against 48.5 for iHomefinder.
+RealtyJuggler, with 104 of 120 points on our feature checklist against 48.5 for iHomefinder.
 
 ### Do RealtyJuggler and iHomefinder have free trials?
 
@@ -393,9 +393,9 @@ RealtyJuggler is the better fit for new agents and offices; iHomefinder is the b
 
 - [RealtyJuggler vs Wise Agent](realtyjuggler-vs-wise-agent.md)
 - [RealtyJuggler vs Apptivo](apptivo-vs-realtyjuggler.md)
+- [RealtyJuggler vs CarrotCRM](carrotcrm-vs-realtyjuggler.md)
+- [RealtyJuggler vs REI BlackBook](realtyjuggler-vs-rei-blackbook.md)
+- [RealtyJuggler vs REsimpli](realtyjuggler-vs-resimpli.md)
 - [RealtyJuggler vs CloseCRM](closecrm-vs-realtyjuggler.md)
 - [RealtyJuggler vs Cloze](cloze-vs-realtyjuggler.md)
 - [RealtyJuggler vs IXACT Contact](ixact-contact-vs-realtyjuggler.md)
-- [RealtyJuggler vs Pipedrive](pipedrive-vs-realtyjuggler.md)
-- [RealtyJuggler vs AgentLocator](agentlocator-vs-realtyjuggler.md)
-- [RealtyJuggler vs Follow Up Boss](follow-up-boss-vs-realtyjuggler.md)

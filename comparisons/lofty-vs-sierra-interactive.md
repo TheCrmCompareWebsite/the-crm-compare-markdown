@@ -99,7 +99,7 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 
 ## Features
 
-Lofty earns **102** and Sierra Interactive **55.5** of 119 checklist points. They differ on **69** features: Lofty is ahead on 66, Sierra Interactive on 3.
+Lofty earns **102** and Sierra Interactive **55.5** of 120 checklist points. They differ on **69** features: Lofty is ahead on 66, Sierra Interactive on 3.
 
 |  | Lofty | Sierra Interactive |
 | --- | ---: | ---: |
@@ -378,7 +378,7 @@ Lofty: its typical plan (Lofty Agent) costs $3,588 USD/year, against $3,599 USD 
 
 ### Which has more features, Lofty or Sierra Interactive?
 
-Lofty, with 102 of 119 points on our feature checklist against 55.5 for Sierra Interactive.
+Lofty, with 102 of 120 points on our feature checklist against 55.5 for Sierra Interactive.
 
 ### Do Lofty and Sierra Interactive have free trials?
 
@@ -396,5 +396,5 @@ Lofty is the better fit for franchises; Sierra Interactive is the better fit for
 - [Lofty vs Cloze](cloze-vs-lofty.md)
 - [Lofty vs IXACT Contact](ixact-contact-vs-lofty.md)
 - [Lofty vs Pipedrive](lofty-vs-pipedrive.md)
+- [Lofty vs Zoho CRM](lofty-vs-zoho-crm.md)
 - [Lofty vs AgentLocator](agentlocator-vs-lofty.md)
-- [Lofty vs Follow Up Boss](follow-up-boss-vs-lofty.md)

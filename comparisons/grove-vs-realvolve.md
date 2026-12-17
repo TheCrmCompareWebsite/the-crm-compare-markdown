@@ -95,7 +95,7 @@ Grove is a fair value for a solo agent focused on past clients and referrals who
 
 ## Features
 
-Realvolve earns **74.5** and Grove **37** of 119 checklist points. They differ on **55** features: Realvolve is ahead on 50, Grove on 5.
+Realvolve earns **74.5** and Grove **37** of 120 checklist points. They differ on **55** features: Realvolve is ahead on 50, Grove on 5.
 
 |  | Realvolve | Grove |
 | --- | ---: | ---: |
@@ -352,7 +352,7 @@ Grove: its typical plan costs $600 USD/year, against $790 USD for Realvolve (Pro
 
 ### Which has more features, Realvolve or Grove?
 
-Realvolve, with 74.5 of 119 points on our feature checklist against 37 for Grove.
+Realvolve, with 74.5 of 120 points on our feature checklist against 37 for Grove.
 
 ### Do Realvolve and Grove have free trials?
 
@@ -370,5 +370,5 @@ Realvolve is the better fit for agents with an assistant and high-volume teams; 
 - [Realvolve vs CloseCRM](closecrm-vs-realvolve.md)
 - [Realvolve vs IXACT Contact](ixact-contact-vs-realvolve.md)
 - [Realvolve vs Pipedrive](pipedrive-vs-realvolve.md)
+- [Realvolve vs Zoho CRM](realvolve-vs-zoho-crm.md)
 - [Realvolve vs Follow Up Boss](follow-up-boss-vs-realvolve.md)
-- [Realvolve vs Referral Maker CRM](realvolve-vs-referral-maker-crm.md)

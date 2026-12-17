@@ -3,9 +3,9 @@ title: "Follow Up Boss report"
 crm: "Follow Up Boss"
 slug: "follow-up-boss"
 score: 6.5
-rank: 9
-of: 34
-features: 6.7
+rank: 13
+of: 40
+features: 6.6
 reviews: 6
 value: 6.9
 terms_of_service: 9
@@ -15,13 +15,13 @@ type: "real estate"
 typical_plan_annual: 696
 free_trial_days: 14
 date_published: "2026-10-22"
-date_modified: "2026-11-15"
+date_modified: "2026-12-16"
 website_page: "https://realestatecrmcompare.com/reviews/follow-up-boss"
 ---
 
 # Follow Up Boss Report
 
-*Updated November 15, 2026 · [Read this report on Real Estate CRM Compare](https://realestatecrmcompare.com/reviews/follow-up-boss)*
+*Updated December 16, 2026 · [Read this report on Real Estate CRM Compare](https://realestatecrmcompare.com/reviews/follow-up-boss)*
 
 ## Summary
 
@@ -32,11 +32,11 @@ website_page: "https://realestatecrmcompare.com/reviews/follow-up-boss"
 | Location | Seattle, Washington, United States |
 | Website | [followupboss.com](https://www.followupboss.com) |
 | Price | $696 USD/year (Grow) |
-| Final Score | **6.5/10** (#9 of 34 CRMs) |
+| Final Score | **6.5/10** (#13 of 40 CRMs) |
 | Best For | High-volume teams; agents with an assistant |
 | Type | Built for real estate |
 | Free trial | 14-day free trial (card not required) |
-| Features | 79.5 of 119 checklist points |
+| Features | 79.5 of 120 checklist points |
 | Ratings tallied | 241 |
 
 ## Introduction
@@ -71,7 +71,7 @@ Dan Corkill and Tom Markov started the company in 2011 after a team leader who w
 
 | Category | Score | Notes |
 | --- | ---: | --- |
-| [Features](#features) | 6.7/10 | Strong at routing and following up on fresh leads and at team controls, but thinner on past-client marketing, printed mail and transaction detail. |
+| [Features](#features) | 6.6/10 | Strong at routing and following up on fresh leads and at team controls, but thinner on past-client marketing, printed mail and transaction detail. |
 | [Reviews](#reviews) | 6/10 | Reviewers praise how easy it is to use, but phone-app bugs go unfixed and more than a quarter of the ratings are one or two stars. |
 | [Value](#value) | 6.9/10 | A mid-market price for an above-average feature set keeps each feature point inexpensive. |
 | [Terms of Service](#terms-of-service) | 9/10 | A card-free trial, month-to-month billing and easy cancellation, offset by no refunds and Zillow's right to end an account at will. |
@@ -79,19 +79,19 @@ Dan Corkill and Tom Markov started the company in 2011 after a team leader who w
 | [Governance](#governance) | 1.5/10 | Zillow, which runs a brokerage and a mortgage lender, may use, share and market to many of an agent's clients with no opt-out, and faces several lawsuits. |
 | **Final Score** | **6.5/10** | Average of the six categories |
 
-Category scores: Features 6.7 · Reviews 6 · Value 6.9 · Terms of Service 9 · Support 9 · Governance 1.5.
+Category scores: Features 6.6 · Reviews 6 · Value 6.9 · Terms of Service 9 · Support 9 · Governance 1.5.
 
 > **How the final score was calculated:** The average of the six category scores:
 >
-> - Features: 6.7
+> - Features: 6.6
 > - Reviews: 6
 > - Value: 6.9
 > - Terms of Service: 9
 > - Support: 9
 > - Governance: 1.5
-> - Total: 39.1
+> - Total: 39
 >
-> 39.1 ÷ 6 = 6.52, rounded to **6.5**
+> 39 ÷ 6 = **6.5**
 
 ## Fit
 
@@ -105,6 +105,8 @@ A real estate office can run on Follow Up Boss because a broker can oversee ever
 
 All of these buyers should weigh who owns Follow Up Boss. Zillow competes with agents through its own brokerage and lending businesses and has given itself broad rights to many of the client records agents keep in the system. Anyone who sees Zillow as a competitor would be keeping client relationships in a competitor's software. Reviewers also report persistent trouble with its phone apps.
 
+Agents who receive Follow Up Boss through a broker or team leader should know how much control the account owner has over their contacts. An agent cannot export unless the owner allows it: "Exporting contacts is available to account owners by default. Account owners can grant or revoke exporting access to their users" ([Export Contacts to a Spreadsheet](https://help.followupboss.com/hc/en-us/articles/360015269133-Export-Contacts-to-a-Spreadsheet)). When an owner removes an agent from the account, the removal step tells the owner to "Select an Agent to reassign the deleted agent's leads to" ([Deleting a User from Your Account](https://help.followupboss.com/hc/en-us/articles/4402370651287-Deleting-a-User-from-Your-Account)), so those contacts stay with the account and pass to a colleague. An agent who may change brokerages later cannot count on taking a contact list along.
+
 | Type of buyer | Fit |
 | --- | --- |
 | New Agent | Poor fit |
@@ -116,9 +118,9 @@ All of these buyers should weigh who owns Follow Up Boss. Zillow competes with a
 
 ## Features
 
-**Score: 6.7/10**
+**Score: 6.6/10**
 
-Follow Up Boss has robust tools for working with fresh leads and running a team, offset by limited support for past clients and referrals and gaps in marketing and paperwork.
+Follow Up Boss earns a feature score of **6.6 out of 10**, reflecting robust tools for working with fresh leads and running a team, offset by limited support for past clients and referrals and gaps in marketing and paperwork.
 
 It is built primarily to convert fresh leads into clients. New leads arrive automatically from portals and websites, are routed to the right agent by the team's own rules, and are managed via texts, emails, tasks, and automated follow-up plans. At the same time, pipelines and reports show which sources and agents produce closings. Team controls, two-way email and calendar sync, unlimited contacts, an open programming interface, and an AI writing assistant round out a capable core.
 
@@ -309,7 +311,7 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 | Open house registration form | ✕ 0 | No built-in sign-in form; the vendor's open house recipe requires Google Forms and Zapier. ([source](https://help.followupboss.com/hc/en-us/articles/360035999353-Google-Forms-Zapier-Integration-Open-House-Lead-Capture)) |
 | Web App or Native App installable on the home screen | ✓ 1 | Native iPhone and Android apps; iPad users can add the web app to the home screen. ([source](https://www.followupboss.com/features/mobile-apps)) |
 
-### Team (5.5 of 6 points)
+### Team (5.5 of 7 points)
 
 | Feature | Points | Notes |
 | --- | ---: | --- |
@@ -318,6 +320,7 @@ A full feature earns 1 point, a partial one 0.5. ✓ full · ◐ partial · ✕ 
 | Limit permissions for some team members | ✓ 1 | Owner grants export per user; only Owners and Admins can permanently delete contacts. ([source](https://help.followupboss.com/hc/en-us/articles/4402370641175-Invite-and-manage-your-team)) |
 | Office assistant/broker can supervise agents’ accounts, but agents can see only their own data | ✓ 1 | Admins see all leads, tasks, deals and reports; agents see only their assigned or shared leads. ([source](https://help.followupboss.com/hc/en-us/articles/4402370636567-Users-Roles-Permissions)) |
 | Record-Level Permissions | ✓ 1 | Add collaborators to a contact or team members to a deal to grant that record's access. ([source](https://help.followupboss.com/hc/en-us/articles/4402372130327-Collaborators)) |
+| Lead Ownership | ✕ 0 | Leads carry no company-owned or agent-owned marking; exporting is a per-user permission the account owner grants, and a removed agent's leads are reassigned. ([source](https://help.followupboss.com/hc/en-us/articles/360015269133-Export-Contacts-to-a-Spreadsheet)) |
 | Outside Vendor Database Access | ✓ 1 | Add lenders or other partners as users; they see and add notes only on leads shared with them. ([source](https://help.followupboss.com/hc/en-us/articles/360014656273-Working-with-Lenders-in-Follow-Up-Boss)) |
 
 ### Infrastructure (1.5 of 3 points)
@@ -374,9 +377,9 @@ Several valuable tools cost extra or are available only on higher-tier plans. Th
 > - Full features: 62 × 1 = 62
 > - Partial features: 27 × 0.5 = 13.5
 > - Niche group: 4 (up to 7)
-> - Total: 79.5 of 119 points
+> - Total: 79.5 of 120 points
 >
-> 79.5 ÷ 119 × 10 = **6.7**
+> 79.5 ÷ 120 × 10 = **6.6**
 
 ## Price
 
@@ -404,6 +407,14 @@ This review uses single-user pricing for most calculations and comparisons. Beca
 
 **Score: 6/10**
 
+Follow Up Boss earns a review score of **6.0 out of 10**, as broad praise for its ease of use is offset by unfixed bugs in its phone apps and a large share of one- and two-star ratings.
+
+The 241 ratings studied paint two distinct pictures. On the business-software sites, where many reviews were invited or rewarded, agents and team leaders give the CRM nearly perfect marks and describe it as simple, organized, and well connected. On the app stores and the company's Google Business Profile, the tone is much harsher, and across all sources, more than a quarter of the ratings are one or two stars.
+
+Ease of use is the most consistent praise, cited by 55 reviewers across six rated sources and outnumbering complaints about complexity by about four to one. A broker associate called it "very easy to learn and easy to use" ([Capterra, Jul 2026](https://www.capterra.com/p/130020/Follow-Up-Boss/reviews/)), and an employing broker found it "so easy to use on both computer and phone app" ([G2, Dec 2025](https://www.g2.com/products/follow-up-boss/reviews/follow-up-boss-review-12095349)). Reviewers also credit the many integrations, the automated follow-up, and the way the system keeps a busy pipeline organized.
+
+Support also draws plenty of praise, especially for helping customers switch from another CRM, though opinions on how quickly it responds are mixed. One new customer summed up the move with "Transition was easy - support is very good" ([Google Business Profile, Jun 2026](https://www.google.com/maps/place/?q=place_id:ChIJL5BVvHyAhYARp-U_B9Uyijw)).
+
 **241 ratings** across 8 sources: 67% are four or five stars.
 
 | Stars | Ratings | Share |
@@ -413,6 +424,10 @@ This review uses single-user pricing for most calculations and comparisons. Beca
 | 3★ | 16 | 7% |
 | 2★ | 19 | 8% |
 | 1★ | 45 | 19% |
+
+Bugs are the primary source of complaints. Opinions on the phone apps as a whole are mixed, but bug reports form a clear pattern: Android users describe failed texts and calls and features the iPhone app has that Android lacks, while iPhone users report an app that is slow to load, freezes or crashes, and works poorly on an iPad. Reports of those bugs being fixed are rare. One iPhone user wrote that "Notifications being down for nearly a week is completely unacceptable" ([Apple App Store, May 2026](https://apps.apple.com/us/app/follow-up-boss/id966131499)).
+
+Price is also a persistent complaint, even among satisfied customers on business-software sites, and a separate group, mostly on Reddit and Google Business Profile, objects to how Zillow uses customer data, with some saying they no longer recommend the product because of it. Others mention a learning curve for the deeper settings and messaging tools that the product leaves to partner apps.
 
 | Source | 5★ | 4★ | 3★ | 2★ | 1★ | Total |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -438,32 +453,20 @@ The reviews have cooled since the Zillow acquisition. The business-software site
 >
 > 7 + 1 − 2 = **6**
 
-### Positive
-
-Ease of use is the most consistent praise, cited by 55 reviewers across six rated sources and outnumbering complaints about complexity by about four to one. A broker associate called it "very easy to learn and easy to use" ([Capterra, Jul 2026](https://www.capterra.com/p/130020/Follow-Up-Boss/reviews/)), and an employing broker found it "so easy to use on both computer and phone app" ([G2, Dec 2025](https://www.g2.com/products/follow-up-boss/reviews/follow-up-boss-review-12095349)). Reviewers also credit the many integrations, the automated follow-up, and the way the system keeps a busy pipeline organized.
-
-Support also draws plenty of praise, especially for helping customers switch from another CRM, though opinions on how quickly it responds are mixed. One new customer summed up the move with "Transition was easy - support is very good" ([Google Business Profile, Jun 2026](https://www.google.com/maps/place/?q=place_id:ChIJL5BVvHyAhYARp-U_B9Uyijw)).
-
-### Negative
-
-Bugs are the primary source of complaints. Opinions on the phone apps as a whole are mixed, but bug reports form a clear pattern: Android users describe failed texts and calls and features the iPhone app has that Android lacks, while iPhone users report an app that is slow to load, freezes or crashes, and works poorly on an iPad. Reports of those bugs being fixed are rare. One iPhone user wrote that "Notifications being down for nearly a week is completely unacceptable" ([Apple App Store, May 2026](https://apps.apple.com/us/app/follow-up-boss/id966131499)).
-
-Price is also a persistent complaint, even among satisfied customers on business-software sites, and a separate group, mostly on Reddit and Google Business Profile, objects to how Zillow uses customer data, with some saying they no longer recommend the product because of it. Others mention a learning curve for the deeper settings and messaging tools that the product leaves to partner apps.
-
 ## Value
 
 **Score: 6.9/10**
 
-Follow Up Boss's typical plan, Grow, costs $696 USD/year, and its normalized feature score is 6.7, so each feature point costs about $104 USD. The price sits in the lower-middle range of the real estate CRM market, while the feature set is above average, so agents get a good return on each dollar.
+Follow Up Boss earns a value score of **6.9 out of 10**. Its typical plan, Grow, costs $696 USD/year, and its normalized feature score is 6.6, so each feature point costs about $105 USD. The price sits in the lower-middle range of the real estate CRM market, while the feature set is above average, so agents get a good return on each dollar.
 
 > **How the value score was calculated:** Cost per feature point, on a log scale:
 >
 > - Typical plan: $696 USD/year
-> - Feature score: 6.681
-> - Cost per point: $696 USD ÷ 6.681 = $104.18 USD
-> - Value formula: 17 − 5 × log₁₀(104.18) = 6.91
+> - Feature score: 6.625
+> - Cost per point: $696 USD ÷ 6.625 = $105.06 USD
+> - Value formula: 17 − 5 × log₁₀(105.06) = 6.89
 >
-> 6.91 rounds to **6.9**
+> 6.89 rounds to **6.9**
 
 Value 6.9 against reviews 6: a best buy (good value and well reviewed).
 
@@ -471,13 +474,13 @@ Value 6.9 against reviews 6: a best buy (good value and well reviewed).
 
 **Score: 9/10**
 
-Every Follow Up Boss plan can be tried free for 14 days, and the [FAQ](https://www.followupboss.com/faq) states that the trial requires "no credit card needed." Plans are billed month to month or prepaid for a year with no contract, and a subscription can be canceled in the account settings at any time, after which billing stops at the end of the current period.
+Follow Up Boss earns a Terms of Service score of **9.0 out of 10**. Every plan can be tried free for 14 days, and the [FAQ](https://www.followupboss.com/faq) states that the trial requires "no credit card needed." Plans are billed month to month or prepaid for a year with no contract. You can cancel a subscription in the account settings at any time; billing stops at the end of the current period.
 
-The [Terms of Service](https://www.followupboss.com/legal-pages/terms-of-service) are less generous about money. A customer who cancels early gets no refund of amounts already paid, which matters most to anyone who prepays a year, and prices are fixed only for the current term, so they may rise at renewal. A missed payment on any other Zillow product can also lead Zillow to suspend the Follow Up Boss account.
+The [Terms of Service](https://www.followupboss.com/legal-pages/terms-of-service) are less generous with money. A customer who cancels early receives no refund of amounts already paid, which matters most to anyone who prepays a year. Prices are fixed only for the current term, so they may rise at renewal. A missed payment on any other Zillow product can also lead Zillow to suspend the Follow Up Boss account.
 
-The obligations run mostly one way. The customer gets nothing back for leaving early, yet Zillow reserves the right to "modify, terminate, or discontinue" an account at any time, with or without notice. Nothing in the Terms refunds prepaid fees when it does so; any fees owed become due immediately upon termination. Zillow can also rewrite the Terms at any time by posting the changes, and continued use counts as acceptance.
+The obligations run mostly one way. The customer gets nothing back for leaving early, yet Zillow reserves the right to "modify, terminate, or discontinue" an account at any time, with or without notice. Nothing in the Terms refunds prepaid fees upon such action; any fees owed become due immediately upon termination. Zillow can also rewrite the Terms at any time by posting the changes, and continued use counts as acceptance.
 
-The same one-sided right covers the product itself, which Zillow may change or cut back at any time. In September 2026, it [moved every user to a Zillow sign-in](https://help.followupboss.com/hc/en-us/articles/42442461052439-Follow-Up-Boss-login-changes-what-to-expect) with a second verification step, a change several reviewers describe as disruptive.
+The same one-sided right covers the product itself, which Zillow may change or cut back at any time. In September 2026, it [moved all users to a Zillow sign-in](https://help.followupboss.com/hc/en-us/articles/42442461052439-Follow-Up-Boss-login-changes-what-to-expect) with a second verification step, a change several reviewers describe as disruptive.
 
 > **How the score was calculated:** Starts at 7, then:
 >
@@ -494,7 +497,7 @@ The same one-sided right covers the product itself, which Zillow may change or c
 
 **Score: 9/10**
 
-Follow Up Boss's pricing page states that "Every plan includes 7-day-a-week phone and email support," with phone hours from 8 a.m. to 8 p.m. Eastern. The support number appears at the bottom of every page. Help is available from the first day of the free trial, and the company says its product experts are based in the United States.
+Follow Up Boss earns a support score of **9.0 out of 10**. The [pricing page](https://www.followupboss.com/pricing) states that "Every plan includes 7-day-a-week phone and email support," with phone hours from 8 a.m. to 8 p.m. Eastern. The support number appears at the bottom of every page. Help is available from the first day of the free trial, and the company says its product experts are based in the United States.
 
 The vendor's own pages conflict on help with switching. The [migration page](https://www.followupboss.com/how-it-works/migration) promises "We'll import your contacts at no cost, no matter what plan you're on," but the plan comparison on the pricing page lists help importing contacts and help connecting lead sources only for the Pro and Platform team packages. Because the pages conflict, this review scores the less generous version and treats import help as limited to the team packages.
 
@@ -515,19 +518,19 @@ Reviews show where the phone support promise fell short. During the September 20
 
 **Score: 1.5/10**
 
-Follow Up Boss's governance score is the average of its company score and its privacy policy score.
+Follow Up Boss earns a governance score of **1.5 out of 10**, the average of its Company score (2.0) and its Privacy Policy score (1.0).
 
 ### Company
 
 **Score: 2/10**
 
-Follow Up Boss is a long-established, actively developed product, but its parent, Zillow, competes with the agents who use it and faces several lawsuits.
+The company scores **2.0 out of 10**. Follow Up Boss is a long-established, actively developed product, but its parent, Zillow, competes with the agents who use it and faces several lawsuits.
 
-Co-founders Dan Corkill and Tom Markov sold Follow Up Boss to Zillow Group in a deal announced on November 1, 2023, and [completed](https://www.followupboss.com/blog/follow-up-boss-acquired-by-zillow-group) on December 8, 2023, for an initial $400 million USD ([Nasdaq](https://www.nasdaq.com/articles/zillow-group-to-buy-follow-up-boss-for-initial-$400 USD-mln)). The business operates fully remotely, lists only a street address in the notice section of its [Terms of Service](https://www.followupboss.com/legal-pages/terms-of-service), and names no one in management on its [About page](https://www.followupboss.com/about). Zillow does not disclose who leads the product today; Zillow Group, based in Seattle, is run by chief executive Jeremy Wacksman ([Zillow Group, Aug 2026](https://investors.zillowgroup.com/news-and-events/news/news-details/2026/Zillow-Group-Strengthens-Executive-Leadership-Team-with-Promotions-and-Key-Appointments/default.aspx)).
+Co-founders Dan Corkill and Tom Markov sold Follow Up Boss to Zillow Group in a deal announced on November 1, 2023, and [completed](https://www.followupboss.com/blog/follow-up-boss-acquired-by-zillow-group) on December 8, 2023, for an initial $400 million USD ([Nasdaq](https://www.nasdaq.com/articles/zillow-group-to-buy-follow-up-boss-for-initial-$400 USD-mln)). The business operates fully remotely, lists only a street address in the notice section of its [Terms of Service](https://www.followupboss.com/legal-pages/terms-of-service), and names no one in management on its [About page](https://www.followupboss.com/about). Zillow does not disclose who leads the product today. Zillow Group, based in Seattle, is run by chief executive Jeremy Wacksman ([Zillow Group, Aug 2026](https://investors.zillowgroup.com/news-and-events/news/news-details/2026/Zillow-Group-Strengthens-Executive-Leadership-Team-with-Promotions-and-Key-Appointments/default.aspx)).
 
-Zillow is more than a parent company for the agents who use its product. It sells leads to agents, operates a licensed brokerage, and owns Zillow Home Loans, a mortgage lender ([RISMedia](https://www.rismedia.com/2020/09/23/from-portal-to-brokerage-zillow-takes-massive-next-step-into-all-in-one-real-estate-services/)). Both of Zillow Group's [BBB](https://www.bbb.org/us/wa/seattle/profile/rental-listings/zillow-group-inc-1296-22038545) [profiles](https://www.bbb.org/us/ca/san-francisco/profile/rental-listings/zillow-group-1116-882756) carry an F, and Follow Up Boss has no BBB profile.
+Zillow is more than a parent company for the agents who use its product. It sells leads to agents, operates a licensed brokerage, and owns Zillow Home Loans, a mortgage lender (RISMedia). Both of Zillow Group's [BBB](https://www.bbb.org/us/wa/seattle/profile/rental-listings/zillow-group-inc-1296-22038545) [profiles](https://www.bbb.org/us/ca/san-francisco/profile/rental-listings/zillow-group-1116-882756) carry an F, and Follow Up Boss has no BBB profile.
 
-The parent has spent much of 2026 in court. On August 24, 2026, the day a trial was set to begin, Zillow and Redfin settled the antitrust case the Federal Trade Commission and five states had brought over their rental-listing deal ([Real Estate News](https://www.realestatenews.com/2026/08/24/zillow-redfin-strike-deal-with-ftc-to-avoid-trial)). In October 2026, Zillow agreed to pay $212.5 million USD, without admitting wrongdoing, to settle a shareholder class action over Zillow Offers, the home-flipping business it closed in 2021; separate shareholder suits against its leaders remain pending ([GeekWire](https://geekwire.com/2026/zillow-agrees-to-pay-212-5m-to-settle-investor-lawsuit-over-failed-home-flipping-business/)), as does a [securities class action](https://dicellolevitt.com/securities/zillow/) filed in June 2026. The case closest to this product is an agents' antitrust class action filed in January 2026, which claims that Zillow required agents in its Preferred lead program to buy and use Follow Up Boss and to track their clients' Zillow Home Loans pre-approvals through it. On September 28, 2026, a federal judge in Seattle denied Zillow's motion to dismiss; Zillow calls the claims "fundamentally flawed" ([Real Estate News](https://www.realestatenews.com/2026/09/29/zillow-poised-for-legal-fight-as-agent-antitrust-case-advances)). Zillow is nonetheless moving more of its business into that program: its third-quarter 2026 results, released on November 4, showed two-thirds of its buyer connections going to Preferred agents, with all of them expected there by the first half of 2027, alongside revenue that missed analysts' forecasts and a net loss of $158 million USD ([Real Estate News](https://www.realestatenews.com/2026/11/04/zillow-misses-on-revenue-in-q3-bets-on-preferred-program)).
+The parent has spent much of 2026 in court. On August 24, 2026, the day a trial was set to begin, Zillow and Redfin settled the antitrust case the Federal Trade Commission and five states had brought over their rental-listing deal ([Real Estate News](https://www.realestatenews.com/2026/08/24/zillow-redfin-strike-deal-with-ftc-to-avoid-trial)). In October 2026, Zillow agreed to pay $212.5 million USD, without admitting wrongdoing, to settle a shareholder class action over Zillow Offers, the home-flipping business it closed in 2021; separate shareholder suits against its leaders remain pending (GeekWire), as does a [securities class action](https://dicellolevitt.com/securities/zillow/) filed in June 2026. The closest case is an agents' antitrust class action filed in January 2026, which claims Zillow required agents in its Preferred lead program to buy and use Follow Up Boss and to track their clients' Zillow Home Loans pre-approvals through it. On September 28, 2026, a federal judge in Seattle denied Zillow's motion to dismiss; Zillow calls the claims "fundamentally flawed" ([Real Estate News](https://www.realestatenews.com/2026/09/29/zillow-poised-for-legal-fight-as-agent-antitrust-case-advances)). A second, broader class action followed in the same court on December 11, 2026. Nineteen agents and brokers and a Maryland brokerage claim that Zillow uses its dominance in home search to pressure Preferred agents into steering buyers to Zillow Home Loans, that agents in its lead programs must subscribe to Follow Up Boss, and that Zillow used the CRM to send emails in agents' names recommending its lender ([Law Commentary](https://www.lawcommentary.com/articles/zillow-antitrust-lawsuit-mortgage-steering)). Zillow says the new claims are "just as flawed" as the earlier ones ([Real Estate News](https://www.realestatenews.com/2026/12/14/new-class-action-suit-against-zillow-mirrors-dupuis-widens-scope)). Zillow is nonetheless moving more of its business into that program: its third-quarter 2026 results, released on November 4, showed two-thirds of its buyer connections going to Preferred agents, with all of them expected there by the first half of 2027, alongside revenue that missed analysts' forecasts and a net loss of $158 million USD ([Real Estate News](https://www.realestatenews.com/2026/11/04/zillow-misses-on-revenue-in-q3-bets-on-preferred-program)).
 
 Development has not slowed. The company says it shipped 1,877 product updates in 2025 ([2025 recap](https://www.followupboss.com/blog/2025-wrapped)), the help center is updated continually, and Follow Up Boss is now the core of Zillow's [Zillow Pro](https://www.followupboss.com/zillow-pro) membership.
 
@@ -550,13 +553,13 @@ Development has not slowed. The company says it shipped 1,877 product updates in
 
 **Score: 1/10**
 
-Under the privacy policy, Zillow may use, share, and market the records of any of an agent's clients who also have a Zillow account, sets no time limit on that use, and gives agents no way to opt out.
+The privacy policy scores **1.0 out of 10**: Zillow may use, share, and market records of any of an agent's clients who also have a Zillow account, sets no time limit on that use, and gives agents no way to opt out.
 
-The governing document is the [Follow Up Boss Privacy Notice Addendum](https://www.followupboss.com/legal-pages/privacy-notice), in force since November 15, 2025. It classifies an agent's clients and prospects into two groups. A "Mutual Customer" is anyone with whom Zillow has a direct relationship, such as a buyer or seller who has created a Zillow account; everyone else is an "Agent-Only Customer." The data at stake is broad: the addendum covers personal information about the agent's clients, including the contact list and "the content of your communications" with them, meaning texts, calls, and emails.
+The governing document is the [Follow Up Boss Privacy Notice Addendum](https://www.followupboss.com/legal-pages/privacy-notice), effective since November 15, 2025. It classifies an agent's clients and prospects into two groups. A "Mutual Customer" is anyone with whom Zillow has a direct relationship, such as a buyer or seller who has created a Zillow account; everyone else is an "Agent-Only Customer." The data at stake is broad: the addendum covers personal information about the agent's clients, including the contact list and "the content of your communications" with them, such as texts, calls, and emails.
 
-For Agent-Only Customers, the protection is real: Zillow may use their data only to run and improve Follow Up Boss, and may neither market to them nor share their data with its affiliates. For Mutual Customers, it is not. Section 5 authorizes Zillow to use their data to operate, develop, and personalize "our other products and services" and to "promote products or services that may interest" them. Section 6 authorizes Zillow to share it with its affiliates for their "internal business operations." The company's [FAQ on the change](https://www.followupboss.com/legal-pages/2025-privacy-and-terms-faq) confirms the marketing plainly: "we may market to these mutual customers."
+For Agent-Only Customers, the protection is real: Zillow may use their data only to run and improve Follow Up Boss, and may neither market to them nor share their data with its affiliates. For Mutual Customers, it is not. Section 5 authorizes Zillow to use their data to operate, develop, and personalize "our other products and services" and to "promote products or services that may interest" them. Section 6 authorizes Zillow to share their data with its affiliates for their "internal business operations." The company's [FAQ on the change](https://www.followupboss.com/legal-pages/2025-privacy-and-terms-faq) confirms the marketing plainly: "we may market to these mutual customers."
 
-Agents have no say in any of this. Neither the addendum nor the [Terms of Service](https://www.followupboss.com/legal-pages/terms-of-service) requires Zillow to ask the agent, to inform the agent which clients have Zillow accounts, or to stop when the agent leaves: the addendum ties none of these uses to the subscription, and section 6.2 of the Terms lets Zillow retain customer data "as long as required to comply with Applicable Laws and our Terms." Agents have no way to opt out, and the FAQ's only answer was to cancel before the new terms took effect.
+Agents have no say in any of this. Neither the addendum nor the [Terms of Service](https://www.followupboss.com/legal-pages/terms-of-service) requires Zillow to ask the agent, to inform the agent which clients have Zillow accounts, or to stop when the agent leaves. The addendum ties none of these uses to the subscription, and section 6.2 of the Terms lets Zillow retain customer data "as long as required to comply with Applicable Laws and our Terms." Agents have no way to opt out, and the FAQ's only answer was to cancel before the new terms took effect.
 
 These terms weigh more heavily because of Zillow's position. With its own brokerage and mortgage lender, the company that may now market to an agent's clients also competes with that agent for their business. That is the opposite of what customers were told when Zillow bought the company: "The customer data you enter into Follow Up Boss remains yours" ([acquisition announcement](https://www.followupboss.com/blog/follow-up-boss-acquired-by-zillow-group)). A team leader reacting to the new terms put the objection plainly: "Our competitor should not be permitted to steal our intellectual property" ([Reddit, Oct 2025](https://www.reddit.com/r/realtors/comments/1oahy0i/follow_up_boss_users_new_privacy_policy/)).
 
@@ -578,13 +581,13 @@ The Terms are also unclear about what happens to client data after an account en
 
 ## Conclusion
 
-Follow Up Boss is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
+Follow Up Boss earns a final score of **6.5 out of 10**. It is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
 
 Its strengths are speed and order. It is easy to learn, routes each new lead to the right person quickly, keeps follow-up from slipping, and comes with flexible monthly terms and generous written support. Its weaknesses lie outside that focus: it does less to keep past clients close and earn referrals, offers little help with marketing by mail or the steps between contract and closing, charges a single user extra for several useful tools, its phone apps draw steady bug complaints, and an agent who leaves takes only part of each client's history.
 
-The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program onto this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
+The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program into this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
 
-For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients into it.
+For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients to it.
 
 ## Alternatives
 
@@ -601,6 +604,7 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 
 ## Timeline
 
+- **December 16, 2026** · Our report: Rescored under the revised methodology: a lead ownership feature was researched and added to the features table, the vendor's default rules on exporting and reassigning contacts were added to Fit, and a new class action against the parent was added to Company; pricing and legal documents rechecked; review ratings rescored without collecting new reviews.
 - **November 15, 2026** · Our report: Updating paragraphs for easy reading.
 - **November 10, 2026** · Our report: Rebuilt under the revised methodology: pricing, legal documents, and company news rechecked, with the parent's latest quarterly results added; review ratings rescored without collecting new reviews; alternatives updated.
 - **November 7, 2026** · Our report: Rebuilt under the revised methodology: pricing, legal documents, support pages, and company news were rechecked, with one new lawsuit added; the label-printing feature and support were rescored; review ratings were rescored without collecting new reviews.
@@ -625,7 +629,7 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 
 ### How much does Follow Up Boss cost?
 
-Follow Up Boss's typical plan, Grow, costs $696 USD/year per user, less than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $696 USD/year per user (Grow) to $9,996 USD/year (Platform). Add-ons such as FUB Calling (Grow plan) cost extra.
+Follow Up Boss's typical plan, Grow, costs $696 USD/year per user, less than the median of $1,368 USD/year across the 40 CRMs we scored. Its plans run from $696 USD/year per user (Grow) to $9,996 USD/year (Platform). Add-ons such as FUB Calling (Grow plan) cost extra.
 
 ### Does Follow Up Boss have a free trial?
 
@@ -637,7 +641,7 @@ Follow Up Boss is built for real estate. We rate it ideal for agents with an ass
 
 ### Is Follow Up Boss a good CRM for real estate agents?
 
-Follow Up Boss scores 6.5 out of 10, #9 of the 34 CRMs we scored. Its best category is terms of service (9) and its weakest is governance (1.5). Follow Up Boss is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant.
+Follow Up Boss scores 6.5 out of 10, #13 of the 40 CRMs we scored. Its best category is terms of service (9) and its weakest is governance (1.5). Follow Up Boss earns a final score of 6.5 out of 10.
 
 ### What do customers say about Follow Up Boss?
 
@@ -670,12 +674,12 @@ The alternatives our report compares it with: [RealtyJuggler](../reports/realtyj
 ## Sources
 
 - Vendor website: [Pricing](https://www.followupboss.com/pricing) · [FAQ](https://www.followupboss.com/faq) · [About](https://www.followupboss.com/about) · [How we help](https://www.followupboss.com/how-we-help) · [Migration](https://www.followupboss.com/how-it-works/migration) · [FUB AI](https://www.followupboss.com/features/ai) · [Mobile apps](https://www.followupboss.com/features/mobile-apps) · [Zillow Pro](https://www.followupboss.com/zillow-pro) · [API Nation Google Contacts integration](https://www.followupboss.com/integrations/apination-google-contacts) · [Acquisition announcement](https://www.followupboss.com/blog/follow-up-boss-acquired-by-zillow-group) · [2025 recap](https://www.followupboss.com/blog/2025-wrapped)
-- Help center: [Help center home](https://help.followupboss.com/hc/en-us) · [Plan breakdown](https://help.followupboss.com/hc/en-us/articles/4414062754071-Follow-Up-Boss-Plan-Breakdown) · [Login changes](https://help.followupboss.com/hc/en-us/articles/42442461052439-Follow-Up-Boss-login-changes-what-to-expect) · [Onboarding training](https://help.followupboss.com/hc/en-us/articles/11783868065303-Follow-Up-Boss-Onboarding-Training) · [Domain authentication](https://help.followupboss.com/hc/en-us/articles/23726085621399-Authenticate-your-Custom-Domain-to-Improve-Email-Deliverability) · [Drip and mass texting](https://help.followupboss.com/hc/en-us/articles/4402371439639-Drip-Mass-Texting-Integrations) · [Likely to List](https://help.followupboss.com/hc/en-us/articles/41436031519255-Likely-to-List) · [Export contacts](https://help.followupboss.com/hc/en-us/articles/360015269133-Export-Contacts-to-a-Spreadsheet) · [Developer documentation](https://docs.followupboss.com/reference/getting-started) · [Deals API](https://docs.followupboss.com/reference/deals-post) · [Webhooks guide](https://docs.followupboss.com/reference/webhooks-guide); further articles are linked in the features table
+- Help center: [Help center home](https://help.followupboss.com/hc/en-us) · [Plan breakdown](https://help.followupboss.com/hc/en-us/articles/4414062754071-Follow-Up-Boss-Plan-Breakdown) · [Login changes](https://help.followupboss.com/hc/en-us/articles/42442461052439-Follow-Up-Boss-login-changes-what-to-expect) · [Onboarding training](https://help.followupboss.com/hc/en-us/articles/11783868065303-Follow-Up-Boss-Onboarding-Training) · [Domain authentication](https://help.followupboss.com/hc/en-us/articles/23726085621399-Authenticate-your-Custom-Domain-to-Improve-Email-Deliverability) · [Drip and mass texting](https://help.followupboss.com/hc/en-us/articles/4402371439639-Drip-Mass-Texting-Integrations) · [Likely to List](https://help.followupboss.com/hc/en-us/articles/41436031519255-Likely-to-List) · [Export contacts](https://help.followupboss.com/hc/en-us/articles/360015269133-Export-Contacts-to-a-Spreadsheet) · [Developer documentation](https://docs.followupboss.com/reference/getting-started) · [Deals API](https://docs.followupboss.com/reference/deals-post) · [Webhooks guide](https://docs.followupboss.com/reference/webhooks-guide) · [Deleting a user](https://help.followupboss.com/hc/en-us/articles/4402370651287-Deleting-a-User-from-Your-Account) · [Agent-Owned Lead Duplication](https://help.followupboss.com/hc/en-us/articles/360058249873) · [Migrating between accounts](https://help.followupboss.com/hc/en-us/articles/360017036653) · [People API fields](https://docs.followupboss.com/reference/people-post); further articles are linked in the features table
 - Legal: [Terms of Service](https://www.followupboss.com/legal-pages/terms-of-service) · [Privacy Notice addendum](https://www.followupboss.com/legal-pages/privacy-notice) · [2025 privacy and terms FAQ](https://www.followupboss.com/legal-pages/2025-privacy-and-terms-faq)
 - Review sites: [G2](https://www.g2.com/products/follow-up-boss/reviews) · [Capterra](https://www.capterra.com/p/130020/Follow-Up-Boss/reviews/) · [Software Advice](https://www.softwareadvice.com/crm/follow-up-boss-profile/reviews/) (same review base as Capterra) · [GetApp](https://www.getapp.com/customer-management-software/a/follow-up-boss/reviews/) (same review base as Capterra) · [TrustRadius](https://www.trustradius.com/products/follow-up-boss/reviews) · [Trustpilot](https://www.trustpilot.com/review/www.followupboss.com) · [Apple App Store](https://apps.apple.com/us/app/follow-up-boss/id966131499) · [Google Play](https://play.google.com/store/apps/details?id=com.followupboss.fubandroidclient) · [Google Business Profile](https://www.google.com/maps/place/?q=place_id:ChIJL5BVvHyAhYARp-U_B9Uyijw) · [PissedConsumer](https://followupboss.pissedconsumer.com/review.html) · [Software Finder](https://softwarefinder.com/crm/follow-up-boss) (reworded copies of G2 reviews)
 - BBB: [Zillow Group (Seattle)](https://www.bbb.org/us/wa/seattle/profile/rental-listings/zillow-group-inc-1296-22038545) · [Zillow Group (San Francisco)](https://www.bbb.org/us/ca/san-francisco/profile/rental-listings/zillow-group-1116-882756) · [Complaints](https://www.bbb.org/us/wa/seattle/profile/rental-listings/zillow-group-inc-1296-22038545/complaints)
 - Community: [Reddit: new privacy policy](https://www.reddit.com/r/realtors/comments/1oahy0i/follow_up_boss_users_new_privacy_policy/) · [Reddit: any Follow Up Boss users](https://www.reddit.com/r/realtors/comments/1oe9eor/any_follow_up_boss_users_here/) · [Reddit: Follow Up Boss](https://www.reddit.com/r/RealEstateTechnology/comments/1h4aizb/follow_up_boss/) · [Reddit: Follow Up Boss reviews](https://www.reddit.com/r/RealEstateTechnology/comments/1ke98bt/follow_up_boss_reviews/) · [Reddit: Zillow and our data](https://www.reddit.com/r/realtors/comments/1ocruvl/follow_up_boss_and_zillow_stealing_our/)
-- Company: [LinkedIn](https://www.linkedin.com/company/follow-up-boss) · [who.is](https://who.is/whois/followupboss.com) · [Zillow Group leadership](https://investors.zillowgroup.com/news-and-events/news/news-details/2026/Zillow-Group-Strengthens-Executive-Leadership-Team-with-Promotions-and-Key-Appointments/default.aspx) · [Nasdaq: Z](https://www.nasdaq.com/market-activity/stocks/z) · [Nasdaq: acquisition](https://www.nasdaq.com/articles/zillow-group-to-buy-follow-up-boss-for-initial-$400 USD-mln) · [DiCello Levitt](https://dicellolevitt.com/securities/zillow/) · [RISMedia: Zillow brokerage](https://www.rismedia.com/2020/09/23/from-portal-to-brokerage-zillow-takes-massive-next-step-into-all-in-one-real-estate-services/) · [Real Estate News: FTC settlement](https://www.realestatenews.com/2026/08/24/zillow-redfin-strike-deal-with-ftc-to-avoid-trial) · [GeekWire: shareholder settlement](https://geekwire.com/2026/zillow-agrees-to-pay-212-5m-to-settle-investor-lawsuit-over-failed-home-flipping-business/) · [Real Estate News: agents' antitrust case](https://www.realestatenews.com/2026/09/29/zillow-poised-for-legal-fight-as-agent-antitrust-case-advances) · [Real Estate News: third-quarter 2026 results](https://www.realestatenews.com/2026/11/04/zillow-misses-on-revenue-in-q3-bets-on-preferred-program)
+- Company: [LinkedIn](https://www.linkedin.com/company/follow-up-boss) · [who.is](https://who.is/whois/followupboss.com) · [Zillow Group leadership](https://investors.zillowgroup.com/news-and-events/news/news-details/2026/Zillow-Group-Strengthens-Executive-Leadership-Team-with-Promotions-and-Key-Appointments/default.aspx) · [Nasdaq: Z](https://www.nasdaq.com/market-activity/stocks/z) · [Nasdaq: acquisition](https://www.nasdaq.com/articles/zillow-group-to-buy-follow-up-boss-for-initial-$400 USD-mln) · [DiCello Levitt](https://dicellolevitt.com/securities/zillow/) · [RISMedia: Zillow brokerage](https://www.rismedia.com/2020/09/23/from-portal-to-brokerage-zillow-takes-massive-next-step-into-all-in-one-real-estate-services/) · [Real Estate News: FTC settlement](https://www.realestatenews.com/2026/08/24/zillow-redfin-strike-deal-with-ftc-to-avoid-trial) · [GeekWire: shareholder settlement](https://geekwire.com/2026/zillow-agrees-to-pay-212-5m-to-settle-investor-lawsuit-over-failed-home-flipping-business/) · [Real Estate News: agents' antitrust case](https://www.realestatenews.com/2026/09/29/zillow-poised-for-legal-fight-as-agent-antitrust-case-advances) · [Real Estate News: third-quarter 2026 results](https://www.realestatenews.com/2026/11/04/zillow-misses-on-revenue-in-q3-bets-on-preferred-program) · [Real Estate News: second agents' class action](https://www.realestatenews.com/2026/12/14/new-class-action-suit-against-zillow-mirrors-dupuis-widens-scope) · [Law Commentary: mortgage steering suit](https://www.lawcommentary.com/articles/zillow-antitrust-lawsuit-mortgage-steering)
 - Review articles: [The Close](https://theclose.com/follow-up-boss-review/) · [Real Estate Skills](https://www.realestateskills.com/blog/follow-up-boss-review) · [Kee Technology](https://keetechnology.com/blog/follow-up-boss-reviews-2026) · [RealScout](https://learn.realscout.com/academy/follow-up-boss-crm-review/) · [US Tech Automations](https://ustechautomations.com/resources/blog/follow-up-boss-review-2026-2026) · [Prospeo](https://prospeo.io/s/follow-up-boss-vs-wise-agent) · [ActiveRain](https://activerain.com/blogsview/5612864/follow-up-boss---in-depth-review)
 - Searched, nothing found: [Yelp](https://www.yelp.com/search?find_desc=Follow+Up+Boss&find_loc=Seattle%2C+WA) · [Gartner Peer Insights](https://www.gartner.com/peer-insights/home) · [SourceForge](https://sourceforge.net/software/product/Follow-Up-Boss/) (listed, no reviews) · [FitSmallBusiness](https://fitsmallbusiness.com/?s=follow+up+boss) (former review page removed)
 - Not cited: [Glassdoor](https://www.glassdoor.com/Reviews/Follow-Up-Boss-Reviews-E1668314.htm) · [HousingWire: privacy changes](https://www.housingwire.com/articles/zillow-follow-up-boss-privacy-changes/) · [HousingWire: API changes](https://www.housingwire.com/articles/zillows-follow-up-boss-changing-api-call-recording-text-access/) · [RISMedia: agents' antitrust case](https://www.rismedia.com/2026/09/29/zillow-must-face-antitrust-claims-from-agent-as-judge-allows-lawsuit-to-move-forward/) · [Zillow Group investor relations](https://investors.zillowgroup.com/) · [Zillow Group: Zillow in the Age of AI](https://s21.q4cdn.com/327405662/files/doc_downloads/Downloads/Zillow-in-the-Age-of-AI-Jeremy-Wacksman.pdf) · [RISMedia: FTC case proceeds](https://www.rismedia.com/2026/05/07/ftc-zillow-redfin-may-ruling-case-proceeds/) · [Forbes Advisor](https://www.forbes.com/advisor/business/software/follow-up-boss-review/) · [Zapier: best real estate CRMs](https://zapier.com/blog/crm-for-real-estate/) · [Zapier integrations](https://zapier.com/apps/follow-up-boss/integrations) · [TechRadar](https://www.techradar.com/best/the-best-crm-for-real-estate) · [RealEstateBees](https://realestatebees.com/software/follow-up-boss) · [AlternativeTo](https://alternativeto.net/software/follow-up-boss/about/) · [Inman](https://www.inman.com/2026/02/20/zillow-moves-to-quash-flex-class-action-lawsuit/) · [Crunchbase](https://www.crunchbase.com/organization/follow-up-boss) · [PitchBook](https://pitchbook.com/profiles/company/343567-09) · [Facebook](https://www.facebook.com/followupboss) · [YouTube](https://www.youtube.com/@FollowUpBoss) · [RealtyJuggler comparison](https://www.realtyjuggler.com/FollowUpBoss) · [RealtyJuggler Reviews](https://www.realtyjuggler.com/Reviews) · [InboundREM](https://inboundrem.com/) · [Software Finder reviews](https://softwarefinder.com/crm/follow-up-boss/reviews) · [Sifta: vs BoldTrail](https://joinsifta.com/follow-up-boss-vs-boldtrail) · [Sifta: vs Wise Agent](https://joinsifta.com/follow-up-boss-vs-wise-agent) · [Sifta: CRM comparison](https://joinsifta.com/real-estate-crm-comparison) · [Contempo Themes](https://contempothemes.com/follow-up-boss-integration-a-quick-review/) · [Bulletproof](https://joinbulletproof.com/follow-up-boss-vs-boldtrail) · [Sequenzy](https://www.sequenzy.com/email-marketing-for/real-estate-agents) · [AgentBluebook](https://agentbluebook.com/follow-up-boss-review/) · [AgentAdvice](https://www.agentadvice.com/follow-up-boss-review/) · [CloudTalk](https://www.cloudtalk.io/blog/follow-up-boss-pricing/) · [Emergent](https://emergent.sh/learn/best-crm-for-real-estate-agents) · [FollowUpAce](https://followupace.com/learn/follow-up-boss-reviews/) · [RealtyTechHub](https://realtytechhub.com/follow-up-boss-review/) · [The Close: CRM for referrals](https://theclose.com/crms/how-to-use-a-crm-for-real-estate/) · [Dupple](https://dupple.com/learn/best-crm-for-real-estate) · [iHomefinder](https://www.ihomefinder.com/blog/agent-and-broker-resources/followup-boss-alternatives/) · [HousingWire: best CRMs](https://www.housingwire.com/articles/best-real-estate-crm/) · [ReallyO](https://www.reallyo.com/blog/best-real-estate-crm)

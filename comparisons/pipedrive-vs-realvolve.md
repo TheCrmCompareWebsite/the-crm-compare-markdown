@@ -102,7 +102,7 @@ At a modest price for an above-average feature set, Realvolve is a good value fo
 
 ## Features
 
-Pipedrive earns **62** and Realvolve **74.5** of 119 checklist points. They differ on **55** features: Pipedrive is ahead on 18, Realvolve on 37.
+Pipedrive earns **62** and Realvolve **74.5** of 120 checklist points. They differ on **55** features: Pipedrive is ahead on 18, Realvolve on 37.
 
 |  | Pipedrive | Realvolve |
 | --- | ---: | ---: |
@@ -358,7 +358,7 @@ Pipedrive: its typical plan (Growth) costs $468 USD/year, against $790 USD for R
 
 ### Which has more features, Pipedrive or Realvolve?
 
-Realvolve, with 74.5 of 119 points on our feature checklist against 62 for Pipedrive.
+Realvolve, with 74.5 of 120 points on our feature checklist against 62 for Pipedrive.
 
 ### Do Pipedrive and Realvolve have free trials?
 
@@ -373,8 +373,8 @@ Realvolve is the better fit for agents with an assistant and high-volume teams. 
 - [Pipedrive vs RealtyJuggler](pipedrive-vs-realtyjuggler.md)
 - [Pipedrive vs Wise Agent](pipedrive-vs-wise-agent.md)
 - [Pipedrive vs CloseCRM](closecrm-vs-pipedrive.md)
+- [Pipedrive vs Zoho CRM](pipedrive-vs-zoho-crm.md)
 - [Pipedrive vs Follow Up Boss](follow-up-boss-vs-pipedrive.md)
 - [Pipedrive vs Insightly](insightly-vs-pipedrive.md)
-- [Pipedrive vs Zoho CRM](pipedrive-vs-zoho-crm.md)
 - [Pipedrive vs HubSpot Sales Hub](hubspot-sales-hub-vs-pipedrive.md)
 - [Pipedrive vs Lofty](lofty-vs-pipedrive.md)

@@ -102,7 +102,7 @@ For the customer it targets, Brivity is a reasonable purchase: a team that will 
 
 ## Features
 
-Insightly earns **58.5** and Brivity **72.5** of 119 checklist points. They differ on **59** features: Insightly is ahead on 24, Brivity on 35.
+Insightly earns **58.5** and Brivity **72.5** of 120 checklist points. They differ on **59** features: Insightly is ahead on 24, Brivity on 35.
 
 |  | Insightly | Brivity |
 | --- | ---: | ---: |
@@ -361,7 +361,7 @@ Insightly: its typical plan (Professional) costs $588 USD/year, against $3,588 U
 
 ### Which has more features, Insightly or Brivity?
 
-Brivity, with 72.5 of 119 points on our feature checklist against 58.5 for Insightly.
+Brivity, with 72.5 of 120 points on our feature checklist against 58.5 for Insightly.
 
 ### Do Insightly and Brivity have free trials?
 
@@ -377,7 +377,7 @@ Brivity is the better fit for high-volume teams, offices and franchises. The ful
 - [Insightly vs Wise Agent](insightly-vs-wise-agent.md)
 - [Insightly vs CloseCRM](closecrm-vs-insightly.md)
 - [Insightly vs Pipedrive](insightly-vs-pipedrive.md)
-- [Insightly vs Follow Up Boss](follow-up-boss-vs-insightly.md)
 - [Insightly vs Zoho CRM](insightly-vs-zoho-crm.md)
+- [Insightly vs Follow Up Boss](follow-up-boss-vs-insightly.md)
 - [Insightly vs HubSpot Sales Hub](hubspot-sales-hub-vs-insightly.md)
 - [Insightly vs monday CRM](insightly-vs-monday-crm.md)

@@ -103,7 +103,7 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 ## Features
 
-Wise Agent earns **95.5** and Lofty **102** of 119 checklist points. They differ on **42** features: Wise Agent is ahead on 18, Lofty on 24.
+Wise Agent earns **95.5** and Lofty **102** of 120 checklist points. They differ on **42** features: Wise Agent is ahead on 18, Lofty on 24.
 
 |  | Wise Agent | Lofty |
 | --- | ---: | ---: |
@@ -350,7 +350,7 @@ Wise Agent: its typical plan (CRM) costs $499 USD/year, against $3,588 USD for L
 
 ### Which has more features, Wise Agent or Lofty?
 
-Lofty, with 102 of 119 points on our feature checklist against 95.5 for Wise Agent.
+Lofty, with 102 of 120 points on our feature checklist against 95.5 for Wise Agent.
 
 ### Do Wise Agent and Lofty have free trials?
 
@@ -364,9 +364,9 @@ Wise Agent is the better fit for new agents, average agents and agents with an a
 
 - [Wise Agent vs RealtyJuggler](realtyjuggler-vs-wise-agent.md)
 - [Wise Agent vs Apptivo](apptivo-vs-wise-agent.md)
+- [Wise Agent vs CarrotCRM](carrotcrm-vs-wise-agent.md)
+- [Wise Agent vs REI BlackBook](rei-blackbook-vs-wise-agent.md)
+- [Wise Agent vs REsimpli](resimpli-vs-wise-agent.md)
 - [Wise Agent vs CloseCRM](closecrm-vs-wise-agent.md)
 - [Wise Agent vs Cloze](cloze-vs-wise-agent.md)
 - [Wise Agent vs IXACT Contact](ixact-contact-vs-wise-agent.md)
-- [Wise Agent vs Pipedrive](pipedrive-vs-wise-agent.md)
-- [Wise Agent vs Follow Up Boss](follow-up-boss-vs-wise-agent.md)
-- [Wise Agent vs Insightly](insightly-vs-wise-agent.md)

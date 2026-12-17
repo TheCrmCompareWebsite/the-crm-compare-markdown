@@ -97,7 +97,7 @@ Measured as a CRM, Luxury Presence is poor value. For a team or an established a
 
 ## Features
 
-REW (Real Estate Webmasters) earns **46** and Luxury Presence **41.5** of 119 checklist points. They differ on **49** features: REW (Real Estate Webmasters) is ahead on 30, Luxury Presence on 19.
+REW (Real Estate Webmasters) earns **46** and Luxury Presence **41.5** of 120 checklist points. They differ on **49** features: REW (Real Estate Webmasters) is ahead on 30, Luxury Presence on 19.
 
 |  | REW (Real Estate Webmasters) | Luxury Presence |
 | --- | ---: | ---: |
@@ -337,7 +337,7 @@ REW (Real Estate Webmasters): its typical plan (Single User) costs $4,200 USD/ye
 
 ### Which has more features, REW (Real Estate Webmasters) or Luxury Presence?
 
-REW (Real Estate Webmasters), with 46 of 119 points on our feature checklist against 41.5 for Luxury Presence.
+REW (Real Estate Webmasters), with 46 of 120 points on our feature checklist against 41.5 for Luxury Presence.
 
 ### Do REW (Real Estate Webmasters) and Luxury Presence have free trials?
 
@@ -356,4 +356,4 @@ REW (Real Estate Webmasters) is the better fit for offices and franchises; Luxur
 - [REW (Real Estate Webmasters) vs Real Geeks](real-geeks-vs-rew-real-estate-webmasters.md)
 - [REW (Real Estate Webmasters) vs iHomefinder](ihomefinder-vs-rew-real-estate-webmasters.md)
 - [REW (Real Estate Webmasters) vs Lofty](lofty-vs-rew-real-estate-webmasters.md)
-- [REW (Real Estate Webmasters) vs PropertyBase Salesforce Edition](propertybase-salesforce-edition-vs-rew-real-estate-webmasters.md)
+- [REW (Real Estate Webmasters) vs KW Command](kw-command-vs-rew-real-estate-webmasters.md)

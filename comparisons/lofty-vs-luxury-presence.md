@@ -102,7 +102,7 @@ Measured as a CRM, Luxury Presence is poor value. For a team or an established a
 
 ## Features
 
-Lofty earns **102** and Luxury Presence **41.5** of 119 checklist points. They differ on **89** features: Lofty is ahead on 83, Luxury Presence on 6.
+Lofty earns **102** and Luxury Presence **41.5** of 120 checklist points. They differ on **89** features: Lofty is ahead on 83, Luxury Presence on 6.
 
 |  | Lofty | Luxury Presence |
 | --- | ---: | ---: |
@@ -396,7 +396,7 @@ Lofty: its typical plan (Lofty Agent) costs $3,588 USD/year, against $7,140 USD 
 
 ### Which has more features, Lofty or Luxury Presence?
 
-Lofty, with 102 of 119 points on our feature checklist against 41.5 for Luxury Presence.
+Lofty, with 102 of 120 points on our feature checklist against 41.5 for Luxury Presence.
 
 ### Do Lofty and Luxury Presence have free trials?
 
@@ -414,5 +414,5 @@ Lofty is the better fit for franchises; Luxury Presence is the better fit for ag
 - [Lofty vs Cloze](cloze-vs-lofty.md)
 - [Lofty vs IXACT Contact](ixact-contact-vs-lofty.md)
 - [Lofty vs Pipedrive](lofty-vs-pipedrive.md)
+- [Lofty vs Zoho CRM](lofty-vs-zoho-crm.md)
 - [Lofty vs AgentLocator](agentlocator-vs-lofty.md)
-- [Lofty vs Follow Up Boss](follow-up-boss-vs-lofty.md)

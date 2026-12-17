@@ -101,7 +101,7 @@ For an individual agent, an agent with an assistant, or a small team, BoldTrail 
 
 ## Features
 
-iHomefinder earns **48.5** and BoldTrail **79.5** of 119 checklist points. They differ on **58** features: iHomefinder is ahead on 4, BoldTrail on 54.
+iHomefinder earns **48.5** and BoldTrail **79.5** of 120 checklist points. They differ on **58** features: iHomefinder is ahead on 4, BoldTrail on 54.
 
 |  | iHomefinder | BoldTrail |
 | --- | ---: | ---: |
@@ -359,7 +359,7 @@ iHomefinder: its typical plan (Lead Maximizer) costs $4,309 USD/year, against $5
 
 ### Which has more features, iHomefinder or BoldTrail?
 
-BoldTrail, with 79.5 of 119 points on our feature checklist against 48.5 for iHomefinder.
+BoldTrail, with 79.5 of 120 points on our feature checklist against 48.5 for iHomefinder.
 
 ### Do iHomefinder and BoldTrail have free trials?
 

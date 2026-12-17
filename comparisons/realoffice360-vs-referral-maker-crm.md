@@ -100,7 +100,7 @@ At its price, it is fair value rather than a bargain: the cost is moderate, and 
 
 ## Features
 
-RealOffice360 earns **46.5** and Referral Maker CRM **30.5** of 119 checklist points. They differ on **39** features: RealOffice360 is ahead on 28, Referral Maker CRM on 11.
+RealOffice360 earns **46.5** and Referral Maker CRM **30.5** of 120 checklist points. They differ on **39** features: RealOffice360 is ahead on 28, Referral Maker CRM on 11.
 
 |  | RealOffice360 | Referral Maker CRM |
 | --- | ---: | ---: |
@@ -304,7 +304,7 @@ RealOffice360: its typical plan (Premium Solo) costs $300 USD/year, against $468
 
 ### Which has more features, RealOffice360 or Referral Maker CRM?
 
-RealOffice360, with 46.5 of 119 points on our feature checklist against 30.5 for Referral Maker CRM.
+RealOffice360, with 46.5 of 120 points on our feature checklist against 30.5 for Referral Maker CRM.
 
 ### Do RealOffice360 and Referral Maker CRM have free trials?
 

@@ -104,7 +104,7 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 ## Features
 
-Real Geeks earns **74.5** and Lofty **102** of 119 checklist points. They differ on **59** features: Real Geeks is ahead on 7, Lofty on 52.
+Real Geeks earns **74.5** and Lofty **102** of 120 checklist points. They differ on **59** features: Real Geeks is ahead on 7, Lofty on 52.
 
 |  | Real Geeks | Lofty |
 | --- | ---: | ---: |
@@ -378,7 +378,7 @@ Lofty: its typical plan (Lofty Agent) costs $3,588 USD/year, against $3,990 USD 
 
 ### Which has more features, Real Geeks or Lofty?
 
-Lofty, with 102 of 119 points on our feature checklist against 74.5 for Real Geeks.
+Lofty, with 102 of 120 points on our feature checklist against 74.5 for Real Geeks.
 
 ### Do Real Geeks and Lofty have free trials?
 
@@ -393,8 +393,8 @@ Real Geeks is the better fit for agents with an assistant; Lofty is the better f
 - [Real Geeks vs RealtyJuggler](real-geeks-vs-realtyjuggler.md)
 - [Real Geeks vs Wise Agent](real-geeks-vs-wise-agent.md)
 - [Real Geeks vs IXACT Contact](ixact-contact-vs-real-geeks.md)
+- [Real Geeks vs Zoho CRM](real-geeks-vs-zoho-crm.md)
 - [Real Geeks vs AgentLocator](agentlocator-vs-real-geeks.md)
 - [Real Geeks vs Follow Up Boss](follow-up-boss-vs-real-geeks.md)
 - [Real Geeks vs Realvolve](real-geeks-vs-realvolve.md)
-- [Real Geeks vs Zoho CRM](real-geeks-vs-zoho-crm.md)
 - [Real Geeks vs Brivity](brivity-vs-real-geeks.md)

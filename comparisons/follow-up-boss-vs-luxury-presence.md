@@ -7,13 +7,13 @@ crms:
 scores:
   - 6.5
   - 5
-date_modified: "2026-12-07"
+date_modified: "2026-12-16"
 website_page: "https://realestatecrmcompare.com/compare/follow-up-boss-vs-luxury-presence"
 ---
 
 # Follow Up Boss vs Luxury Presence
 
-*Based on reports updated December 7, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/follow-up-boss-vs-luxury-presence)*
+*Based on reports updated December 16, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/follow-up-boss-vs-luxury-presence)*
 
 **Follow Up Boss** scores 6.5 to 5 and wins 4 of the 6 categories; Luxury Presence wins support and governance.
 
@@ -21,13 +21,13 @@ website_page: "https://realestatecrmcompare.com/compare/follow-up-boss-vs-luxury
 
 ### Follow Up Boss
 
-Follow Up Boss is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
+Follow Up Boss earns a final score of **6.5 out of 10**. It is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
 
 Its strengths are speed and order. It is easy to learn, routes each new lead to the right person quickly, keeps follow-up from slipping, and comes with flexible monthly terms and generous written support. Its weaknesses lie outside that focus: it does less to keep past clients close and earn referrals, offers little help with marketing by mail or the steps between contract and closing, charges a single user extra for several useful tools, its phone apps draw steady bug complaints, and an agent who leaves takes only part of each client's history.
 
-The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program onto this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
+The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program into this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
 
-For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients into it.
+For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients to it.
 
 [Read the full Follow Up Boss report](../reports/follow-up-boss.md)
 
@@ -48,7 +48,7 @@ Measured as a CRM, Luxury Presence is poor value. For a team or an established a
 |  | Follow Up Boss | Luxury Presence |
 | --- | ---: | ---: |
 | **Overall score** | **6.5/10** ✓ | 5/10 |
-| Features | **6.7/10** ✓ | 3.5/10 |
+| Features | **6.6/10** ✓ | 3.5/10 |
 | Reviews | **6/10** ✓ | 5/10 |
 | Value | **6.9/10** ✓ | 1/10 |
 | Terms of Service | **9/10** ✓ | 2/10 |
@@ -60,7 +60,7 @@ Measured as a CRM, Luxury Presence is poor value. For a team or an established a
 |  | Follow Up Boss | Luxury Presence |
 | --- | --- | --- |
 | Typical plan | **Grow $696 USD/year** ✓ | Brand $7,140 USD/year |
-| Cost per feature point | **$104.18 USD** ✓ | $2,047.37 USD |
+| Cost per feature point | **$105.06 USD** ✓ | $2,047.37 USD |
 | All plans | Grow: $696 USD/year *(typical)*<br>Pro: $4,992 USD/year<br>Platform: $9,996 USD/year | Launch: $3,540 USD/year<br>Brand: $7,140 USD/year *(typical)*<br>Scale: $11,940 USD/year<br>All In: $29,940 USD/year<br>Presence Premier: |
 | Add-ons | FUB Calling (Grow plan) ($39 USD per user ($33 USD billed annually)) | Setup fee (Launch, Brand) ($2,500 USD)<br>Setup fee (Scale, All In) ($3,500 USD)<br>Social Media Management (Brand) ($350 USD)<br>Additional 500 contacts ($50 USD)<br>AI Lead Nurture (Launch, Brand) () |
 
@@ -101,7 +101,7 @@ Measured as a CRM, Luxury Presence is poor value. For a team or an established a
 
 ## Features
 
-Follow Up Boss earns **79.5** and Luxury Presence **41.5** of 119 checklist points. They differ on **74** features: Follow Up Boss is ahead on 65, Luxury Presence on 9.
+Follow Up Boss earns **79.5** and Luxury Presence **41.5** of 120 checklist points. They differ on **74** features: Follow Up Boss is ahead on 65, Luxury Presence on 9.
 
 |  | Follow Up Boss | Luxury Presence |
 | --- | ---: | ---: |
@@ -122,7 +122,7 @@ Follow Up Boss earns **79.5** and Luxury Presence **41.5** of 119 checklist poin
 | MLS *(3 differ)* | 1/3 | **3/3** ✓ |
 | Sync *(2 differ)* | 2/3 | 2/3 |
 | Mobile *(same)* | 1/2 | 1/2 |
-| Team *(4 differ)* | **5.5/6** ✓ | 4/6 |
+| Team *(4 differ)* | **5.5/7** ✓ | 4/6 |
 | Infrastructure *(1 differ)* | **1.5/3** ✓ | 0.5/3 |
 | Content *(2 differ)* | **1.5/7** ✓ | 1/7 |
 | Calculator *(2 differ)* | 0.5/5 | **1/5** ✓ |
@@ -300,7 +300,7 @@ Follow Up Boss earns **79.5** and Luxury Presence **41.5** of 119 checklist poin
 | Record-Level Permissions | ✓ | ◐ |
 | Outside Vendor Database Access | ✓ | ✕ |
 
-2 other features are the same in both.
+3 other features are the same in both.
 
 #### Infrastructure
 
@@ -369,7 +369,7 @@ Follow Up Boss: its typical plan (Grow) costs $696 USD/year, against $7,140 USD 
 
 ### Which has more features, Follow Up Boss or Luxury Presence?
 
-Follow Up Boss, with 79.5 of 119 points on our feature checklist against 41.5 for Luxury Presence.
+Follow Up Boss, with 79.5 of 120 points on our feature checklist against 41.5 for Luxury Presence.
 
 ### Do Follow Up Boss and Luxury Presence have free trials?
 
@@ -380,8 +380,8 @@ Follow Up Boss has a 14-day free trial (no credit card needed); Luxury Presence 
 - [Follow Up Boss vs RealtyJuggler](follow-up-boss-vs-realtyjuggler.md)
 - [Follow Up Boss vs Wise Agent](follow-up-boss-vs-wise-agent.md)
 - [Follow Up Boss vs Apptivo](apptivo-vs-follow-up-boss.md)
+- [Follow Up Boss vs CarrotCRM](carrotcrm-vs-follow-up-boss.md)
+- [Follow Up Boss vs REI BlackBook](follow-up-boss-vs-rei-blackbook.md)
+- [Follow Up Boss vs REsimpli](follow-up-boss-vs-resimpli.md)
 - [Follow Up Boss vs CloseCRM](closecrm-vs-follow-up-boss.md)
 - [Follow Up Boss vs Cloze](cloze-vs-follow-up-boss.md)
-- [Follow Up Boss vs IXACT Contact](follow-up-boss-vs-ixact-contact.md)
-- [Follow Up Boss vs Pipedrive](follow-up-boss-vs-pipedrive.md)
-- [Follow Up Boss vs AgentLocator](agentlocator-vs-follow-up-boss.md)

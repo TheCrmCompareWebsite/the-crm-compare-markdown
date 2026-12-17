@@ -103,7 +103,7 @@ On value, it sits in the middle: the price is fair for the software, but an agen
 
 ## Features
 
-Pipedrive earns **62** and HubSpot Sales Hub **70.5** of 119 checklist points. They differ on **42** features: Pipedrive is ahead on 16, HubSpot Sales Hub on 26.
+Pipedrive earns **62** and HubSpot Sales Hub **70.5** of 120 checklist points. They differ on **42** features: Pipedrive is ahead on 16, HubSpot Sales Hub on 26.
 
 |  | Pipedrive | HubSpot Sales Hub |
 | --- | ---: | ---: |
@@ -345,7 +345,7 @@ Pipedrive: its typical plan (Growth) costs $468 USD/year, against $1,080 USD for
 
 ### Which has more features, Pipedrive or HubSpot Sales Hub?
 
-HubSpot Sales Hub, with 70.5 of 119 points on our feature checklist against 62 for Pipedrive.
+HubSpot Sales Hub, with 70.5 of 120 points on our feature checklist against 62 for Pipedrive.
 
 ### Do Pipedrive and HubSpot Sales Hub have free trials?
 
@@ -356,8 +356,8 @@ Pipedrive has a 14-day free trial (no credit card needed); HubSpot Sales Hub has
 - [Pipedrive vs RealtyJuggler](pipedrive-vs-realtyjuggler.md)
 - [Pipedrive vs Wise Agent](pipedrive-vs-wise-agent.md)
 - [Pipedrive vs CloseCRM](closecrm-vs-pipedrive.md)
+- [Pipedrive vs Zoho CRM](pipedrive-vs-zoho-crm.md)
 - [Pipedrive vs Follow Up Boss](follow-up-boss-vs-pipedrive.md)
 - [Pipedrive vs Insightly](insightly-vs-pipedrive.md)
-- [Pipedrive vs Zoho CRM](pipedrive-vs-zoho-crm.md)
 - [Pipedrive vs Realvolve](pipedrive-vs-realvolve.md)
 - [Pipedrive vs Lofty](lofty-vs-pipedrive.md)

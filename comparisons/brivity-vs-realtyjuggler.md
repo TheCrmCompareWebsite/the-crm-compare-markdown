@@ -7,13 +7,13 @@ crms:
 scores:
   - 9.8
   - 6.2
-date_modified: "2026-11-15"
+date_modified: "2026-12-10"
 website_page: "https://realestatecrmcompare.com/compare/brivity-vs-realtyjuggler"
 ---
 
 # RealtyJuggler vs Brivity
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/brivity-vs-realtyjuggler)*
+*Based on reports updated December 10, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/brivity-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 6.2 and wins 5 of the 6 categories.
 
@@ -21,7 +21,7 @@ website_page: "https://realestatecrmcompare.com/compare/brivity-vs-realtyjuggler
 
 ### RealtyJuggler
 
-RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+RealtyJuggler earns a final score of **9.8** out of 10. It is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
 
 RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
 
@@ -60,7 +60,7 @@ For the customer it targets, Brivity is a reasonable purchase: a team that will 
 |  | RealtyJuggler | Brivity |
 | --- | --- | --- |
 | Typical plan | **RealtyJuggler $179 USD/year** ✓ | Growth (Solo Agent) $3,588 USD/year |
-| Cost per feature point | **$20.58 USD** ✓ | $588.93 USD |
+| Cost per feature point | **$20.48 USD** ✓ | $588.93 USD |
 | All plans | RealtyJuggler: $179 USD/year *(typical)* | Growth (Solo Agent): $3,588 USD/year *(typical)*<br>Accelerate (Small Team): <br>Expand (Mid-Size Team): <br>Mega (Large Team): <br>Custom: |
 | Add-ons | None listed | Setup fee ()<br>Phone System ()<br>Opportunities (expired and FSBO leads) ()<br>Lead Generation ()<br>Virtual Assistant ()<br>Recruiter.ai ()<br>AI Write ()<br>Text lead capture (Solo plan) () |
 
@@ -75,12 +75,12 @@ For the customer it targets, Brivity is a reasonable purchase: a team that will 
 
 |  | RealtyJuggler | Brivity |
 | --- | ---: | ---: |
-| **Average rating, all sites** | **4.74★** ✓ | 3.99★ |
-| Ratings tallied | 149 | 208 |
-| G2 | **4.9★ (35)** ✓ | 4.3★ (42) |
-| Capterra | 4.3★ (34) | **4.5★ (36)** ✓ |
+| **Average rating, all sites** | **4.75★** ✓ | 3.99★ |
+| Ratings tallied | 159 | 208 |
+| G2 | **4.9★ (50)** ✓ | 4.3★ (42) |
+| Capterra | 4.3★ (32) | **4.5★ (36)** ✓ |
 | Trustpilot | 4.0★ (4) | — |
-| BBB | **5.0★ (26)** ✓ | 2.0★ (2) |
+| BBB | **5.0★ (23)** ✓ | 2.0★ (2) |
 | Google Business Profile | **4.9★ (50)** ✓ | 4.8★ (50) |
 | Apple App Store | — | 3.5★ (41) |
 | Google Play | — | 2.7★ (37) |
@@ -98,7 +98,7 @@ For the customer it targets, Brivity is a reasonable purchase: a team that will 
 
 ## Features
 
-RealtyJuggler earns **103.5** and Brivity **72.5** of 119 checklist points. They differ on **75** features: RealtyJuggler is ahead on 58, Brivity on 17.
+RealtyJuggler earns **104** and Brivity **72.5** of 120 checklist points. They differ on **75** features: RealtyJuggler is ahead on 58, Brivity on 17.
 
 |  | RealtyJuggler | Brivity |
 | --- | ---: | ---: |
@@ -119,7 +119,7 @@ RealtyJuggler earns **103.5** and Brivity **72.5** of 119 checklist points. They
 | MLS *(3 differ)* | 1/3 | **2/3** ✓ |
 | Sync *(3 differ)* | **2/3** ✓ | 1/3 |
 | Mobile *(same)* | 2/2 | 2/2 |
-| Team *(4 differ)* | **4/6** ✓ | 3/6 |
+| Team *(4 differ)* | **4.5/6** ✓ | 3/6 |
 | Infrastructure *(3 differ)* | **3/3** ✓ | 0/3 |
 | Content *(6 differ)* | **5.5/7** ✓ | 2.5/7 |
 | Calculator *(4 differ)* | **5/5** ✓ | 2/5 |
@@ -286,7 +286,7 @@ RealtyJuggler earns **103.5** and Brivity **72.5** of 119 checklist points. They
 |  | RealtyJuggler | Brivity |
 | --- | :---: | :---: |
 | Limit assistant’s access to certain sections of the database | ✓ | ◐ |
-| Limit permissions for some team members | ◐ | ✕ |
+| Limit permissions for some team members | ✓ | ✕ |
 | Office assistant/broker can supervise agents’ accounts, but agents can see only their own data | ✓ | ◐ |
 | Record-Level Permissions | ✕ | ◐ |
 
@@ -343,7 +343,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Brivity |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. | Brivity, Inc. (part of PLACE) |
+| Company | RealOrganized, Inc. (privately owned) | Brivity, Inc. (part of PLACE) |
 | Location | Fort Collins, Colorado, United States | Bellingham, Washington, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [brivity.com](https://www.brivity.com/) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Brivity report](../reports/brivity.md) |
@@ -360,7 +360,7 @@ RealtyJuggler: its typical plan costs $179 USD/year, against $3,588 USD for Briv
 
 ### Which has more features, RealtyJuggler or Brivity?
 
-RealtyJuggler, with 103.5 of 119 points on our feature checklist against 72.5 for Brivity.
+RealtyJuggler, with 104 of 120 points on our feature checklist against 72.5 for Brivity.
 
 ### Do RealtyJuggler and Brivity have free trials?
 
@@ -374,9 +374,9 @@ RealtyJuggler is the better fit for new agents, average agents, agents with an a
 
 - [RealtyJuggler vs Wise Agent](realtyjuggler-vs-wise-agent.md)
 - [RealtyJuggler vs Apptivo](apptivo-vs-realtyjuggler.md)
+- [RealtyJuggler vs CarrotCRM](carrotcrm-vs-realtyjuggler.md)
+- [RealtyJuggler vs REI BlackBook](realtyjuggler-vs-rei-blackbook.md)
+- [RealtyJuggler vs REsimpli](realtyjuggler-vs-resimpli.md)
 - [RealtyJuggler vs CloseCRM](closecrm-vs-realtyjuggler.md)
 - [RealtyJuggler vs Cloze](cloze-vs-realtyjuggler.md)
 - [RealtyJuggler vs IXACT Contact](ixact-contact-vs-realtyjuggler.md)
-- [RealtyJuggler vs Pipedrive](pipedrive-vs-realtyjuggler.md)
-- [RealtyJuggler vs AgentLocator](agentlocator-vs-realtyjuggler.md)
-- [RealtyJuggler vs Follow Up Boss](follow-up-boss-vs-realtyjuggler.md)

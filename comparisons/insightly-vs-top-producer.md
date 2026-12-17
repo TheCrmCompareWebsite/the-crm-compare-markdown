@@ -104,7 +104,7 @@ At its price, Top Producer is below average in value, and familiarity determines
 
 ## Features
 
-Insightly earns **58.5** and Top Producer **68.5** of 119 checklist points. They differ on **66** features: Insightly is ahead on 26, Top Producer on 40.
+Insightly earns **58.5** and Top Producer **68.5** of 120 checklist points. They differ on **66** features: Insightly is ahead on 26, Top Producer on 40.
 
 |  | Insightly | Top Producer |
 | --- | ---: | ---: |
@@ -371,7 +371,7 @@ Insightly: its typical plan (Professional) costs $588 USD/year, against $2,148 U
 
 ### Which has more features, Insightly or Top Producer?
 
-Top Producer, with 68.5 of 119 points on our feature checklist against 58.5 for Insightly.
+Top Producer, with 68.5 of 120 points on our feature checklist against 58.5 for Insightly.
 
 ### Do Insightly and Top Producer have free trials?
 
@@ -387,7 +387,7 @@ Top Producer is the better fit for average agents, agents with an assistant and 
 - [Insightly vs Wise Agent](insightly-vs-wise-agent.md)
 - [Insightly vs CloseCRM](closecrm-vs-insightly.md)
 - [Insightly vs Pipedrive](insightly-vs-pipedrive.md)
-- [Insightly vs Follow Up Boss](follow-up-boss-vs-insightly.md)
 - [Insightly vs Zoho CRM](insightly-vs-zoho-crm.md)
+- [Insightly vs Follow Up Boss](follow-up-boss-vs-insightly.md)
 - [Insightly vs Brivity](brivity-vs-insightly.md)
 - [Insightly vs HubSpot Sales Hub](hubspot-sales-hub-vs-insightly.md)

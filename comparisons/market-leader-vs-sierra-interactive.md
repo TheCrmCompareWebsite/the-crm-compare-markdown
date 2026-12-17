@@ -100,7 +100,7 @@ As a value proposition, Market Leader falls short. It can make sense for a team 
 
 ## Features
 
-Sierra Interactive earns **55.5** and Market Leader **51** of 119 checklist points. They differ on **60** features: Sierra Interactive is ahead on 31, Market Leader on 29.
+Sierra Interactive earns **55.5** and Market Leader **51** of 120 checklist points. They differ on **60** features: Sierra Interactive is ahead on 31, Market Leader on 29.
 
 |  | Sierra Interactive | Market Leader |
 | --- | ---: | ---: |
@@ -355,7 +355,7 @@ Market Leader: its typical plan (Market Leader Professional) costs $2,268 USD/ye
 
 ### Which has more features, Sierra Interactive or Market Leader?
 
-Sierra Interactive, with 55.5 of 119 points on our feature checklist against 51 for Market Leader.
+Sierra Interactive, with 55.5 of 120 points on our feature checklist against 51 for Market Leader.
 
 ### Do Sierra Interactive and Market Leader have free trials?
 

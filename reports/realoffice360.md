@@ -3,8 +3,8 @@ title: "RealOffice360 report"
 crm: "RealOffice360"
 slug: "realoffice360"
 score: 6.4
-rank: 11
-of: 34
+rank: 15
+of: 40
 features: 3.9
 reviews: 8
 value: 7.6
@@ -32,11 +32,11 @@ website_page: "https://realestatecrmcompare.com/reviews/realoffice360"
 | Location | Calgary, Alberta, Canada |
 | Website | [realoffice360.com](https://realoffice360.com) |
 | Price | $300 USD/year (Premium Solo) |
-| Final Score | **6.4/10** (#11 of 34 CRMs) |
+| Final Score | **6.4/10** (#15 of 40 CRMs) |
 | Best For | Average agent, new agent |
 | Type | Built for real estate |
 | Free trial | 14-day free trial (card not required) |
-| Features | 46.5 of 119 checklist points |
+| Features | 46.5 of 120 checklist points |
 | Ratings tallied | 112 |
 
 ## Introduction
@@ -610,7 +610,7 @@ For a solo agent on a tight budget who values ease of use over automation, RealO
 
 ### How much does RealOffice360 cost?
 
-RealOffice360's typical plan, Premium Solo, costs $300 USD/year, less than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $144 USD/year (Essentials Solo) to $1,200 USD/year (Brokerage All-Inclusive). Add-ons such as Additional team user and Brokerage setup fee cost extra.
+RealOffice360's typical plan, Premium Solo, costs $300 USD/year, less than the median of $1,368 USD/year across the 40 CRMs we scored. Its plans run from $144 USD/year (Essentials Solo) to $1,200 USD/year (Brokerage All-Inclusive). Add-ons such as Additional team user and Brokerage setup fee cost extra.
 
 ### Does RealOffice360 have a free trial?
 
@@ -622,7 +622,7 @@ RealOffice360 is built for real estate. We rate it ideal for new agents and aver
 
 ### Is RealOffice360 a good CRM for real estate agents?
 
-RealOffice360 scores 6.4 out of 10, #11 of the 34 CRMs we scored. Its best category is reviews (8) and its weakest is features (3.9). RealOffice360 earns a final score of 6.4 out of 10.
+RealOffice360 scores 6.4 out of 10, #15 of the 40 CRMs we scored. Its best category is reviews (8) and its weakest is features (3.9). RealOffice360 earns a final score of 6.4 out of 10.
 
 ### What do customers say about RealOffice360?
 

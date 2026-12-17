@@ -102,7 +102,7 @@ As a purchase, the subscription is reasonable for what it does, but the paid set
 
 ## Features
 
-CloseCRM earns **55.5** and Insightly **58.5** of 119 checklist points. They differ on **39** features: CloseCRM is ahead on 13, Insightly on 26.
+CloseCRM earns **55.5** and Insightly **58.5** of 120 checklist points. They differ on **39** features: CloseCRM is ahead on 13, Insightly on 26.
 
 |  | CloseCRM | Insightly |
 | --- | ---: | ---: |
@@ -317,7 +317,7 @@ Insightly: its typical plan (Professional) costs $588 USD/year, against $1,188 U
 
 ### Which has more features, CloseCRM or Insightly?
 
-Insightly, with 58.5 of 119 points on our feature checklist against 55.5 for CloseCRM.
+Insightly, with 58.5 of 120 points on our feature checklist against 55.5 for CloseCRM.
 
 ### Do CloseCRM and Insightly have free trials?
 
@@ -327,9 +327,9 @@ CloseCRM has a 14-day free trial (no credit card needed); Insightly has a 14-day
 
 - [CloseCRM vs RealtyJuggler](closecrm-vs-realtyjuggler.md)
 - [CloseCRM vs Wise Agent](closecrm-vs-wise-agent.md)
+- [CloseCRM vs CarrotCRM](carrotcrm-vs-closecrm.md)
+- [CloseCRM vs REI BlackBook](closecrm-vs-rei-blackbook.md)
+- [CloseCRM vs REsimpli](closecrm-vs-resimpli.md)
 - [CloseCRM vs Pipedrive](closecrm-vs-pipedrive.md)
-- [CloseCRM vs Follow Up Boss](closecrm-vs-follow-up-boss.md)
-- [CloseCRM vs Realvolve](closecrm-vs-realvolve.md)
 - [CloseCRM vs Zoho CRM](closecrm-vs-zoho-crm.md)
-- [CloseCRM vs Brivity](brivity-vs-closecrm.md)
-- [CloseCRM vs HubSpot Sales Hub](closecrm-vs-hubspot-sales-hub.md)
+- [CloseCRM vs Follow Up Boss](closecrm-vs-follow-up-boss.md)

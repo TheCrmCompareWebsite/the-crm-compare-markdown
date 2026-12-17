@@ -105,7 +105,7 @@ At its price, Top Producer is below average in value, and familiarity determines
 
 ## Features
 
-Real Geeks earns **74.5** and Top Producer **68.5** of 119 checklist points. They differ on **62** features: Real Geeks is ahead on 30, Top Producer on 32.
+Real Geeks earns **74.5** and Top Producer **68.5** of 120 checklist points. They differ on **62** features: Real Geeks is ahead on 30, Top Producer on 32.
 
 |  | Real Geeks | Top Producer |
 | --- | ---: | ---: |
@@ -385,7 +385,7 @@ Top Producer: its typical plan (Pro) costs $2,148 USD/year, against $3,990 USD f
 
 ### Which has more features, Real Geeks or Top Producer?
 
-Real Geeks, with 74.5 of 119 points on our feature checklist against 68.5 for Top Producer.
+Real Geeks, with 74.5 of 120 points on our feature checklist against 68.5 for Top Producer.
 
 ### Do Real Geeks and Top Producer have free trials?
 
@@ -400,8 +400,8 @@ Real Geeks is the better fit for offices; Top Producer is the better fit for ave
 - [Real Geeks vs RealtyJuggler](real-geeks-vs-realtyjuggler.md)
 - [Real Geeks vs Wise Agent](real-geeks-vs-wise-agent.md)
 - [Real Geeks vs IXACT Contact](ixact-contact-vs-real-geeks.md)
+- [Real Geeks vs Zoho CRM](real-geeks-vs-zoho-crm.md)
 - [Real Geeks vs AgentLocator](agentlocator-vs-real-geeks.md)
 - [Real Geeks vs Follow Up Boss](follow-up-boss-vs-real-geeks.md)
 - [Real Geeks vs Realvolve](real-geeks-vs-realvolve.md)
-- [Real Geeks vs Zoho CRM](real-geeks-vs-zoho-crm.md)
 - [Real Geeks vs Brivity](brivity-vs-real-geeks.md)

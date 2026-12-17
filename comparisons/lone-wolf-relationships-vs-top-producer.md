@@ -99,7 +99,7 @@ At its price, Top Producer is below average in value, and familiarity determines
 
 ## Features
 
-Lone Wolf Relationships earns **30** and Top Producer **68.5** of 119 checklist points. They differ on **66** features: Lone Wolf Relationships is ahead on 6, Top Producer on 60.
+Lone Wolf Relationships earns **30** and Top Producer **68.5** of 120 checklist points. They differ on **66** features: Lone Wolf Relationships is ahead on 6, Top Producer on 60.
 
 |  | Lone Wolf Relationships | Top Producer |
 | --- | ---: | ---: |
@@ -352,7 +352,7 @@ Lone Wolf Relationships: its typical plan (Relationships) costs $399 USD/year, a
 
 ### Which has more features, Lone Wolf Relationships or Top Producer?
 
-Top Producer, with 68.5 of 119 points on our feature checklist against 30 for Lone Wolf Relationships.
+Top Producer, with 68.5 of 120 points on our feature checklist against 30 for Lone Wolf Relationships.
 
 ### Do Lone Wolf Relationships and Top Producer have free trials?
 
@@ -370,5 +370,5 @@ Lone Wolf Relationships is the better fit for offices and franchises; Top Produc
 - [Lone Wolf Relationships vs Follow Up Boss](follow-up-boss-vs-lone-wolf-relationships.md)
 - [Lone Wolf Relationships vs Brivity](brivity-vs-lone-wolf-relationships.md)
 - [Lone Wolf Relationships vs Lofty](lofty-vs-lone-wolf-relationships.md)
+- [Lone Wolf Relationships vs KW Command](kw-command-vs-lone-wolf-relationships.md)
 - [Lone Wolf Relationships vs PropertyBase Salesforce Edition](lone-wolf-relationships-vs-propertybase-salesforce-edition.md)
-- [Lone Wolf Relationships vs BoldTrail](boldtrail-vs-lone-wolf-relationships.md)

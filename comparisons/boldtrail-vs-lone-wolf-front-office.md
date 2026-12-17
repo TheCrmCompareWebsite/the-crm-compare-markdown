@@ -100,7 +100,7 @@ At about $4,188 USD/year, Front Office is poor value as a CRM alone, though a br
 
 ## Features
 
-BoldTrail earns **79.5** and Lone Wolf Front Office **60.5** of 119 checklist points. They differ on **48** features: BoldTrail is ahead on 38, Lone Wolf Front Office on 10.
+BoldTrail earns **79.5** and Lone Wolf Front Office **60.5** of 120 checklist points. They differ on **48** features: BoldTrail is ahead on 38, Lone Wolf Front Office on 10.
 
 |  | BoldTrail | Lone Wolf Front Office |
 | --- | ---: | ---: |
@@ -341,7 +341,7 @@ Lone Wolf Front Office: its typical plan (Website + CRM) costs $4,188 USD/year, 
 
 ### Which has more features, BoldTrail or Lone Wolf Front Office?
 
-BoldTrail, with 79.5 of 119 points on our feature checklist against 60.5 for Lone Wolf Front Office.
+BoldTrail, with 79.5 of 120 points on our feature checklist against 60.5 for Lone Wolf Front Office.
 
 ### Do BoldTrail and Lone Wolf Front Office have free trials?
 
@@ -357,7 +357,7 @@ BoldTrail is the better fit for high-volume teams and franchises. The full repor
 - [BoldTrail vs Wise Agent](boldtrail-vs-wise-agent.md)
 - [BoldTrail vs Cloze](boldtrail-vs-cloze.md)
 - [BoldTrail vs IXACT Contact](boldtrail-vs-ixact-contact.md)
+- [BoldTrail vs Zoho CRM](boldtrail-vs-zoho-crm.md)
 - [BoldTrail vs AgentLocator](agentlocator-vs-boldtrail.md)
 - [BoldTrail vs Follow Up Boss](boldtrail-vs-follow-up-boss.md)
 - [BoldTrail vs Referral Maker CRM](boldtrail-vs-referral-maker-crm.md)
-- [BoldTrail vs Zoho CRM](boldtrail-vs-zoho-crm.md)

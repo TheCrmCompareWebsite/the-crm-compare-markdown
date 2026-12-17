@@ -3,8 +3,8 @@ title: "CloseCRM report"
 crm: "CloseCRM"
 slug: "closecrm"
 score: 6.9
-rank: 4
-of: 34
+rank: 7
+of: 40
 features: 4.7
 reviews: 8
 value: 5
@@ -32,11 +32,11 @@ website_page: "https://realestatecrmcompare.com/reviews/closecrm"
 | Location | Austin, Texas, United States |
 | Website | [close.com](https://www.close.com) |
 | Price | $1,188 USD/year (Growth, billed annually) |
-| Final Score | **6.9/10** (#4 of 34 CRMs) |
+| Final Score | **6.9/10** (#7 of 40 CRMs) |
 | Best For | None: a generic sales CRM with no real estate tools |
 | Type | General business CRM |
 | Free trial | 14-day free trial (card not required) |
-| Features | 55.5 of 119 checklist points |
+| Features | 55.5 of 120 checklist points |
 | Ratings tallied | 238 |
 
 ## Introduction
@@ -578,7 +578,7 @@ For a sales team that lives on the phone, Close offers reasonable value. An agen
 - **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: An easy-to-learn real estate lead-conversion system with a typical plan at $696 USD/year, aimed primarily at high-volume teams and agents with an assistant. It suits the same fast, lead-driven selling style as Close while being built for real estate, but its owner, Zillow, may share, market to, and continue using contact data without an opt-out, a far greater privacy risk than Close's terms allow.
 - **[Insightly](insightly.md)** *(our score: 6.4/10)*: Another general-purpose CRM for small and mid-sized businesses, part of Unbounce since a 2024 merger, with a typical Professional plan priced at $588 USD/year and phone support on every plan. It costs about half as much as Close and has slightly stronger privacy terms, but it is just as generic, and reviewers on open review sites report slow support and billing issues.
 - **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A real estate CRM for the meticulous agent who wants to design every relationship and deal process, priced at $790 USD/year for its Professional plan. It offers client and transaction workflows that Close lacks, at less than Close's typical plan price. Still, its support is also written-only, and reviewers report unreliable automation, renewal charges, and refused refunds.
-- **[Zoho CRM](zoho-crm.md)** *(our score: 6.3/10)*: A broad, adaptable general business CRM from a privately held company founded in 1996, priced at $276 USD/year for its Professional plan. It costs less than a quarter of Close's price and has a stronger privacy policy, but it is just as generic, requires more setup, and reviewers report slow support and charges after canceling.
+- **[Zoho CRM](zoho-crm.md)** *(our score: 6.6/10)*: A broad, adaptable general business CRM from a privately held company founded in 1996, priced at $276 USD/year for its Professional plan. It costs less than a quarter of Close's price and has a stronger privacy policy, but it is just as generic, requires more setup, and reviewers report slow support and charges after canceling.
 - **[Brivity](brivity.md)** *(our score: 6.2/10)*: A platform built by a team leader to run a real estate team, with excellent US-based support, vendor-led setup, and strict client-data terms, priced at $3,588 USD/year for a solo agent. It fits high-volume teams far better than Close, but it costs about three times as much, offers no free trial, and is part of a group that also runs brokerage, title, and mortgage businesses.
 - **[HubSpot](hubspot-sales-hub.md)** *(our score: 5.4/10)*: A capable, easy-to-learn general sales platform whose typical Sales Hub Professional plan costs $1,080 USD/year, close to Close's price, plus a required $1,500 USD onboarding fee. It is no more built for real estate than Close, and it adds a one-year commitment that renews annually and support reviewers find hard to reach.
 - **[Lofty](lofty.md)** *(our score: 5.1/10)*: A very complete real estate-only platform best suited to high-volume teams, priced at $3,588 USD/year for one agent, with strong privacy terms. Its software covers far more of an agent's work than Close, but hidden prices, no trial, and hard-to-exit renewals make it much harder to try and to leave.
@@ -597,10 +597,10 @@ For a sales team that lives on the phone, Close offers reasonable value. An agen
 - [CloseCRM vs RealtyJuggler](../comparisons/closecrm-vs-realtyjuggler.md)
 - [CloseCRM vs Wise Agent](../comparisons/closecrm-vs-wise-agent.md)
 - [CloseCRM vs Pipedrive](../comparisons/closecrm-vs-pipedrive.md)
+- [CloseCRM vs Zoho CRM](../comparisons/closecrm-vs-zoho-crm.md)
 - [CloseCRM vs Follow Up Boss](../comparisons/closecrm-vs-follow-up-boss.md)
 - [CloseCRM vs Insightly](../comparisons/closecrm-vs-insightly.md)
 - [CloseCRM vs Realvolve](../comparisons/closecrm-vs-realvolve.md)
-- [CloseCRM vs Zoho CRM](../comparisons/closecrm-vs-zoho-crm.md)
 - [CloseCRM vs Brivity](../comparisons/brivity-vs-closecrm.md)
 - [CloseCRM vs HubSpot Sales Hub](../comparisons/closecrm-vs-hubspot-sales-hub.md)
 - [CloseCRM vs Lofty](../comparisons/closecrm-vs-lofty.md)
@@ -609,7 +609,7 @@ For a sales team that lives on the phone, Close offers reasonable value. An agen
 
 ### How much does CloseCRM cost?
 
-CloseCRM's typical plan, Growth, costs $1,188 USD/year per user, more than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $108 USD/year (Solo) to $1,668 USD/year per user (Scale). Add-ons such as Call Assistant (call transcripts and summaries), Additional organization (one included with Growth and Scale) and AI credit packs cost extra.
+CloseCRM's typical plan, Growth, costs $1,188 USD/year per user, less than the median of $1,368 USD/year across the 40 CRMs we scored. Its plans run from $108 USD/year (Solo) to $1,668 USD/year per user (Scale). Add-ons such as Call Assistant (call transcripts and summaries), Additional organization (one included with Growth and Scale) and AI credit packs cost extra.
 
 ### Does CloseCRM have a free trial?
 
@@ -621,7 +621,7 @@ CloseCRM is a general business CRM, not one built for real estate, so an agent h
 
 ### Is CloseCRM a good CRM for real estate agents?
 
-CloseCRM scores 6.9 out of 10, #4 of the 34 CRMs we scored. Its best category is terms of service (10) and its weakest is features (4.7). Close is a generic CRM sold to sales teams across many industries, and it is a poor fit for any real estate buyer: an agent would have to build the real estate side of the business around it or keep that work elsewhere.
+CloseCRM scores 6.9 out of 10, #7 of the 40 CRMs we scored. Its best category is terms of service (10) and its weakest is features (4.7). Close is a generic CRM sold to sales teams across many industries, and it is a poor fit for any real estate buyer: an agent would have to build the real estate side of the business around it or keep that work elsewhere.
 
 ### What do customers say about CloseCRM?
 

@@ -98,7 +98,7 @@ Grove is a fair value for a solo agent focused on past clients and referrals who
 
 ## Features
 
-IXACT Contact earns **83.5** and Grove **37** of 119 checklist points. They differ on **66** features: IXACT Contact is ahead on 61, Grove on 5.
+IXACT Contact earns **83.5** and Grove **37** of 120 checklist points. They differ on **66** features: IXACT Contact is ahead on 61, Grove on 5.
 
 |  | IXACT Contact | Grove |
 | --- | ---: | ---: |
@@ -360,7 +360,7 @@ IXACT Contact: its typical plan costs $561 USD/year, against $600 USD for Grove.
 
 ### Which has more features, IXACT Contact or Grove?
 
-IXACT Contact, with 83.5 of 119 points on our feature checklist against 37 for Grove.
+IXACT Contact, with 83.5 of 120 points on our feature checklist against 37 for Grove.
 
 ### Do IXACT Contact and Grove have free trials?
 

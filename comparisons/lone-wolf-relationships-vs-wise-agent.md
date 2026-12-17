@@ -97,7 +97,7 @@ For an office or franchise already committed to Lone Wolf, Relationships is a re
 
 ## Features
 
-Wise Agent earns **95.5** and Lone Wolf Relationships **30** of 119 checklist points. They differ on **81** features: Wise Agent is ahead on 77, Lone Wolf Relationships on 4.
+Wise Agent earns **95.5** and Lone Wolf Relationships **30** of 120 checklist points. They differ on **81** features: Wise Agent is ahead on 77, Lone Wolf Relationships on 4.
 
 |  | Wise Agent | Lone Wolf Relationships |
 | --- | ---: | ---: |
@@ -381,7 +381,7 @@ Lone Wolf Relationships: its typical plan (Relationships) costs $399 USD/year, a
 
 ### Which has more features, Wise Agent or Lone Wolf Relationships?
 
-Wise Agent, with 95.5 of 119 points on our feature checklist against 30 for Lone Wolf Relationships.
+Wise Agent, with 95.5 of 120 points on our feature checklist against 30 for Lone Wolf Relationships.
 
 ### Do Wise Agent and Lone Wolf Relationships have free trials?
 
@@ -395,9 +395,9 @@ Wise Agent is the better fit for new agents, average agents, agents with an assi
 
 - [Wise Agent vs RealtyJuggler](realtyjuggler-vs-wise-agent.md)
 - [Wise Agent vs Apptivo](apptivo-vs-wise-agent.md)
+- [Wise Agent vs CarrotCRM](carrotcrm-vs-wise-agent.md)
+- [Wise Agent vs REI BlackBook](rei-blackbook-vs-wise-agent.md)
+- [Wise Agent vs REsimpli](resimpli-vs-wise-agent.md)
 - [Wise Agent vs CloseCRM](closecrm-vs-wise-agent.md)
 - [Wise Agent vs Cloze](cloze-vs-wise-agent.md)
 - [Wise Agent vs IXACT Contact](ixact-contact-vs-wise-agent.md)
-- [Wise Agent vs Pipedrive](pipedrive-vs-wise-agent.md)
-- [Wise Agent vs Follow Up Boss](follow-up-boss-vs-wise-agent.md)
-- [Wise Agent vs Insightly](insightly-vs-wise-agent.md)

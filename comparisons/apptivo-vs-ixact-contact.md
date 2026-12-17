@@ -101,7 +101,7 @@ Taken as a whole, IXACT is good value for the agents it was built for: a referra
 
 ## Features
 
-Apptivo earns **63.5** and IXACT Contact **83.5** of 119 checklist points. They differ on **56** features: Apptivo is ahead on 16, IXACT Contact on 40.
+Apptivo earns **63.5** and IXACT Contact **83.5** of 120 checklist points. They differ on **56** features: Apptivo is ahead on 16, IXACT Contact on 40.
 
 |  | Apptivo | IXACT Contact |
 | --- | ---: | ---: |
@@ -340,7 +340,7 @@ Apptivo: its typical plan (Ultimate) costs $480 USD/year, against $561 USD for I
 
 ### Which has more features, Apptivo or IXACT Contact?
 
-IXACT Contact, with 83.5 of 119 points on our feature checklist against 63.5 for Apptivo.
+IXACT Contact, with 83.5 of 120 points on our feature checklist against 63.5 for Apptivo.
 
 ### Do Apptivo and IXACT Contact have free trials?
 
@@ -354,8 +354,8 @@ IXACT Contact is the better fit for new agents, average agents, agents with an a
 
 - [Apptivo vs RealtyJuggler](apptivo-vs-realtyjuggler.md)
 - [Apptivo vs Wise Agent](apptivo-vs-wise-agent.md)
-- [Apptivo vs Follow Up Boss](apptivo-vs-follow-up-boss.md)
 - [Apptivo vs Zoho CRM](apptivo-vs-zoho-crm.md)
+- [Apptivo vs Follow Up Boss](apptivo-vs-follow-up-boss.md)
 - [Apptivo vs Realvolve](apptivo-vs-realvolve.md)
 - [IXACT Contact vs RealtyJuggler](ixact-contact-vs-realtyjuggler.md)
 - [IXACT Contact vs Wise Agent](ixact-contact-vs-wise-agent.md)

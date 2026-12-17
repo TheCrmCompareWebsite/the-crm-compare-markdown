@@ -103,7 +103,7 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 ## Features
 
-Cloze earns **72.5** and Lofty **102** of 119 checklist points. They differ on **57** features: Cloze is ahead on 9, Lofty on 48.
+Cloze earns **72.5** and Lofty **102** of 120 checklist points. They differ on **57** features: Cloze is ahead on 9, Lofty on 48.
 
 |  | Cloze | Lofty |
 | --- | ---: | ---: |
@@ -363,7 +363,7 @@ Cloze: its typical plan (Business Platinum) costs $504 USD/year, against $3,588 
 
 ### Which has more features, Cloze or Lofty?
 
-Lofty, with 102 of 119 points on our feature checklist against 72.5 for Cloze.
+Lofty, with 102 of 120 points on our feature checklist against 72.5 for Cloze.
 
 ### Do Cloze and Lofty have free trials?
 

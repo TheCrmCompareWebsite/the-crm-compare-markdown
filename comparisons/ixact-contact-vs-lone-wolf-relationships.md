@@ -98,7 +98,7 @@ For an office or franchise already committed to Lone Wolf, Relationships is a re
 
 ## Features
 
-IXACT Contact earns **83.5** and Lone Wolf Relationships **30** of 119 checklist points. They differ on **75** features: IXACT Contact is ahead on 70, Lone Wolf Relationships on 5.
+IXACT Contact earns **83.5** and Lone Wolf Relationships **30** of 120 checklist points. They differ on **75** features: IXACT Contact is ahead on 70, Lone Wolf Relationships on 5.
 
 |  | IXACT Contact | Lone Wolf Relationships |
 | --- | ---: | ---: |
@@ -378,7 +378,7 @@ Lone Wolf Relationships: its typical plan (Relationships) costs $399 USD/year, a
 
 ### Which has more features, IXACT Contact or Lone Wolf Relationships?
 
-IXACT Contact, with 83.5 of 119 points on our feature checklist against 30 for Lone Wolf Relationships.
+IXACT Contact, with 83.5 of 120 points on our feature checklist against 30 for Lone Wolf Relationships.
 
 ### Do IXACT Contact and Lone Wolf Relationships have free trials?
 

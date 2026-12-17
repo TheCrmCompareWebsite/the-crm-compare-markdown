@@ -100,7 +100,7 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 ## Features
 
-Realvolve earns **74.5** and CINC **69.5** of 119 checklist points. They differ on **64** features: Realvolve is ahead on 38, CINC on 26.
+Realvolve earns **74.5** and CINC **69.5** of 120 checklist points. They differ on **64** features: Realvolve is ahead on 38, CINC on 26.
 
 |  | Realvolve | CINC |
 | --- | ---: | ---: |
@@ -361,7 +361,7 @@ Realvolve: its typical plan (Professional) costs $790 USD/year, against $11,988 
 
 ### Which has more features, Realvolve or CINC?
 
-Realvolve, with 74.5 of 119 points on our feature checklist against 69.5 for CINC.
+Realvolve, with 74.5 of 120 points on our feature checklist against 69.5 for CINC.
 
 ### Do Realvolve and CINC have free trials?
 
@@ -379,5 +379,5 @@ Realvolve is the better fit for agents with an assistant; CINC is the better fit
 - [Realvolve vs CloseCRM](closecrm-vs-realvolve.md)
 - [Realvolve vs IXACT Contact](ixact-contact-vs-realvolve.md)
 - [Realvolve vs Pipedrive](pipedrive-vs-realvolve.md)
+- [Realvolve vs Zoho CRM](realvolve-vs-zoho-crm.md)
 - [Realvolve vs Follow Up Boss](follow-up-boss-vs-realvolve.md)
-- [Realvolve vs Referral Maker CRM](realvolve-vs-referral-maker-crm.md)

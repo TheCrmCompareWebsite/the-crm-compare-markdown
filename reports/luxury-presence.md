@@ -3,8 +3,8 @@ title: "Luxury Presence report"
 crm: "Luxury Presence"
 slug: "luxury-presence"
 score: 5
-rank: 27
-of: 34
+rank: 31
+of: 40
 features: 3.5
 reviews: 5
 value: 1
@@ -32,11 +32,11 @@ website_page: "https://realestatecrmcompare.com/reviews/luxury-presence"
 | Location | Austin, Texas, United States |
 | Website | [luxurypresence.com](https://www.luxurypresence.com/) |
 | Price | $7,140 USD/year (Brand) |
-| Final Score | **5/10** (#27 of 34 CRMs) |
+| Final Score | **5/10** (#31 of 40 CRMs) |
 | Best For | Ideal for high-volume teams and agents with an assistant; suitable for real estate offices |
 | Type | Built for real estate |
 | Free trial | No free trial |
-| Features | 41.5 of 119 checklist points |
+| Features | 41.5 of 120 checklist points |
 | Ratings tallied | 131 |
 
 ## Introduction
@@ -619,7 +619,7 @@ Measured as a CRM, Luxury Presence is poor value. For a team or an established a
 
 ### How much does Luxury Presence cost?
 
-Luxury Presence's typical plan, Brand, costs $7,140 USD/year, more than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $3,540 USD/year (Launch) to $29,940 USD/year (All In). Add-ons such as Setup fee (Launch, Brand), Setup fee (Scale, All In) and Social Media Management (Brand) cost extra.
+Luxury Presence's typical plan, Brand, costs $7,140 USD/year, more than the median of $1,368 USD/year across the 40 CRMs we scored. Its plans run from $3,540 USD/year (Launch) to $29,940 USD/year (All In). Add-ons such as Setup fee (Launch, Brand), Setup fee (Scale, All In) and Social Media Management (Brand) cost extra.
 
 ### Does Luxury Presence have a free trial?
 
@@ -631,7 +631,7 @@ Luxury Presence is built for real estate. We rate it ideal for agents with an as
 
 ### Is Luxury Presence a good CRM for real estate agents?
 
-Luxury Presence scores 5 out of 10, #27 of the 34 CRMs we scored. Its best category is support (9.5) and its weakest is value (1). Luxury Presence earns a final score of 5.0 out of 10.
+Luxury Presence scores 5 out of 10, #31 of the 40 CRMs we scored. Its best category is support (9.5) and its weakest is value (1). Luxury Presence earns a final score of 5.0 out of 10.
 
 ### What do customers say about Luxury Presence?
 

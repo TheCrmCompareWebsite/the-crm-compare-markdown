@@ -102,7 +102,7 @@ At its price, Top Producer is below average in value, and familiarity determines
 
 ## Features
 
-Referral Maker CRM earns **30.5** and Top Producer **68.5** of 119 checklist points. They differ on **72** features: Referral Maker CRM is ahead on 12, Top Producer on 60.
+Referral Maker CRM earns **30.5** and Top Producer **68.5** of 120 checklist points. They differ on **72** features: Referral Maker CRM is ahead on 12, Top Producer on 60.
 
 |  | Referral Maker CRM | Top Producer |
 | --- | ---: | ---: |
@@ -370,7 +370,7 @@ Referral Maker CRM: its typical plan costs $468 USD/year, against $2,148 USD for
 
 ### Which has more features, Referral Maker CRM or Top Producer?
 
-Top Producer, with 68.5 of 119 points on our feature checklist against 30.5 for Referral Maker CRM.
+Top Producer, with 68.5 of 120 points on our feature checklist against 30.5 for Referral Maker CRM.
 
 ### Do Referral Maker CRM and Top Producer have free trials?
 

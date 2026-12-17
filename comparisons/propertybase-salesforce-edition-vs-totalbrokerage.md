@@ -97,7 +97,7 @@ At more than $10,000 USD/year for the smallest purchase, it is poor value for an
 
 ## Features
 
-TotalBrokerage earns **63.5** and PropertyBase Salesforce Edition **74** of 119 checklist points. They differ on **47** features: TotalBrokerage is ahead on 16, PropertyBase Salesforce Edition on 31.
+TotalBrokerage earns **63.5** and PropertyBase Salesforce Edition **74** of 120 checklist points. They differ on **47** features: TotalBrokerage is ahead on 16, PropertyBase Salesforce Edition on 31.
 
 |  | TotalBrokerage | PropertyBase Salesforce Edition |
 | --- | ---: | ---: |
@@ -339,7 +339,7 @@ TotalBrokerage: its typical plan (Full Platform) costs $1,800 USD/year, against 
 
 ### Which has more features, TotalBrokerage or PropertyBase Salesforce Edition?
 
-PropertyBase Salesforce Edition, with 74 of 119 points on our feature checklist against 63.5 for TotalBrokerage.
+PropertyBase Salesforce Edition, with 74 of 120 points on our feature checklist against 63.5 for TotalBrokerage.
 
 ### Do TotalBrokerage and PropertyBase Salesforce Edition have free trials?
 
@@ -356,6 +356,6 @@ PropertyBase Salesforce Edition is the better fit for high-volume teams and fran
 - [TotalBrokerage vs Realvolve](realvolve-vs-totalbrokerage.md)
 - [TotalBrokerage vs Brivity](brivity-vs-totalbrokerage.md)
 - [TotalBrokerage vs Lofty](lofty-vs-totalbrokerage.md)
+- [TotalBrokerage vs KW Command](kw-command-vs-totalbrokerage.md)
 - [TotalBrokerage vs BoldTrail](boldtrail-vs-totalbrokerage.md)
-- [TotalBrokerage vs Lone Wolf Front Office](lone-wolf-front-office-vs-totalbrokerage.md)
-- [PropertyBase Salesforce Edition vs RealtyJuggler](propertybase-salesforce-edition-vs-realtyjuggler.md)
+- [TotalBrokerage vs MoxiWorks RISE](moxiworks-rise-vs-totalbrokerage.md)

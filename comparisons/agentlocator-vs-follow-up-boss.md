@@ -7,13 +7,13 @@ crms:
 scores:
   - 6.5
   - 6.5
-date_modified: "2026-12-07"
+date_modified: "2026-12-16"
 website_page: "https://realestatecrmcompare.com/compare/agentlocator-vs-follow-up-boss"
 ---
 
 # AgentLocator vs Follow Up Boss
 
-*Based on reports updated December 7, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/agentlocator-vs-follow-up-boss)*
+*Based on reports updated December 16, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/agentlocator-vs-follow-up-boss)*
 
 AgentLocator and Follow Up Boss tie at 6.5; AgentLocator wins 2 categories and Follow Up Boss wins 3.
 
@@ -33,13 +33,13 @@ As a CRM alone, AgentLocator is expensive for what it offers. Its value depends 
 
 ### Follow Up Boss
 
-Follow Up Boss is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
+Follow Up Boss earns a final score of **6.5 out of 10**. It is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
 
 Its strengths are speed and order. It is easy to learn, routes each new lead to the right person quickly, keeps follow-up from slipping, and comes with flexible monthly terms and generous written support. Its weaknesses lie outside that focus: it does less to keep past clients close and earn referrals, offers little help with marketing by mail or the steps between contract and closing, charges a single user extra for several useful tools, its phone apps draw steady bug complaints, and an agent who leaves takes only part of each client's history.
 
-The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program onto this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
+The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program into this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
 
-For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients into it.
+For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients to it.
 
 [Read the full Follow Up Boss report](../reports/follow-up-boss.md)
 
@@ -48,7 +48,7 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 |  | AgentLocator | Follow Up Boss |
 | --- | ---: | ---: |
 | **Overall score** | 6.5/10 | 6.5/10 |
-| Features | 5.6/10 | **6.7/10** ✓ |
+| Features | 5.6/10 | **6.6/10** ✓ |
 | Reviews | **8/10** ✓ | 6/10 |
 | Value | 4.6/10 | **6.9/10** ✓ |
 | Terms of Service | 3.5/10 | **9/10** ✓ |
@@ -60,7 +60,7 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 |  | AgentLocator | Follow Up Boss |
 | --- | --- | --- |
 | Typical plan | Grow 12 $1,680 USD/year | **Grow $696 USD/year** ✓ |
-| Cost per feature point | $298.41 USD | **$104.18 USD** ✓ |
+| Cost per feature point | $298.41 USD | **$105.06 USD** ✓ |
 | All plans | Grow 12: $1,680 USD/year *(typical)*<br>Level Up: $2,524 USD/year<br>Mortgage Agents: $1,402 USD/year | Grow: $696 USD/year *(typical)*<br>Pro: $4,992 USD/year<br>Platform: $9,996 USD/year |
 | Add-ons | Setup fee (Grow 12, annual billing) (CA$699 USD)<br>Additional user beyond those included (CA$15 USD)<br>Mass email beyond 10,000 a month (per 1,000) (CA$2 USD)<br>Follow Up Boss integration (CA$99 USD)<br>Social media management (CA$249 USD)<br>Branded listing posts (set of four) (CA$90 USD)<br>Newsletter design service (12 newsletters, billed yearly) (CA$20 USD)<br>Custom email template (each) (CA$50 USD)<br>Google remarketing setup (fee not published) ()<br>Extra AI assistant conversations ()<br>Twilio phone number for calling and texting (billed by Twilio in US dollars, plus usage) (US$1.15 USD) | FUB Calling (Grow plan) ($39 USD per user ($33 USD billed annually)) |
 
@@ -99,7 +99,7 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 
 ## Features
 
-AgentLocator earns **67** and Follow Up Boss **79.5** of 119 checklist points. They differ on **53** features: AgentLocator is ahead on 15, Follow Up Boss on 38.
+AgentLocator earns **67** and Follow Up Boss **79.5** of 120 checklist points. They differ on **53** features: AgentLocator is ahead on 15, Follow Up Boss on 38.
 
 |  | AgentLocator | Follow Up Boss |
 | --- | ---: | ---: |
@@ -120,7 +120,7 @@ AgentLocator earns **67** and Follow Up Boss **79.5** of 119 checklist points. T
 | MLS *(2 differ)* | **2/3** ✓ | 1/3 |
 | Sync *(1 differ)* | 1/3 | **2/3** ✓ |
 | Mobile *(1 differ)* | **2/2** ✓ | 1/2 |
-| Team *(1 differ)* | 5/6 | **5.5/6** ✓ |
+| Team *(1 differ)* | **5/6** ✓ | 5.5/7 |
 | Infrastructure *(2 differ)* | 0.5/3 | **1.5/3** ✓ |
 | Content *(3 differ)* | **3.5/7** ✓ | 1.5/7 |
 | Calculator *(2 differ)* | **2/5** ✓ | 0.5/5 |
@@ -358,7 +358,7 @@ Follow Up Boss: its typical plan (Grow) costs $696 USD/year, against $1,680 USD 
 
 ### Which has more features, AgentLocator or Follow Up Boss?
 
-Follow Up Boss, with 79.5 of 119 points on our feature checklist against 67 for AgentLocator.
+Follow Up Boss, with 79.5 of 120 points on our feature checklist against 67 for AgentLocator.
 
 ### Do AgentLocator and Follow Up Boss have free trials?
 

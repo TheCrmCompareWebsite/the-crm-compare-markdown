@@ -3,8 +3,8 @@ title: "Pipedrive report"
 crm: "Pipedrive"
 slug: "pipedrive"
 score: 6.6
-rank: 7
-of: 34
+rank: 10
+of: 40
 features: 5.2
 reviews: 5
 value: 7.2
@@ -32,11 +32,11 @@ website_page: "https://realestatecrmcompare.com/reviews/pipedrive"
 | Location | New York, New York, United States |
 | Website | [pipedrive.com](https://www.pipedrive.com) |
 | Price | $468 USD/year (Growth) |
-| Final Score | **6.6/10** (#7 of 34 CRMs) |
+| Final Score | **6.6/10** (#10 of 40 CRMs) |
 | Best For | None ideal: a generic sales CRM, not built for real estate |
 | Type | General business CRM |
 | Free trial | 14-day free trial (card not required) |
-| Features | 62 of 119 checklist points |
+| Features | 62 of 120 checklist points |
 | Ratings tallied | 459 |
 
 ## Introduction
@@ -585,7 +585,7 @@ At its modest price, Pipedrive is a good value as a general sales tool. It suits
 - **[CloseCRM](closecrm.md)** *(our score: 6.9/10)*: A general sales CRM built for phone-heavy sales teams, run by its founders and well liked for its ease of use and quick email responses. Like Pipedrive, it has no real estate tools, costs more than twice as much, and offers support via email only.
 - **[FollowUpBoss](follow-up-boss.md)** *(our score: 6.5/10)*: A real estate lead-conversion system owned by Zillow, built for fast responses to new leads with strong routing, automation, and integrations. It costs more than Pipedrive but handles real estate lead sources out of the box, while its ownership raises privacy questions that Pipedrive's terms avoid.
 - **[Insightly](insightly.md)** *(our score: 6.4/10)*: A mature general-purpose CRM for small and mid-sized businesses, now part of the Unbounce group, with generous written support and privacy policies. Like Pipedrive, it is not built for real estate. While its plan costs somewhat more, its paid onboarding and support packages make the first year far more expensive.
-- **[Zoho](zoho-crm.md)** *(our score: 6.3/10)*: A broad, adaptable business CRM from a long-established, privately held company, priced well below Pipedrive. It shares Pipedrive's lack of real estate tools but requires more setup, and its reviewers report slower support and more billing issues.
+- **[Zoho](zoho-crm.md)** *(our score: 6.6/10)*: A broad, adaptable business CRM from a long-established, privately held company, priced well below Pipedrive. It shares Pipedrive's lack of real estate tools but requires more setup, and its reviewers report slower support and more billing issues.
 - **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: A real estate CRM built on workflows that automate relationship follow-up and transactions, suited to agents with an assistant or a team to set it up. It requires more configuration than Pipedrive but includes the transaction and sphere tools Pipedrive lacks.
 - **[HubSpot](hubspot-sales-hub.md)** *(our score: 5.4/10)*: A capable, easy-to-learn general sales platform from a large public company, similar to Pipedrive. Its typical plan costs more than twice as much, requires paid onboarding and a one-year commitment, and receives weaker reviews.
 - **[Lofty](lofty.md)** *(our score: 5.1/10)*: An all-in-one real estate platform that combines a CRM with agent websites, lead generation, and AI, designed for high-volume teams working with fresh leads. It is far broader than Pipedrive for real estate but costs several times as much, with no trial and a one-sided contract.
@@ -604,9 +604,9 @@ At its modest price, Pipedrive is a good value as a general sales tool. It suits
 - [Pipedrive vs RealtyJuggler](../comparisons/pipedrive-vs-realtyjuggler.md)
 - [Pipedrive vs Wise Agent](../comparisons/pipedrive-vs-wise-agent.md)
 - [Pipedrive vs CloseCRM](../comparisons/closecrm-vs-pipedrive.md)
+- [Pipedrive vs Zoho CRM](../comparisons/pipedrive-vs-zoho-crm.md)
 - [Pipedrive vs Follow Up Boss](../comparisons/follow-up-boss-vs-pipedrive.md)
 - [Pipedrive vs Insightly](../comparisons/insightly-vs-pipedrive.md)
-- [Pipedrive vs Zoho CRM](../comparisons/pipedrive-vs-zoho-crm.md)
 - [Pipedrive vs Realvolve](../comparisons/pipedrive-vs-realvolve.md)
 - [Pipedrive vs HubSpot Sales Hub](../comparisons/hubspot-sales-hub-vs-pipedrive.md)
 - [Pipedrive vs Lofty](../comparisons/lofty-vs-pipedrive.md)
@@ -616,7 +616,7 @@ At its modest price, Pipedrive is a good value as a general sales tool. It suits
 
 ### How much does Pipedrive cost?
 
-Pipedrive's typical plan, Growth, costs $468 USD/year, less than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $168 USD/year (Lite) to $948 USD/year (Ultimate). Add-ons such as LeadBooster (web forms, chatbot, Prospector), Smart Docs (documents and e-signatures) and Projects cost extra.
+Pipedrive's typical plan, Growth, costs $468 USD/year, less than the median of $1,368 USD/year across the 40 CRMs we scored. Its plans run from $168 USD/year (Lite) to $948 USD/year (Ultimate). Add-ons such as LeadBooster (web forms, chatbot, Prospector), Smart Docs (documents and e-signatures) and Projects cost extra.
 
 ### Does Pipedrive have a free trial?
 
@@ -628,7 +628,7 @@ Pipedrive is a general business CRM, not one built for real estate, so an agent 
 
 ### Is Pipedrive a good CRM for real estate agents?
 
-Pipedrive scores 6.6 out of 10, #7 of the 34 CRMs we scored. Its best category is terms of service (8) and its weakest is reviews (5). Pipedrive is a general-purpose CRM built for salespeople across industries, not an ideal fit for any type of real estate buyer.
+Pipedrive scores 6.6 out of 10, #10 of the 40 CRMs we scored. Its best category is terms of service (8) and its weakest is reviews (5). Pipedrive is a general-purpose CRM built for salespeople across industries, not an ideal fit for any type of real estate buyer.
 
 ### What do customers say about Pipedrive?
 

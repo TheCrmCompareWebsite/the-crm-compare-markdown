@@ -101,7 +101,7 @@ At a modest price for an above-average feature set, Realvolve is a good value fo
 
 ## Features
 
-CloseCRM earns **55.5** and Realvolve **74.5** of 119 checklist points. They differ on **63** features: CloseCRM is ahead on 18, Realvolve on 45.
+CloseCRM earns **55.5** and Realvolve **74.5** of 120 checklist points. They differ on **63** features: CloseCRM is ahead on 18, Realvolve on 45.
 
 |  | CloseCRM | Realvolve |
 | --- | ---: | ---: |
@@ -364,7 +364,7 @@ Realvolve: its typical plan (Professional) costs $790 USD/year, against $1,188 U
 
 ### Which has more features, CloseCRM or Realvolve?
 
-Realvolve, with 74.5 of 119 points on our feature checklist against 55.5 for CloseCRM.
+Realvolve, with 74.5 of 120 points on our feature checklist against 55.5 for CloseCRM.
 
 ### Do CloseCRM and Realvolve have free trials?
 
@@ -378,9 +378,9 @@ Realvolve is the better fit for agents with an assistant and high-volume teams. 
 
 - [CloseCRM vs RealtyJuggler](closecrm-vs-realtyjuggler.md)
 - [CloseCRM vs Wise Agent](closecrm-vs-wise-agent.md)
+- [CloseCRM vs CarrotCRM](carrotcrm-vs-closecrm.md)
+- [CloseCRM vs REI BlackBook](closecrm-vs-rei-blackbook.md)
+- [CloseCRM vs REsimpli](closecrm-vs-resimpli.md)
 - [CloseCRM vs Pipedrive](closecrm-vs-pipedrive.md)
-- [CloseCRM vs Follow Up Boss](closecrm-vs-follow-up-boss.md)
-- [CloseCRM vs Insightly](closecrm-vs-insightly.md)
 - [CloseCRM vs Zoho CRM](closecrm-vs-zoho-crm.md)
-- [CloseCRM vs Brivity](brivity-vs-closecrm.md)
-- [CloseCRM vs HubSpot Sales Hub](closecrm-vs-hubspot-sales-hub.md)
+- [CloseCRM vs Follow Up Boss](closecrm-vs-follow-up-boss.md)

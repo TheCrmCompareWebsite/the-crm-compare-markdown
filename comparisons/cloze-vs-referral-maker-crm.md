@@ -103,7 +103,7 @@ At its price, it is fair value rather than a bargain: the cost is moderate, and 
 
 ## Features
 
-Cloze earns **72.5** and Referral Maker CRM **30.5** of 119 checklist points. They differ on **65** features: Cloze is ahead on 58, Referral Maker CRM on 7.
+Cloze earns **72.5** and Referral Maker CRM **30.5** of 120 checklist points. They differ on **65** features: Cloze is ahead on 58, Referral Maker CRM on 7.
 
 |  | Cloze | Referral Maker CRM |
 | --- | ---: | ---: |
@@ -359,7 +359,7 @@ Referral Maker CRM: its typical plan costs $468 USD/year, against $504 USD for C
 
 ### Which has more features, Cloze or Referral Maker CRM?
 
-Cloze, with 72.5 of 119 points on our feature checklist against 30.5 for Referral Maker CRM.
+Cloze, with 72.5 of 120 points on our feature checklist against 30.5 for Referral Maker CRM.
 
 ### Do Cloze and Referral Maker CRM have free trials?
 

@@ -97,7 +97,7 @@ For the customer it targets, Brivity is a reasonable purchase: a team that will 
 
 ## Features
 
-Realvolve earns **74.5** and Brivity **72.5** of 119 checklist points. They differ on **66** features: Realvolve is ahead on 35, Brivity on 31.
+Realvolve earns **74.5** and Brivity **72.5** of 120 checklist points. They differ on **66** features: Realvolve is ahead on 35, Brivity on 31.
 
 |  | Realvolve | Brivity |
 | --- | ---: | ---: |
@@ -359,7 +359,7 @@ Realvolve: its typical plan (Professional) costs $790 USD/year, against $3,588 U
 
 ### Which has more features, Realvolve or Brivity?
 
-Realvolve, with 74.5 of 119 points on our feature checklist against 72.5 for Brivity.
+Realvolve, with 74.5 of 120 points on our feature checklist against 72.5 for Brivity.
 
 ### Do Realvolve and Brivity have free trials?
 
@@ -377,5 +377,5 @@ Realvolve is the better fit for agents with an assistant; Brivity is the better 
 - [Realvolve vs CloseCRM](closecrm-vs-realvolve.md)
 - [Realvolve vs IXACT Contact](ixact-contact-vs-realvolve.md)
 - [Realvolve vs Pipedrive](pipedrive-vs-realvolve.md)
+- [Realvolve vs Zoho CRM](realvolve-vs-zoho-crm.md)
 - [Realvolve vs Follow Up Boss](follow-up-boss-vs-realvolve.md)
-- [Realvolve vs Referral Maker CRM](realvolve-vs-referral-maker-crm.md)

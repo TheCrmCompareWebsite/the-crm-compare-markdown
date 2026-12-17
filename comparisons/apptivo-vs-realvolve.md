@@ -102,7 +102,7 @@ At a modest price for an above-average feature set, Realvolve is a good value fo
 
 ## Features
 
-Apptivo earns **63.5** and Realvolve **74.5** of 119 checklist points. They differ on **46** features: Apptivo is ahead on 16, Realvolve on 30.
+Apptivo earns **63.5** and Realvolve **74.5** of 120 checklist points. They differ on **46** features: Apptivo is ahead on 16, Realvolve on 30.
 
 |  | Apptivo | Realvolve |
 | --- | ---: | ---: |
@@ -342,7 +342,7 @@ Apptivo: its typical plan (Ultimate) costs $480 USD/year, against $790 USD for R
 
 ### Which has more features, Apptivo or Realvolve?
 
-Realvolve, with 74.5 of 119 points on our feature checklist against 63.5 for Apptivo.
+Realvolve, with 74.5 of 120 points on our feature checklist against 63.5 for Apptivo.
 
 ### Do Apptivo and Realvolve have free trials?
 
@@ -357,8 +357,8 @@ Realvolve is the better fit for agents with an assistant and high-volume teams. 
 - [Apptivo vs RealtyJuggler](apptivo-vs-realtyjuggler.md)
 - [Apptivo vs Wise Agent](apptivo-vs-wise-agent.md)
 - [Apptivo vs IXACT Contact](apptivo-vs-ixact-contact.md)
-- [Apptivo vs Follow Up Boss](apptivo-vs-follow-up-boss.md)
 - [Apptivo vs Zoho CRM](apptivo-vs-zoho-crm.md)
+- [Apptivo vs Follow Up Boss](apptivo-vs-follow-up-boss.md)
 - [Realvolve vs RealtyJuggler](realtyjuggler-vs-realvolve.md)
 - [Realvolve vs Wise Agent](realvolve-vs-wise-agent.md)
 - [Realvolve vs CloseCRM](closecrm-vs-realvolve.md)

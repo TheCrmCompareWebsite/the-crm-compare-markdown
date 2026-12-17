@@ -100,7 +100,7 @@ As a CRM alone, RealGeeks is poor value, priced near the top of the market for a
 
 ## Features
 
-Realvolve earns **74.5** and Real Geeks **74.5** of 119 checklist points. They differ on **65** features: Realvolve is ahead on 38, Real Geeks on 27.
+Realvolve earns **74.5** and Real Geeks **74.5** of 120 checklist points. They differ on **65** features: Realvolve is ahead on 38, Real Geeks on 27.
 
 |  | Realvolve | Real Geeks |
 | --- | ---: | ---: |
@@ -367,7 +367,7 @@ Realvolve: its typical plan (Professional) costs $790 USD/year, against $3,990 U
 
 ### Which has more features, Realvolve or Real Geeks?
 
-They tie, with 74.5 of 119 points each on our feature checklist.
+They tie, with 74.5 of 120 points each on our feature checklist.
 
 ### Do Realvolve and Real Geeks have free trials?
 
@@ -385,5 +385,5 @@ Realvolve is the better fit for agents with an assistant; Real Geeks is the bett
 - [Realvolve vs CloseCRM](closecrm-vs-realvolve.md)
 - [Realvolve vs IXACT Contact](ixact-contact-vs-realvolve.md)
 - [Realvolve vs Pipedrive](pipedrive-vs-realvolve.md)
+- [Realvolve vs Zoho CRM](realvolve-vs-zoho-crm.md)
 - [Realvolve vs Follow Up Boss](follow-up-boss-vs-realvolve.md)
-- [Realvolve vs Referral Maker CRM](realvolve-vs-referral-maker-crm.md)

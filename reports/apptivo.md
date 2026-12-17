@@ -4,7 +4,7 @@ crm: "Apptivo"
 slug: "apptivo"
 score: 7.7
 rank: 3
-of: 34
+of: 40
 features: 5.3
 reviews: 7
 value: 7.2
@@ -32,11 +32,11 @@ website_page: "https://realestatecrmcompare.com/reviews/apptivo"
 | Location | Plano, Texas, United States |
 | Website | [apptivo.com](https://www.apptivo.com) |
 | Price | $480 USD/year (Ultimate) |
-| Final Score | **7.7/10** (#3 of 34 CRMs) |
+| Final Score | **7.7/10** (#3 of 40 CRMs) |
 | Best For | None ideal: a general business CRM, not built for real estate |
 | Type | General business CRM |
 | Free trial | 14-day free trial (card not required) |
-| Features | 63.5 of 119 checklist points |
+| Features | 63.5 of 120 checklist points |
 | Ratings tallied | 227 |
 
 ## Introduction
@@ -580,7 +580,7 @@ Judged on price, Apptivo is good value, but for most agents, much of that value 
 - **[Wise Agent](wise-agent.md)** *(our score: 8.4/10)*: Wise Agent is a real estate CRM priced at $499 USD/year and aimed at solo agents, agents with an assistant, and busy teams. It costs about the same as Apptivo's typical plan but comes ready for real estate work, rather than needing configuration.
 - **[IXACT Contact](ixact-contact.md)** *(our score: 6.7/10)*: IXACT Contact is a real estate CRM focused on staying in touch with past clients and referral sources, priced at $561 USD/year. It is priced similarly to Apptivo and offers ready-made real estate marketing that Apptivo lacks, though its owner, Elm Street Technology, now also sells a competing CRM.
 - **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: Follow Up Boss, owned by Zillow, is a real estate CRM for agents with an assistant and teams who work a steady flow of new leads, at $696 USD/year for its typical plan. It handles real estate lead sources out of the box where Apptivo would need custom setup, but its privacy terms give agents far less protection than Apptivo's.
-- **[Zoho CRM](zoho-crm.md)** *(our score: 6.3/10)*: Zoho CRM is another general business CRM from the privately held Zoho Corporation, with a typical plan priced at $276 USD/year. It costs less than Apptivo and requires the same real estate setup, but customer reviews are far more critical.
+- **[Zoho CRM](zoho-crm.md)** *(our score: 6.6/10)*: Zoho CRM is another general business CRM from the privately held Zoho Corporation, with a typical plan priced at $276 USD/year. It costs less than Apptivo and requires the same real estate setup, but customer reviews are far more critical.
 - **[Realvolve](realvolve.md)** *(our score: 6.3/10)*: Realvolve is a real estate CRM built around detailed workflows for agents with an assistant and busy teams, priced at $790 USD/year for its Professional plan. It brings transaction workflows that Apptivo lacks, but it offers no phone support, whereas Apptivo includes live phone support on every plan.
 
 ## Timeline
@@ -596,15 +596,15 @@ Judged on price, Apptivo is good value, but for most agents, much of that value 
 - [Apptivo vs RealtyJuggler](../comparisons/apptivo-vs-realtyjuggler.md)
 - [Apptivo vs Wise Agent](../comparisons/apptivo-vs-wise-agent.md)
 - [Apptivo vs IXACT Contact](../comparisons/apptivo-vs-ixact-contact.md)
-- [Apptivo vs Follow Up Boss](../comparisons/apptivo-vs-follow-up-boss.md)
 - [Apptivo vs Zoho CRM](../comparisons/apptivo-vs-zoho-crm.md)
+- [Apptivo vs Follow Up Boss](../comparisons/apptivo-vs-follow-up-boss.md)
 - [Apptivo vs Realvolve](../comparisons/apptivo-vs-realvolve.md)
 
 ## Frequently asked questions
 
 ### How much does Apptivo cost?
 
-Apptivo's typical plan, Ultimate, costs $480 USD/year per user, less than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $180 USD/year per user (Lite) to $480 USD/year per user (Ultimate). Add-ons such as Quick Start Setup (60-minute session), Remote training or configuration and On-site training and configuration cost extra.
+Apptivo's typical plan, Ultimate, costs $480 USD/year per user, less than the median of $1,368 USD/year across the 40 CRMs we scored. Its plans run from $180 USD/year per user (Lite) to $480 USD/year per user (Ultimate). Add-ons such as Quick Start Setup (60-minute session), Remote training or configuration and On-site training and configuration cost extra.
 
 ### Does Apptivo have a free trial?
 
@@ -616,7 +616,7 @@ Apptivo is a general business CRM, not one built for real estate, so an agent ha
 
 ### Is Apptivo a good CRM for real estate agents?
 
-Apptivo scores 7.7 out of 10, #3 of the 34 CRMs we scored. Its best category is terms of service (10) and its weakest is features (5.3). Apptivo is a general business CRM, not a real estate product, so it is a poor fit for every kind of real estate buyer, from a new agent to a franchise: whoever chooses it has to design their own real estate processes and keep part of the work in other software.
+Apptivo scores 7.7 out of 10, #3 of the 40 CRMs we scored. Its best category is terms of service (10) and its weakest is features (5.3). Apptivo is a general business CRM, not a real estate product, so it is a poor fit for every kind of real estate buyer, from a new agent to a franchise: whoever chooses it has to design their own real estate processes and keep part of the work in other software.
 
 ### What do customers say about Apptivo?
 

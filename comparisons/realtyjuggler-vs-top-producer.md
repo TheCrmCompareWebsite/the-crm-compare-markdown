@@ -7,13 +7,13 @@ crms:
 scores:
   - 9.8
   - 4.8
-date_modified: "2026-11-15"
+date_modified: "2026-12-10"
 website_page: "https://realestatecrmcompare.com/compare/realtyjuggler-vs-top-producer"
 ---
 
 # RealtyJuggler vs Top Producer
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/realtyjuggler-vs-top-producer)*
+*Based on reports updated December 10, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/realtyjuggler-vs-top-producer)*
 
 **RealtyJuggler** scores 9.8 to 4.8 and wins 6 of the 6 categories.
 
@@ -21,7 +21,7 @@ website_page: "https://realestatecrmcompare.com/compare/realtyjuggler-vs-top-pro
 
 ### RealtyJuggler
 
-RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+RealtyJuggler earns a final score of **9.8** out of 10. It is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
 
 RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
 
@@ -60,7 +60,7 @@ At its price, Top Producer is below average in value, and familiarity determines
 |  | RealtyJuggler | Top Producer |
 | --- | --- | --- |
 | Typical plan | **RealtyJuggler $179 USD/year** ✓ | Pro $2,148 USD/year |
-| Cost per feature point | **$20.58 USD** ✓ | $373.16 USD |
+| Cost per feature point | **$20.48 USD** ✓ | $373.16 USD |
 | All plans | RealtyJuggler: $179 USD/year *(typical)* | Pro: $2,148 USD/year *(typical)*<br>Pro + Leads: $5,748 USD/year<br>Pro + Farming: $7,188 USD/year<br>Pro Teams 5: $4,788 USD/year<br>Pro Teams 10: $8,388 USD/year<br>Pro Teams 25: $14,388 USD/year |
 | Add-ons | None listed | Top Producer Website ($35 USD per user)<br>FiveStreet lead routing ($25 USD per user)<br>Onboarding: Standard ($99 USD)<br>Onboarding: Concierge ($299 USD)<br>Onboarding: Team Concierge ($499 USD) |
 
@@ -75,12 +75,12 @@ At its price, Top Producer is below average in value, and familiarity determines
 
 |  | RealtyJuggler | Top Producer |
 | --- | ---: | ---: |
-| **Average rating, all sites** | **4.74★** ✓ | 3.38★ |
-| Ratings tallied | 149 | 152 |
-| G2 | **4.9★ (35)** ✓ | 4.2★ (50) |
-| Capterra | 4.3★ (34) | — |
+| **Average rating, all sites** | **4.75★** ✓ | 3.38★ |
+| Ratings tallied | 159 | 152 |
+| G2 | **4.9★ (50)** ✓ | 4.2★ (50) |
+| Capterra | 4.3★ (32) | — |
 | Trustpilot | **4.0★ (4)** ✓ | 1.1★ (16) |
-| BBB | **5.0★ (26)** ✓ | 1.4★ (20) |
+| BBB | **5.0★ (23)** ✓ | 1.4★ (20) |
 | Google Business Profile | 4.9★ (50) | — |
 | Software Advice | — | 4.4★ (50) |
 | SourceForge | — | 4.2★ (6) |
@@ -100,7 +100,7 @@ At its price, Top Producer is below average in value, and familiarity determines
 
 ## Features
 
-RealtyJuggler earns **103.5** and Top Producer **68.5** of 119 checklist points. They differ on **71** features: RealtyJuggler is ahead on 59, Top Producer on 12.
+RealtyJuggler earns **104** and Top Producer **68.5** of 120 checklist points. They differ on **70** features: RealtyJuggler is ahead on 59, Top Producer on 11.
 
 |  | RealtyJuggler | Top Producer |
 | --- | ---: | ---: |
@@ -121,7 +121,7 @@ RealtyJuggler earns **103.5** and Top Producer **68.5** of 119 checklist points.
 | MLS *(2 differ)* | 1/3 | **3/3** ✓ |
 | Sync *(2 differ)* | 2/3 | **2.5/3** ✓ |
 | Mobile *(1 differ)* | **2/2** ✓ | 1.5/2 |
-| Team *(4 differ)* | **4/6** ✓ | 3.5/6 |
+| Team *(3 differ)* | **4.5/6** ✓ | 3.5/6 |
 | Infrastructure *(3 differ)* | **3/3** ✓ | 0/3 |
 | Content *(5 differ)* | **5.5/7** ✓ | 1.5/7 |
 | Calculator *(5 differ)* | **5/5** ✓ | 1/5 |
@@ -298,11 +298,10 @@ RealtyJuggler earns **103.5** and Top Producer **68.5** of 119 checklist points.
 |  | RealtyJuggler | Top Producer |
 | --- | :---: | :---: |
 | Limit assistant’s access to certain sections of the database | ✓ | ✕ |
-| Limit permissions for some team members | ◐ | ✓ |
 | Record-Level Permissions | ✕ | ◐ |
 | Outside Vendor Database Access | ◐ | ✕ |
 
-2 other features are the same in both.
+3 other features are the same in both.
 
 #### Infrastructure
 
@@ -351,7 +350,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Top Producer |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. | Top Producer Software Inc., part of Constellation1 (Constellation Software) |
+| Company | RealOrganized, Inc. (privately owned) | Top Producer Software Inc., part of Constellation1 (Constellation Software) |
 | Location | Fort Collins, Colorado, United States | Hunt Valley, Maryland, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [topproducer.com](https://www.topproducer.com) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Top Producer report](../reports/top-producer.md) |
@@ -368,7 +367,7 @@ RealtyJuggler: its typical plan costs $179 USD/year, against $2,148 USD for Top 
 
 ### Which has more features, RealtyJuggler or Top Producer?
 
-RealtyJuggler, with 103.5 of 119 points on our feature checklist against 68.5 for Top Producer.
+RealtyJuggler, with 104 of 120 points on our feature checklist against 68.5 for Top Producer.
 
 ### Do RealtyJuggler and Top Producer have free trials?
 
@@ -382,9 +381,9 @@ RealtyJuggler is the better fit for new agents and offices; Top Producer is the 
 
 - [RealtyJuggler vs Wise Agent](realtyjuggler-vs-wise-agent.md)
 - [RealtyJuggler vs Apptivo](apptivo-vs-realtyjuggler.md)
+- [RealtyJuggler vs CarrotCRM](carrotcrm-vs-realtyjuggler.md)
+- [RealtyJuggler vs REI BlackBook](realtyjuggler-vs-rei-blackbook.md)
+- [RealtyJuggler vs REsimpli](realtyjuggler-vs-resimpli.md)
 - [RealtyJuggler vs CloseCRM](closecrm-vs-realtyjuggler.md)
 - [RealtyJuggler vs Cloze](cloze-vs-realtyjuggler.md)
 - [RealtyJuggler vs IXACT Contact](ixact-contact-vs-realtyjuggler.md)
-- [RealtyJuggler vs Pipedrive](pipedrive-vs-realtyjuggler.md)
-- [RealtyJuggler vs AgentLocator](agentlocator-vs-realtyjuggler.md)
-- [RealtyJuggler vs Follow Up Boss](follow-up-boss-vs-realtyjuggler.md)

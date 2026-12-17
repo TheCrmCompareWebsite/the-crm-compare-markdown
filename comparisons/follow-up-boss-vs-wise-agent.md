@@ -7,13 +7,13 @@ crms:
 scores:
   - 8.4
   - 6.5
-date_modified: "2026-11-15"
+date_modified: "2026-12-16"
 website_page: "https://realestatecrmcompare.com/compare/follow-up-boss-vs-wise-agent"
 ---
 
 # Wise Agent vs Follow Up Boss
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/follow-up-boss-vs-wise-agent)*
+*Based on reports updated December 16, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/follow-up-boss-vs-wise-agent)*
 
 **Wise Agent** scores 8.4 to 6.5 and wins 5 of the 6 categories; Follow Up Boss wins terms of service.
 
@@ -33,13 +33,13 @@ At $499 USD/year, Wise Agent is one of the best values in real estate software. 
 
 ### Follow Up Boss
 
-Follow Up Boss is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
+Follow Up Boss earns a final score of **6.5 out of 10**. It is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
 
 Its strengths are speed and order. It is easy to learn, routes each new lead to the right person quickly, keeps follow-up from slipping, and comes with flexible monthly terms and generous written support. Its weaknesses lie outside that focus: it does less to keep past clients close and earn referrals, offers little help with marketing by mail or the steps between contract and closing, charges a single user extra for several useful tools, its phone apps draw steady bug complaints, and an agent who leaves takes only part of each client's history.
 
-The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program onto this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
+The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program into this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
 
-For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients into it.
+For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients to it.
 
 [Read the full Follow Up Boss report](../reports/follow-up-boss.md)
 
@@ -48,7 +48,7 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 |  | Wise Agent | Follow Up Boss |
 | --- | ---: | ---: |
 | **Overall score** | **8.4/10** ✓ | 6.5/10 |
-| Features | **8/10** ✓ | 6.7/10 |
+| Features | **8/10** ✓ | 6.6/10 |
 | Reviews | **9/10** ✓ | 6/10 |
 | Value | **8/10** ✓ | 6.9/10 |
 | Terms of Service | 7/10 | **9/10** ✓ |
@@ -60,7 +60,7 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 |  | Wise Agent | Follow Up Boss |
 | --- | --- | --- |
 | Typical plan | **CRM $499 USD/year** ✓ | Grow $696 USD/year |
-| Cost per feature point | **$62.18 USD** ✓ | $104.18 USD |
+| Cost per feature point | **$62.18 USD** ✓ | $105.06 USD |
 | All plans | CRM: $499 USD/year *(typical)*<br>CRM + WiseSocial: $699 USD/year<br>Enterprise: | Grow: $696 USD/year *(typical)*<br>Pro: $4,992 USD/year<br>Platform: $9,996 USD/year |
 | Add-ons | Additional team members (batch of 5) ($20 USD)<br>Additional login with permissions ($20 USD per login)<br>Lead Enhancement (unlimited credits) ($5 USD)<br>WiseText SMS (1,000 credits) ($11 USD)<br>Additional landing page ($5 USD per page)<br>WiseSocial account ($20 USD)<br>AI Bot texting assistant ($1.50 USD per conversation)<br>Built-in Power Dialer by WAVV () | FUB Calling (Grow plan) ($39 USD per user ($33 USD billed annually)) |
 
@@ -101,7 +101,7 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 
 ## Features
 
-Wise Agent earns **95.5** and Follow Up Boss **79.5** of 119 checklist points. They differ on **48** features: Wise Agent is ahead on 32, Follow Up Boss on 16.
+Wise Agent earns **95.5** and Follow Up Boss **79.5** of 120 checklist points. They differ on **48** features: Wise Agent is ahead on 32, Follow Up Boss on 16.
 
 |  | Wise Agent | Follow Up Boss |
 | --- | ---: | ---: |
@@ -122,7 +122,7 @@ Wise Agent earns **95.5** and Follow Up Boss **79.5** of 119 checklist points. T
 | MLS *(1 differ)* | **2/3** ✓ | 1/3 |
 | Sync *(2 differ)* | **2.5/3** ✓ | 2/3 |
 | Mobile *(1 differ)* | **2/2** ✓ | 1/2 |
-| Team *(2 differ)* | 5.5/6 | 5.5/6 |
+| Team *(2 differ)* | **5.5/6** ✓ | 5.5/7 |
 | Infrastructure *(2 differ)* | 0.5/3 | **1.5/3** ✓ |
 | Content *(5 differ)* | **6/7** ✓ | 1.5/7 |
 | Calculator *(2 differ)* | **2/5** ✓ | 0.5/5 |
@@ -344,7 +344,7 @@ Wise Agent: its typical plan (CRM) costs $499 USD/year, against $696 USD for Fol
 
 ### Which has more features, Wise Agent or Follow Up Boss?
 
-Wise Agent, with 95.5 of 119 points on our feature checklist against 79.5 for Follow Up Boss.
+Wise Agent, with 95.5 of 120 points on our feature checklist against 79.5 for Follow Up Boss.
 
 ### Do Wise Agent and Follow Up Boss have free trials?
 
@@ -358,9 +358,9 @@ Wise Agent is the better fit for new agents and average agents. The full reports
 
 - [Wise Agent vs RealtyJuggler](realtyjuggler-vs-wise-agent.md)
 - [Wise Agent vs Apptivo](apptivo-vs-wise-agent.md)
+- [Wise Agent vs CarrotCRM](carrotcrm-vs-wise-agent.md)
+- [Wise Agent vs REI BlackBook](rei-blackbook-vs-wise-agent.md)
+- [Wise Agent vs REsimpli](resimpli-vs-wise-agent.md)
 - [Wise Agent vs CloseCRM](closecrm-vs-wise-agent.md)
 - [Wise Agent vs Cloze](cloze-vs-wise-agent.md)
 - [Wise Agent vs IXACT Contact](ixact-contact-vs-wise-agent.md)
-- [Wise Agent vs Pipedrive](pipedrive-vs-wise-agent.md)
-- [Wise Agent vs Insightly](insightly-vs-wise-agent.md)
-- [Wise Agent vs RealOffice360](realoffice360-vs-wise-agent.md)

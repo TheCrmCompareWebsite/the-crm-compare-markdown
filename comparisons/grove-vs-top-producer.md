@@ -98,7 +98,7 @@ At its price, Top Producer is below average in value, and familiarity determines
 
 ## Features
 
-Grove earns **37** and Top Producer **68.5** of 119 checklist points. They differ on **71** features: Grove is ahead on 13, Top Producer on 58.
+Grove earns **37** and Top Producer **68.5** of 120 checklist points. They differ on **71** features: Grove is ahead on 13, Top Producer on 58.
 
 |  | Grove | Top Producer |
 | --- | ---: | ---: |
@@ -365,7 +365,7 @@ Grove: its typical plan costs $600 USD/year, against $2,148 USD for Top Producer
 
 ### Which has more features, Grove or Top Producer?
 
-Top Producer, with 68.5 of 119 points on our feature checklist against 37 for Grove.
+Top Producer, with 68.5 of 120 points on our feature checklist against 37 for Grove.
 
 ### Do Grove and Top Producer have free trials?
 

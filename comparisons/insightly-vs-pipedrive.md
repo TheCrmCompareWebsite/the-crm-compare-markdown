@@ -102,7 +102,7 @@ As a purchase, the subscription is reasonable for what it does, but the paid set
 
 ## Features
 
-Pipedrive earns **62** and Insightly **58.5** of 119 checklist points. They differ on **31** features: Pipedrive is ahead on 18, Insightly on 13.
+Pipedrive earns **62** and Insightly **58.5** of 120 checklist points. They differ on **31** features: Pipedrive is ahead on 18, Insightly on 13.
 
 |  | Pipedrive | Insightly |
 | --- | ---: | ---: |
@@ -299,7 +299,7 @@ Pipedrive: its typical plan (Growth) costs $468 USD/year, against $588 USD for I
 
 ### Which has more features, Pipedrive or Insightly?
 
-Pipedrive, with 62 of 119 points on our feature checklist against 58.5 for Insightly.
+Pipedrive, with 62 of 120 points on our feature checklist against 58.5 for Insightly.
 
 ### Do Pipedrive and Insightly have free trials?
 
@@ -310,8 +310,8 @@ Pipedrive has a 14-day free trial (no credit card needed); Insightly has a 14-da
 - [Pipedrive vs RealtyJuggler](pipedrive-vs-realtyjuggler.md)
 - [Pipedrive vs Wise Agent](pipedrive-vs-wise-agent.md)
 - [Pipedrive vs CloseCRM](closecrm-vs-pipedrive.md)
-- [Pipedrive vs Follow Up Boss](follow-up-boss-vs-pipedrive.md)
 - [Pipedrive vs Zoho CRM](pipedrive-vs-zoho-crm.md)
+- [Pipedrive vs Follow Up Boss](follow-up-boss-vs-pipedrive.md)
 - [Pipedrive vs Realvolve](pipedrive-vs-realvolve.md)
 - [Pipedrive vs HubSpot Sales Hub](hubspot-sales-hub-vs-pipedrive.md)
 - [Pipedrive vs Lofty](lofty-vs-pipedrive.md)

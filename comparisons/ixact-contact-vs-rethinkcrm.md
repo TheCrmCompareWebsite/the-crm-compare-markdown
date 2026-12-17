@@ -98,7 +98,7 @@ Judged on features for the price, Rethink is below average in value. It makes mo
 
 ## Features
 
-IXACT Contact earns **83.5** and RethinkCRM **62** of 119 checklist points. They differ on **56** features: IXACT Contact is ahead on 41, RethinkCRM on 15.
+IXACT Contact earns **83.5** and RethinkCRM **62** of 120 checklist points. They differ on **56** features: IXACT Contact is ahead on 41, RethinkCRM on 15.
 
 |  | IXACT Contact | RethinkCRM |
 | --- | ---: | ---: |
@@ -352,7 +352,7 @@ IXACT Contact: its typical plan costs $561 USD/year, against $1,548 USD for Reth
 
 ### Which has more features, IXACT Contact or RethinkCRM?
 
-IXACT Contact, with 83.5 of 119 points on our feature checklist against 62 for RethinkCRM.
+IXACT Contact, with 83.5 of 120 points on our feature checklist against 62 for RethinkCRM.
 
 ### Do IXACT Contact and RethinkCRM have free trials?
 

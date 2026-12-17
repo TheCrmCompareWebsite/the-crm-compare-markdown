@@ -3,8 +3,8 @@ title: "Top Producer report"
 crm: "Top Producer"
 slug: "top-producer"
 score: 4.8
-rank: 28
-of: 34
+rank: 32
+of: 40
 features: 5.8
 reviews: 3
 value: 4.1
@@ -32,11 +32,11 @@ website_page: "https://realestatecrmcompare.com/reviews/top-producer"
 | Location | Hunt Valley, Maryland, United States |
 | Website | [topproducer.com](https://www.topproducer.com) |
 | Price | $2,148 USD/year (Pro) |
-| Final Score | **4.8/10** (#28 of 34 CRMs) |
+| Final Score | **4.8/10** (#32 of 40 CRMs) |
 | Best For | Experienced solo agents, agents with an assistant, high-volume teams |
 | Type | Built for real estate |
 | Free trial | No free trial |
-| Features | 68.5 of 119 checklist points |
+| Features | 68.5 of 120 checklist points |
 | Ratings tallied | 152 |
 
 ## Introduction
@@ -616,7 +616,7 @@ At its price, Top Producer is below average in value, and familiarity determines
 
 ### How much does Top Producer cost?
 
-Top Producer's typical plan, Pro, costs $2,148 USD/year, more than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $2,148 USD/year (Pro) to $14,388 USD/year (Pro Teams 25). Add-ons such as Top Producer Website, FiveStreet lead routing and Onboarding: Standard cost extra.
+Top Producer's typical plan, Pro, costs $2,148 USD/year, more than the median of $1,368 USD/year across the 40 CRMs we scored. Its plans run from $2,148 USD/year (Pro) to $14,388 USD/year (Pro Teams 25). Add-ons such as Top Producer Website, FiveStreet lead routing and Onboarding: Standard cost extra.
 
 ### Does Top Producer have a free trial?
 
@@ -628,7 +628,7 @@ Top Producer is built for real estate. We rate it ideal for average agents, agen
 
 ### Is Top Producer a good CRM for real estate agents?
 
-Top Producer scores 4.8 out of 10, #28 of the 34 CRMs we scored. Its best category is support (7) and its weakest is terms of service (2.5). Top Producer is a real estate specific CRM aimed at experienced solo agents, agents with an assistant, and high-volume teams who earn their living by staying in touch with a large database.
+Top Producer scores 4.8 out of 10, #32 of the 40 CRMs we scored. Its best category is support (7) and its weakest is terms of service (2.5). Top Producer is a real estate specific CRM aimed at experienced solo agents, agents with an assistant, and high-volume teams who earn their living by staying in touch with a large database.
 
 ### What do customers say about Top Producer?
 

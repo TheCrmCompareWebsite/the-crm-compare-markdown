@@ -96,7 +96,7 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 
 ## Features
 
-Realvolve earns **74.5** and Sierra Interactive **55.5** of 119 checklist points. They differ on **75** features: Realvolve is ahead on 50, Sierra Interactive on 25.
+Realvolve earns **74.5** and Sierra Interactive **55.5** of 120 checklist points. They differ on **75** features: Realvolve is ahead on 50, Sierra Interactive on 25.
 
 |  | Realvolve | Sierra Interactive |
 | --- | ---: | ---: |
@@ -375,7 +375,7 @@ Realvolve: its typical plan (Professional) costs $790 USD/year, against $3,599 U
 
 ### Which has more features, Realvolve or Sierra Interactive?
 
-Realvolve, with 74.5 of 119 points on our feature checklist against 55.5 for Sierra Interactive.
+Realvolve, with 74.5 of 120 points on our feature checklist against 55.5 for Sierra Interactive.
 
 ### Do Realvolve and Sierra Interactive have free trials?
 
@@ -393,5 +393,5 @@ Realvolve is the better fit for agents with an assistant; Sierra Interactive is 
 - [Realvolve vs CloseCRM](closecrm-vs-realvolve.md)
 - [Realvolve vs IXACT Contact](ixact-contact-vs-realvolve.md)
 - [Realvolve vs Pipedrive](pipedrive-vs-realvolve.md)
+- [Realvolve vs Zoho CRM](realvolve-vs-zoho-crm.md)
 - [Realvolve vs Follow Up Boss](follow-up-boss-vs-realvolve.md)
-- [Realvolve vs Referral Maker CRM](realvolve-vs-referral-maker-crm.md)

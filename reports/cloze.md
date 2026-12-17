@@ -3,8 +3,8 @@ title: "Cloze report"
 crm: "Cloze"
 slug: "cloze"
 score: 6.9
-rank: 5
-of: 34
+rank: 8
+of: 40
 features: 6.1
 reviews: 5
 value: 7.4
@@ -32,11 +32,11 @@ website_page: "https://realestatecrmcompare.com/reviews/cloze"
 | Location | Wellesley, Massachusetts, United States |
 | Website | [cloze.com](https://www.cloze.com/) |
 | Price | $504 USD/year (Business Platinum) |
-| Final Score | **6.9/10** (#5 of 34 CRMs) |
+| Final Score | **6.9/10** (#8 of 40 CRMs) |
 | Best For | Average agents |
 | Type | Built for real estate |
 | Free trial | 14-day free trial (card not required) |
-| Features | 72.5 of 119 checklist points |
+| Features | 72.5 of 120 checklist points |
 | Ratings tallied | 170 |
 
 ## Introduction
@@ -621,7 +621,7 @@ At its mid-range price for the full business plan, Cloze is a good value for sph
 
 ### How much does Cloze cost?
 
-Cloze's typical plan, Business Platinum, costs $504 USD/year, less than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $204 USD/year (Pro) to $504 USD/year (Business Platinum). Add-ons such as Basic Getting Started, Advanced Getting Started and Enterprise Getting Started cost extra.
+Cloze's typical plan, Business Platinum, costs $504 USD/year, less than the median of $1,368 USD/year across the 40 CRMs we scored. Its plans run from $204 USD/year (Pro) to $504 USD/year (Business Platinum). Add-ons such as Basic Getting Started, Advanced Getting Started and Enterprise Getting Started cost extra.
 
 ### Does Cloze have a free trial?
 
@@ -633,7 +633,7 @@ Cloze is built for real estate. We rate it ideal for average agents.
 
 ### Is Cloze a good CRM for real estate agents?
 
-Cloze scores 6.9 out of 10, #5 of the 34 CRMs we scored. Its best category is governance (8.5) and its weakest is reviews (5). Cloze earns a final score of 6.9 out of 10.
+Cloze scores 6.9 out of 10, #8 of the 40 CRMs we scored. Its best category is governance (8.5) and its weakest is reviews (5). Cloze earns a final score of 6.9 out of 10.
 
 ### What do customers say about Cloze?
 

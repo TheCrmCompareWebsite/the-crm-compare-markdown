@@ -101,7 +101,7 @@ REW is a poor value for a new or solo agent. For a team or office that will use 
 
 ## Features
 
-Real Geeks earns **74.5** and REW (Real Estate Webmasters) **46** of 119 checklist points. They differ on **58** features: Real Geeks is ahead on 46, REW (Real Estate Webmasters) on 12.
+Real Geeks earns **74.5** and REW (Real Estate Webmasters) **46** of 120 checklist points. They differ on **58** features: Real Geeks is ahead on 46, REW (Real Estate Webmasters) on 12.
 
 |  | Real Geeks | REW (Real Estate Webmasters) |
 | --- | ---: | ---: |
@@ -362,7 +362,7 @@ Real Geeks: its typical plan (Real Geeks Platform) costs $3,990 USD/year, agains
 
 ### Which has more features, Real Geeks or REW (Real Estate Webmasters)?
 
-Real Geeks, with 74.5 of 119 points on our feature checklist against 46 for REW (Real Estate Webmasters).
+Real Geeks, with 74.5 of 120 points on our feature checklist against 46 for REW (Real Estate Webmasters).
 
 ### Do Real Geeks and REW (Real Estate Webmasters) have free trials?
 
@@ -377,8 +377,8 @@ REW (Real Estate Webmasters) is the better fit for offices and franchises. The f
 - [Real Geeks vs RealtyJuggler](real-geeks-vs-realtyjuggler.md)
 - [Real Geeks vs Wise Agent](real-geeks-vs-wise-agent.md)
 - [Real Geeks vs IXACT Contact](ixact-contact-vs-real-geeks.md)
+- [Real Geeks vs Zoho CRM](real-geeks-vs-zoho-crm.md)
 - [Real Geeks vs AgentLocator](agentlocator-vs-real-geeks.md)
 - [Real Geeks vs Follow Up Boss](follow-up-boss-vs-real-geeks.md)
 - [Real Geeks vs Realvolve](real-geeks-vs-realvolve.md)
-- [Real Geeks vs Zoho CRM](real-geeks-vs-zoho-crm.md)
 - [Real Geeks vs Brivity](brivity-vs-real-geeks.md)

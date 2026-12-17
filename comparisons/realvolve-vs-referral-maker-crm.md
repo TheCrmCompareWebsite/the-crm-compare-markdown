@@ -99,7 +99,7 @@ At a modest price for an above-average feature set, Realvolve is a good value fo
 
 ## Features
 
-Referral Maker CRM earns **30.5** and Realvolve **74.5** of 119 checklist points. They differ on **62** features: Referral Maker CRM is ahead on 7, Realvolve on 55.
+Referral Maker CRM earns **30.5** and Realvolve **74.5** of 120 checklist points. They differ on **62** features: Referral Maker CRM is ahead on 7, Realvolve on 55.
 
 |  | Referral Maker CRM | Realvolve |
 | --- | ---: | ---: |
@@ -356,7 +356,7 @@ Referral Maker CRM: its typical plan costs $468 USD/year, against $790 USD for R
 
 ### Which has more features, Referral Maker CRM or Realvolve?
 
-Realvolve, with 74.5 of 119 points on our feature checklist against 30.5 for Referral Maker CRM.
+Realvolve, with 74.5 of 120 points on our feature checklist against 30.5 for Referral Maker CRM.
 
 ### Do Referral Maker CRM and Realvolve have free trials?
 

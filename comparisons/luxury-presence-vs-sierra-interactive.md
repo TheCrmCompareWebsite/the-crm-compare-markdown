@@ -96,7 +96,7 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 
 ## Features
 
-Luxury Presence earns **41.5** and Sierra Interactive **55.5** of 119 checklist points. They differ on **50** features: Luxury Presence is ahead on 13, Sierra Interactive on 37.
+Luxury Presence earns **41.5** and Sierra Interactive **55.5** of 120 checklist points. They differ on **50** features: Luxury Presence is ahead on 13, Sierra Interactive on 37.
 
 |  | Luxury Presence | Sierra Interactive |
 | --- | ---: | ---: |
@@ -352,7 +352,7 @@ Sierra Interactive: its typical plan (Starter) costs $3,599 USD/year, against $7
 
 ### Which has more features, Luxury Presence or Sierra Interactive?
 
-Sierra Interactive, with 55.5 of 119 points on our feature checklist against 41.5 for Luxury Presence.
+Sierra Interactive, with 55.5 of 120 points on our feature checklist against 41.5 for Luxury Presence.
 
 ### Do Luxury Presence and Sierra Interactive have free trials?
 

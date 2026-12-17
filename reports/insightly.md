@@ -3,8 +3,8 @@ title: "Insightly report"
 crm: "Insightly"
 slug: "insightly"
 score: 6.4
-rank: 10
-of: 34
+rank: 14
+of: 40
 features: 4.9
 reviews: 2
 value: 6.6
@@ -32,11 +32,11 @@ website_page: "https://realestatecrmcompare.com/reviews/insightly"
 | Location | San Francisco, California, United States |
 | Website | [insightly.com](https://www.insightly.com) |
 | Price | $588 USD/year (Professional) |
-| Final Score | **6.4/10** (#10 of 34 CRMs) |
+| Final Score | **6.4/10** (#14 of 40 CRMs) |
 | Best For | None. A general business CRM that would need extensive setup for real estate work. |
 | Type | General business CRM |
 | Free trial | 14-day free trial (card not required) |
-| Features | 58.5 of 119 checklist points |
+| Features | 58.5 of 120 checklist points |
 | Ratings tallied | 314 |
 
 ## Introduction
@@ -579,7 +579,7 @@ As a purchase, the subscription is reasonable for what it does, but the paid set
 - **[Close](closecrm.md)** *(our score: 6.9/10)*: A general-purpose sales CRM with a typical plan priced at $1,188 USD/year. Like Insightly, it was not designed for real estate, but it earns stronger review and contract scores at about twice the price.
 - **[Pipedrive](pipedrive.md)** *(our score: 6.6/10)*: A general-purpose sales pipeline CRM with a typical plan priced at $468 USD/year. It shares Insightly's lack of a real estate focus but costs less and receives better reviews, making it the cheaper of the two generic options.
 - **[Follow Up Boss](follow-up-boss.md)** *(our score: 6.5/10)*: A real estate CRM priced at $696 USD/year, best suited for agents with an assistant and for high-volume teams. It brings the real estate focus Insightly lacks, with stronger features and better reviews, though its governance score is far lower.
-- **[Zoho CRM](zoho-crm.md)** *(our score: 6.3/10)*: A general business CRM priced at $276 USD/year for its standard plan. Like Insightly, it would need adapting for real estate, but it costs less than half as much and scores somewhat higher on features.
+- **[Zoho CRM](zoho-crm.md)** *(our score: 6.6/10)*: A general business CRM priced at $276 USD/year for its standard plan. Like Insightly, it would need adapting for real estate, but it costs less than half as much and scores somewhat higher on features.
 - **[Brivity](brivity.md)** *(our score: 6.2/10)*: A real estate platform for high-volume teams, also suitable for offices and franchises, priced at $3,588 USD/year for its typical plan. It provides the team-oriented real estate tools Insightly lacks and earns top marks for support, but at roughly six times the price.
 - **[HubSpot](hubspot-sales-hub.md)** *(our score: 5.4/10)*: A general business CRM whose typical Sales Hub Professional plan costs $1,080 USD/year. Like Insightly, it is not made for real estate, receives weak reviews, and costs nearly twice as much.
 - **[Monday](monday-crm.md)** *(our score: 5.2/10)*: A general sales CRM whose typical Pro plan costs $1,008 USD/year. It shares Insightly's generic design and weak reviews but costs more and scores lower in support and governance.
@@ -599,8 +599,8 @@ As a purchase, the subscription is reasonable for what it does, but the paid set
 - [Insightly vs Wise Agent](../comparisons/insightly-vs-wise-agent.md)
 - [Insightly vs CloseCRM](../comparisons/closecrm-vs-insightly.md)
 - [Insightly vs Pipedrive](../comparisons/insightly-vs-pipedrive.md)
-- [Insightly vs Follow Up Boss](../comparisons/follow-up-boss-vs-insightly.md)
 - [Insightly vs Zoho CRM](../comparisons/insightly-vs-zoho-crm.md)
+- [Insightly vs Follow Up Boss](../comparisons/follow-up-boss-vs-insightly.md)
 - [Insightly vs Brivity](../comparisons/brivity-vs-insightly.md)
 - [Insightly vs HubSpot Sales Hub](../comparisons/hubspot-sales-hub-vs-insightly.md)
 - [Insightly vs monday CRM](../comparisons/insightly-vs-monday-crm.md)
@@ -610,7 +610,7 @@ As a purchase, the subscription is reasonable for what it does, but the paid set
 
 ### How much does Insightly cost?
 
-Insightly's typical plan, Professional, costs $588 USD/year, less than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $348 USD/year (Plus) to $1,188 USD/year (Enterprise). Add-ons such as Guided Onboarding, Premier Support & Success Plan (20% of license, $3,000 USD minimum per year) and Insightly Marketing (Plus) cost extra.
+Insightly's typical plan, Professional, costs $588 USD/year, less than the median of $1,368 USD/year across the 40 CRMs we scored. Its plans run from $348 USD/year (Plus) to $1,188 USD/year (Enterprise). Add-ons such as Guided Onboarding, Premier Support & Success Plan (20% of license, $3,000 USD minimum per year) and Insightly Marketing (Plus) cost extra.
 
 ### Does Insightly have a free trial?
 
@@ -622,7 +622,7 @@ Insightly is a general business CRM, not one built for real estate, so an agent 
 
 ### Is Insightly a good CRM for real estate agents?
 
-Insightly scores 6.4 out of 10, #10 of the 34 CRMs we scored. Its best category is terms of service (9) and its weakest is reviews (2). Insightly is a generic business CRM rather than a real estate system, and it suits no type of real estate buyer well: agents, teams, and offices would have to adapt it to their work at their own expense and would still lack some of the everyday tools a real estate CRM provides.
+Insightly scores 6.4 out of 10, #14 of the 40 CRMs we scored. Its best category is terms of service (9) and its weakest is reviews (2). Insightly is a generic business CRM rather than a real estate system, and it suits no type of real estate buyer well: agents, teams, and offices would have to adapt it to their work at their own expense and would still lack some of the everyday tools a real estate CRM provides.
 
 ### What do customers say about Insightly?
 

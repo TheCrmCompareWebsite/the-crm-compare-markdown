@@ -98,7 +98,7 @@ Taken as a whole, IXACT is good value for the agents it was built for: a referra
 
 ## Features
 
-Wise Agent earns **95.5** and IXACT Contact **83.5** of 119 checklist points. They differ on **34** features: Wise Agent is ahead on 23, IXACT Contact on 11.
+Wise Agent earns **95.5** and IXACT Contact **83.5** of 120 checklist points. They differ on **34** features: Wise Agent is ahead on 23, IXACT Contact on 11.
 
 |  | Wise Agent | IXACT Contact |
 | --- | ---: | ---: |
@@ -323,7 +323,7 @@ Wise Agent: its typical plan (CRM) costs $499 USD/year, against $561 USD for IXA
 
 ### Which has more features, Wise Agent or IXACT Contact?
 
-Wise Agent, with 95.5 of 119 points on our feature checklist against 83.5 for IXACT Contact.
+Wise Agent, with 95.5 of 120 points on our feature checklist against 83.5 for IXACT Contact.
 
 ### Do Wise Agent and IXACT Contact have free trials?
 
@@ -337,9 +337,9 @@ Wise Agent is the better fit for new agents. The full reports: [Wise Agent](../r
 
 - [Wise Agent vs RealtyJuggler](realtyjuggler-vs-wise-agent.md)
 - [Wise Agent vs Apptivo](apptivo-vs-wise-agent.md)
+- [Wise Agent vs CarrotCRM](carrotcrm-vs-wise-agent.md)
+- [Wise Agent vs REI BlackBook](rei-blackbook-vs-wise-agent.md)
+- [Wise Agent vs REsimpli](resimpli-vs-wise-agent.md)
 - [Wise Agent vs CloseCRM](closecrm-vs-wise-agent.md)
 - [Wise Agent vs Cloze](cloze-vs-wise-agent.md)
 - [Wise Agent vs Pipedrive](pipedrive-vs-wise-agent.md)
-- [Wise Agent vs Follow Up Boss](follow-up-boss-vs-wise-agent.md)
-- [Wise Agent vs Insightly](insightly-vs-wise-agent.md)
-- [Wise Agent vs RealOffice360](realoffice360-vs-wise-agent.md)

@@ -101,7 +101,7 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 ## Features
 
-Luxury Presence earns **41.5** and CINC **69.5** of 119 checklist points. They differ on **58** features: Luxury Presence is ahead on 9, CINC on 49.
+Luxury Presence earns **41.5** and CINC **69.5** of 120 checklist points. They differ on **58** features: Luxury Presence is ahead on 9, CINC on 49.
 
 |  | Luxury Presence | CINC |
 | --- | ---: | ---: |
@@ -361,7 +361,7 @@ Luxury Presence: its typical plan (Brand) costs $7,140 USD/year, against $11,988
 
 ### Which has more features, Luxury Presence or CINC?
 
-CINC, with 69.5 of 119 points on our feature checklist against 41.5 for Luxury Presence.
+CINC, with 69.5 of 120 points on our feature checklist against 41.5 for Luxury Presence.
 
 ### Do Luxury Presence and CINC have free trials?
 

@@ -99,7 +99,7 @@ As a value, iHomefinder is a poor buy for a solo agent who mainly wants a CRM. I
 
 ## Features
 
-REW (Real Estate Webmasters) earns **46** and iHomefinder **48.5** of 119 checklist points. They differ on **40** features: REW (Real Estate Webmasters) is ahead on 24, iHomefinder on 16.
+REW (Real Estate Webmasters) earns **46** and iHomefinder **48.5** of 120 checklist points. They differ on **40** features: REW (Real Estate Webmasters) is ahead on 24, iHomefinder on 16.
 
 |  | REW (Real Estate Webmasters) | iHomefinder |
 | --- | ---: | ---: |
@@ -310,7 +310,7 @@ REW (Real Estate Webmasters): its typical plan (Single User) costs $4,200 USD/ye
 
 ### Which has more features, REW (Real Estate Webmasters) or iHomefinder?
 
-iHomefinder, with 48.5 of 119 points on our feature checklist against 46 for REW (Real Estate Webmasters).
+iHomefinder, with 48.5 of 120 points on our feature checklist against 46 for REW (Real Estate Webmasters).
 
 ### Do REW (Real Estate Webmasters) and iHomefinder have free trials?
 
@@ -329,4 +329,4 @@ REW (Real Estate Webmasters) is the better fit for high-volume teams, offices an
 - [REW (Real Estate Webmasters) vs Real Geeks](real-geeks-vs-rew-real-estate-webmasters.md)
 - [REW (Real Estate Webmasters) vs Lofty](lofty-vs-rew-real-estate-webmasters.md)
 - [REW (Real Estate Webmasters) vs Luxury Presence](luxury-presence-vs-rew-real-estate-webmasters.md)
-- [REW (Real Estate Webmasters) vs PropertyBase Salesforce Edition](propertybase-salesforce-edition-vs-rew-real-estate-webmasters.md)
+- [REW (Real Estate Webmasters) vs KW Command](kw-command-vs-rew-real-estate-webmasters.md)

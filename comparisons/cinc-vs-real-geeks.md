@@ -103,7 +103,7 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 ## Features
 
-Real Geeks earns **74.5** and CINC **69.5** of 119 checklist points. They differ on **43** features: Real Geeks is ahead on 24, CINC on 19.
+Real Geeks earns **74.5** and CINC **69.5** of 120 checklist points. They differ on **43** features: Real Geeks is ahead on 24, CINC on 19.
 
 |  | Real Geeks | CINC |
 | --- | ---: | ---: |
@@ -343,7 +343,7 @@ Real Geeks: its typical plan (Real Geeks Platform) costs $3,990 USD/year, agains
 
 ### Which has more features, Real Geeks or CINC?
 
-Real Geeks, with 74.5 of 119 points on our feature checklist against 69.5 for CINC.
+Real Geeks, with 74.5 of 120 points on our feature checklist against 69.5 for CINC.
 
 ### Do Real Geeks and CINC have free trials?
 
@@ -354,8 +354,8 @@ Real Geeks has no free trial; CINC has no free trial.
 - [Real Geeks vs RealtyJuggler](real-geeks-vs-realtyjuggler.md)
 - [Real Geeks vs Wise Agent](real-geeks-vs-wise-agent.md)
 - [Real Geeks vs IXACT Contact](ixact-contact-vs-real-geeks.md)
+- [Real Geeks vs Zoho CRM](real-geeks-vs-zoho-crm.md)
 - [Real Geeks vs AgentLocator](agentlocator-vs-real-geeks.md)
 - [Real Geeks vs Follow Up Boss](follow-up-boss-vs-real-geeks.md)
 - [Real Geeks vs Realvolve](real-geeks-vs-realvolve.md)
-- [Real Geeks vs Zoho CRM](real-geeks-vs-zoho-crm.md)
 - [Real Geeks vs Brivity](brivity-vs-real-geeks.md)

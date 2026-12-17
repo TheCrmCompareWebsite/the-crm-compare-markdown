@@ -103,7 +103,7 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 ## Features
 
-Lofty earns **102** and CINC **69.5** of 119 checklist points. They differ on **58** features: Lofty is ahead on 53, CINC on 5.
+Lofty earns **102** and CINC **69.5** of 120 checklist points. They differ on **58** features: Lofty is ahead on 53, CINC on 5.
 
 |  | Lofty | CINC |
 | --- | ---: | ---: |
@@ -364,7 +364,7 @@ Lofty: its typical plan (Lofty Agent) costs $3,588 USD/year, against $11,988 USD
 
 ### Which has more features, Lofty or CINC?
 
-Lofty, with 102 of 119 points on our feature checklist against 69.5 for CINC.
+Lofty, with 102 of 120 points on our feature checklist against 69.5 for CINC.
 
 ### Do Lofty and CINC have free trials?
 
@@ -382,5 +382,5 @@ Lofty is the better fit for franchises; CINC is the better fit for agents with a
 - [Lofty vs Cloze](cloze-vs-lofty.md)
 - [Lofty vs IXACT Contact](ixact-contact-vs-lofty.md)
 - [Lofty vs Pipedrive](lofty-vs-pipedrive.md)
+- [Lofty vs Zoho CRM](lofty-vs-zoho-crm.md)
 - [Lofty vs AgentLocator](agentlocator-vs-lofty.md)
-- [Lofty vs Follow Up Boss](follow-up-boss-vs-lofty.md)

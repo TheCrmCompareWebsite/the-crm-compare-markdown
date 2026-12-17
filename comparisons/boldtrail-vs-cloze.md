@@ -102,7 +102,7 @@ For an individual agent, an agent with an assistant, or a small team, BoldTrail 
 
 ## Features
 
-Cloze earns **72.5** and BoldTrail **79.5** of 119 checklist points. They differ on **52** features: Cloze is ahead on 23, BoldTrail on 29.
+Cloze earns **72.5** and BoldTrail **79.5** of 120 checklist points. They differ on **52** features: Cloze is ahead on 23, BoldTrail on 29.
 
 |  | Cloze | BoldTrail |
 | --- | ---: | ---: |
@@ -350,7 +350,7 @@ Cloze: its typical plan (Business Platinum) costs $504 USD/year, against $5,988 
 
 ### Which has more features, Cloze or BoldTrail?
 
-BoldTrail, with 79.5 of 119 points on our feature checklist against 72.5 for Cloze.
+BoldTrail, with 79.5 of 120 points on our feature checklist against 72.5 for Cloze.
 
 ### Do Cloze and BoldTrail have free trials?
 

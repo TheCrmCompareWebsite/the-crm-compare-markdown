@@ -101,7 +101,7 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 ## Features
 
-TotalBrokerage earns **63.5** and Lofty **102** of 119 checklist points. They differ on **60** features: TotalBrokerage is ahead on 7, Lofty on 53.
+TotalBrokerage earns **63.5** and Lofty **102** of 120 checklist points. They differ on **60** features: TotalBrokerage is ahead on 7, Lofty on 53.
 
 |  | TotalBrokerage | Lofty |
 | --- | ---: | ---: |
@@ -375,7 +375,7 @@ TotalBrokerage: its typical plan (Full Platform) costs $1,800 USD/year, against 
 
 ### Which has more features, TotalBrokerage or Lofty?
 
-Lofty, with 102 of 119 points on our feature checklist against 63.5 for TotalBrokerage.
+Lofty, with 102 of 120 points on our feature checklist against 63.5 for TotalBrokerage.
 
 ### Do TotalBrokerage and Lofty have free trials?
 
@@ -391,7 +391,7 @@ TotalBrokerage is the better fit for offices; Lofty is the better fit for high-v
 - [TotalBrokerage vs Follow Up Boss](follow-up-boss-vs-totalbrokerage.md)
 - [TotalBrokerage vs Realvolve](realvolve-vs-totalbrokerage.md)
 - [TotalBrokerage vs Brivity](brivity-vs-totalbrokerage.md)
+- [TotalBrokerage vs KW Command](kw-command-vs-totalbrokerage.md)
 - [TotalBrokerage vs PropertyBase Salesforce Edition](propertybase-salesforce-edition-vs-totalbrokerage.md)
 - [TotalBrokerage vs BoldTrail](boldtrail-vs-totalbrokerage.md)
-- [TotalBrokerage vs Lone Wolf Front Office](lone-wolf-front-office-vs-totalbrokerage.md)
-- [Lofty vs RealtyJuggler](lofty-vs-realtyjuggler.md)
+- [TotalBrokerage vs MoxiWorks RISE](moxiworks-rise-vs-totalbrokerage.md)

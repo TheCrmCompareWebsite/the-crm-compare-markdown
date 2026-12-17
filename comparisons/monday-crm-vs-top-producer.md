@@ -105,7 +105,7 @@ At its price, Top Producer is below average in value, and familiarity determines
 
 ## Features
 
-monday CRM earns **59.5** and Top Producer **68.5** of 119 checklist points. They differ on **74** features: monday CRM is ahead on 28, Top Producer on 46.
+monday CRM earns **59.5** and Top Producer **68.5** of 120 checklist points. They differ on **74** features: monday CRM is ahead on 28, Top Producer on 46.
 
 |  | monday CRM | Top Producer |
 | --- | ---: | ---: |
@@ -387,7 +387,7 @@ monday CRM: its typical plan (Pro) costs $1,008 USD/year, against $2,148 USD for
 
 ### Which has more features, monday CRM or Top Producer?
 
-Top Producer, with 68.5 of 119 points on our feature checklist against 59.5 for monday CRM.
+Top Producer, with 68.5 of 120 points on our feature checklist against 59.5 for monday CRM.
 
 ### Do monday CRM and Top Producer have free trials?
 
@@ -401,9 +401,9 @@ Top Producer is the better fit for average agents, agents with an assistant and 
 
 - [monday CRM vs RealtyJuggler](monday-crm-vs-realtyjuggler.md)
 - [monday CRM vs Wise Agent](monday-crm-vs-wise-agent.md)
+- [monday CRM vs Zoho CRM](monday-crm-vs-zoho-crm.md)
 - [monday CRM vs Follow Up Boss](follow-up-boss-vs-monday-crm.md)
 - [monday CRM vs Insightly](insightly-vs-monday-crm.md)
-- [monday CRM vs Zoho CRM](monday-crm-vs-zoho-crm.md)
 - [monday CRM vs Realvolve](monday-crm-vs-realvolve.md)
 - [monday CRM vs Brivity](brivity-vs-monday-crm.md)
 - [monday CRM vs Real Geeks](monday-crm-vs-real-geeks.md)

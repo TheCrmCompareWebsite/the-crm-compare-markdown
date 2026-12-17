@@ -102,7 +102,7 @@ Measured as a CRM, Luxury Presence is poor value. For a team or an established a
 
 ## Features
 
-Real Geeks earns **74.5** and Luxury Presence **41.5** of 119 checklist points. They differ on **56** features: Real Geeks is ahead on 50, Luxury Presence on 6.
+Real Geeks earns **74.5** and Luxury Presence **41.5** of 120 checklist points. They differ on **56** features: Real Geeks is ahead on 50, Luxury Presence on 6.
 
 |  | Real Geeks | Luxury Presence |
 | --- | ---: | ---: |
@@ -355,7 +355,7 @@ Real Geeks: its typical plan (Real Geeks Platform) costs $3,990 USD/year, agains
 
 ### Which has more features, Real Geeks or Luxury Presence?
 
-Real Geeks, with 74.5 of 119 points on our feature checklist against 41.5 for Luxury Presence.
+Real Geeks, with 74.5 of 120 points on our feature checklist against 41.5 for Luxury Presence.
 
 ### Do Real Geeks and Luxury Presence have free trials?
 
@@ -370,8 +370,8 @@ Luxury Presence is the better fit for agents with an assistant. The full reports
 - [Real Geeks vs RealtyJuggler](real-geeks-vs-realtyjuggler.md)
 - [Real Geeks vs Wise Agent](real-geeks-vs-wise-agent.md)
 - [Real Geeks vs IXACT Contact](ixact-contact-vs-real-geeks.md)
+- [Real Geeks vs Zoho CRM](real-geeks-vs-zoho-crm.md)
 - [Real Geeks vs AgentLocator](agentlocator-vs-real-geeks.md)
 - [Real Geeks vs Follow Up Boss](follow-up-boss-vs-real-geeks.md)
 - [Real Geeks vs Realvolve](real-geeks-vs-realvolve.md)
-- [Real Geeks vs Zoho CRM](real-geeks-vs-zoho-crm.md)
 - [Real Geeks vs Brivity](brivity-vs-real-geeks.md)

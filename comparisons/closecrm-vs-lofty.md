@@ -102,7 +102,7 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 ## Features
 
-CloseCRM earns **55.5** and Lofty **102** of 119 checklist points. They differ on **71** features: CloseCRM is ahead on 5, Lofty on 66.
+CloseCRM earns **55.5** and Lofty **102** of 120 checklist points. They differ on **71** features: CloseCRM is ahead on 5, Lofty on 66.
 
 |  | CloseCRM | Lofty |
 | --- | ---: | ---: |
@@ -385,7 +385,7 @@ CloseCRM: its typical plan (Growth) costs $1,188 USD/year, against $3,588 USD fo
 
 ### Which has more features, CloseCRM or Lofty?
 
-Lofty, with 102 of 119 points on our feature checklist against 55.5 for CloseCRM.
+Lofty, with 102 of 120 points on our feature checklist against 55.5 for CloseCRM.
 
 ### Do CloseCRM and Lofty have free trials?
 
@@ -399,9 +399,9 @@ Lofty is the better fit for high-volume teams, offices and franchises. The full 
 
 - [CloseCRM vs RealtyJuggler](closecrm-vs-realtyjuggler.md)
 - [CloseCRM vs Wise Agent](closecrm-vs-wise-agent.md)
+- [CloseCRM vs CarrotCRM](carrotcrm-vs-closecrm.md)
+- [CloseCRM vs REI BlackBook](closecrm-vs-rei-blackbook.md)
+- [CloseCRM vs REsimpli](closecrm-vs-resimpli.md)
 - [CloseCRM vs Pipedrive](closecrm-vs-pipedrive.md)
-- [CloseCRM vs Follow Up Boss](closecrm-vs-follow-up-boss.md)
-- [CloseCRM vs Insightly](closecrm-vs-insightly.md)
-- [CloseCRM vs Realvolve](closecrm-vs-realvolve.md)
 - [CloseCRM vs Zoho CRM](closecrm-vs-zoho-crm.md)
-- [CloseCRM vs Brivity](brivity-vs-closecrm.md)
+- [CloseCRM vs Follow Up Boss](closecrm-vs-follow-up-boss.md)

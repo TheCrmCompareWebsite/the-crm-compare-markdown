@@ -7,13 +7,13 @@ crms:
 scores:
   - 6.9
   - 6.5
-date_modified: "2026-12-08"
+date_modified: "2026-12-16"
 website_page: "https://realestatecrmcompare.com/compare/cloze-vs-follow-up-boss"
 ---
 
 # Cloze vs Follow Up Boss
 
-*Based on reports updated December 8, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/cloze-vs-follow-up-boss)*
+*Based on reports updated December 16, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/cloze-vs-follow-up-boss)*
 
 **Cloze** scores 6.9 to 6.5 and wins 2 of the 6 categories; Follow Up Boss wins features, reviews, terms of service and support.
 
@@ -35,13 +35,13 @@ At its mid-range price for the full business plan, Cloze is a good value for sph
 
 ### Follow Up Boss
 
-Follow Up Boss is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
+Follow Up Boss earns a final score of **6.5 out of 10**. It is a real estate CRM rather than a general business tool, aimed first at high-volume teams and then at agents with an assistant. As software, it serves both groups well. One reason to hesitate is the potential conflict of interest with the owner, Zillow.
 
 Its strengths are speed and order. It is easy to learn, routes each new lead to the right person quickly, keeps follow-up from slipping, and comes with flexible monthly terms and generous written support. Its weaknesses lie outside that focus: it does less to keep past clients close and earn referrals, offers little help with marketing by mail or the steps between contract and closing, charges a single user extra for several useful tools, its phone apps draw steady bug complaints, and an agent who leaves takes only part of each client's history.
 
-The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program onto this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
+The critical red flag is ownership. Zillow competes with the agents who use Follow Up Boss and has given itself broad rights to their clients' data. It is also defending lawsuits, including agents' claims that it pushed members of its lead program into this CRM and that its 2026 sign-in change cut some customers off from their accounts and support.
 
-For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients into it.
+For the money, Follow Up Boss is a good value, and its terms make it easy to try and easy to leave. It makes the most sense for teams and agents with assistants whose business already runs through Zillow and who accept its terms; brokers and agents who view Zillow as a competitor should think carefully before moving their clients to it.
 
 [Read the full Follow Up Boss report](../reports/follow-up-boss.md)
 
@@ -50,7 +50,7 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 |  | Cloze | Follow Up Boss |
 | --- | ---: | ---: |
 | **Overall score** | **6.9/10** ✓ | 6.5/10 |
-| Features | 6.1/10 | **6.7/10** ✓ |
+| Features | 6.1/10 | **6.6/10** ✓ |
 | Reviews | 5/10 | **6/10** ✓ |
 | Value | **7.4/10** ✓ | 6.9/10 |
 | Terms of Service | 8/10 | **9/10** ✓ |
@@ -62,7 +62,7 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 |  | Cloze | Follow Up Boss |
 | --- | --- | --- |
 | Typical plan | **Business Platinum $504 USD/year** ✓ | Grow $696 USD/year |
-| Cost per feature point | **$82.73 USD** ✓ | $104.18 USD |
+| Cost per feature point | **$82.73 USD** ✓ | $105.06 USD |
 | All plans | Pro: $204 USD/year<br>Business Silver: $252 USD/year<br>Business Gold: $348 USD/year<br>Business Platinum: $504 USD/year *(typical)* | Grow: $696 USD/year *(typical)*<br>Pro: $4,992 USD/year<br>Platform: $9,996 USD/year |
 | Add-ons | Basic Getting Started ($500 USD)<br>Advanced Getting Started ($1,500 USD)<br>Enterprise Getting Started ()<br>Concierge Service ($500 USD)<br>Extra past team member archive ($5 USD) | FUB Calling (Grow plan) ($39 USD per user ($33 USD billed annually)) |
 
@@ -103,7 +103,7 @@ For the money, Follow Up Boss is a good value, and its terms make it easy to try
 
 ## Features
 
-Cloze earns **72.5** and Follow Up Boss **79.5** of 119 checklist points. They differ on **40** features: Cloze is ahead on 13, Follow Up Boss on 27.
+Cloze earns **72.5** and Follow Up Boss **79.5** of 120 checklist points. They differ on **40** features: Cloze is ahead on 13, Follow Up Boss on 27.
 
 |  | Cloze | Follow Up Boss |
 | --- | ---: | ---: |
@@ -124,7 +124,7 @@ Cloze earns **72.5** and Follow Up Boss **79.5** of 119 checklist points. They d
 | MLS *(1 differ)* | **2/3** ✓ | 1/3 |
 | Sync *(1 differ)* | **3/3** ✓ | 2/3 |
 | Mobile *(1 differ)* | **1.5/2** ✓ | 1/2 |
-| Team *(2 differ)* | 5.5/6 | 5.5/6 |
+| Team *(2 differ)* | **5.5/6** ✓ | 5.5/7 |
 | Infrastructure *(2 differ)* | 0.5/3 | **1.5/3** ✓ |
 | Content *(4 differ)* | **2/7** ✓ | 1.5/7 |
 | Calculator *(1 differ)* | 0/5 | **0.5/5** ✓ |
@@ -340,7 +340,7 @@ Cloze: its typical plan (Business Platinum) costs $504 USD/year, against $696 US
 
 ### Which has more features, Cloze or Follow Up Boss?
 
-Follow Up Boss, with 79.5 of 119 points on our feature checklist against 72.5 for Cloze.
+Follow Up Boss, with 79.5 of 120 points on our feature checklist against 72.5 for Cloze.
 
 ### Do Cloze and Follow Up Boss have free trials?
 

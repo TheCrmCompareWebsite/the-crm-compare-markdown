@@ -96,7 +96,7 @@ At about $4,188 USD/year, Front Office is poor value as a CRM alone, though a br
 
 ## Features
 
-TotalBrokerage earns **63.5** and Lone Wolf Front Office **60.5** of 119 checklist points. They differ on **42** features: TotalBrokerage is ahead on 22, Lone Wolf Front Office on 20.
+TotalBrokerage earns **63.5** and Lone Wolf Front Office **60.5** of 120 checklist points. They differ on **42** features: TotalBrokerage is ahead on 22, Lone Wolf Front Office on 20.
 
 |  | TotalBrokerage | Lone Wolf Front Office |
 | --- | ---: | ---: |
@@ -336,7 +336,7 @@ TotalBrokerage: its typical plan (Full Platform) costs $1,800 USD/year, against 
 
 ### Which has more features, TotalBrokerage or Lone Wolf Front Office?
 
-TotalBrokerage, with 63.5 of 119 points on our feature checklist against 60.5 for Lone Wolf Front Office.
+TotalBrokerage, with 63.5 of 120 points on our feature checklist against 60.5 for Lone Wolf Front Office.
 
 ### Do TotalBrokerage and Lone Wolf Front Office have free trials?
 
@@ -353,6 +353,6 @@ TotalBrokerage is the better fit for franchises. The full reports: [TotalBrokera
 - [TotalBrokerage vs Realvolve](realvolve-vs-totalbrokerage.md)
 - [TotalBrokerage vs Brivity](brivity-vs-totalbrokerage.md)
 - [TotalBrokerage vs Lofty](lofty-vs-totalbrokerage.md)
+- [TotalBrokerage vs KW Command](kw-command-vs-totalbrokerage.md)
 - [TotalBrokerage vs PropertyBase Salesforce Edition](propertybase-salesforce-edition-vs-totalbrokerage.md)
 - [TotalBrokerage vs BoldTrail](boldtrail-vs-totalbrokerage.md)
-- [Lone Wolf Front Office vs RealtyJuggler](lone-wolf-front-office-vs-realtyjuggler.md)

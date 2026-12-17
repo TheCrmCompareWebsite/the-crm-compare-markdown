@@ -7,13 +7,13 @@ crms:
 scores:
   - 9.8
   - 4.4
-date_modified: "2026-11-15"
+date_modified: "2026-12-10"
 website_page: "https://realestatecrmcompare.com/compare/market-leader-vs-realtyjuggler"
 ---
 
 # RealtyJuggler vs Market Leader
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/market-leader-vs-realtyjuggler)*
+*Based on reports updated December 10, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/market-leader-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 4.4 and wins 6 of the 6 categories.
 
@@ -21,7 +21,7 @@ website_page: "https://realestatecrmcompare.com/compare/market-leader-vs-realtyj
 
 ### RealtyJuggler
 
-RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+RealtyJuggler earns a final score of **9.8** out of 10. It is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
 
 RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
 
@@ -60,7 +60,7 @@ As a value proposition, Market Leader falls short. It can make sense for a team 
 |  | RealtyJuggler | Market Leader |
 | --- | --- | --- |
 | Typical plan | **RealtyJuggler $179 USD/year** ✓ | Market Leader Professional $2,268 USD/year |
-| Cost per feature point | **$20.58 USD** ✓ | $529.20 USD |
+| Cost per feature point | **$20.48 USD** ✓ | $529.20 USD |
 | All plans | RealtyJuggler: $179 USD/year *(typical)* | Market Leader Professional: $2,268 USD/year *(typical)*<br>Market Leader Teams: $3,948 USD/year<br>Market Leader Business Suite: |
 | Add-ons | None listed | Network Boost (social media leads) ($150 USD per 10 leads)<br>HouseValues and Leads Direct leads ($25 USD per lead)<br>Setup or activation fee () |
 
@@ -75,12 +75,12 @@ As a value proposition, Market Leader falls short. It can make sense for a team 
 
 |  | RealtyJuggler | Market Leader |
 | --- | ---: | ---: |
-| **Average rating, all sites** | **4.74★** ✓ | 1.88★ |
-| Ratings tallied | 149 | 305 |
-| G2 | **4.9★ (35)** ✓ | 3.3★ (50) |
-| Capterra | **4.3★ (34)** ✓ | 2.2★ (11) |
+| **Average rating, all sites** | **4.75★** ✓ | 1.88★ |
+| Ratings tallied | 159 | 305 |
+| G2 | **4.9★ (50)** ✓ | 3.3★ (50) |
+| Capterra | **4.3★ (32)** ✓ | 2.2★ (11) |
 | Trustpilot | **4.0★ (4)** ✓ | 1.2★ (50) |
-| BBB | **5.0★ (26)** ✓ | 1.7★ (50) |
+| BBB | **5.0★ (23)** ✓ | 1.7★ (50) |
 | Google Business Profile | **4.9★ (50)** ✓ | 1.6★ (33) |
 | Apple App Store | — | 2.0★ (44) |
 | Google Play | — | 1.9★ (36) |
@@ -102,7 +102,7 @@ As a value proposition, Market Leader falls short. It can make sense for a team 
 
 ## Features
 
-RealtyJuggler earns **103.5** and Market Leader **51** of 119 checklist points. They differ on **77** features: RealtyJuggler is ahead on 69, Market Leader on 8.
+RealtyJuggler earns **104** and Market Leader **51** of 120 checklist points. They differ on **77** features: RealtyJuggler is ahead on 69, Market Leader on 8.
 
 |  | RealtyJuggler | Market Leader |
 | --- | ---: | ---: |
@@ -123,7 +123,7 @@ RealtyJuggler earns **103.5** and Market Leader **51** of 119 checklist points. 
 | MLS *(2 differ)* | 1/3 | **3/3** ✓ |
 | Sync *(1 differ)* | **2/3** ✓ | 1/3 |
 | Mobile *(1 differ)* | **2/2** ✓ | 1/2 |
-| Team *(4 differ)* | **4/6** ✓ | 1/6 |
+| Team *(4 differ)* | **4.5/6** ✓ | 1/6 |
 | Infrastructure *(2 differ)* | **3/3** ✓ | 1.5/3 |
 | Content *(4 differ)* | **5.5/7** ✓ | 3.5/7 |
 | Calculator *(4 differ)* | **5/5** ✓ | 1/5 |
@@ -311,7 +311,7 @@ RealtyJuggler earns **103.5** and Market Leader **51** of 119 checklist points. 
 |  | RealtyJuggler | Market Leader |
 | --- | :---: | :---: |
 | Limit assistant’s access to certain sections of the database | ✓ | ✕ |
-| Limit permissions for some team members | ◐ | ✕ |
+| Limit permissions for some team members | ✓ | ✕ |
 | Office assistant/broker can supervise agents’ accounts, but agents can see only their own data | ✓ | ✕ |
 | Outside Vendor Database Access | ◐ | ✕ |
 
@@ -364,7 +364,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Market Leader |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. | Market Leader Group Inc., part of Constellation Real Estate Group, a division of Constellation Software (TSX: CSU) |
+| Company | RealOrganized, Inc. (privately owned) | Market Leader Group Inc., part of Constellation Real Estate Group, a division of Constellation Software (TSX: CSU) |
 | Location | Fort Collins, Colorado, United States | Bellevue, Washington, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [marketleader.com](https://www.marketleader.com/) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Market Leader report](../reports/market-leader.md) |
@@ -381,7 +381,7 @@ RealtyJuggler: its typical plan costs $179 USD/year, against $2,268 USD for Mark
 
 ### Which has more features, RealtyJuggler or Market Leader?
 
-RealtyJuggler, with 103.5 of 119 points on our feature checklist against 51 for Market Leader.
+RealtyJuggler, with 104 of 120 points on our feature checklist against 51 for Market Leader.
 
 ### Do RealtyJuggler and Market Leader have free trials?
 
@@ -395,9 +395,9 @@ RealtyJuggler is the better fit for new agents, average agents and offices; Mark
 
 - [RealtyJuggler vs Wise Agent](realtyjuggler-vs-wise-agent.md)
 - [RealtyJuggler vs Apptivo](apptivo-vs-realtyjuggler.md)
+- [RealtyJuggler vs CarrotCRM](carrotcrm-vs-realtyjuggler.md)
+- [RealtyJuggler vs REI BlackBook](realtyjuggler-vs-rei-blackbook.md)
+- [RealtyJuggler vs REsimpli](realtyjuggler-vs-resimpli.md)
 - [RealtyJuggler vs CloseCRM](closecrm-vs-realtyjuggler.md)
 - [RealtyJuggler vs Cloze](cloze-vs-realtyjuggler.md)
 - [RealtyJuggler vs IXACT Contact](ixact-contact-vs-realtyjuggler.md)
-- [RealtyJuggler vs Pipedrive](pipedrive-vs-realtyjuggler.md)
-- [RealtyJuggler vs AgentLocator](agentlocator-vs-realtyjuggler.md)
-- [RealtyJuggler vs Follow Up Boss](follow-up-boss-vs-realtyjuggler.md)

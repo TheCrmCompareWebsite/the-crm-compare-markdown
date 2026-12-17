@@ -99,7 +99,7 @@ At more than $10,000 USD/year for the smallest purchase, it is poor value for an
 
 ## Features
 
-Brivity earns **72.5** and PropertyBase Salesforce Edition **74** of 119 checklist points. They differ on **61** features: Brivity is ahead on 31, PropertyBase Salesforce Edition on 30.
+Brivity earns **72.5** and PropertyBase Salesforce Edition **74** of 120 checklist points. They differ on **61** features: Brivity is ahead on 31, PropertyBase Salesforce Edition on 30.
 
 |  | Brivity | PropertyBase Salesforce Edition |
 | --- | ---: | ---: |
@@ -369,7 +369,7 @@ Brivity: its typical plan (Growth (Solo Agent)) costs $3,588 USD/year, against $
 
 ### Which has more features, Brivity or PropertyBase Salesforce Edition?
 
-PropertyBase Salesforce Edition, with 74 of 119 points on our feature checklist against 72.5 for Brivity.
+PropertyBase Salesforce Edition, with 74 of 120 points on our feature checklist against 72.5 for Brivity.
 
 ### Do Brivity and PropertyBase Salesforce Edition have free trials?
 

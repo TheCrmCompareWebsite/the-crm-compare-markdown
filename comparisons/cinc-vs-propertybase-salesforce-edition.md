@@ -101,7 +101,7 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 ## Features
 
-PropertyBase Salesforce Edition earns **74** and CINC **69.5** of 119 checklist points. They differ on **58** features: PropertyBase Salesforce Edition is ahead on 36, CINC on 22.
+PropertyBase Salesforce Edition earns **74** and CINC **69.5** of 120 checklist points. They differ on **58** features: PropertyBase Salesforce Edition is ahead on 36, CINC on 22.
 
 |  | PropertyBase Salesforce Edition | CINC |
 | --- | ---: | ---: |
@@ -366,7 +366,7 @@ PropertyBase Salesforce Edition: its typical plan (Propertybase Salesforce Editi
 
 ### Which has more features, PropertyBase Salesforce Edition or CINC?
 
-PropertyBase Salesforce Edition, with 74 of 119 points on our feature checklist against 69.5 for CINC.
+PropertyBase Salesforce Edition, with 74 of 120 points on our feature checklist against 69.5 for CINC.
 
 ### Do PropertyBase Salesforce Edition and CINC have free trials?
 

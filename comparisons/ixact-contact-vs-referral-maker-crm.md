@@ -100,7 +100,7 @@ At its price, it is fair value rather than a bargain: the cost is moderate, and 
 
 ## Features
 
-IXACT Contact earns **83.5** and Referral Maker CRM **30.5** of 119 checklist points. They differ on **66** features: IXACT Contact is ahead on 64, Referral Maker CRM on 2.
+IXACT Contact earns **83.5** and Referral Maker CRM **30.5** of 120 checklist points. They differ on **66** features: IXACT Contact is ahead on 64, Referral Maker CRM on 2.
 
 |  | IXACT Contact | Referral Maker CRM |
 | --- | ---: | ---: |
@@ -352,7 +352,7 @@ Referral Maker CRM: its typical plan costs $468 USD/year, against $561 USD for I
 
 ### Which has more features, IXACT Contact or Referral Maker CRM?
 
-IXACT Contact, with 83.5 of 119 points on our feature checklist against 30.5 for Referral Maker CRM.
+IXACT Contact, with 83.5 of 120 points on our feature checklist against 30.5 for Referral Maker CRM.
 
 ### Do IXACT Contact and Referral Maker CRM have free trials?
 

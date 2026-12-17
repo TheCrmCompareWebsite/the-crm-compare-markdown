@@ -100,7 +100,7 @@ As a CRM alone, RealGeeks is poor value, priced near the top of the market for a
 
 ## Features
 
-AgentLocator earns **67** and Real Geeks **74.5** of 119 checklist points. They differ on **46** features: AgentLocator is ahead on 19, Real Geeks on 27.
+AgentLocator earns **67** and Real Geeks **74.5** of 120 checklist points. They differ on **46** features: AgentLocator is ahead on 19, Real Geeks on 27.
 
 |  | AgentLocator | Real Geeks |
 | --- | ---: | ---: |
@@ -358,7 +358,7 @@ AgentLocator: its typical plan (Grow 12) costs $1,680 USD/year, against $3,990 U
 
 ### Which has more features, AgentLocator or Real Geeks?
 
-Real Geeks, with 74.5 of 119 points on our feature checklist against 67 for AgentLocator.
+Real Geeks, with 74.5 of 120 points on our feature checklist against 67 for AgentLocator.
 
 ### Do AgentLocator and Real Geeks have free trials?
 

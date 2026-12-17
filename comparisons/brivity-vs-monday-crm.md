@@ -103,7 +103,7 @@ As a value proposition, it sits in the middle: the price is fair for a polished 
 
 ## Features
 
-Brivity earns **72.5** and monday CRM **59.5** of 119 checklist points. They differ on **58** features: Brivity is ahead on 35, monday CRM on 23.
+Brivity earns **72.5** and monday CRM **59.5** of 120 checklist points. They differ on **58** features: Brivity is ahead on 35, monday CRM on 23.
 
 |  | Brivity | monday CRM |
 | --- | ---: | ---: |
@@ -361,7 +361,7 @@ monday CRM: its typical plan (Pro) costs $1,008 USD/year, against $3,588 USD for
 
 ### Which has more features, Brivity or monday CRM?
 
-Brivity, with 72.5 of 119 points on our feature checklist against 59.5 for monday CRM.
+Brivity, with 72.5 of 120 points on our feature checklist against 59.5 for monday CRM.
 
 ### Do Brivity and monday CRM have free trials?
 

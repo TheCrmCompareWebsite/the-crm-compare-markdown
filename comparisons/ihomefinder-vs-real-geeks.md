@@ -102,7 +102,7 @@ As a value, iHomefinder is a poor buy for a solo agent who mainly wants a CRM. I
 
 ## Features
 
-Real Geeks earns **74.5** and iHomefinder **48.5** of 119 checklist points. They differ on **57** features: Real Geeks is ahead on 47, iHomefinder on 10.
+Real Geeks earns **74.5** and iHomefinder **48.5** of 120 checklist points. They differ on **57** features: Real Geeks is ahead on 47, iHomefinder on 10.
 
 |  | Real Geeks | iHomefinder |
 | --- | ---: | ---: |
@@ -357,7 +357,7 @@ Real Geeks: its typical plan (Real Geeks Platform) costs $3,990 USD/year, agains
 
 ### Which has more features, Real Geeks or iHomefinder?
 
-Real Geeks, with 74.5 of 119 points on our feature checklist against 48.5 for iHomefinder.
+Real Geeks, with 74.5 of 120 points on our feature checklist against 48.5 for iHomefinder.
 
 ### Do Real Geeks and iHomefinder have free trials?
 
@@ -372,8 +372,8 @@ Real Geeks is the better fit for high-volume teams and offices; iHomefinder is t
 - [Real Geeks vs RealtyJuggler](real-geeks-vs-realtyjuggler.md)
 - [Real Geeks vs Wise Agent](real-geeks-vs-wise-agent.md)
 - [Real Geeks vs IXACT Contact](ixact-contact-vs-real-geeks.md)
+- [Real Geeks vs Zoho CRM](real-geeks-vs-zoho-crm.md)
 - [Real Geeks vs AgentLocator](agentlocator-vs-real-geeks.md)
 - [Real Geeks vs Follow Up Boss](follow-up-boss-vs-real-geeks.md)
 - [Real Geeks vs Realvolve](real-geeks-vs-realvolve.md)
-- [Real Geeks vs Zoho CRM](real-geeks-vs-zoho-crm.md)
 - [Real Geeks vs Brivity](brivity-vs-real-geeks.md)

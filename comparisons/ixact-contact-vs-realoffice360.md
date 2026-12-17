@@ -101,7 +101,7 @@ For a solo agent on a tight budget who values ease of use over automation, RealO
 
 ## Features
 
-IXACT Contact earns **83.5** and RealOffice360 **46.5** of 119 checklist points. They differ on **56** features: IXACT Contact is ahead on 51, RealOffice360 on 5.
+IXACT Contact earns **83.5** and RealOffice360 **46.5** of 120 checklist points. They differ on **56** features: IXACT Contact is ahead on 51, RealOffice360 on 5.
 
 |  | IXACT Contact | RealOffice360 |
 | --- | ---: | ---: |
@@ -325,7 +325,7 @@ RealOffice360: its typical plan (Premium Solo) costs $300 USD/year, against $561
 
 ### Which has more features, IXACT Contact or RealOffice360?
 
-IXACT Contact, with 83.5 of 119 points on our feature checklist against 46.5 for RealOffice360.
+IXACT Contact, with 83.5 of 120 points on our feature checklist against 46.5 for RealOffice360.
 
 ### Do IXACT Contact and RealOffice360 have free trials?
 

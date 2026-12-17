@@ -101,7 +101,7 @@ At more than $10,000 USD/year for the smallest purchase, it is poor value for an
 
 ## Features
 
-Lofty earns **102** and PropertyBase Salesforce Edition **74** of 119 checklist points. They differ on **54** features: Lofty is ahead on 41, PropertyBase Salesforce Edition on 13.
+Lofty earns **102** and PropertyBase Salesforce Edition **74** of 120 checklist points. They differ on **54** features: Lofty is ahead on 41, PropertyBase Salesforce Edition on 13.
 
 |  | Lofty | PropertyBase Salesforce Edition |
 | --- | ---: | ---: |
@@ -375,7 +375,7 @@ Lofty: its typical plan (Lofty Agent) costs $3,588 USD/year, against $10,680 USD
 
 ### Which has more features, Lofty or PropertyBase Salesforce Edition?
 
-Lofty, with 102 of 119 points on our feature checklist against 74 for PropertyBase Salesforce Edition.
+Lofty, with 102 of 120 points on our feature checklist against 74 for PropertyBase Salesforce Edition.
 
 ### Do Lofty and PropertyBase Salesforce Edition have free trials?
 
@@ -393,5 +393,5 @@ Lofty is the better fit for high-volume teams; PropertyBase Salesforce Edition i
 - [Lofty vs Cloze](cloze-vs-lofty.md)
 - [Lofty vs IXACT Contact](ixact-contact-vs-lofty.md)
 - [Lofty vs Pipedrive](lofty-vs-pipedrive.md)
+- [Lofty vs Zoho CRM](lofty-vs-zoho-crm.md)
 - [Lofty vs AgentLocator](agentlocator-vs-lofty.md)
-- [Lofty vs Follow Up Boss](follow-up-boss-vs-lofty.md)

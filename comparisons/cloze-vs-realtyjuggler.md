@@ -7,13 +7,13 @@ crms:
 scores:
   - 9.8
   - 6.9
-date_modified: "2026-12-08"
+date_modified: "2026-12-10"
 website_page: "https://realestatecrmcompare.com/compare/cloze-vs-realtyjuggler"
 ---
 
 # RealtyJuggler vs Cloze
 
-*Based on reports updated December 8, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/cloze-vs-realtyjuggler)*
+*Based on reports updated December 10, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/cloze-vs-realtyjuggler)*
 
 **RealtyJuggler** scores 9.8 to 6.9 and wins 6 of the 6 categories.
 
@@ -21,7 +21,7 @@ website_page: "https://realestatecrmcompare.com/compare/cloze-vs-realtyjuggler"
 
 ### RealtyJuggler
 
-RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+RealtyJuggler earns a final score of **9.8** out of 10. It is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
 
 RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
 
@@ -62,7 +62,7 @@ At its mid-range price for the full business plan, Cloze is a good value for sph
 |  | RealtyJuggler | Cloze |
 | --- | --- | --- |
 | Typical plan | **RealtyJuggler $179 USD/year** ✓ | Business Platinum $504 USD/year |
-| Cost per feature point | **$20.58 USD** ✓ | $82.73 USD |
+| Cost per feature point | **$20.48 USD** ✓ | $82.73 USD |
 | All plans | RealtyJuggler: $179 USD/year *(typical)* | Pro: $204 USD/year<br>Business Silver: $252 USD/year<br>Business Gold: $348 USD/year<br>Business Platinum: $504 USD/year *(typical)* |
 | Add-ons | None listed | Basic Getting Started ($500 USD)<br>Advanced Getting Started ($1,500 USD)<br>Enterprise Getting Started ()<br>Concierge Service ($500 USD)<br>Extra past team member archive ($5 USD) |
 
@@ -77,12 +77,12 @@ At its mid-range price for the full business plan, Cloze is a good value for sph
 
 |  | RealtyJuggler | Cloze |
 | --- | ---: | ---: |
-| **Average rating, all sites** | **4.74★** ✓ | 3.82★ |
-| Ratings tallied | 149 | 170 |
-| G2 | **4.9★ (35)** ✓ | 4.2★ (45) |
-| Capterra | 4.3★ (34) | **4.4★ (16)** ✓ |
+| **Average rating, all sites** | **4.75★** ✓ | 3.82★ |
+| Ratings tallied | 159 | 170 |
+| G2 | **4.9★ (50)** ✓ | 4.2★ (45) |
+| Capterra | 4.3★ (32) | **4.4★ (16)** ✓ |
 | Trustpilot | 4.0★ (4) | **5.0★ (1)** ✓ |
-| BBB | **5.0★ (26)** ✓ | 3.0★ (1) |
+| BBB | **5.0★ (23)** ✓ | 3.0★ (1) |
 | Google Business Profile | 4.9★ (50) | — |
 | TrustRadius | — | 3.8★ (5) |
 | SourceForge | — | 4.5★ (2) |
@@ -102,7 +102,7 @@ At its mid-range price for the full business plan, Cloze is a good value for sph
 
 ## Features
 
-RealtyJuggler earns **103.5** and Cloze **72.5** of 119 checklist points. They differ on **76** features: RealtyJuggler is ahead on 59, Cloze on 17.
+RealtyJuggler earns **104** and Cloze **72.5** of 120 checklist points. They differ on **75** features: RealtyJuggler is ahead on 59, Cloze on 16.
 
 |  | RealtyJuggler | Cloze |
 | --- | ---: | ---: |
@@ -123,7 +123,7 @@ RealtyJuggler earns **103.5** and Cloze **72.5** of 119 checklist points. They d
 | MLS *(2 differ)* | 1/3 | **2/3** ✓ |
 | Sync *(1 differ)* | 2/3 | **3/3** ✓ |
 | Mobile *(1 differ)* | **2/2** ✓ | 1.5/2 |
-| Team *(2 differ)* | 4/6 | **5.5/6** ✓ |
+| Team *(1 differ)* | 4.5/6 | **5.5/6** ✓ |
 | Infrastructure *(3 differ)* | **3/3** ✓ | 0.5/3 |
 | Content *(7 differ)* | **5.5/7** ✓ | 2/7 |
 | Calculator *(5 differ)* | **5/5** ✓ | 0/5 |
@@ -304,10 +304,9 @@ RealtyJuggler earns **103.5** and Cloze **72.5** of 119 checklist points. They d
 
 |  | RealtyJuggler | Cloze |
 | --- | :---: | :---: |
-| Limit permissions for some team members | ◐ | ✓ |
 | Record-Level Permissions | ✕ | ✓ |
 
-4 other features are the same in both.
+5 other features are the same in both.
 
 #### Infrastructure
 
@@ -358,7 +357,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | Cloze |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. | Cloze, Inc. |
+| Company | RealOrganized, Inc. (privately owned) | Cloze, Inc. |
 | Location | Fort Collins, Colorado, United States | Wellesley, Massachusetts, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [cloze.com](https://www.cloze.com/) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [Cloze report](../reports/cloze.md) |
@@ -375,7 +374,7 @@ RealtyJuggler: its typical plan costs $179 USD/year, against $504 USD for Cloze 
 
 ### Which has more features, RealtyJuggler or Cloze?
 
-RealtyJuggler, with 103.5 of 119 points on our feature checklist against 72.5 for Cloze.
+RealtyJuggler, with 104 of 120 points on our feature checklist against 72.5 for Cloze.
 
 ### Do RealtyJuggler and Cloze have free trials?
 
@@ -389,9 +388,9 @@ RealtyJuggler is the better fit for new agents, agents with an assistant and off
 
 - [RealtyJuggler vs Wise Agent](realtyjuggler-vs-wise-agent.md)
 - [RealtyJuggler vs Apptivo](apptivo-vs-realtyjuggler.md)
+- [RealtyJuggler vs CarrotCRM](carrotcrm-vs-realtyjuggler.md)
+- [RealtyJuggler vs REI BlackBook](realtyjuggler-vs-rei-blackbook.md)
+- [RealtyJuggler vs REsimpli](realtyjuggler-vs-resimpli.md)
 - [RealtyJuggler vs CloseCRM](closecrm-vs-realtyjuggler.md)
 - [RealtyJuggler vs IXACT Contact](ixact-contact-vs-realtyjuggler.md)
 - [RealtyJuggler vs Pipedrive](pipedrive-vs-realtyjuggler.md)
-- [RealtyJuggler vs AgentLocator](agentlocator-vs-realtyjuggler.md)
-- [RealtyJuggler vs Follow Up Boss](follow-up-boss-vs-realtyjuggler.md)
-- [RealtyJuggler vs Insightly](insightly-vs-realtyjuggler.md)

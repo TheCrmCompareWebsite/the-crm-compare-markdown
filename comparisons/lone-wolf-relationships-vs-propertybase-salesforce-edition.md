@@ -98,7 +98,7 @@ At more than $10,000 USD/year for the smallest purchase, it is poor value for an
 
 ## Features
 
-Lone Wolf Relationships earns **30** and PropertyBase Salesforce Edition **74** of 119 checklist points. They differ on **69** features: Lone Wolf Relationships is ahead on 8, PropertyBase Salesforce Edition on 61.
+Lone Wolf Relationships earns **30** and PropertyBase Salesforce Edition **74** of 120 checklist points. They differ on **69** features: Lone Wolf Relationships is ahead on 8, PropertyBase Salesforce Edition on 61.
 
 |  | Lone Wolf Relationships | PropertyBase Salesforce Edition |
 | --- | ---: | ---: |
@@ -362,7 +362,7 @@ Lone Wolf Relationships: its typical plan (Relationships) costs $399 USD/year, a
 
 ### Which has more features, Lone Wolf Relationships or PropertyBase Salesforce Edition?
 
-PropertyBase Salesforce Edition, with 74 of 119 points on our feature checklist against 30 for Lone Wolf Relationships.
+PropertyBase Salesforce Edition, with 74 of 120 points on our feature checklist against 30 for Lone Wolf Relationships.
 
 ### Do Lone Wolf Relationships and PropertyBase Salesforce Edition have free trials?
 
@@ -381,4 +381,4 @@ PropertyBase Salesforce Edition is the better fit for high-volume teams. The ful
 - [Lone Wolf Relationships vs Brivity](brivity-vs-lone-wolf-relationships.md)
 - [Lone Wolf Relationships vs Lofty](lofty-vs-lone-wolf-relationships.md)
 - [Lone Wolf Relationships vs Top Producer](lone-wolf-relationships-vs-top-producer.md)
-- [Lone Wolf Relationships vs BoldTrail](boldtrail-vs-lone-wolf-relationships.md)
+- [Lone Wolf Relationships vs KW Command](kw-command-vs-lone-wolf-relationships.md)

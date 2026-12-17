@@ -104,7 +104,7 @@ At its modest price, Pipedrive is a good value as a general sales tool. It suits
 
 ## Features
 
-Wise Agent earns **95.5** and Pipedrive **62** of 119 checklist points. They differ on **64** features: Wise Agent is ahead on 52, Pipedrive on 12.
+Wise Agent earns **95.5** and Pipedrive **62** of 120 checklist points. They differ on **64** features: Wise Agent is ahead on 52, Pipedrive on 12.
 
 |  | Wise Agent | Pipedrive |
 | --- | ---: | ---: |
@@ -372,7 +372,7 @@ Pipedrive: its typical plan (Growth) costs $468 USD/year, against $499 USD for W
 
 ### Which has more features, Wise Agent or Pipedrive?
 
-Wise Agent, with 95.5 of 119 points on our feature checklist against 62 for Pipedrive.
+Wise Agent, with 95.5 of 120 points on our feature checklist against 62 for Pipedrive.
 
 ### Do Wise Agent and Pipedrive have free trials?
 
@@ -386,9 +386,9 @@ Wise Agent is the better fit for new agents, average agents, agents with an assi
 
 - [Wise Agent vs RealtyJuggler](realtyjuggler-vs-wise-agent.md)
 - [Wise Agent vs Apptivo](apptivo-vs-wise-agent.md)
+- [Wise Agent vs CarrotCRM](carrotcrm-vs-wise-agent.md)
+- [Wise Agent vs REI BlackBook](rei-blackbook-vs-wise-agent.md)
+- [Wise Agent vs REsimpli](resimpli-vs-wise-agent.md)
 - [Wise Agent vs CloseCRM](closecrm-vs-wise-agent.md)
 - [Wise Agent vs Cloze](cloze-vs-wise-agent.md)
 - [Wise Agent vs IXACT Contact](ixact-contact-vs-wise-agent.md)
-- [Wise Agent vs Follow Up Boss](follow-up-boss-vs-wise-agent.md)
-- [Wise Agent vs Insightly](insightly-vs-wise-agent.md)
-- [Wise Agent vs RealOffice360](realoffice360-vs-wise-agent.md)

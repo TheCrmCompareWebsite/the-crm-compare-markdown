@@ -3,8 +3,8 @@ title: "REW (Real Estate Webmasters) report"
 crm: "REW (Real Estate Webmasters)"
 slug: "rew-real-estate-webmasters"
 score: 5.5
-rank: 19
-of: 34
+rank: 22
+of: 40
 features: 3.9
 reviews: 8
 value: 1.8
@@ -32,11 +32,11 @@ website_page: "https://realestatecrmcompare.com/reviews/rew-real-estate-webmaste
 | Location | Nanaimo, British Columbia, Canada |
 | Website | [realestatewebmasters.com](https://www.realestatewebmasters.com/) |
 | Price | $4,200 USD/year (Single User) |
-| Final Score | **5.5/10** (#19 of 34 CRMs) |
+| Final Score | **5.5/10** (#22 of 40 CRMs) |
 | Best For | Ideal for high-volume teams and real estate offices |
 | Type | Built for real estate |
 | Free trial | No free trial |
-| Features | 46 of 119 checklist points |
+| Features | 46 of 120 checklist points |
 | Ratings tallied | 69 |
 
 ## Introduction
@@ -607,7 +607,7 @@ REW is a poor value for a new or solo agent. For a team or office that will use 
 
 ### How much does REW (Real Estate Webmasters) cost?
 
-REW (Real Estate Webmasters)'s typical plan, Single User, costs $4,200 USD/year, more than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $4,200 USD/year (Single User) to $11,988 USD/year (Brokerage). Add-ons such as Additional user (Single User plan) and Dialer and texting (Single User plan) cost extra.
+REW (Real Estate Webmasters)'s typical plan, Single User, costs $4,200 USD/year, more than the median of $1,368 USD/year across the 40 CRMs we scored. Its plans run from $4,200 USD/year (Single User) to $11,988 USD/year (Brokerage). Add-ons such as Additional user (Single User plan) and Dialer and texting (Single User plan) cost extra.
 
 ### Does REW (Real Estate Webmasters) have a free trial?
 
@@ -619,7 +619,7 @@ REW (Real Estate Webmasters) is built for real estate. We rate it ideal for high
 
 ### Is REW (Real Estate Webmasters) a good CRM for real estate agents?
 
-REW (Real Estate Webmasters) scores 5.5 out of 10, #19 of the 34 CRMs we scored. Its best category is support (10) and its weakest is terms of service (1). REW earns an overall score of 5.5 out of 10.
+REW (Real Estate Webmasters) scores 5.5 out of 10, #22 of the 40 CRMs we scored. Its best category is support (10) and its weakest is terms of service (1). REW earns an overall score of 5.5 out of 10.
 
 ### What do customers say about REW (Real Estate Webmasters)?
 

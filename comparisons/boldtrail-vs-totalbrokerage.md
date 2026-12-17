@@ -100,7 +100,7 @@ For an individual agent, an agent with an assistant, or a small team, BoldTrail 
 
 ## Features
 
-TotalBrokerage earns **63.5** and BoldTrail **79.5** of 119 checklist points. They differ on **61** features: TotalBrokerage is ahead on 21, BoldTrail on 40.
+TotalBrokerage earns **63.5** and BoldTrail **79.5** of 120 checklist points. They differ on **61** features: TotalBrokerage is ahead on 21, BoldTrail on 40.
 
 |  | TotalBrokerage | BoldTrail |
 | --- | ---: | ---: |
@@ -362,7 +362,7 @@ TotalBrokerage: its typical plan (Full Platform) costs $1,800 USD/year, against 
 
 ### Which has more features, TotalBrokerage or BoldTrail?
 
-BoldTrail, with 79.5 of 119 points on our feature checklist against 63.5 for TotalBrokerage.
+BoldTrail, with 79.5 of 120 points on our feature checklist against 63.5 for TotalBrokerage.
 
 ### Do TotalBrokerage and BoldTrail have free trials?
 
@@ -379,6 +379,6 @@ BoldTrail is the better fit for high-volume teams and franchises. The full repor
 - [TotalBrokerage vs Realvolve](realvolve-vs-totalbrokerage.md)
 - [TotalBrokerage vs Brivity](brivity-vs-totalbrokerage.md)
 - [TotalBrokerage vs Lofty](lofty-vs-totalbrokerage.md)
+- [TotalBrokerage vs KW Command](kw-command-vs-totalbrokerage.md)
 - [TotalBrokerage vs PropertyBase Salesforce Edition](propertybase-salesforce-edition-vs-totalbrokerage.md)
-- [TotalBrokerage vs Lone Wolf Front Office](lone-wolf-front-office-vs-totalbrokerage.md)
-- [BoldTrail vs RealtyJuggler](boldtrail-vs-realtyjuggler.md)
+- [TotalBrokerage vs MoxiWorks RISE](moxiworks-rise-vs-totalbrokerage.md)

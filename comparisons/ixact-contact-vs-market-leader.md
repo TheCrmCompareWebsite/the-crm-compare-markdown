@@ -103,7 +103,7 @@ As a value proposition, Market Leader falls short. It can make sense for a team 
 
 ## Features
 
-IXACT Contact earns **83.5** and Market Leader **51** of 119 checklist points. They differ on **59** features: IXACT Contact is ahead on 51, Market Leader on 8.
+IXACT Contact earns **83.5** and Market Leader **51** of 120 checklist points. They differ on **59** features: IXACT Contact is ahead on 51, Market Leader on 8.
 
 |  | IXACT Contact | Market Leader |
 | --- | ---: | ---: |
@@ -350,7 +350,7 @@ IXACT Contact: its typical plan costs $561 USD/year, against $2,268 USD for Mark
 
 ### Which has more features, IXACT Contact or Market Leader?
 
-IXACT Contact, with 83.5 of 119 points on our feature checklist against 51 for Market Leader.
+IXACT Contact, with 83.5 of 120 points on our feature checklist against 51 for Market Leader.
 
 ### Do IXACT Contact and Market Leader have free trials?
 

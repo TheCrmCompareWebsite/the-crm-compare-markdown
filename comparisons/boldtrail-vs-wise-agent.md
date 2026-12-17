@@ -102,7 +102,7 @@ For an individual agent, an agent with an assistant, or a small team, BoldTrail 
 
 ## Features
 
-Wise Agent earns **95.5** and BoldTrail **79.5** of 119 checklist points. They differ on **51** features: Wise Agent is ahead on 39, BoldTrail on 12.
+Wise Agent earns **95.5** and BoldTrail **79.5** of 120 checklist points. They differ on **51** features: Wise Agent is ahead on 39, BoldTrail on 12.
 
 |  | Wise Agent | BoldTrail |
 | --- | ---: | ---: |
@@ -333,7 +333,7 @@ Wise Agent: its typical plan (CRM) costs $499 USD/year, against $5,988 USD for B
 
 ### Which has more features, Wise Agent or BoldTrail?
 
-Wise Agent, with 95.5 of 119 points on our feature checklist against 79.5 for BoldTrail.
+Wise Agent, with 95.5 of 120 points on our feature checklist against 79.5 for BoldTrail.
 
 ### Do Wise Agent and BoldTrail have free trials?
 
@@ -347,9 +347,9 @@ Wise Agent is the better fit for new agents, average agents, agents with an assi
 
 - [Wise Agent vs RealtyJuggler](realtyjuggler-vs-wise-agent.md)
 - [Wise Agent vs Apptivo](apptivo-vs-wise-agent.md)
+- [Wise Agent vs CarrotCRM](carrotcrm-vs-wise-agent.md)
+- [Wise Agent vs REI BlackBook](rei-blackbook-vs-wise-agent.md)
+- [Wise Agent vs REsimpli](resimpli-vs-wise-agent.md)
 - [Wise Agent vs CloseCRM](closecrm-vs-wise-agent.md)
 - [Wise Agent vs Cloze](cloze-vs-wise-agent.md)
 - [Wise Agent vs IXACT Contact](ixact-contact-vs-wise-agent.md)
-- [Wise Agent vs Pipedrive](pipedrive-vs-wise-agent.md)
-- [Wise Agent vs Follow Up Boss](follow-up-boss-vs-wise-agent.md)
-- [Wise Agent vs Insightly](insightly-vs-wise-agent.md)

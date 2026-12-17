@@ -98,7 +98,7 @@ At more than $10,000 USD/year for the smallest purchase, it is poor value for an
 
 ## Features
 
-REW (Real Estate Webmasters) earns **46** and PropertyBase Salesforce Edition **74** of 119 checklist points. They differ on **50** features: REW (Real Estate Webmasters) is ahead on 7, PropertyBase Salesforce Edition on 43.
+REW (Real Estate Webmasters) earns **46** and PropertyBase Salesforce Edition **74** of 120 checklist points. They differ on **50** features: REW (Real Estate Webmasters) is ahead on 7, PropertyBase Salesforce Edition on 43.
 
 |  | REW (Real Estate Webmasters) | PropertyBase Salesforce Edition |
 | --- | ---: | ---: |
@@ -337,7 +337,7 @@ REW (Real Estate Webmasters): its typical plan (Single User) costs $4,200 USD/ye
 
 ### Which has more features, REW (Real Estate Webmasters) or PropertyBase Salesforce Edition?
 
-PropertyBase Salesforce Edition, with 74 of 119 points on our feature checklist against 46 for REW (Real Estate Webmasters).
+PropertyBase Salesforce Edition, with 74 of 120 points on our feature checklist against 46 for REW (Real Estate Webmasters).
 
 ### Do REW (Real Estate Webmasters) and PropertyBase Salesforce Edition have free trials?
 

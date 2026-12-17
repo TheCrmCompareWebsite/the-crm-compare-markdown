@@ -95,7 +95,7 @@ For an office that wants a single back-office system and is comfortable with the
 
 ## Features
 
-Realvolve earns **74.5** and TotalBrokerage **63.5** of 119 checklist points. They differ on **54** features: Realvolve is ahead on 36, TotalBrokerage on 18.
+Realvolve earns **74.5** and TotalBrokerage **63.5** of 120 checklist points. They differ on **54** features: Realvolve is ahead on 36, TotalBrokerage on 18.
 
 |  | Realvolve | TotalBrokerage |
 | --- | ---: | ---: |
@@ -324,7 +324,7 @@ Realvolve: its typical plan (Professional) costs $790 USD/year, against $1,800 U
 
 ### Which has more features, Realvolve or TotalBrokerage?
 
-Realvolve, with 74.5 of 119 points on our feature checklist against 63.5 for TotalBrokerage.
+Realvolve, with 74.5 of 120 points on our feature checklist against 63.5 for TotalBrokerage.
 
 ### Do Realvolve and TotalBrokerage have free trials?
 
@@ -342,5 +342,5 @@ Realvolve is the better fit for agents with an assistant and high-volume teams; 
 - [Realvolve vs CloseCRM](closecrm-vs-realvolve.md)
 - [Realvolve vs IXACT Contact](ixact-contact-vs-realvolve.md)
 - [Realvolve vs Pipedrive](pipedrive-vs-realvolve.md)
+- [Realvolve vs Zoho CRM](realvolve-vs-zoho-crm.md)
 - [Realvolve vs Follow Up Boss](follow-up-boss-vs-realvolve.md)
-- [Realvolve vs Referral Maker CRM](realvolve-vs-referral-maker-crm.md)

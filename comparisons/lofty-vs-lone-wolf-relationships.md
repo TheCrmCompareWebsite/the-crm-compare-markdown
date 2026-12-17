@@ -101,7 +101,7 @@ For an office or franchise already committed to Lone Wolf, Relationships is a re
 
 ## Features
 
-Lofty earns **102** and Lone Wolf Relationships **30** of 119 checklist points. They differ on **87** features: Lofty is ahead on 83, Lone Wolf Relationships on 4.
+Lofty earns **102** and Lone Wolf Relationships **30** of 120 checklist points. They differ on **87** features: Lofty is ahead on 83, Lone Wolf Relationships on 4.
 
 |  | Lofty | Lone Wolf Relationships |
 | --- | ---: | ---: |
@@ -392,7 +392,7 @@ Lone Wolf Relationships: its typical plan (Relationships) costs $399 USD/year, a
 
 ### Which has more features, Lofty or Lone Wolf Relationships?
 
-Lofty, with 102 of 119 points on our feature checklist against 30 for Lone Wolf Relationships.
+Lofty, with 102 of 120 points on our feature checklist against 30 for Lone Wolf Relationships.
 
 ### Do Lofty and Lone Wolf Relationships have free trials?
 
@@ -410,5 +410,5 @@ Lofty is the better fit for high-volume teams; Lone Wolf Relationships is the be
 - [Lofty vs Cloze](cloze-vs-lofty.md)
 - [Lofty vs IXACT Contact](ixact-contact-vs-lofty.md)
 - [Lofty vs Pipedrive](lofty-vs-pipedrive.md)
+- [Lofty vs Zoho CRM](lofty-vs-zoho-crm.md)
 - [Lofty vs AgentLocator](agentlocator-vs-lofty.md)
-- [Lofty vs Follow Up Boss](follow-up-boss-vs-lofty.md)

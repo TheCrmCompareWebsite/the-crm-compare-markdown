@@ -100,7 +100,7 @@ For the customer it targets, Brivity is a reasonable purchase: a team that will 
 
 ## Features
 
-IXACT Contact earns **83.5** and Brivity **72.5** of 119 checklist points. They differ on **59** features: IXACT Contact is ahead on 38, Brivity on 21.
+IXACT Contact earns **83.5** and Brivity **72.5** of 120 checklist points. They differ on **59** features: IXACT Contact is ahead on 38, Brivity on 21.
 
 |  | IXACT Contact | Brivity |
 | --- | ---: | ---: |
@@ -348,7 +348,7 @@ IXACT Contact: its typical plan costs $561 USD/year, against $3,588 USD for Briv
 
 ### Which has more features, IXACT Contact or Brivity?
 
-IXACT Contact, with 83.5 of 119 points on our feature checklist against 72.5 for Brivity.
+IXACT Contact, with 83.5 of 120 points on our feature checklist against 72.5 for Brivity.
 
 ### Do IXACT Contact and Brivity have free trials?
 

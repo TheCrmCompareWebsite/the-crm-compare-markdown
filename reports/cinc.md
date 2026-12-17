@@ -3,8 +3,8 @@ title: "CINC report"
 crm: "CINC"
 slug: "cinc"
 score: 4.3
-rank: 33
-of: 34
+rank: 39
+of: 40
 features: 5.8
 reviews: 4
 value: 1
@@ -32,11 +32,11 @@ website_page: "https://realestatecrmcompare.com/reviews/cinc"
 | Location | Atlanta, Georgia, United States |
 | Website | [cincpro.com](https://www.cincpro.com) |
 | Price | $11,988 USD/year (Solo) |
-| Final Score | **4.3/10** (#33 of 34 CRMs) |
+| Final Score | **4.3/10** (#39 of 40 CRMs) |
 | Best For | High-volume team |
 | Type | Built for real estate |
 | Free trial | No free trial |
-| Features | 69.5 of 119 checklist points |
+| Features | 69.5 of 120 checklist points |
 | Ratings tallied | 259 |
 
 ## Introduction
@@ -635,7 +635,7 @@ As a value proposition, CINC makes sense only at scale. For a single agent or an
 
 ### How much does CINC cost?
 
-CINC's typical plan, Solo, costs $11,988 USD/year, more than the median of $1,134 USD/year across the 34 CRMs we scored. Its plans run from $11,988 USD/year (Solo) to $18,000 USD/year (Pro). Add-ons such as Advertising (minimum ad spend), Ad management fee and CINC AI cost extra.
+CINC's typical plan, Solo, costs $11,988 USD/year, more than the median of $1,368 USD/year across the 40 CRMs we scored. Its plans run from $11,988 USD/year (Solo) to $18,000 USD/year (Pro). Add-ons such as Advertising (minimum ad spend), Ad management fee and CINC AI cost extra.
 
 ### Does CINC have a free trial?
 
@@ -647,7 +647,7 @@ CINC is built for real estate. We rate it ideal for high-volume teams.
 
 ### Is CINC a good CRM for real estate agents?
 
-CINC scores 4.3 out of 10, #33 of the 34 CRMs we scored. Its best category is support (10) and its weakest is terms of service (1). CINC is real estate software built first for busy teams that grow by buying online leads, and it can also serve an agent with an assistant or a real estate office that wants the same flow of new prospects.
+CINC scores 4.3 out of 10, #39 of the 40 CRMs we scored. Its best category is support (10) and its weakest is terms of service (1). CINC is real estate software built first for busy teams that grow by buying online leads, and it can also serve an agent with an assistant or a real estate office that wants the same flow of new prospects.
 
 ### What do customers say about CINC?
 

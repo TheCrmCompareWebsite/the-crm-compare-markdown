@@ -103,7 +103,7 @@ On value, it sits in the middle: the price is fair for the software, but an agen
 
 ## Features
 
-CloseCRM earns **55.5** and HubSpot Sales Hub **70.5** of 119 checklist points. They differ on **38** features: CloseCRM is ahead on 8, HubSpot Sales Hub on 30.
+CloseCRM earns **55.5** and HubSpot Sales Hub **70.5** of 120 checklist points. They differ on **38** features: CloseCRM is ahead on 8, HubSpot Sales Hub on 30.
 
 |  | CloseCRM | HubSpot Sales Hub |
 | --- | ---: | ---: |
@@ -337,7 +337,7 @@ HubSpot Sales Hub: its typical plan (Sales Hub Professional) costs $1,080 USD/ye
 
 ### Which has more features, CloseCRM or HubSpot Sales Hub?
 
-HubSpot Sales Hub, with 70.5 of 119 points on our feature checklist against 55.5 for CloseCRM.
+HubSpot Sales Hub, with 70.5 of 120 points on our feature checklist against 55.5 for CloseCRM.
 
 ### Do CloseCRM and HubSpot Sales Hub have free trials?
 
@@ -347,9 +347,9 @@ CloseCRM has a 14-day free trial (no credit card needed); HubSpot Sales Hub has 
 
 - [CloseCRM vs RealtyJuggler](closecrm-vs-realtyjuggler.md)
 - [CloseCRM vs Wise Agent](closecrm-vs-wise-agent.md)
+- [CloseCRM vs CarrotCRM](carrotcrm-vs-closecrm.md)
+- [CloseCRM vs REI BlackBook](closecrm-vs-rei-blackbook.md)
+- [CloseCRM vs REsimpli](closecrm-vs-resimpli.md)
 - [CloseCRM vs Pipedrive](closecrm-vs-pipedrive.md)
-- [CloseCRM vs Follow Up Boss](closecrm-vs-follow-up-boss.md)
-- [CloseCRM vs Insightly](closecrm-vs-insightly.md)
-- [CloseCRM vs Realvolve](closecrm-vs-realvolve.md)
 - [CloseCRM vs Zoho CRM](closecrm-vs-zoho-crm.md)
-- [CloseCRM vs Brivity](brivity-vs-closecrm.md)
+- [CloseCRM vs Follow Up Boss](closecrm-vs-follow-up-boss.md)

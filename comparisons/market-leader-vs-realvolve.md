@@ -102,7 +102,7 @@ As a value proposition, Market Leader falls short. It can make sense for a team 
 
 ## Features
 
-Realvolve earns **74.5** and Market Leader **51** of 119 checklist points. They differ on **71** features: Realvolve is ahead on 51, Market Leader on 20.
+Realvolve earns **74.5** and Market Leader **51** of 120 checklist points. They differ on **71** features: Realvolve is ahead on 51, Market Leader on 20.
 
 |  | Realvolve | Market Leader |
 | --- | ---: | ---: |
@@ -361,7 +361,7 @@ Realvolve: its typical plan (Professional) costs $790 USD/year, against $2,268 U
 
 ### Which has more features, Realvolve or Market Leader?
 
-Realvolve, with 74.5 of 119 points on our feature checklist against 51 for Market Leader.
+Realvolve, with 74.5 of 120 points on our feature checklist against 51 for Market Leader.
 
 ### Do Realvolve and Market Leader have free trials?
 
@@ -375,5 +375,5 @@ Realvolve has a 14-day free trial (no credit card needed); Market Leader has no 
 - [Realvolve vs CloseCRM](closecrm-vs-realvolve.md)
 - [Realvolve vs IXACT Contact](ixact-contact-vs-realvolve.md)
 - [Realvolve vs Pipedrive](pipedrive-vs-realvolve.md)
+- [Realvolve vs Zoho CRM](realvolve-vs-zoho-crm.md)
 - [Realvolve vs Follow Up Boss](follow-up-boss-vs-realvolve.md)
-- [Realvolve vs Referral Maker CRM](realvolve-vs-referral-maker-crm.md)

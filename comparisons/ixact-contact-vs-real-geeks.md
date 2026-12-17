@@ -103,7 +103,7 @@ As a CRM alone, RealGeeks is poor value, priced near the top of the market for a
 
 ## Features
 
-IXACT Contact earns **83.5** and Real Geeks **74.5** of 119 checklist points. They differ on **57** features: IXACT Contact is ahead on 40, Real Geeks on 17.
+IXACT Contact earns **83.5** and Real Geeks **74.5** of 120 checklist points. They differ on **57** features: IXACT Contact is ahead on 40, Real Geeks on 17.
 
 |  | IXACT Contact | Real Geeks |
 | --- | ---: | ---: |
@@ -355,7 +355,7 @@ IXACT Contact: its typical plan costs $561 USD/year, against $3,990 USD for Real
 
 ### Which has more features, IXACT Contact or Real Geeks?
 
-IXACT Contact, with 83.5 of 119 points on our feature checklist against 74.5 for Real Geeks.
+IXACT Contact, with 83.5 of 120 points on our feature checklist against 74.5 for Real Geeks.
 
 ### Do IXACT Contact and Real Geeks have free trials?
 

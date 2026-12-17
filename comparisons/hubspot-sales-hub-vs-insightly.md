@@ -103,7 +103,7 @@ On value, it sits in the middle: the price is fair for the software, but an agen
 
 ## Features
 
-Insightly earns **58.5** and HubSpot Sales Hub **70.5** of 119 checklist points. They differ on **39** features: Insightly is ahead on 13, HubSpot Sales Hub on 26.
+Insightly earns **58.5** and HubSpot Sales Hub **70.5** of 120 checklist points. They differ on **39** features: Insightly is ahead on 13, HubSpot Sales Hub on 26.
 
 |  | Insightly | HubSpot Sales Hub |
 | --- | ---: | ---: |
@@ -320,7 +320,7 @@ Insightly: its typical plan (Professional) costs $588 USD/year, against $1,080 U
 
 ### Which has more features, Insightly or HubSpot Sales Hub?
 
-HubSpot Sales Hub, with 70.5 of 119 points on our feature checklist against 58.5 for Insightly.
+HubSpot Sales Hub, with 70.5 of 120 points on our feature checklist against 58.5 for Insightly.
 
 ### Do Insightly and HubSpot Sales Hub have free trials?
 
@@ -332,7 +332,7 @@ Insightly has a 14-day free trial (no credit card needed); HubSpot Sales Hub has
 - [Insightly vs Wise Agent](insightly-vs-wise-agent.md)
 - [Insightly vs CloseCRM](closecrm-vs-insightly.md)
 - [Insightly vs Pipedrive](insightly-vs-pipedrive.md)
-- [Insightly vs Follow Up Boss](follow-up-boss-vs-insightly.md)
 - [Insightly vs Zoho CRM](insightly-vs-zoho-crm.md)
+- [Insightly vs Follow Up Boss](follow-up-boss-vs-insightly.md)
 - [Insightly vs Brivity](brivity-vs-insightly.md)
 - [Insightly vs monday CRM](insightly-vs-monday-crm.md)

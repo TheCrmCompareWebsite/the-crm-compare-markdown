@@ -7,13 +7,13 @@ crms:
 scores:
   - 9.8
   - 6
-date_modified: "2026-12-07"
+date_modified: "2026-12-10"
 website_page: "https://realestatecrmcompare.com/compare/realtyjuggler-vs-totalbrokerage"
 ---
 
 # RealtyJuggler vs TotalBrokerage
 
-*Based on reports updated December 7, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/realtyjuggler-vs-totalbrokerage)*
+*Based on reports updated December 10, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/realtyjuggler-vs-totalbrokerage)*
 
 **RealtyJuggler** scores 9.8 to 6 and wins 5 of the 6 categories.
 
@@ -21,7 +21,7 @@ website_page: "https://realestatecrmcompare.com/compare/realtyjuggler-vs-totalbr
 
 ### RealtyJuggler
 
-RealtyJuggler is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
+RealtyJuggler earns a final score of **9.8** out of 10. It is a CRM built exclusively for real estate and is a good fit for new agents, individual agents, and agents with an assistant. A real estate office can run every agent on it. High-volume teams and franchises that need site licensing may be tempted, but should probably look elsewhere.
 
 RealtyJuggler’s strengths include a broad set of useful tools in a single plan, terms that let an agent try it at length and leave at any time, a privacy policy that keeps clients' information private and portable, and personal help from setup through daily use, as reviewers on every site confirm. Its weaknesses include a dated look, limited automatic handling of incoming leads, and a database size ceiling that most agents are unlikely to notice.
 
@@ -60,7 +60,7 @@ For an office that wants a single back-office system and is comfortable with the
 |  | RealtyJuggler | TotalBrokerage |
 | --- | --- | --- |
 | Typical plan | **RealtyJuggler $179 USD/year** ✓ | Full Platform $1,800 USD/year |
-| Cost per feature point | **$20.58 USD** ✓ | $337.32 USD |
+| Cost per feature point | **$20.48 USD** ✓ | $337.32 USD |
 | All plans | RealtyJuggler: $179 USD/year *(typical)* | Lite: $600 USD/year<br>Full Platform: $1,800 USD/year *(typical)*<br>Enterprise: $12,000 USD/year |
 | Add-ons | None listed | Phone support ()<br>Bulk email and text messaging ()<br>Additional agent license ($10 USD per license)<br>Agent Management ($5 USD per license)<br>Brokerage Forms Library ($5 USD per license)<br>QuickBooks Online ($5 USD per license)<br>Automated Document Processing ($3 USD per license)<br>General Ledger ($3 USD per license)<br>Vendor Management ($3 USD per license)<br>Agent Billing ($2 USD per license)<br>QuickBooks Desktop ($250 USD plus $5 USD per license)<br>Region Management ($250 USD)<br>API Access (API and Zapier) ($150 USD)<br>Branding ($150 USD)<br>Custom Subdomain ($100 USD)<br>Transaction Action Plans ($100 USD)<br>Team Management ($50 USD) |
 
@@ -75,12 +75,12 @@ For an office that wants a single back-office system and is comfortable with the
 
 |  | RealtyJuggler | TotalBrokerage |
 | --- | ---: | ---: |
-| **Average rating, all sites** | **4.74★** ✓ | 4.58★ |
-| Ratings tallied | 149 | 74 |
-| G2 | **4.9★ (35)** ✓ | 4.6★ (22) |
-| Capterra | 4.3★ (34) | **4.6★ (50)** ✓ |
+| **Average rating, all sites** | **4.75★** ✓ | 4.58★ |
+| Ratings tallied | 159 | 74 |
+| G2 | **4.9★ (50)** ✓ | 4.6★ (22) |
+| Capterra | 4.3★ (32) | **4.6★ (50)** ✓ |
 | Trustpilot | 4.0★ (4) | — |
-| BBB | 5.0★ (26) | — |
+| BBB | 5.0★ (23) | — |
 | Google Business Profile | 4.9★ (50) | **5.0★ (2)** ✓ |
 
 ## Fit by type of buyer
@@ -96,7 +96,7 @@ For an office that wants a single back-office system and is comfortable with the
 
 ## Features
 
-RealtyJuggler earns **103.5** and TotalBrokerage **63.5** of 119 checklist points. They differ on **72** features: RealtyJuggler is ahead on 58, TotalBrokerage on 14.
+RealtyJuggler earns **104** and TotalBrokerage **63.5** of 120 checklist points. They differ on **71** features: RealtyJuggler is ahead on 58, TotalBrokerage on 13.
 
 |  | RealtyJuggler | TotalBrokerage |
 | --- | ---: | ---: |
@@ -117,7 +117,7 @@ RealtyJuggler earns **103.5** and TotalBrokerage **63.5** of 119 checklist point
 | MLS *(2 differ)* | **1/3** ✓ | 0.5/3 |
 | Sync *(2 differ)* | **2/3** ✓ | 0.5/3 |
 | Mobile *(1 differ)* | **2/2** ✓ | 1/2 |
-| Team *(3 differ)* | 4/6 | **4.5/6** ✓ |
+| Team *(2 differ)* | 4.5/6 | 4.5/6 |
 | Infrastructure *(1 differ)* | **3/3** ✓ | 2/3 |
 | Content *(6 differ)* | **5.5/7** ✓ | 1/7 |
 | Calculator *(4 differ)* | **5/5** ✓ | 1/5 |
@@ -280,11 +280,10 @@ RealtyJuggler earns **103.5** and TotalBrokerage **63.5** of 119 checklist point
 
 |  | RealtyJuggler | TotalBrokerage |
 | --- | :---: | :---: |
-| Limit permissions for some team members | ◐ | ✓ |
 | Record-Level Permissions | ✕ | ◐ |
 | Outside Vendor Database Access | ◐ | ✕ |
 
-3 other features are the same in both.
+4 other features are the same in both.
 
 #### Infrastructure
 
@@ -335,7 +334,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | RealtyJuggler | TotalBrokerage |
 | --- | --- | --- |
-| Company | RealOrganized, Inc. | Brokerage Management Solutions, Inc. |
+| Company | RealOrganized, Inc. (privately owned) | Brokerage Management Solutions, Inc. |
 | Location | Fort Collins, Colorado, United States | Boca Raton, Florida, United States |
 | Website | [realtyjuggler.com](https://www.realtyjuggler.com/) | [totalbrokerage.com](https://www.totalbrokerage.com) |
 | Full report | [RealtyJuggler report](../reports/realtyjuggler.md) | [TotalBrokerage report](../reports/totalbrokerage.md) |
@@ -352,7 +351,7 @@ RealtyJuggler: its typical plan costs $179 USD/year, against $1,800 USD for Tota
 
 ### Which has more features, RealtyJuggler or TotalBrokerage?
 
-RealtyJuggler, with 103.5 of 119 points on our feature checklist against 63.5 for TotalBrokerage.
+RealtyJuggler, with 104 of 120 points on our feature checklist against 63.5 for TotalBrokerage.
 
 ### Do RealtyJuggler and TotalBrokerage have free trials?
 
@@ -366,9 +365,9 @@ RealtyJuggler is the better fit for new agents, average agents and agents with a
 
 - [RealtyJuggler vs Wise Agent](realtyjuggler-vs-wise-agent.md)
 - [RealtyJuggler vs Apptivo](apptivo-vs-realtyjuggler.md)
+- [RealtyJuggler vs CarrotCRM](carrotcrm-vs-realtyjuggler.md)
+- [RealtyJuggler vs REI BlackBook](realtyjuggler-vs-rei-blackbook.md)
+- [RealtyJuggler vs REsimpli](realtyjuggler-vs-resimpli.md)
 - [RealtyJuggler vs CloseCRM](closecrm-vs-realtyjuggler.md)
 - [RealtyJuggler vs Cloze](cloze-vs-realtyjuggler.md)
 - [RealtyJuggler vs IXACT Contact](ixact-contact-vs-realtyjuggler.md)
-- [RealtyJuggler vs Pipedrive](pipedrive-vs-realtyjuggler.md)
-- [RealtyJuggler vs AgentLocator](agentlocator-vs-realtyjuggler.md)
-- [RealtyJuggler vs Follow Up Boss](follow-up-boss-vs-realtyjuggler.md)

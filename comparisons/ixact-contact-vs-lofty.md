@@ -102,7 +102,7 @@ At about $3,600 USD per agent per year, Lofty is poor value for anyone who will 
 
 ## Features
 
-IXACT Contact earns **83.5** and Lofty **102** of 119 checklist points. They differ on **44** features: IXACT Contact is ahead on 14, Lofty on 30.
+IXACT Contact earns **83.5** and Lofty **102** of 120 checklist points. They differ on **44** features: IXACT Contact is ahead on 14, Lofty on 30.
 
 |  | IXACT Contact | Lofty |
 | --- | ---: | ---: |
@@ -351,7 +351,7 @@ IXACT Contact: its typical plan costs $561 USD/year, against $3,588 USD for Loft
 
 ### Which has more features, IXACT Contact or Lofty?
 
-Lofty, with 102 of 119 points on our feature checklist against 83.5 for IXACT Contact.
+Lofty, with 102 of 120 points on our feature checklist against 83.5 for IXACT Contact.
 
 ### Do IXACT Contact and Lofty have free trials?
 

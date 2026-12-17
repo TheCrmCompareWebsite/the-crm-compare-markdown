@@ -5,29 +5,29 @@ crms:
   - "Zoho CRM"
   - "RethinkCRM"
 scores:
-  - 6.3
+  - 6.6
   - 5.4
-date_modified: "2026-11-15"
+date_modified: "2026-12-12"
 website_page: "https://realestatecrmcompare.com/compare/rethinkcrm-vs-zoho-crm"
 ---
 
 # Zoho CRM vs RethinkCRM
 
-*Based on reports updated November 15, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/rethinkcrm-vs-zoho-crm)*
+*Based on reports updated December 12, 2026 · ✓ marks the better value in each row · [See this comparison on Real Estate CRM Compare](https://realestatecrmcompare.com/compare/rethinkcrm-vs-zoho-crm)*
 
-**Zoho CRM** scores 6.3 to 5.4 and wins 4 of the 6 categories; RethinkCRM wins reviews and support.
+**Zoho CRM** scores 6.6 to 5.4 and wins 4 of the 6 categories; RethinkCRM wins reviews.
 
 ## Zoho CRM and RethinkCRM in brief
 
 ### Zoho CRM
 
-Zoho CRM is a general business CRM, not designed for real estate, so it is not an ideal choice for any real estate buyer. An agent would have to extensively customize Zoho to fit their needs, and even then they would miss capabilities available out of the box in a real estate-specific CRM.
+Zoho CRM earns a final score of **6.6**. It is a general business CRM, not designed for real estate, so it is not an ideal choice for real estate agents. An agent would need to customize Zoho extensively to meet their needs, and even then they would miss out on out-of-the-box capabilities available in a real estate-specific CRM.
 
-Its strengths are mostly on paper: a broad, adaptable system at a low price, terms that let a customer try it free, pay month to month, and leave, and a privacy policy that treats an agent's clients as the agent's own. Daily use tells a weaker story. Customers describe a long, demanding setup, slow, hard-to-reach support, and an unreliable mobile app. About three in ten of the reviews we studied give one or two stars.
+On paper, its strengths are clear: a broad, adaptable system at a low price; terms that let customers try it for free, pay month to month, and leave; a full range of support channels; and a privacy policy that treats an agent's clients as the agent's own. In daily use, however, the picture is less favorable. Customers describe a lengthy, demanding setup, slow support, and unreliable phone software.
 
-The red flags concern how the company treats its customers and who controls it. Customers repeatedly report charges after canceling and refunds being refused despite Zoho's own promises. The company holds the lowest BBB grade, along with a warning about its customer service, and a court case involving its founder has reached into the ownership of its US business.
+The red flags concern how the company treats its customers and who controls it. Customers repeatedly report charges after canceling and refusals of refunds despite Zoho's own promises. The company holds the lowest BBB grade, has a warning about its customer service, and a court case involving its founder has reached into the ownership of its US business.
 
-Few CRMs offer as much for the money, but the savings apply only to a do-it-yourself agent with the time, skill, and patience to set it up and work around slow support. Most agents are better served by using a CRM built for real estate.
+Few CRMs offer as much value for the price, but the savings apply only to a do-it-yourself agent with the time, skill, and patience to set it up and work around slow support. Most agents are better served by using a real estate-specific CRM.
 
 [Read the full Zoho CRM report](../reports/zoho-crm.md)
 
@@ -47,12 +47,12 @@ Judged on features for the price, Rethink is below average in value. It makes mo
 
 |  | Zoho CRM | RethinkCRM |
 | --- | ---: | ---: |
-| **Overall score** | **6.3/10** ✓ | 5.4/10 |
+| **Overall score** | **6.6/10** ✓ | 5.4/10 |
 | Features | **5.9/10** ✓ | 5.2/10 |
 | Reviews | 2/10 | **6/10** ✓ |
 | Value | **8.6/10** ✓ | 4.6/10 |
 | Terms of Service | **9/10** ✓ | 2.5/10 |
-| Support | 5.5/10 | **7.5/10** ✓ |
+| Support | 7.5/10 | 7.5/10 |
 | Governance | **6.8/10** ✓ | 6.5/10 |
 
 ## Price
@@ -62,7 +62,7 @@ Judged on features for the price, Rethink is below average in value. It makes mo
 | Typical plan | **Professional $276 USD/year** ✓ | Rethink $1,548 USD/year |
 | Cost per feature point | **$46.92 USD** ✓ | $297.12 USD |
 | All plans | Free: $0 USD/year<br>Standard: $168 USD/year<br>Professional: $276 USD/year *(typical)*<br>Enterprise: $480 USD/year<br>Ultimate: $624 USD/year | Rethink: $1,548 USD/year<br>Rethink+: $3,588 USD/year |
-| Add-ons | Premium Support (20% of the subscription (about $4.60 USD for one Professional user))<br>Jumpstart setup by a Zoho expert ($2,000 USD (10-hour minimum at $200 USD an hour))<br>Additional data storage ($4 USD per 100 MB)<br>Additional file storage ($4.60 USD per 5 GB)<br>Extra data backup ($12 USD per backup request) | Additional user (Rethink) ($129 USD)<br>Onboarding and data migration (—)<br>Platform maintenance (Not published)<br>Additional data storage (500 MB block) (Not published) |
+| Add-ons | Premium Support ($4.60 USD for one Professional user (20% of the subscription fee))<br>Jumpstart setup by a Zoho expert ($2,000 USD (CRM package with 20 hours of setup work))<br>Additional data storage ($4 USD per 100 MB)<br>Additional file storage ($4.60 USD per 5 GB)<br>Extra data backup ($12 USD per backup request) | Additional user (Rethink) ($129 USD)<br>Onboarding and data migration (—)<br>Platform maintenance (Not published)<br>Additional data storage (500 MB block) (Not published) |
 
 ## Free trial
 
@@ -75,20 +75,20 @@ Judged on features for the price, Rethink is below average in value. It makes mo
 
 |  | Zoho CRM | RethinkCRM |
 | --- | ---: | ---: |
-| **Average rating, all sites** | 3.53★ | **3.81★** ✓ |
-| Ratings tallied | 551 | 32 |
+| **Average rating, all sites** | 3.57★ | **3.81★** ✓ |
+| Ratings tallied | 552 | 32 |
 | Apple App Store | 1.9★ (50) | — |
 | BBB | 1.8★ (50) | — |
-| Capterra | **4.4★ (49)** ✓ | 3.8★ (4) |
-| G2 | **4.6★ (50)** ✓ | 3.8★ (17) |
+| Capterra | **4.3★ (50)** ✓ | 3.8★ (4) |
+| G2 | **4.5★ (50)** ✓ | 3.8★ (17) |
 | Gartner Peer Insights | 4.4★ (50) | — |
 | Google Business Profile | 3.7★ (23) | **3.9★ (11)** ✓ |
-| Google Play | 2.9★ (50) | — |
+| Google Play | 3.1★ (50) | — |
 | PissedConsumer | 1.8★ (12) | — |
-| Software Finder | 4.4★ (50) | — |
+| Software Finder | 4.2★ (50) | — |
 | SourceForge | 4.3★ (50) | — |
 | TrustRadius | 4.3★ (50) | — |
-| Trustpilot | 3.4★ (50) | — |
+| Trustpilot | 4.0★ (50) | — |
 | Yelp | 1.6★ (17) | — |
 
 ## Fit by type of buyer
@@ -104,7 +104,7 @@ Judged on features for the price, Rethink is below average in value. It makes mo
 
 ## Features
 
-Zoho CRM earns **70** and RethinkCRM **62** of 119 checklist points. They differ on **50** features: Zoho CRM is ahead on 31, RethinkCRM on 19.
+Zoho CRM earns **70** and RethinkCRM **62** of 120 checklist points. They differ on **50** features: Zoho CRM is ahead on 31, RethinkCRM on 19.
 
 |  | Zoho CRM | RethinkCRM |
 | --- | ---: | ---: |
@@ -340,7 +340,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 |  | Zoho CRM | RethinkCRM |
 | --- | --- | --- |
-| Company | Zoho Corporation Pvt. Ltd. (privately held) | Buildout, Inc. (owned by The Riverside Company) |
+| Company | Zoho Corporation Pvt. Ltd. (privately held, Chennai, India; US subsidiary Zoho Corporation, Austin, Texas) | Buildout, Inc. (owned by The Riverside Company) |
 | Location | Chennai, Tamil Nadu, India | Rolling Meadows, Illinois, United States |
 | Website | [zoho.com/crm](https://www.zoho.com/crm/) | [buildout.com/platform/rethink-by-buildout](https://www.buildout.com/platform/rethink-by-buildout) |
 | Full report | [Zoho CRM report](../reports/zoho-crm.md) | [RethinkCRM report](../reports/rethinkcrm.md) |
@@ -349,7 +349,7 @@ Niche features are each CRM's own extras, so they aren't matched one to one.
 
 ### Which is better, Zoho CRM or RethinkCRM?
 
-Zoho CRM scores higher overall: 6.3 to 5.4 out of 10. It wins on features, value, terms of service and governance; RethinkCRM wins on reviews and support.
+Zoho CRM scores higher overall: 6.6 to 5.4 out of 10. It wins on features, value, terms of service and governance; RethinkCRM wins on reviews.
 
 ### Which is cheaper, Zoho CRM or RethinkCRM?
 
@@ -357,7 +357,7 @@ Zoho CRM: its typical plan (Professional) costs $276 USD/year, against $1,548 US
 
 ### Which has more features, Zoho CRM or RethinkCRM?
 
-Zoho CRM, with 70 of 119 points on our feature checklist against 62 for RethinkCRM.
+Zoho CRM, with 70 of 120 points on our feature checklist against 62 for RethinkCRM.
 
 ### Do Zoho CRM and RethinkCRM have free trials?
 
@@ -372,8 +372,8 @@ RethinkCRM is the better fit for average agents, agents with an assistant and of
 - [Zoho CRM vs RealtyJuggler](realtyjuggler-vs-zoho-crm.md)
 - [Zoho CRM vs Wise Agent](wise-agent-vs-zoho-crm.md)
 - [Zoho CRM vs Apptivo](apptivo-vs-zoho-crm.md)
+- [Zoho CRM vs CarrotCRM](carrotcrm-vs-zoho-crm.md)
+- [Zoho CRM vs REI BlackBook](rei-blackbook-vs-zoho-crm.md)
+- [Zoho CRM vs REsimpli](resimpli-vs-zoho-crm.md)
 - [Zoho CRM vs CloseCRM](closecrm-vs-zoho-crm.md)
 - [Zoho CRM vs Pipedrive](pipedrive-vs-zoho-crm.md)
-- [Zoho CRM vs Follow Up Boss](follow-up-boss-vs-zoho-crm.md)
-- [Zoho CRM vs Insightly](insightly-vs-zoho-crm.md)
-- [Zoho CRM vs Realvolve](realvolve-vs-zoho-crm.md)

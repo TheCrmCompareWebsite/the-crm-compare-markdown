@@ -100,7 +100,7 @@ For an individual agent, an agent with an assistant, or a small team, BoldTrail 
 
 ## Features
 
-AgentLocator earns **67** and BoldTrail **79.5** of 119 checklist points. They differ on **46** features: AgentLocator is ahead on 12, BoldTrail on 34.
+AgentLocator earns **67** and BoldTrail **79.5** of 120 checklist points. They differ on **46** features: AgentLocator is ahead on 12, BoldTrail on 34.
 
 |  | AgentLocator | BoldTrail |
 | --- | ---: | ---: |
@@ -332,7 +332,7 @@ AgentLocator: its typical plan (Grow 12) costs $1,680 USD/year, against $5,988 U
 
 ### Which has more features, AgentLocator or BoldTrail?
 
-BoldTrail, with 79.5 of 119 points on our feature checklist against 67 for AgentLocator.
+BoldTrail, with 79.5 of 120 points on our feature checklist against 67 for AgentLocator.
 
 ### Do AgentLocator and BoldTrail have free trials?
 

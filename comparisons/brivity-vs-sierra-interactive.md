@@ -96,7 +96,7 @@ The privacy terms pose no direct conflict of interest, but they offer little ass
 
 ## Features
 
-Brivity earns **72.5** and Sierra Interactive **55.5** of 119 checklist points. They differ on **55** features: Brivity is ahead on 39, Sierra Interactive on 16.
+Brivity earns **72.5** and Sierra Interactive **55.5** of 120 checklist points. They differ on **55** features: Brivity is ahead on 39, Sierra Interactive on 16.
 
 |  | Brivity | Sierra Interactive |
 | --- | ---: | ---: |
@@ -351,7 +351,7 @@ Brivity: its typical plan (Growth (Solo Agent)) costs $3,588 USD/year, against $
 
 ### Which has more features, Brivity or Sierra Interactive?
 
-Brivity, with 72.5 of 119 points on our feature checklist against 55.5 for Sierra Interactive.
+Brivity, with 72.5 of 120 points on our feature checklist against 55.5 for Sierra Interactive.
 
 ### Do Brivity and Sierra Interactive have free trials?
 

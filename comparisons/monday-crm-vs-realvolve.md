@@ -103,7 +103,7 @@ As a value proposition, it sits in the middle: the price is fair for a polished 
 
 ## Features
 
-Realvolve earns **74.5** and monday CRM **59.5** of 119 checklist points. They differ on **64** features: Realvolve is ahead on 42, monday CRM on 22.
+Realvolve earns **74.5** and monday CRM **59.5** of 120 checklist points. They differ on **64** features: Realvolve is ahead on 42, monday CRM on 22.
 
 |  | Realvolve | monday CRM |
 | --- | ---: | ---: |
@@ -365,7 +365,7 @@ Realvolve: its typical plan (Professional) costs $790 USD/year, against $1,008 U
 
 ### Which has more features, Realvolve or monday CRM?
 
-Realvolve, with 74.5 of 119 points on our feature checklist against 59.5 for monday CRM.
+Realvolve, with 74.5 of 120 points on our feature checklist against 59.5 for monday CRM.
 
 ### Do Realvolve and monday CRM have free trials?
 
@@ -383,5 +383,5 @@ Realvolve is the better fit for agents with an assistant and high-volume teams. 
 - [Realvolve vs CloseCRM](closecrm-vs-realvolve.md)
 - [Realvolve vs IXACT Contact](ixact-contact-vs-realvolve.md)
 - [Realvolve vs Pipedrive](pipedrive-vs-realvolve.md)
+- [Realvolve vs Zoho CRM](realvolve-vs-zoho-crm.md)
 - [Realvolve vs Follow Up Boss](follow-up-boss-vs-realvolve.md)
-- [Realvolve vs Referral Maker CRM](realvolve-vs-referral-maker-crm.md)
